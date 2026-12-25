@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1450 850" role="img" aria-labelledby="title desc">
+<title id="title">光影响植物的两条通路</title>
+<desc id="desc">原图中的光照通路、细胞器、物质转化、待填方框①②和未完成的信号通路。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#344956"/></marker></defs>
+<rect width="1450" height="850" fill="#fff"/>
+<g stroke="#6c8580" stroke-width="4" fill="none"><rect x="164" y="140" width="1157" height="586" rx="34"/><rect x="220" y="205" width="200" height="303" rx="35" fill="#eef6f1"/><rect x="655" y="322" width="190" height="250" rx="35" fill="#f9eee6"/><circle cx="1175" cy="463" r="122" fill="#f3f1f9"/></g>
+<g stroke="#344956" stroke-width="4" stroke-dasharray="13 9" fill="white"><rect x="276" y="215" width="80" height="82"/><rect x="957" y="215" width="85" height="85"/></g>
+<g stroke="#344956" stroke-width="4" fill="white"><circle cx="315" cy="381" r="36"/><circle cx="747" cy="411" r="36"/></g>
+<g stroke="#344956" stroke-width="4" fill="none" stroke-linecap="round" marker-end="url(#arrow)">
+ <path d="M649 77L378 231"/><path d="M649 77L929 236"/>
+ <path d="M257 254H143"/><path d="M150 389H263"/><path d="M315 310V346"/><path d="M352 381H453"/><path d="M624 399H708"/><path d="M786 399H895"/>
+ <path d="M714 437L603 499"/><path d="M484 486L378 420"/><path d="M302 655H204V414"/>
+</g>
+<g fill="#243b43" font-family="Songti SC, SimSun, Noto Serif CJK SC, serif" font-size="48">
+ <text x="649" y="62" text-anchor="middle">日光</text><text x="418" y="118">通路1</text><text x="780" y="118">通路2</text>
+ <text x="316" y="271" text-anchor="middle">①</text><text x="1000" y="271" text-anchor="middle">②</text>
+ <text x="87" y="271">O<tspan baseline-shift="sub" font-size="30">2</tspan></text><text x="55" y="400">CO<tspan baseline-shift="sub" font-size="30">2</tspan></text>
+ <text x="468" y="411">(CH<tspan baseline-shift="sub" font-size="30">2</tspan>O)</text><text x="909" y="416">ATP</text><text x="485" y="532">CO<tspan baseline-shift="sub" font-size="30">2</tspan></text>
+ <text x="239" y="481">叶绿体</text><text x="679" y="546">线粒体</text><text x="1175" y="435" text-anchor="middle">PIL15</text><text x="1175" y="535" text-anchor="middle">细胞核</text>
+ <text x="225" y="602">（+）</text><text x="316" y="682">气孔开放程度</text><text x="805" y="682">脱落酸信号</text>
+ <text x="725" y="807" text-anchor="middle">c</text>
+</g>
+</svg>

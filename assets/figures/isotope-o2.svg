@@ -26,20 +26,20 @@
   <text x="31" y="196" class="head">乙组　二氧化碳中的氧带标记</text>
   <path d="M27 168H731" stroke="#d9e4e0" stroke-width="1.4"/>
 
-  <text x="45" y="97" class="body" fill="#2e769a">H₂¹⁸O</text>
-  <path d="M107 93H243" class="water"/>
+  <text x="45" y="97" class="body" fill="#2e769a">H<tspan baseline-shift="sub" font-size="12">2</tspan><tspan baseline-shift="super" font-size="12">18</tspan>O</text>
+  <path d="M135 93H243" class="water"/>
   <use href="#plant" x="309" y="117"/>
   <path d="M362 93H485" class="out"/>
-  <text x="503" y="99" class="body" fill="#246f65">¹⁸O₂</text>
+  <text x="503" y="99" class="body" fill="#246f65"><tspan baseline-shift="super" font-size="12">18</tspan>O<tspan baseline-shift="sub" font-size="12">2</tspan></text>
   <text x="570" y="99" class="body">释放的氧带标记</text>
   <path d="M506 114H722" stroke="#91bcb0" stroke-width="1.4"/>
 
-  <text x="45" y="251" class="body" fill="#a86739">C¹⁸O₂</text>
-  <path d="M112 247H243" class="air"/>
+  <text x="45" y="251" class="body" fill="#a86739">C<tspan baseline-shift="super" font-size="12">18</tspan>O<tspan baseline-shift="sub" font-size="12">2</tspan></text>
+  <path d="M135 247H243" class="air"/>
   <use href="#plant" x="309" y="271"/>
   <path d="M362 247H485" class="out"/>
-  <text x="503" y="253" class="body">O₂</text>
+  <text x="503" y="253" class="body">O<tspan baseline-shift="sub" font-size="12">2</tspan></text>
   <text x="570" y="253" class="body">释放的氧不带标记</text>
   <path d="M506 268H722" stroke="#b5c5bf" stroke-width="1.4"/>
-  <text x="500" y="312" class="note">两组比较：光合释放的 O₂ 直接来自水。</text>
+  <text x="727" y="312" text-anchor="end" class="note">两组比较：光合释放的 O₂ 直接来自水。</text>
 </svg>

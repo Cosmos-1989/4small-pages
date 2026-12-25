@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1750 600" role="img" aria-labelledby="title desc">
+<title id="title">光质下的光合与蒸腾反应</title>
+<desc id="desc">左图为蓝光、红光下胞间二氧化碳浓度与净光合速率的关系；右图比较野生型和突变体在红光和远红光下的蒸腾速率。曲线和柱高按原题图形描绘。</desc>
+<rect width="1750" height="600" fill="#fff"/>
+<g stroke="#263d47" stroke-width="4" fill="none"><path d="M211 429V75H222 M211 369H683"/><path d="M211 75h11 M211 134h11 M211 193h11 M211 252h11 M211 311h11 M211 369h11 M211 429h11"/><path d="M1147 290V31H1161 M1147 290H1465"/><path d="M1147 31h13 M1147 117h13 M1147 203h13 M1147 290h13"/></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+ <path d="M225 368 C255 325 294 269 335 226 C377 182 416 151 455 129 C499 102 532 89 575 82 C616 75 649 76 682 80" stroke="#3b647f" stroke-dasharray="15 10"/>
+ <path d="M225 368 C260 331 299 300 335 276 C375 249 415 234 455 220 C495 208 536 200 575 197 C614 194 648 196 682 201" stroke="#b36e4b"/>
+</g>
+<g fill="#263d47"><rect x="1197" y="85" width="28" height="205"/><rect x="1350" y="221" width="28" height="69"/></g>
+<g fill="#fff" stroke="#263d47" stroke-width="4"><rect x="1248" y="81" width="28" height="209"/><rect x="1401" y="105" width="28" height="185"/></g>
+<g font-family="Songti SC, SimSun, Noto Serif CJK SC, serif" fill="#243943" font-size="37">
+ <text x="194" y="87" text-anchor="end">50</text><text x="194" y="146" text-anchor="end">40</text><text x="194" y="205" text-anchor="end">30</text><text x="194" y="264" text-anchor="end">20</text><text x="194" y="323" text-anchor="end">10</text><text x="194" y="382" text-anchor="end">0</text><text x="194" y="442" text-anchor="end">−10</text>
+ <text x="330" y="407" text-anchor="middle">300</text><text x="450" y="407" text-anchor="middle">600</text><text x="575" y="407" text-anchor="middle">900</text><text x="681" y="407" text-anchor="middle">1200</text>
+ <text transform="translate(50 250) rotate(-90)" text-anchor="middle">净光合速率</text><text transform="translate(95 250) rotate(-90)" text-anchor="middle" font-size="31">/（μmol CO<tspan baseline-shift="sub" font-size="21">2</tspan>·m<tspan baseline-shift="super" font-size="21">−2</tspan>·s<tspan baseline-shift="super" font-size="21">−1</tspan>）</text>
+ <text x="450" y="477" text-anchor="middle">胞间CO<tspan baseline-shift="sub" font-size="25">2</tspan>浓度/（μmol·mol<tspan baseline-shift="super" font-size="25">−1</tspan>）</text>
+ <text x="551" y="136" fill="#3b647f">蓝光</text><text x="498" y="254" fill="#a96545">红光</text>
+ <text x="1129" y="303" text-anchor="end">0</text><text x="1129" y="216" text-anchor="end">0.2</text><text x="1129" y="130" text-anchor="end">0.4</text><text x="1129" y="44" text-anchor="end">0.6</text>
+ <text transform="translate(973 180) rotate(-90)" text-anchor="middle">蒸腾速率</text><text transform="translate(1015 180) rotate(-90)" text-anchor="middle" font-size="29">/（mmol H<tspan baseline-shift="sub" font-size="20">2</tspan>O·m<tspan baseline-shift="super" font-size="20">−2</tspan>·s<tspan baseline-shift="super" font-size="20">−1</tspan>）</text>
+ <text x="1237" y="340" text-anchor="middle">红光</text><text x="1390" y="340" text-anchor="middle">远红光</text>
+ <text x="1227" y="40">野生型</text><text x="1437" y="40">突变体</text>
+ <text x="966" y="437">注：红光下植物的相关反应与白天相似，</text><text x="966" y="480">远红光下植物相关反应与夜间相似。</text>
+ <text x="400" y="571" text-anchor="middle">a</text><text x="1304" y="571" text-anchor="middle">b</text>
+</g>
+<rect x="1184" y="12" width="32" height="32" fill="#263d47"/><rect x="1393" y="12" width="32" height="32" fill="#fff" stroke="#263d47" stroke-width="4"/>
+</svg>

@@ -2,8 +2,137 @@
 (function () {
   'use strict';
 
+  // The default view is a directed neighbourhood. A compact map keeps long
+  // titles, keyboard navigation and direction of citation readable on phones.
   function start() {
-    var root = document.getElementById('graph-root');
+    const root = document.getElementById('graph-root'), data = window.TriGraphData;
+    if (!root || !data?.notes?.length) return;
+    const records = new Map(data.notes.map(n => [n.id, {...n, incoming:[]}]));
+    const normalise = text => text.normalize('NFKC').toLocaleLowerCase().trim();
+    const field = n => data.clusters[n.cluster];
+    for (const n of records.values()) {
+      for (const key of n.out) records.get(key).incoming.push(n.id);
+      n.words = normalise([n.title, ...n.aliases, field(n).name, n.id].join(' '));
+    }
+    const el = (tag, cls, text) => {
+      const element = document.createElement(tag);
+      if (cls) element.className = cls;
+      if (text) element.textContent = text;
+      return element;
+    };
+    const toolbar = el('div', 'atlas-tools');
+    const label = el('label', '', '定位笔记');
+    const search = el('input', 'tri-graph-search');
+    search.type = 'search'; search.placeholder = '查找标题、别名或主题'; search.autocomplete = 'off';
+    search.setAttribute('aria-controls','atlas-results');
+    label.append(search);
+    const group = el('label', '', '学科领域');
+    const select = el('select');
+    select.add(new Option('全部领域', ''));
+    Object.entries(data.clusters).forEach(([key, c]) => {
+      if (data.notes.some(n => n.cluster === key)) select.add(new Option(c.name, key));
+    });
+    group.append(select);
+    const clear = el('button', 'btn ghost small', '重置');
+    clear.type = 'button';
+    const status = el('span', 'atlas-status');
+    status.setAttribute('role', 'status');
+    toolbar.append(label, group, clear, status);
+    const results = el('div', 'atlas-results');
+    results.id = 'atlas-results'; results.hidden = true;
+    const stage = el('section', 'atlas'); stage.setAttribute('aria-label','笔记引用关系');
+    root.replaceChildren(toolbar, results, stage);
+    let current;
+    function nodeButton(id) {
+      const n = records.get(id);
+      const b = el('button', 'atlas-link', n.title);
+      b.setAttribute('aria-label','定位到' + n.title);
+      b.style.setProperty('--dot', field(n).color);
+      b.type = 'button';
+      b.addEventListener('click', () => {
+        search.value = ''; select.value = ''; results.hidden = true;
+        show(id, true, true);
+      });
+      return b;
+    }
+    function branch(keys, name, dir) {
+      const block = el('section', 'atlas-branch ' + dir);
+      block.append(el('h2','', name + ' · ' + keys.length));
+      const box = el('div', 'atlas-list');
+      if (!keys.length) box.append(el('p', 'hint', '本学科暂无相关条目。'));
+      keys.forEach(id => box.append(nodeButton(id)));
+      block.append(box);
+      return block;
+    }
+    function show(id, save, focus) {
+      const n = records.get(id) || records.get(data.start);
+      current = n;
+      const center = el('article', 'atlas-center');
+      center.style.setProperty('--field', field(n).color);
+      const go = el('a', '', '阅读全文 →');
+      go.href = '../' + encodeURIComponent(n.id) + '/index.html';
+      const heading = el('h2', '', n.title); heading.tabIndex = -1;
+      center.append(el('small', '', field(n).name + ' · ' + (n.moc ? '专题导览' : '概念笔记')), heading,
+        el('p', '', n.summary), go);
+      stage.replaceChildren(center, branch(n.incoming, '引用本篇', 'atlas-in'), branch(n.out, '本篇引用', 'atlas-out'));
+      status.textContent = '当前 · ' + n.title;
+      if (save) {
+        const dest = '#note-' + encodeURIComponent(n.id);
+        if (window.location.hash !== dest) {
+          try { window.history.pushState(null, '', dest); } catch (_) { window.location.hash = dest; }
+        }
+      }
+      if (focus) {
+        heading.focus({preventScroll:true});
+        center.scrollIntoView({block:'nearest'});
+      }
+    }
+    function filter() {
+      const query = normalise(search.value);
+      results.replaceChildren();
+      results.hidden = !query && !select.value;
+      if (results.hidden) {
+        status.textContent = '当前 · ' + current.title;
+        return;
+      }
+      const matches = [...records.values()].filter(n =>
+        (!select.value || n.cluster === select.value) && query.split(/\s+/).every(t => n.words.includes(t)));
+      const score = n => (normalise(n.title) === query ? 100 : 0) + (normalise(n.title).startsWith(query) ? 30 : 0) + (n.moc ? 2 : 0);
+      matches.sort((a,b) => score(b)-score(a));
+      results.append(...matches.map(n => nodeButton(n.id)));
+      results.scrollTop = 0;
+      results.hidden = !matches.length;
+      status.textContent = matches.length ? '找到 ' + matches.length + ' 篇，选择一篇查看联系。' : '没有找到笔记，请换个关键词。';
+    }
+    function fromURL() {
+      select.value = ''; search.value = ''; results.hidden = true;
+      const target = window.location.hash.startsWith('#note-') ? window.location.hash.slice(6)
+        : new URLSearchParams(window.location.search).get('focus');
+      show(target, false, false);
+    }
+    search.addEventListener('input', filter); select.addEventListener('change', filter);
+    search.addEventListener('keydown', event => {
+      if (event.key === 'Enter' && !event.isComposing && !results.hidden) results.firstElementChild?.click();
+      if (event.key === 'Escape') { search.value = ''; select.value = ''; filter(); }
+    });
+    clear.addEventListener('click', () => {
+      search.value = ''; select.value = ''; results.hidden = true;
+      show(data.start, true, false);
+    });
+    window.addEventListener('popstate', fromURL);
+    fromURL();
+    const network = document.querySelector('.graph-all');
+    if (!network) return;
+    if (network.open) startNetwork();
+    else network.addEventListener('toggle', function load() {
+      if (!network.open) return;
+      network.removeEventListener('toggle', load);
+      startNetwork();
+    });
+  }
+
+  function startNetwork() {
+    var root = document.getElementById('graph-network');
     if (!root) return;
 
     var data = window.TriGraphData;
@@ -93,7 +222,7 @@
     canvas.style.display = 'block';
     canvas.style.width = '100%';
     canvas.style.height = '100%';
-    canvas.style.touchAction = 'none';
+    canvas.style.touchAction = 'pan-y pinch-zoom';
     canvas.style.cursor = 'grab';
     stage.appendChild(canvas);
     var tip = document.createElement('div');
@@ -143,6 +272,10 @@
         });
       });
       alpha = 1;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        for (var i = 0; i < 22; i++) tick();
+        alpha = 0;
+      }
     }
 
     function resize() {
@@ -193,12 +326,17 @@
           node.x += Math.max(-7, Math.min(7, node.vx * alpha));
           node.y += Math.max(-7, Math.min(7, node.vy * alpha));
         }
+        if (!pointer && node !== hovered) {
+          node.x = Math.max(14, Math.min(width - 14, node.x));
+          node.y = Math.max(14, Math.min(height - 14, node.y));
+        }
         node.vx *= 0.84;
         node.vy *= 0.84;
       });
       alpha *= 0.983;
     }
 
+    var occupied = [];
     function label(ctx, node) {
       var title = node.title;
       var first = '', second = '';
@@ -207,6 +345,10 @@
         else { second = title.slice(i); break; }
       }
       var y = node.y - radius(node) - 7;
+      if (node !== hovered && occupied.some(function (pos) {
+        return Math.abs(node.x - pos.x) < 145 && Math.abs(y - pos.y) < 34;
+      })) return;
+      occupied.push({x: node.x, y:y});
       if (second) {
         while (second.length > 1 && ctx.measureText(second + '…').width > 130) second = second.slice(0, -1);
         if (first.length + second.length < title.length) second += '…';
@@ -216,6 +358,7 @@
     }
 
     function draw() {
+      occupied = [];
       ctx.clearRect(0, 0, width, height);
       ctx.save();
       ctx.translate(view.x, view.y);
@@ -241,7 +384,7 @@
         ctx.font = (node.moc ? '600 12px' : '500 11px') + ' system-ui, sans-serif';
         ctx.fillStyle = hot ? '#0f172a' : '#334155';
         ctx.textAlign = 'center';
-        if (hot || node.moc || (query && matches(node))) label(ctx, node);
+        if (hot || (query ? matches(node) : node.moc)) label(ctx, node);
       });
       ctx.restore();
       ctx.globalAlpha = 1;
@@ -333,6 +476,7 @@
       if (!pointer) { hovered = null; tip.hidden = true; schedule(); }
     });
     canvas.addEventListener('wheel', function (ev) {
+      if (!ev.ctrlKey && !ev.metaKey) return;
       ev.preventDefault();
       var rect = canvas.getBoundingClientRect();
       zoom(ev.deltaY < 0 ? 1.12 : 1 / 1.12, ev.clientX - rect.left, ev.clientY - rect.top);

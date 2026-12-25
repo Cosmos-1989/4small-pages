@@ -30,7 +30,7 @@
     const expand = map.querySelector('[data-map-expand]');
     const collapse = map.querySelector('[data-map-collapse]');
     const searchable = nodes.map(node => ({ node, text: normalise(node.dataset.mapSearchText || node.textContent) }));
-    let frame = 0;
+    let frame = 0, hits = [], active = -1;
     map.classList.add('is-map-enhanced');
 
     function redraw() {
@@ -80,14 +80,15 @@
     function updateSearch() {
       const query = normalise(search && search.value);
       const terms = query.split(' ').filter(Boolean);
-      let found = 0;
+      let found = 0; hits = []; active = -1;
       for (const item of searchable) {
         const match = terms.length > 0 && terms.every(term => item.text.includes(term));
+        item.node.classList.remove('is-map-current');
         item.node.classList.toggle('is-map-match', match);
-        if (match) found += 1;
+        if (match) { found += 1; hits.push(item.node); }
       }
       for (const branch of branches) branch.classList.toggle('has-map-match', Boolean(branch.querySelector('.is-map-match')));
-      if (status) status.textContent = terms.length ? `匹配 ${found} / ${nodes.length} 个知识节点；已标出匹配项，全部节点仍可浏览。` : `${branches.length} 个分支 · ${nodes.length} 个知识节点`;
+      if (status) status.textContent = terms.length ? `匹配 ${found} / ${nodes.length} 个知识节点。按回车键依次定位。` : `${branches.length} 个分支 · ${nodes.length} 个知识节点`;
     }
     function setDetails(open) {
       for (const detail of details) detail.open = open;
@@ -95,8 +96,17 @@
     }
     if (tools) tools.hidden = false;
     if (search) search.addEventListener('input', updateSearch);
-    if (expand) { expand.disabled = details.length === 0; expand.addEventListener('click', () => setDetails(true)); }
-    if (collapse) { collapse.disabled = details.length === 0; collapse.addEventListener('click', () => setDetails(false)); }
+    if (search) search.addEventListener('keydown', event => {
+      if (event.key !== 'Enter' || event.isComposing || !hits.length) return;
+      event.preventDefault();
+      active = (active + (event.shiftKey ? (active < 0 ? 0 : -1) : 1) + hits.length) % hits.length;
+      const link = ownLink(hits[active]);
+      link.scrollIntoView({block:'center'});
+      if (status) status.textContent = '第 ' + (active + 1) + ' 项，共 ' + hits.length + ' 项 · ' + link.textContent;
+      hits.forEach((node, i) => node.classList.toggle('is-map-current', i === active));
+    });
+    if (expand) { expand.hidden = !details.length; expand.disabled = details.length === 0; expand.addEventListener('click', () => setDetails(true)); }
+    if (collapse) { collapse.hidden = !details.length; collapse.disabled = details.length === 0; collapse.addEventListener('click', () => setDetails(false)); }
     for (const detail of details) detail.addEventListener('toggle', scheduleDraw);
     if (typeof ResizeObserver !== 'undefined' && layout) {
       const observer = new ResizeObserver(scheduleDraw);

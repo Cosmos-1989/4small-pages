@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 250" role="img" aria-labelledby="title desc">
+<title id="title">丙二酸阻遏下的中间产物积累</title>
+<desc id="desc">两组实验中依次列出A至H，丙二酸阻遏E与F之间，E积累；左组加入A，右组加入G。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#314d54"/></marker></defs>
+<rect width="1280" height="250" fill="#fff"/>
+<g font-family="Songti SC, SimSun, Noto Serif CJK SC, serif" fill="#243b43" font-size="32">
+ <text x="15" y="115">(a)</text><text x="72" y="115">A</text><text x="132" y="115">B</text><text x="192" y="115">C</text><text x="252" y="115">D</text><text x="312" y="115">E</text><text x="410" y="115">F</text><text x="470" y="115">G</text><text x="530" y="115">H</text>
+ <text x="655" y="115">(b)</text><text x="712" y="115">A</text><text x="772" y="115">B</text><text x="832" y="115">C</text><text x="892" y="115">D</text><text x="952" y="115">E</text><text x="1050" y="115">F</text><text x="1110" y="115">G</text><text x="1170" y="115">H</text>
+ <text x="60" y="38">加入A</text><text x="293" y="38">E积累</text><text x="1113" y="38">加入G</text><text x="933" y="38">E积累</text>
+ <text x="298" y="181">丙二酸阻遏</text><text x="938" y="181">丙二酸阻遏</text>
+ <text x="640" y="230" text-anchor="middle" font-size="28">说明：字母A～H表示一系列分子。</text>
+</g>
+<g stroke="#314d54" stroke-width="3" fill="none" marker-end="url(#arrow)">
+ <path d="M96 104H127"/><path d="M156 104H187"/><path d="M216 104H247"/><path d="M276 104H307"/><path d="M337 104H405"/><path d="M434 104H465"/><path d="M494 104H525"/>
+ <path d="M736 104H767"/><path d="M796 104H827"/><path d="M856 104H887"/><path d="M916 104H947"/><path d="M977 104H1045"/><path d="M1074 104H1105"/><path d="M1134 104H1165"/>
+ <path d="M84 48V78"/><path d="M321 85V49"/><path d="M1124 48V78"/><path d="M961 85V49"/>
+</g>
+<g fill="#243b43"><rect x="359" y="73" width="14" height="62"/><rect x="999" y="73" width="14" height="62"/></g>
+<g stroke="#314d54" stroke-width="3"><path d="M366 135V152 M1006 135V152"/></g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 575" role="img" aria-labelledby="title desc">
+  <title id="title">局部细光束与分光照射下水绵周围好氧细菌的分布</title>
+  <desc id="desc">上图中细光束照射水绵局部，附近好氧细菌聚集；下图中不同波长的光照射水绵，细菌在蓝紫光和红光区域较密集。细菌分布为定性示意。</desc>
+  <defs>
+    <linearGradient id="spectrum" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#8580b8"/><stop offset=".21" stop-color="#83aac6"/>
+      <stop offset=".41" stop-color="#a9c6ad"/><stop offset=".60" stop-color="#dbce97"/>
+      <stop offset=".80" stop-color="#d9947d"/><stop offset="1" stop-color="#bb7074"/>
+    </linearGradient>
+    <g id="filament">
+      <rect x="0" y="0" width="650" height="62" rx="28" fill="#f1f7ed" stroke="#547e67" stroke-width="1.8"/>
+      <g fill="none" stroke="#7eaf8b" stroke-width="11" stroke-linecap="round" opacity=".75">
+        <path id="band" d="M12 16 C38 6 79 56 105 47 S131 21 148 16"/>
+        <use href="#band" x="162"/><use href="#band" x="325"/><use href="#band" x="488"/>
+      </g>
+      <g stroke="#7d9e83" stroke-width="1.3" opacity=".85">
+        <path d="M160 1V61 M323 1V61 M486 1V61"/>
+      </g>
+    </g>
+    <style>
+      text{font-family:'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif;fill:#273c38}
+      .panel{font-size:21px;font-weight:600}.label{font-size:17px}.note{font-size:15px;fill:#526b63}
+      .bacteria{fill:#53839a}
+    </style>
+  </defs>
+  <rect width="900" height="575" fill="#fff"/>
+  <text x="79" y="42" class="panel">局部细光束照射</text>
+  <text x="769" y="42" text-anchor="end" class="note">暗环境</text>
+  <path d="M415 68 H473 L487 130 H401 Z" fill="#f5e6b4" opacity=".72"/>
+  <text x="444" y="64" text-anchor="middle" class="label">光</text>
+  <use href="#filament" x="120" y="155"/>
+  <g class="bacteria">
+    <circle cx="413" cy="139" r="4"/><circle cx="431" cy="128" r="4"/><circle cx="451" cy="139" r="4"/><circle cx="472" cy="131" r="4"/><circle cx="491" cy="140" r="4"/>
+    <circle cx="408" cy="230" r="4"/><circle cx="429" cy="239" r="4"/><circle cx="450" cy="231" r="4"/><circle cx="471" cy="240" r="4"/><circle cx="490" cy="229" r="4"/>
+    <circle cx="196" cy="137" r="4"/><circle cx="694" cy="237" r="4"/>
+  </g>
+  <text x="785" y="185" class="note">水绵</text>
+  <path d="M769 188H751" stroke="#7d9e83" fill="none"/>
+  <circle cx="720" cy="243" r="4" class="bacteria"/><text x="731" y="249" class="note">好氧细菌</text>
+  <path d="M75 271H825" stroke="#d9e6dc"/>
+
+  <text x="79" y="306" class="panel">经棱镜分光照射</text>
+  <rect x="120" y="324" width="650" height="22" rx="4" fill="url(#spectrum)"/>
+  <text x="120" y="371" class="note">蓝紫光</text><text x="770" y="371" text-anchor="end" class="note">红光</text>
+  <use href="#filament" x="120" y="410"/>
+  <g class="bacteria">
+    <circle cx="153" cy="393" r="4"/><circle cx="172" cy="383" r="4"/><circle cx="193" cy="393" r="4"/><circle cx="213" cy="383" r="4"/><circle cx="234" cy="394" r="4"/>
+    <circle cx="151" cy="487" r="4"/><circle cx="173" cy="497" r="4"/><circle cx="195" cy="486" r="4"/><circle cx="217" cy="496" r="4"/>
+    <circle cx="652" cy="389" r="4"/><circle cx="674" cy="380" r="4"/><circle cx="696" cy="389" r="4"/><circle cx="718" cy="381" r="4"/><circle cx="741" cy="391" r="4"/>
+    <circle cx="650" cy="487" r="4"/><circle cx="674" cy="496" r="4"/><circle cx="699" cy="486" r="4"/><circle cx="722" cy="495" r="4"/><circle cx="744" cy="486" r="4"/>
+    <circle cx="364" cy="387" r="4"/><circle cx="500" cy="490" r="4"/>
+  </g>
+  <text x="450" y="544" text-anchor="middle" class="note">细菌的分布示意，不能作为放氧量的定量记录</text>
+</svg>

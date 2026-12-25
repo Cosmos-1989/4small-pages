@@ -1,0 +1,57 @@
+<svg viewBox="0 0 760 402" width="760" height="402" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ti de">
+<title id="ti">欧洲四城建筑普通工人的名义日工资</title>
+<desc id="de">按五十年一组，日工资折算成白银克数。伦敦后期上升较快，阿姆斯特丹末两期持平，维也纳在十七世纪上半叶以后下降。佛罗伦萨最后四期缺值。</desc>
+<style>text{font:17px 'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif;fill:#24394c} .name{font-weight:bold;font-size:19px} .tick{font-size:15px;fill:#3b5164;font-variant-numeric:tabular-nums}</style>
+<rect width="760" height="402" fill="white"/>
+<text x="22" y="26">日工资（克白银）</text>
+<path d="M47 338.0H621" stroke="#ccd6db" stroke-width="1.2"/><text text-anchor="end" x="39" y="343.0">0</text>
+<path d="M47 266.0H621" stroke="#ccd6db" stroke-width="1.2"/><text text-anchor="end" x="39" y="271.0">5</text>
+<path d="M47 194.0H621" stroke="#ccd6db" stroke-width="1.2"/><text text-anchor="end" x="39" y="199.0">10</text>
+<path d="M47 122.0H621" stroke="#ccd6db" stroke-width="1.2"/><text text-anchor="end" x="39" y="127.0">15</text>
+<path d="M47 50.0H621" stroke="#ccd6db" stroke-width="1.2"/><text text-anchor="end" x="39" y="55.0">20</text>
+<path d="M47 49V338H621" fill="none" stroke="#586979" stroke-width="1.4"/>
+<path d="M76 338v6" stroke="#536777"/><text class="tick" x="76" y="365" text-anchor="middle">1500–1549</text>
+<path d="M164 338v6" stroke="#536777"/><text class="tick" x="164" y="365" text-anchor="middle">1550–1599</text>
+<path d="M252 338v6" stroke="#536777"/><text class="tick" x="252" y="365" text-anchor="middle">1600–1649</text>
+<path d="M340 338v6" stroke="#536777"/><text class="tick" x="340" y="365" text-anchor="middle">1650–1699</text>
+<path d="M428 338v6" stroke="#536777"/><text class="tick" x="428" y="365" text-anchor="middle">1700–1749</text>
+<path d="M516 338v6" stroke="#536777"/><text class="tick" x="516" y="365" text-anchor="middle">1750–1799</text>
+<path d="M604 338v6" stroke="#536777"/><text class="tick" x="604" y="365" text-anchor="middle">1800–1849</text>
+<text x="336" y="391" text-anchor="middle">时期（年）</text>
+<g stroke="#a54619" fill="#a54619" stroke-width="2.6" stroke-linejoin="round"><polyline fill="none" points="76,291.92 164,271.76 252,235.76 340,198.32 428,186.80 516,172.40 604,83.12"/>
+<text x="621" y="88.12" class="name" stroke="none" style="fill:#a54619">伦敦</text>
+<g transform="translate(76 291.92)"><path d="M0 -6L5.3 3.8H-5.3Z" fill="white" stroke-width="2"/></g>
+<g transform="translate(164 271.76)"><path d="M0 -6L5.3 3.8H-5.3Z" fill="white" stroke-width="2"/></g>
+<g transform="translate(252 235.76)"><path d="M0 -6L5.3 3.8H-5.3Z" fill="white" stroke-width="2"/></g>
+<g transform="translate(340 198.32)"><path d="M0 -6L5.3 3.8H-5.3Z" fill="white" stroke-width="2"/></g>
+<g transform="translate(428 186.80)"><path d="M0 -6L5.3 3.8H-5.3Z" fill="white" stroke-width="2"/></g>
+<g transform="translate(516 172.40)"><path d="M0 -6L5.3 3.8H-5.3Z" fill="white" stroke-width="2"/></g>
+<g transform="translate(604 83.12)"><path d="M0 -6L5.3 3.8H-5.3Z" fill="white" stroke-width="2"/></g>
+</g>
+<g stroke="#006c69" fill="#006c69" stroke-width="2.6" stroke-linejoin="round"><polyline fill="none" points="76,293.36 164,270.32 252,234.32 340,215.60 428,209.84 516,205.52 604,205.52"/>
+<text x="621" y="210.52" class="name" stroke="none" style="fill:#006c69">阿姆斯特丹</text>
+<g transform="translate(76 293.36)"><circle r="3.2" stroke-width="1"/></g>
+<g transform="translate(164 270.32)"><circle r="3.2" stroke-width="1"/></g>
+<g transform="translate(252 234.32)"><circle r="3.2" stroke-width="1"/></g>
+<g transform="translate(340 215.60)"><circle r="3.2" stroke-width="1"/></g>
+<g transform="translate(428 209.84)"><circle r="3.2" stroke-width="1"/></g>
+<g transform="translate(516 205.52)"><circle r="3.2" stroke-width="1"/></g>
+<g transform="translate(604 205.52)"><circle r="3.2" stroke-width="1"/></g>
+</g>
+<g stroke="#345c9b" fill="#345c9b" stroke-width="2.6" stroke-linejoin="round"><polyline fill="none" points="76,299.12 164,300.56 252,274.64 340,287.60 428,291.92 516,294.80 604,307.76"/>
+<text x="621" y="312.76" class="name" stroke="none" style="fill:#345c9b">维也纳</text>
+<g transform="translate(76 299.12)"><rect x="-4" y="-4" width="8" height="8" stroke-width="2" fill="white"/></g>
+<g transform="translate(164 300.56)"><rect x="-4" y="-4" width="8" height="8" stroke-width="2" fill="white"/></g>
+<g transform="translate(252 274.64)"><rect x="-4" y="-4" width="8" height="8" stroke-width="2" fill="white"/></g>
+<g transform="translate(340 287.60)"><rect x="-4" y="-4" width="8" height="8" stroke-width="2" fill="white"/></g>
+<g transform="translate(428 291.92)"><rect x="-4" y="-4" width="8" height="8" stroke-width="2" fill="white"/></g>
+<g transform="translate(516 294.80)"><rect x="-4" y="-4" width="8" height="8" stroke-width="2" fill="white"/></g>
+<g transform="translate(604 307.76)"><rect x="-4" y="-4" width="8" height="8" stroke-width="2" fill="white"/></g>
+</g>
+<g stroke="#884674" fill="#884674" stroke-width="2.6" stroke-linejoin="round"><polyline fill="none" points="76,296.24 164,283.28 252,270.32"/>
+<path d="M255 266L285 244H325" stroke-width="1.3" fill="none"/><text x="333" y="250" class="name" stroke="none" style="fill:#884674">佛罗伦萨</text>
+<g transform="translate(76 296.24)"><path d="M0 -4L4 0 0 4 -4 0Z" stroke-width="1"/></g>
+<g transform="translate(164 283.28)"><path d="M0 -4L4 0 0 4 -4 0Z" stroke-width="1"/></g>
+<g transform="translate(252 270.32)"><path d="M0 -4L4 0 0 4 -4 0Z" stroke-width="1"/></g>
+</g>
+</svg>

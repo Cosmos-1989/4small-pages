@@ -1,1 +1,27 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="三角地：生物、地理、历史与思想政治教育。"><title>页面未找到 · 三角地</title><link rel="icon" href="./assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./assets/vendor/katex/katex.min.css"><link rel="stylesheet" href="./assets/style.css?v=f650d2d111"><link rel="stylesheet" href="./assets/forester.css?v=f650d2d111"><script src="./assets/site.js?v=f650d2d111" defer></script></head><body data-page="404" data-subject="bio"><div class="bg-tri" aria-hidden="true"></div><a class="skip" href="#main">跳到正文</a><header class="nav"><a class="nav-brand" href="./index.html"><svg class="brand-mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M16 4 28 26H4Z" fill="none" stroke="#0e9f6e" stroke-width="2.8"/><circle cx="16" cy="19" r="3" fill="#0379c4"/></svg><span class="brand-name">三角地</span><span class="brand-en">TRIANGLE</span></a><nav class="nav-links" aria-label="主导航"><a href="./index.html">首页</a><a href="./bio/index.html">生物</a><a href="./geo/index.html">地理</a><a href="./his/index.html">历史</a><a href="./ipe/index.html">思想政治教育</a><a href="./about/index.html">关于</a></nav></header><main id="main"><div class="teaser"><div class="big">◇</div><h1>页面未找到</h1><p>请检查地址，或返回首页继续浏览。</p><a class="btn" href="./index.html">返回首页</a></div></main><footer class="footer"><span>© 2026 三角地 TriAngle</span><span class="footer-dim">生物 · 地理 · 历史 · 思想政治教育</span></footer></body></html>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="页面未找到，请通过首页搜索笔记和题目，或从各学科入口继续阅读。">
+<title>页面未找到 · 天人之际</title>
+<style>
+  body{margin:0;background:#ffffff;color:#1f2327;font:17px/1.7 system-ui,sans-serif}
+  main{max-width:35rem;margin:14vh auto 0;padding:1.5rem}
+  small{color:#545a61;letter-spacing:.08em}h1{line-height:1.3;margin:.65em 0}
+  nav{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin-top:1.6rem}
+  a{color:#0a5baf;text-underline-offset:.25em}a:focus-visible{outline:2px solid;outline-offset:4px}
+  .return{background:#16191c;color:white;text-decoration:none;padding:.5rem 1rem;border-radius:100px}
+</style></head><body>
+<main><small>天人之际　/　404</small><h1>找不到这个页面</h1>
+<p>请检查网址，或按知识点、年份和题号重新查找。</p>
+<nav aria-label="重新查找"><a class="return" href="./index.html">返回首页</a>
+<a href="./index.html#knowledge-search">搜索笔记和习题</a></nav>
+<nav aria-label="各学科"><a href="./bio/index.html">生物学</a><a href="./geo/index.html">地理学</a><a href="./his/index.html">历史学</a><a href="./ipe/index.html">思想政治教育</a></nav></main>
+<script>
+  if (location.protocol === 'http:' || location.protocol === 'https:') {
+    const project = location.pathname.match(/^[/]4small(?:-pages)?[/]/i);
+    const direct = location.pathname.endsWith('/404.html');
+    const root = direct ? new URL('.',location.href) : new URL(project ? project[0] : '/',location.origin);
+    document.querySelectorAll('a').forEach(a => { a.href = new URL(a.getAttribute('href'),root).href; });
+  }
+</script></body></html>

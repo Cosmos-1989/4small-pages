@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <path d="M16 4 28 26H4Z" fill="none" stroke="#0e9f6e" stroke-width="2.8" stroke-linejoin="round"/>
-  <circle cx="16" cy="19" r="3" fill="#0379c4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="name">
+  <title id="name">天人之际</title>
+  <desc>朝阳映照层山，山麓展开为书页。</desc>
+  <g>
+    <circle cx="34" cy="11.5" r="7.5" fill="#ffb900"/>
+    <path d="M1 32 16 7l9 15-7 13-8-2z" fill="#027aee"/>
+    <path d="m16 7 3 13-4-3-6 4z" fill="#73d8ff"/>
+    <path d="M12 32 31 15l16 17c-10-1-16 1-23 6-1-4-4-6-12-6Z" fill="#00b6df"/>
+    <path d="m31 15 16 17c-8-1-16 1-23 6 9-8 11-15 7-23Z" fill="#0751a5"/>
+    <path d="M1 35q14-1 23 6 9-7 23-6v4q-12 0-23 6-11-6-23-6z" fill="#073767"/>
+  </g>
 </svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 330" role="img" aria-labelledby="title desc">
+ <title id="title">蓝细菌的二氧化碳浓缩机制</title>
+ <desc id="desc">蓝细菌示意图，标示碳酸氢根及二氧化碳转运、光合片层膜、羧化体及其内部物质转化；箭头与原题一致。</desc>
+ <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#304440"/></marker></defs>
+ <rect width="1100" height="330" fill="white"/>
+ <g fill="none" stroke="#647b6f" stroke-width="3">
+  <path d="M280 45C350 22 705 20 800 40C870 55 884 87 884 163C884 232 867 259 804 278C709 298 352 298 280 279C221 263 211 231 211 162C211 90 224 62 280 45Z" fill="#f7fbf8"/>
+  <path d="M286 53C360 30 704 28 797 48C860 61 875 91 875 163C875 228 858 252 799 270C708 290 360 290 286 270C231 256 221 227 221 162C221 96 232 68 286 53Z"/>
+  <path d="M390 63C443 52 703 52 770 64C819 74 838 99 838 162C838 225 820 249 770 258C700 271 444 270 390 259C335 249 324 225 324 162C324 103 340 75 390 63Z" stroke="#79958b" stroke-width="4"/>
+  <path d="M635 82L770 82L815 160L770 236L635 236L587 160Z" fill="#edf6ed" stroke="#536e60"/>
+ </g>
+ <g fill="none" stroke="#304440" stroke-width="2.5" marker-end="url(#arrow)">
+  <path d="M196 91C229 93 245 102 282 105C318 108 355 101 416 101"/>
+  <path d="M530 101H638"/>
+  <path d="M192 240C238 241 261 222 294 204C329 186 350 187 379 190C396 192 409 190 419 183"/>
+  <path d="M537 178C556 140 583 116 638 101"/>
+  <path d="M749 104C774 110 786 125 791 146"/>
+  <path d="M771 163H658"/>
+  <path d="M344 117C324 129 315 150 313 178"/>
+  <path d="M347 132C306 127 264 111 234 101"/>
+ </g>
+ <path d="M741 164C752 179 766 187 780 189" fill="none" stroke="#304440" stroke-width="2.5"/>
+ <g fill="#496b59"><circle cx="228" cy="100" r="7"/><circle cx="313" cy="184" r="7"/></g>
+ <g fill="none" stroke="#6b7971" stroke-width="1.8"><path d="M205 137L225 107 M205 198L307 184 M884 91H945 M838 177H945"/></g>
+ <g fill="#1f302b" font-family="Songti SC, SimSun, Noto Serif CJK SC, serif" font-size="27">
+  <text x="91" y="85">HCO<tspan baseline-shift="sub" font-size="18">3</tspan><tspan baseline-shift="super" font-size="18">−</tspan></text>
+  <text x="16" y="144">HCO<tspan baseline-shift="sub" font-size="18">3</tspan><tspan baseline-shift="super" font-size="18">−</tspan>转运蛋白</text>
+  <text x="25" y="205">CO<tspan baseline-shift="sub" font-size="18">2</tspan>转运蛋白</text>
+  <text x="110" y="249">CO<tspan baseline-shift="sub" font-size="18">2</tspan></text>
+  <text x="353" y="149">能量</text>
+  <text x="429" y="109">HCO<tspan baseline-shift="sub" font-size="18">3</tspan><tspan baseline-shift="super" font-size="18">−</tspan></text>
+  <text x="429" y="186">HCO<tspan baseline-shift="sub" font-size="18">3</tspan><tspan baseline-shift="super" font-size="18">−</tspan></text>
+  <text x="650" y="109">HCO<tspan baseline-shift="sub" font-size="18">3</tspan><tspan baseline-shift="super" font-size="18">−</tspan></text>
+  <text x="693" y="151" font-style="italic">Rubisco</text>
+  <text x="635" y="169">C<tspan baseline-shift="sub" font-size="18">3</tspan></text>
+  <text x="777" y="167">CO<tspan baseline-shift="sub" font-size="18">2</tspan></text>
+  <text x="784" y="207">C<tspan baseline-shift="sub" font-size="18">5</tspan></text>
+  <text x="670" y="224">羧化体</text>
+  <text x="956" y="100">细胞膜</text><text x="956" y="186">光合片层膜</text>
+ </g>
+</svg>

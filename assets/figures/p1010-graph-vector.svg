@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244 170" role="img" aria-labelledby="title desc">
+  <title id="title">光照强度与氧气释放速率</title>
+  <desc id="desc">横轴为光照强度，纵轴为氧气释放速率；一条曲线由坐标原点附近上升后趋于水平，平台高度标为 X，虚线连接纵轴和平台。</desc>
+  <rect width="244" height="170" fill="#fff"/>
+  <g fill="none" stroke="#283c3b" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M47 147H235 M47 147V4"/>
+    <path d="M232 145.5 236 147 232 148.5 M45.5 8 47 4 48.5 8" fill="#283c3b"/>
+    <path d="M47 29H105" stroke-dasharray="2 3" stroke="#768784" stroke-width="0.7"/>
+    <path d="M47 147 C50 125 54 105 58 91 S69 62 74 54 S83 42 90 37 S100 29 106 29 H204" stroke="#295a50" stroke-width="1.15"/>
+  </g>
+  <g fill="#172c2a" font-family="'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif">
+    <text x="18" y="83" font-size="12.5" text-anchor="middle" transform="rotate(-90 18 83)">氧气释放速率</text>
+    <text x="184" y="163" font-size="12.5" text-anchor="middle">光照强度</text>
+    <text x="30" y="33" font-size="14" font-style="italic">X</text>
+  </g>
+</svg>

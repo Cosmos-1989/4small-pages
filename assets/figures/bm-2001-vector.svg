@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 680" role="img" aria-labelledby="title desc">
+ <title id="title">细胞内外的代谢反应</title>
+ <desc id="desc">细胞内葡萄糖和丙酮酸、代谢物 X 与呼吸链受损的线粒体，以及细胞外代谢物 X 相关反应；保留原图编号和箭头方向。</desc>
+ <defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#30443e"/></marker></defs>
+ <rect width="1100" height="680" fill="white"/>
+ <!-- 原图用弧线表示细胞边界，左为细胞外，右为细胞内。 -->
+ <path d="M697 54C523 72 423 163 410 303C395 448 492 560 644 641" fill="none" stroke="#637f70" stroke-width="3"/>
+ <!-- 胞内代谢及电子受体/供体 -->
+ <g stroke="#30443e" stroke-width="2.5" fill="none" marker-end="url(#a)">
+  <path d="M781 166V288"/>
+  <path d="M782 190C797 204 813 207 831 207"/>
+  <path d="M782 262C797 276 812 283 831 283"/>
+  <path d="M739 323H609"/>
+  <path d="M693 326C676 336 664 354 653 370"/>
+  <path d="M781 346V407"/>
+  <path d="M469 325H284"/>
+  <path d="M207 294C181 266 169 230 174 203C176 188 184 175 195 160"/>
+  <path d="M167 124C170 88 197 60 230 51"/>
+  <path d="M298 124C311 95 338 81 371 79"/>
+ </g>
+ <g fill="none" stroke="#30443e" stroke-width="2.5"><path d="M837 156C810 156 793 166 782 181"/><path d="M837 237C811 237 794 244 782 254"/><path d="M712 369C711 349 705 336 693 326"/></g>
+ <ellipse cx="782" cy="492" rx="222" ry="79" fill="#f0f6f1" stroke="#536e60" stroke-width="3"/>
+ <path d="M600 483C610 454 628 446 647 449C663 451 657 479 648 492C642 503 644 520 659 525C683 531 684 506 700 500C715 495 723 510 721 520C719 531 732 542 749 536C765 531 764 513 780 510C796 506 800 526 815 531C835 537 844 529 840 515C837 502 842 492 858 491C875 490 879 512 893 519C911 528 934 518 927 503C921 489 907 473 922 464C939 454 952 466 962 479" fill="none" stroke="#6d8a7a" stroke-width="3"/>
+ <g fill="#1c2b27" font-family="Songti SC, SimSun, Noto Serif CJK SC, serif" font-size="30">
+  <text x="722" y="144">葡萄糖</text><text x="844" y="165">NAD<tspan baseline-shift="super" font-size="20">+</tspan></text><text x="844" y="216">NADH</text><text x="844" y="246">ADP</text><text x="844" y="292">ATP</text>
+  <text x="745" y="336">丙酮酸</text><text x="477" y="336">代谢物X</text>
+  <text x="670" y="397">NADH</text><text x="555" y="397">NAD<tspan baseline-shift="super" font-size="20">+</tspan></text>
+  <text x="698" y="500">呼吸链受损</text>
+  <text x="69" y="336">代谢物X</text><text x="99" y="254">O<tspan baseline-shift="sub" font-size="20">2</tspan></text><text x="35" y="207">酶A</text>
+  <text x="46" y="151">H<tspan baseline-shift="sub" font-size="20">2</tspan>O<tspan baseline-shift="sub" font-size="20">2</tspan>+丙酮酸</text>
+  <text x="48" y="76">酶B</text><text x="108" y="38">H<tspan baseline-shift="sub" font-size="20">2</tspan>O+1/2 O<tspan baseline-shift="sub" font-size="20">2</tspan></text>
+  <text x="382" y="79">参与</text><text x="382" y="115">代谢</text>
+  <text x="290" y="597">细胞外</text><text x="680" y="642">细胞内</text>
+  <text x="730" y="215">①</text><text x="686" y="309">②</text><text x="352" y="310">③</text><text x="199" y="246">④</text><text x="204" y="88">⑤</text>
+ </g>
+</svg>

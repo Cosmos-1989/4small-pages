@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 490" role="img" aria-labelledby="title desc">
+<title id="title">含类囊体的人工细胞</title>
+<desc id="desc">光照射人工细胞；类囊体位于人工细胞内，荧光素PY分布在人工细胞内、类囊体外。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#344956"/></marker></defs>
+<rect width="760" height="490" fill="#fff"/>
+<circle cx="390" cy="235" r="170" fill="#edf6f1" stroke="#55877d" stroke-width="3"/>
+<circle cx="390" cy="235" r="154" fill="#fff" stroke="#55877d" stroke-width="3"/>
+<g stroke="#9ac4b6" stroke-width="2" fill="none"><circle cx="390" cy="235" r="162" stroke-dasharray="3 5"/></g>
+<g fill="#516b67">
+<circle cx="329" cy="139" r="3"/><circle cx="366" cy="122" r="3"/><circle cx="389" cy="127" r="3"/><circle cx="417" cy="125" r="3"/><circle cx="452" cy="139" r="3"/><circle cx="477" cy="150" r="3"/>
+<circle cx="302" cy="170" r="3"/><circle cx="320" cy="166" r="3"/><circle cx="359" cy="160" r="3"/><circle cx="426" cy="156" r="3"/><circle cx="491" cy="173" r="3"/>
+<circle cx="285" cy="203" r="3"/><circle cx="309" cy="210" r="3"/><circle cx="370" cy="191" r="3"/><circle cx="449" cy="191" r="3"/><circle cx="478" cy="198" r="3"/><circle cx="511" cy="202" r="3"/>
+<circle cx="278" cy="238" r="3"/><circle cx="301" cy="246" r="3"/><circle cx="327" cy="235" r="3"/><circle cx="383" cy="236" r="3"/><circle cx="432" cy="218" r="3"/><circle cx="469" cy="235" r="3"/><circle cx="501" cy="241" r="3"/>
+<circle cx="284" cy="276" r="3"/><circle cx="313" cy="281" r="3"/><circle cx="348" cy="271" r="3"/><circle cx="393" cy="263" r="3"/><circle cx="424" cy="266" r="3"/><circle cx="457" cy="268" r="3"/><circle cx="507" cy="273" r="3"/>
+<circle cx="299" cy="308" r="3"/><circle cx="327" cy="316" r="3"/><circle cx="359" cy="303" r="3"/><circle cx="388" cy="305" r="3"/><circle cx="431" cy="306" r="3"/><circle cx="470" cy="305" r="3"/>
+<circle cx="327" cy="337" r="3"/><circle cx="353" cy="348" r="3"/><circle cx="381" cy="344" r="3"/><circle cx="417" cy="343" r="3"/><circle cx="448" cy="334" r="3"/>
+</g>
+<g transform="rotate(-34 382 211)" stroke="#365d56" fill="#d4e9da" stroke-width="3" stroke-linejoin="round">
+  <path d="M270 202H362V220H270Z M400 202H492V220H400Z"/>
+  <g fill="#badbc8"><path d="M274 190H292V231H274Z M307 190H325V231H307Z M340 190H358V231H340Z M404 190H422V231H404Z M437 190H455V231H437Z M470 190H488V231H470Z"/></g>
+  <g fill="none" stroke-width="2"><path d="M274 197h18 M274 204h18 M274 211h18 M274 218h18 M274 225h18 M307 197h18 M307 204h18 M307 211h18 M307 218h18 M307 225h18 M340 197h18 M340 204h18 M340 211h18 M340 218h18 M340 225h18 M404 197h18 M404 204h18 M404 211h18 M404 218h18 M404 225h18 M437 197h18 M437 204h18 M437 211h18 M437 218h18 M437 225h18 M470 197h18 M470 204h18 M470 211h18 M470 218h18 M470 225h18"/></g>
+</g>
+<g fill="none" stroke="#344956" stroke-width="3" marker-end="url(#arrow)"><path d="M220 50L296 126"/><path d="M243 44L319 120"/><path d="M266 39L342 114"/></g>
+<g fill="none" stroke="#344956" stroke-width="2.5"><path d="M156 249H247L290 258"/><path d="M588 400L448 334"/></g>
+<g fill="#1d3037" font-family="Songti SC, SimSun, Noto Serif CJK SC, serif" font-size="32"><text x="139" y="45">光照</text><text x="40" y="259">类囊体</text><text x="557" y="430">荧光素PY</text></g>
+</svg>

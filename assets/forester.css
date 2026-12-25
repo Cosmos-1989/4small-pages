@@ -1,37 +1,17 @@
 /* Static Forester pages and progressively enhanced controls. */
 body[data-subject="geo"] { --bio: var(--geo); --bio-grad: var(--geo-grad); --link: #0369a1; }
 body[data-subject="his"] { --bio: var(--his); --bio-grad: var(--his-grad); --link: #916633; }
-body[data-subject="ipe"] { --bio: #8f646b; --bio-grad: linear-gradient(135deg, #8f646b, #ab8389); --link: #80525b; }
+body[data-subject="ipe"] { --bio: #67419d; --bio-grad: linear-gradient(135deg, #67419d, #9768c8); --link: #56348a; }
 .bg-geo { background: rgba(3, 121, 196, .1); color: #0369a1; }
 .bg-his { background: #f8eedf; color: #916633; }
-.bg-ipe { background: #f5ecee; color: #80525b; }
-#main { flex: 1; width: 100%; max-width: 1120px; margin: 0 auto; padding: 12px 28px 64px; }
+.bg-ipe { background: #f3ecff; color: #56348a; }
+#main { flex: 1; width: 100%; max-width: var(--site-max); margin: 0 auto; padding: 0 var(--site-gutter) 72px; }
 .skip { position: absolute; left: 12px; top: -80px; background: #fff; padding: 8px 12px; z-index: 100; }
 .skip:focus { top: 8px; }
-.nav-links a[aria-current="page"] { color: var(--text); background: #e8ecf1; box-shadow: inset 0 -2px 0 var(--bio); }
-.nav-links { flex-wrap: wrap; }
-.nav-links a { white-space: nowrap; }
-:focus-visible { outline: 3px solid #0379c4; outline-offset: 3px; }
-.hero { padding-top: 66px; }
-.hero h1 span { color: var(--bio); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .hero-actions, .path-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .home-next { margin-top: 48px; text-align: center; }
 .home-next h2 { font-size: 20px; }
-.subject-card.bio::after { background: var(--bio-grad); }
-.subject-card.geo::after { background: var(--geo-grad); }
-.subject-card.geo .subject-link { color: var(--geo); }
-.subject-card.his .subject-link { color: var(--his); }
-.subject-card.his::after { background: var(--his-grad); }
-.subject-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.subject-card.ipe::after { background: linear-gradient(135deg, #8f646b, #ab8389); }
-.subject-card.ipe .subject-link { color: #80525b; }
-.ipe .subject-icon { color: #80525b; background: #f5ecee; }
-.subject-icon { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; font-size: 22px; font-weight: 700; margin-bottom: 18px; }
-.bio .subject-icon { color: var(--bio); background: #e4f6ef; }
-.geo .subject-icon { color: var(--geo); background: #e7f3fb; }
-.his .subject-icon { color: var(--his); background: #fff2df; }
-.subject-en { display: block; font-size: 11px; letter-spacing: .25em; color: var(--text-faint); margin-bottom: 12px; }
-.subject-link { display: inline-block; margin-top: 18px; color: var(--bio); font-weight: 650; }
 .hub-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 22px; }
 .hub-card { display: block; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; text-decoration: none; color: var(--text); box-shadow: var(--shadow-sm); }
 .hub-card:hover { border-color: var(--bio); transform: translateY(-2px); }
@@ -41,7 +21,7 @@ body[data-subject="ipe"] { --bio: #8f646b; --bio-grad: linear-gradient(135deg, #
 .hub-icon { color: var(--bio); font-size: 30px; }
 .stage-label { display: inline-block; color: var(--bio); font-size: 15px; font-weight: 650; }
 .stage-nav { margin-top: 24px; }
-.stage-nav [aria-current="page"] { color: #80525b; border-color: #c4a6ac; background: #f5ecee; }
+.stage-nav [aria-current="page"] { color: #56348a; border-color: #b8a4db; background: #f3ecff; }
 .course-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 .course-card { padding: 20px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
 .course-card h3 { font-size: 17px; margin: 0 0 8px; }
@@ -82,6 +62,7 @@ button.chip { font: inherit; }
 .note-support > summary { cursor: pointer; color: var(--text-dim); font-size: 14px; }
 .note-support[open] > summary { margin-bottom: 14px; }
 .note-support .refs-list { margin-bottom: 0; }
+.note-support.note-more { border-top: 0; padding-bottom: 0; }
 .note-article[data-note-kind="guide"] .note-body > ul { line-height: 1.9; }
 .note-body .article-section:has(> h2:only-child) { margin: 20px 0 8px; }
 .article-section :is(h2, h3, h4, h5) { font-size: 17px; margin: 22px 0 10px; }
@@ -93,6 +74,7 @@ button.chip { font: inherit; }
 .fig figcaption { margin-top: 8px; font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif; font-size: 14px; line-height: 1.65; color: var(--text-dim); text-align: left; }
 .fig-open { display: block; width: fit-content; margin: 7px auto 0; font-weight: 600; }
 .statement .fig img { max-height: 490px; }
+body[data-page="P1002"] .problem-section-charts .fig { width: min(100%, 560px); }
 .statement .fig img[src*="geo-09-b.png"] { max-width: 480px; }
 body[data-subject="geo"] .statement .fig { width: min(100%, 660px); }
 body[data-subject="geo"] .statement .fig img { max-height: 460px; }
@@ -145,7 +127,25 @@ body[data-page="G1029"] .problem-section-charts > .fig { width: 100%; max-width:
 .note-body table { width: 100%; border-collapse: collapse; margin: 20px 0; }
 .note-body th, .note-body td { border: 1px solid var(--line); padding: 9px 11px; text-align: left; vertical-align: top; }
 .note-body th { background: var(--bg-soft); }
-body[data-subject="ipe"] :is(.statement, .note-body) table { display: block; max-width: 100%; overflow-x: auto; }
+.reading-table {
+  max-width: 100%; overflow-x: auto; margin: 1em 0;
+  overscroll-behavior-x: contain; font-variant-numeric: tabular-nums;
+}
+.reading-table:focus-visible { outline: 2px solid var(--bio); outline-offset: 3px; }
+.reading-table table[data-columns] { margin: 0; line-height: 1.65; font-size: 15px; }
+.reading-table table[data-columns="3"] { min-width: 22rem; }
+.reading-table table[data-columns="4"] { min-width: 29rem; }
+.reading-table table[data-columns="5"] { min-width: 34rem; }
+.reading-table table[data-columns="6"] { min-width: 38rem; }
+.reading-table table[data-columns="7"] { min-width: 44rem; }
+.reading-table :is(th,td):first-child { min-width: 4.5em; }
+.reading-table :is(td,th) { overflow-wrap: normal; word-break: normal; vertical-align: top; }
+.reading-table th[scope="row"] { font-weight: 500; }
+.reading-table[data-scrollable]::before {
+  content: "可横向滚动查看全表";
+  display: block; position: sticky; left: 0; margin-bottom: 6px;
+  font: 13px/1.6 var(--sans); color: var(--muted);
+}
 body[data-subject="ipe"] .statement .fig { width: min(100%, 660px); }
 body[data-subject="ipe"] .statement .fig img { max-height: 460px; }
 body[data-page="IP1019"] .statement .fig img { max-height: none; }
@@ -199,7 +199,7 @@ body[data-page="IP1019"] .statement .fig img { max-height: none; }
 .tri-graph-tip { position: absolute; pointer-events: none; max-width: 250px; padding: 7px 11px; background: #fff; border: 1px solid var(--line); border-radius: 7px; box-shadow: var(--shadow-md); font-size: 13px; }
 .tri-graph-tip[hidden] { display: none; }
 @media (max-width: 900px) { .hub-grid { grid-template-columns: 1fr; } .hub-card p { min-height: 0; } }
-@media (max-width: 600px) { #main { padding: 8px 18px 48px; } .hero { padding-top: 40px; } .subject-grid { margin-top: 28px; } .graph-list ul { columns: 1; } .note-article .page-head h1 { font-size: 25px; } }
+@media (max-width: 600px) { #main { padding-bottom: 48px; } .hero { padding-top: 40px; } .subject-grid { margin-top: 28px; } .graph-list ul { columns: 1; } .note-article .page-head h1 { font-size: 25px; } }
 @media (max-width: 600px) { .subject-grid, .course-grid { grid-template-columns: 1fr; } .nav-links { justify-content: center; } }
 @media (max-width: 600px) { body[data-page="G1029"] .problem-section-charts { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
