@@ -100,6 +100,45 @@
     target.append(field);
   }
 
+  if (slug === 'geo-map-scale') {
+    exercise('图放大后，哪把尺子还能用？',
+      [range('相对纸面原图的缩放比例',50,250,200,pct,[50,100,150,200,250],10)], scale => {
+        const cm = scale/50;
+        return ['原图中 2 厘米的线段现在长 ' + fmt(cm) + ' 厘米。仍按原数字比例尺读会得到 ' +
+          (cm*1000).toFixed(0)+' 千米。同步缩放的线段比例尺仍读作 2000 千米。',
+          display('由同一段图上距离估得的里程',5000,'千米',
+            [['沿用原数值',Math.round(cm*1000)],['用线段尺',2000]])];
+      }, '以七年级上册书末世界地形图为例，假设原图和线段比例尺一同等比例印刷，暂不计地图投影造成的局部变形。');
+  }
+
+  if (slug === 'geo-river-incision') {
+    exercise('换一个测量起点，估计值相差多少？',
+      [range('古河床上覆砾石层厚度',0,20,6,n=>n+' 米',[0,6,12,20])], gravel => {
+        const naive = (24+gravel)/120;
+        return ['从砾石顶面量起，高差为 ' + (24+gravel) + ' 米，估算为每年 ' + naive.toFixed(3) +
+          ' 毫米。两期基岩面相差 24 米，年均下切 0.200 毫米。',
+          display('平均下切速率',0.4,'毫米／年',[['砾石顶面',naive,3],['基岩面',0.2,3]])];
+      }, '沿用图中的假设，古河床于 12 万年前弃置，砾石层以下的基岩面位置已知。下切速率的显示位数用于算例比较。');
+  }
+
+  if (slug === 'geo-endorheic-lake') {
+    const rows=Array.from(target.querySelectorAll('details.reading-data tbody tr'), tr=>
+      Array.from(tr.cells,cell=>cell.textContent.trim()));
+    if(rows.length!==4 || rows.some(r=>r.length!==5 ||
+        r.slice(1).some(v=>!Number.isFinite(Number(v.replace('−','-')))))) return;
+    const lakes=rows.map(row=>row[0]);
+    exercise('哪座湖的冰川区径流占比最大？',
+      [range('按地理位置从西往东选湖泊',0,3,3,n=>lakes[n],[0,1,2,3])], idx => {
+        // Use hundredths of a cubic kilometre so that e.g. 0.14+0.06-0.22 is exact.
+        const [name,...values]=rows[idx];
+        const [land,ice,loss]=values.map(v=>Math.round(100*Number(v.replace('−','-'))));
+        const total=land+ice, net=total-loss;
+        return [name+'的冰川区径流占入湖总径流的 '+fmt(100*ice/total)+'%。蓄水量年均'+
+          (net<0?'减少':net>0?'增加':'变化')+' '+(Math.abs(net)/100).toFixed(2)+' 立方千米。',
+          display('年均水量',1.5,'立方千米',[['入湖总径流',total/100,2],['湖面净蒸发',loss/100,2]])];
+      }, '按上表体积数据计算。冰川区径流占比的分母是两类径流之和。计算蓄水量变化时再扣除湖面净蒸发量。');
+  }
+
   if (slug === 'geo-impact-winter') {
     // Keep this explanation on exactly the precision and units of the cited table.
     const rows = Array.from(target.querySelectorAll('details.reading-data tbody tr'),
@@ -182,6 +221,17 @@
           ' 例，约占原有病例的 ' + fmt(100*share/total,2) + '%。',
           display('一年预期病例数',200,'例',[['原情景',total],['去除暴露后',100]])];
       }, '假设两组的一年发病风险分别为 2% 和 1%，且去除暴露后人人的风险都变为 1%。下方研究的实际统计值不随滑块改变。');
+  }
+
+  if (slug === 'bio-antipredator-behaviour') {
+    exercise('同样多的警戒时间，全群一起抬头会怎样？',
+      [range('斑马群的大小',1,12,10,n=>n+' 匹',[1,5,10,12]),
+       range('每匹在随机时刻保持警戒的概率',0,50,10,pct,[0,10,25,50])], (n,p) => {
+        const coverage = 100*(1-(1-p/100)**n);
+        return ['随机选一个时刻，至少有一匹在警戒的概率，独立时为 ' + coverage.toFixed(2) +
+          '%，完全同步时为 ' + p + '%。',
+          display('至少一匹在警戒的概率',100,'%',[['彼此独立',coverage,2],['完全同步',p,2]])];
+      }, '这里比较两种假设。若全群总是同时抬头又同时低头，增加成员也无法填补无人警戒的时段。警戒并不保证发现捕食者。');
   }
 
   if (slug === 'bio-hatching-success') {

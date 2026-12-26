@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 422" role="img" aria-labelledby="t d"><title id="t">重复测量与落叶对平均值的影响</title><desc id="d">第一次甲乙丙丁分别为8、7、3和2。第二次丙丁已脱落，甲乙分别降到7和6。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="192" cy="29" rx="7" ry="7" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="211" y="36" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">第一次</text>
+<rect x="414" y="22" width="14" height="14" rx="0" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="440" y="36" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">第二次</text>
+<text x="694" y="36" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">教学算例</text>
+<path d="M144 61L144 338" stroke="#527087" stroke-width="1.3" fill="none"/>
+<text x="144" y="364" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M200 61L200 338" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="200" y="364" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<path d="M256 61L256 338" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="256" y="364" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<path d="M312 61L312 338" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="312" y="364" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">3</text>
+<path d="M368 61L368 338" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="368" y="364" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">4</text>
+<path d="M424 61L424 338" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="424" y="364" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">5</text>
+<path d="M480 61L480 338" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="480" y="364" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">6</text>
+<path d="M536 61L536 338" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="536" y="364" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">7</text>
+<path d="M592 61L592 338" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="592" y="364" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">8</text>
+<path d="M144 338L592 338" stroke="#527087" stroke-width="1.3" fill="none"/>
+<text x="82" y="104" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">甲</text>
+<path d="M144 97L592 97" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="3 5"/>
+<path d="M536 97L592 97" stroke="#527087" stroke-width="3" fill="none"/>
+<rect x="529" y="90" width="14" height="14" rx="0" fill="#735188" stroke="none" stroke-width="1"/>
+<ellipse cx="592" cy="97" rx="8" ry="8" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="704" y="104" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">8 降到 7</text>
+<text x="82" y="172" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">乙</text>
+<path d="M144 165L592 165" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="3 5"/>
+<path d="M480 165L536 165" stroke="#527087" stroke-width="3" fill="none"/>
+<rect x="473" y="158" width="14" height="14" rx="0" fill="#735188" stroke="none" stroke-width="1"/>
+<ellipse cx="536" cy="165" rx="8" ry="8" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="704" y="172" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">7 降到 6</text>
+<text x="82" y="240" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">丙</text>
+<path d="M144 233L592 233" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="3 5"/>
+<ellipse cx="312" cy="233" rx="8" ry="8" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="704" y="240" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">叶片已脱落</text>
+<text x="82" y="308" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">丁</text>
+<path d="M144 301L592 301" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="3 5"/>
+<ellipse cx="256" cy="301" rx="8" ry="8" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="704" y="308" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">叶片已脱落</text>
+<text x="374" y="405" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">每片叶的叶绿素含量（相对单位）</text>
+</g>
+</svg>

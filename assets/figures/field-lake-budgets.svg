@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 477" role="img" aria-labelledby="t d"><title id="t">青藏高原四个内流湖的年均水量收支</title><desc id="d">2001至2010年模型结果。入湖径流减去湖面净蒸发，玛旁雍错、佩枯错、当惹雍错和纳木错的年均净变化依次为0.01、负0.02、0.24和0.47立方千米。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="124" y="12" width="24" height="15" rx="1" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="158" y="28" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">无冰川区径流</text>
+<rect x="347" y="12" width="24" height="15" rx="1" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="381" y="28" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">冰川区径流</text>
+<rect x="570" y="12" width="24" height="15" rx="1" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="604" y="28" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">湖面净蒸发</text>
+<path d="M219 57L219 401" stroke="#527087" stroke-width="1.3" fill="none"/>
+<text x="219" y="429" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M303 57L303 401" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="303" y="429" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0.25</text>
+<path d="M387 57L387 401" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="387" y="429" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0.5</text>
+<path d="M471 57L471 401" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="471" y="429" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0.75</text>
+<path d="M555 57L555 401" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="555" y="429" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<path d="M639 57L639 401" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="639" y="429" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1.25</text>
+<path d="M723 57L723 401" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="723" y="429" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1.5</text>
+<path d="M219 401L723 401" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="806" y="65" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">净变化</text>
+<text x="457" y="465" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">年均水量（立方千米）</text>
+<text x="69" y="105" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">玛旁雍错</text>
+<text x="161" y="90" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">总径流</text>
+<text x="161" y="119" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">净蒸发</text>
+<rect x="219" y="74" width="77.28" height="21" rx="1" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="296.28" y="74" width="13.44" height="21" rx="1" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="219" y="102" width="87.36" height="21" rx="1" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="316.72" y="91" fill="#20354a" font-size="17" font-weight="400" text-anchor="start">0.27</text>
+<text x="313.36" y="120" fill="#20354a" font-size="17" font-weight="400" text-anchor="start">0.26</text>
+<text x="806" y="107" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">+0.01</text>
+<path d="M25 138L847 138" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<text x="69" y="192" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">佩枯错</text>
+<text x="161" y="177" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">总径流</text>
+<text x="161" y="206" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">净蒸发</text>
+<rect x="219" y="161" width="47.04" height="21" rx="1" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="266.04" y="161" width="20.16" height="21" rx="1" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="219" y="189" width="73.92" height="21" rx="1" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="293.2" y="178" fill="#20354a" font-size="17" font-weight="400" text-anchor="start">0.20</text>
+<text x="299.92" y="207" fill="#20354a" font-size="17" font-weight="400" text-anchor="start">0.22</text>
+<text x="806" y="194" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">−0.02</text>
+<path d="M25 225L847 225" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<text x="69" y="279" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">当惹雍错</text>
+<text x="161" y="264" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">总径流</text>
+<text x="161" y="293" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">净蒸发</text>
+<rect x="219" y="248" width="235.2" height="21" rx="1" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="454.2" y="248" width="36.96" height="21" rx="1" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="219" y="276" width="191.52" height="21" rx="1" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="498.16" y="265" fill="#20354a" font-size="17" font-weight="400" text-anchor="start">0.81</text>
+<text x="417.52" y="294" fill="#20354a" font-size="17" font-weight="400" text-anchor="start">0.57</text>
+<text x="806" y="281" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">+0.24</text>
+<path d="M25 312L847 312" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<text x="69" y="366" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">纳木错</text>
+<text x="161" y="351" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">总径流</text>
+<text x="161" y="380" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">净蒸发</text>
+<rect x="219" y="335" width="386.4" height="21" rx="1" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="605.4" y="335" width="90.72" height="21" rx="1" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="219" y="363" width="319.2" height="21" rx="1" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="703.12" y="352" fill="#20354a" font-size="17" font-weight="400" text-anchor="start">1.42</text>
+<text x="545.2" y="381" fill="#20354a" font-size="17" font-weight="400" text-anchor="start">0.95</text>
+<text x="806" y="368" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">+0.47</text>
+</g>
+</svg>
