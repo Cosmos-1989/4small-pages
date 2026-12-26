@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="725" height="262" viewBox="0 0 725 262" role="img" aria-labelledby="t d">
+<title id="t">从同一件事提出两种解释</title><desc id="d">已知事实，一种可能的解释，怎样核实；小组改约后/同学没有到场，他不知道时间变了，查通知的收件人和发送时间；同一件事，他知道时间有变化，/但另有安排，询问他当时收到了什么消息，/是否方便参加。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="689" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">已知事实</text>
+<text x="31" y="92.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">小组改约后</text>
+<text x="31" y="117.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">同学没有到场</text>
+<text x="31" y="199.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">同一件事</text>
+<text x="193" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">一种可能的解释</text>
+<text x="193" y="105.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">他不知道时间变了</text>
+<text x="193" y="186.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">他知道时间有变化，</text>
+<text x="193" y="211.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">但另有安排</text>
+<path d="M180 52L180 240" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="407" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">怎样核实</text>
+<text x="407" y="105.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">查通知的收件人和发送时间</text>
+<text x="407" y="186.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">询问他当时收到了什么消息，</text>
+<text x="407" y="211.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">是否方便参加</text>
+<path d="M394 52L394 240" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L707 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 146L707 146" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 240L707 240" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

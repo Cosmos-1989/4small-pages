@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="737" height="275" viewBox="0 0 737 275" role="img" aria-labelledby="t d">
+<title id="t">一次考试前后的观察</title><desc id="d">情境，学生的描述，可以继续了解什么；考试前，复习时一直担心结果，怎样安排复习和休息；考试中，答题时反复重读同一行，卡在哪一步，当时在想什么；考试后，已经考完，仍然睡不好，持续多久，有无影响日常生活。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="701" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">情境</text>
+<text x="31" y="91.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">考试前</text>
+<text x="31" y="158.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">考试中</text>
+<text x="31" y="225.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">考试后</text>
+<text x="164" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">学生的描述</text>
+<text x="164" y="91.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">复习时一直担心结果</text>
+<text x="164" y="158.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">答题时反复重读同一行</text>
+<text x="164" y="225.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">已经考完，仍然睡不好</text>
+<path d="M151 52L151 253" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="418" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">可以继续了解什么</text>
+<text x="418" y="91.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">怎样安排复习和休息</text>
+<text x="418" y="158.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">卡在哪一步，当时在想什么</text>
+<text x="418" y="225.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">持续多久，有无影响日常生活</text>
+<path d="M405 52L405 253" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L719 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 119L719 119" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 186L719 186" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 253L719 253" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

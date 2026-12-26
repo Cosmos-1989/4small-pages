@@ -405,7 +405,14 @@ a.course-card > span, .study-go { color: var(--catalog-accent); font-weight: 650
 .book-volume > header .isbn { display:inline-block; font-variant-numeric:tabular-nums; }
 .book-volume > header a { grid-area:1/2/4/3; align-self:center; font-size:14px; color:var(--tone); }
 .book-sections { display:grid; gap:26px clamp(28px,4vw,60px); grid-template-columns:repeat(auto-fit,minmax(min(100%,365px),1fr)); }
+.book-units { display:flex; gap:8px 18px; flex-wrap:wrap; margin:0 0 18px; }
+.book-units a { font:560 14px/1.75 var(--sans); color:var(--tone); text-underline-offset:.24em; }
 .book-chapter { min-width:0; }
+.book-chapter[data-unit] { grid-column:1/-1; border-block-start:1px solid var(--line); padding-top:18px; }
+.book-chapter[data-unit] h3 { font-size:19px; padding:4px 0; background:transparent; color:var(--ink); }
+.book-chapter[data-unit] ul { border-inline-start:3px solid var(--tone); margin-block:7px 0; }
+.book-chapter[data-unit] small { color:var(--text-dim); }
+.book-chapter li a > span:first-child { min-width:0; overflow-wrap:anywhere; }
 .book-chapter:target h3 { text-decoration:underline; text-underline-offset:.28em; }
 .book-chapter h3 { font:680 17px/1.5 var(--sans); background:var(--wash); color:var(--tone); padding:10px 15px; border-radius:10px; }
 .book-chapter ul { list-style:none; }

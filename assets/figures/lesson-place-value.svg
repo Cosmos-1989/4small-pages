@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="722" height="246" viewBox="0 0 722 246" role="img" aria-labelledby="t d">
+<title id="t">十进位值制中的零</title><desc id="d">205 有两个百、零个十和五个一。25 有两个十和五个一。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="62" y="37" font-size="20" font-weight="600" text-anchor="middle" fill="#456071">写法</text>
+<text x="183" y="37" font-size="20" font-weight="600" text-anchor="middle" fill="#456071">百位</text>
+<text x="298" y="37" font-size="20" font-weight="600" text-anchor="middle" fill="#456071">十位</text>
+<text x="413" y="37" font-size="20" font-weight="600" text-anchor="middle" fill="#456071">个位</text>
+<text x="601" y="37" font-size="20" font-weight="600" text-anchor="middle" fill="#456071">按位展开</text>
+<path d="M15 55L707 55" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="62" y="108" font-size="26" font-weight="600" text-anchor="middle" fill="#183247">205</text>
+<rect x="134" y="68" width="98" height="63" rx="3" fill="#e4f2f1"/>
+<text x="183" y="108" font-size="26" font-weight="600" text-anchor="middle" fill="#006c78">2</text>
+<rect x="249" y="68" width="98" height="63" rx="3" fill="#faebe6"/>
+<text x="298" y="108" font-size="26" font-weight="600" text-anchor="middle" fill="#99442c">0</text>
+<rect x="364" y="68" width="98" height="63" rx="3" fill="#f1f5f7"/>
+<text x="413" y="108" font-size="26" font-weight="600" text-anchor="middle" fill="#183247">5</text>
+<text x="601" y="108" font-size="21" font-weight="400" text-anchor="middle" fill="#183247">2 × 100 ＋ 5</text>
+<path d="M15 142L707 142" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="62" y="195" font-size="26" font-weight="600" text-anchor="middle" fill="#183247">25</text>
+<rect x="134" y="155" width="98" height="63" rx="3" fill="#f1f5f7"/>
+<text x="183" y="195" font-size="26" font-weight="600" text-anchor="middle" fill="#183247"></text>
+<rect x="249" y="155" width="98" height="63" rx="3" fill="#e4f2f1"/>
+<text x="298" y="195" font-size="26" font-weight="600" text-anchor="middle" fill="#006c78">2</text>
+<rect x="364" y="155" width="98" height="63" rx="3" fill="#f1f5f7"/>
+<text x="413" y="195" font-size="26" font-weight="600" text-anchor="middle" fill="#183247">5</text>
+<text x="601" y="195" font-size="21" font-weight="400" text-anchor="middle" fill="#183247">2 × 10 ＋ 5</text>
+<path d="M15 229L707 229" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

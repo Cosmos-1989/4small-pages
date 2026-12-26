@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="754" height="411" viewBox="0 0 754 411" role="img" aria-labelledby="t d">
+<title id="t">排放峰值与收支平衡</title><desc id="d">等长时期内排放先增加再减少。第三期排放最高，第七期人为排放和移除相等，净排放为零。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="17" y="31" font-size="20" font-weight="600" text-anchor="start" fill="#183247">二氧化碳量（万吨）</text>
+<rect x="358" y="15" width="19" height="16" rx="0" fill="#99442c"/>
+<text x="383" y="30" font-size="18" font-weight="400" text-anchor="start" fill="#99442c">人为排放</text>
+<rect x="492" y="15" width="19" height="16" rx="0" fill="#006c78"/>
+<text x="517" y="30" font-size="18" font-weight="400" text-anchor="start" fill="#006c78">人为移除</text>
+<circle cx="633" cy="23" r="5" fill="#183247"/>
+<text x="649" y="30" font-size="18" font-weight="400" text-anchor="start" fill="#183247">净排放</text>
+<text x="49" y="346" font-size="17" font-weight="400" text-anchor="end" fill="#456071">0</text>
+<path d="M62 340L730 340" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="49" y="304" font-size="17" font-weight="400" text-anchor="end" fill="#456071">2</text>
+<path d="M62 298L730 298" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="49" y="262" font-size="17" font-weight="400" text-anchor="end" fill="#456071">4</text>
+<path d="M62 256L730 256" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="49" y="220" font-size="17" font-weight="400" text-anchor="end" fill="#456071">6</text>
+<path d="M62 214L730 214" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="49" y="178" font-size="17" font-weight="400" text-anchor="end" fill="#456071">8</text>
+<path d="M62 172L730 172" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="49" y="136" font-size="17" font-weight="400" text-anchor="end" fill="#456071">10</text>
+<path d="M62 130L730 130" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="49" y="94" font-size="17" font-weight="400" text-anchor="end" fill="#456071">12</text>
+<path d="M62 88L730 88" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<rect x="85" y="235" width="20" height="105" rx="0" fill="#99442c"/>
+<rect x="115" y="319" width="20" height="21" rx="0" fill="#006c78"/>
+<circle cx="110" cy="256" r="7" fill="white"/>
+<circle cx="110" cy="256" r="5" fill="#183247"/>
+<text x="110" y="366" font-size="17" font-weight="400" text-anchor="middle" fill="#183247">第一期</text>
+<rect x="179" y="172" width="20" height="168" rx="0" fill="#99442c"/>
+<rect x="209" y="319" width="20" height="21" rx="0" fill="#006c78"/>
+<circle cx="204" cy="193" r="7" fill="white"/>
+<circle cx="204" cy="193" r="5" fill="#183247"/>
+<text x="204" y="366" font-size="17" font-weight="400" text-anchor="middle" fill="#183247">第二期</text>
+<rect x="273" y="109" width="20" height="231" rx="0" fill="#99442c"/>
+<rect x="303" y="319" width="20" height="21" rx="0" fill="#006c78"/>
+<circle cx="298" cy="130" r="7" fill="white"/>
+<circle cx="298" cy="130" r="5" fill="#183247"/>
+<text x="298" y="366" font-size="17" font-weight="400" text-anchor="middle" fill="#183247">第三期</text>
+<rect x="367" y="151" width="20" height="189" rx="0" fill="#99442c"/>
+<rect x="397" y="319" width="20" height="21" rx="0" fill="#006c78"/>
+<circle cx="392" cy="172" r="7" fill="white"/>
+<circle cx="392" cy="172" r="5" fill="#183247"/>
+<text x="392" y="366" font-size="17" font-weight="400" text-anchor="middle" fill="#183247">第四期</text>
+<rect x="461" y="214" width="20" height="126" rx="0" fill="#99442c"/>
+<rect x="491" y="298" width="20" height="42" rx="0" fill="#006c78"/>
+<circle cx="486" cy="256" r="7" fill="white"/>
+<circle cx="486" cy="256" r="5" fill="#183247"/>
+<text x="486" y="366" font-size="17" font-weight="400" text-anchor="middle" fill="#183247">第五期</text>
+<rect x="555" y="256" width="20" height="84" rx="0" fill="#99442c"/>
+<rect x="585" y="298" width="20" height="42" rx="0" fill="#006c78"/>
+<circle cx="580" cy="298" r="7" fill="white"/>
+<circle cx="580" cy="298" r="5" fill="#183247"/>
+<text x="580" y="366" font-size="17" font-weight="400" text-anchor="middle" fill="#183247">第六期</text>
+<rect x="649" y="277" width="20" height="63" rx="0" fill="#99442c"/>
+<rect x="679" y="277" width="20" height="63" rx="0" fill="#006c78"/>
+<circle cx="674" cy="340" r="7" fill="white"/>
+<circle cx="674" cy="340" r="5" fill="#183247"/>
+<text x="674" y="366" font-size="17" font-weight="400" text-anchor="middle" fill="#183247">第七期</text>
+<path d="M283 79L283 101" fill="none" stroke="#99442c" stroke-width="1.2"/>
+<text x="283" y="71" font-size="18" font-weight="400" text-anchor="middle" fill="#99442c">排放峰值</text>
+<text x="675" y="219" font-size="17" font-weight="400" text-anchor="middle" fill="#183247">排放等于移除</text>
+<path d="M674 228L674 331" fill="none" stroke="#456071" stroke-width="1.4" stroke-dasharray="5 5"/>
+<text x="376" y="398" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">假设各期等长，净排放量等于人为排放量减去人为移除量。</text>
+</g></svg>

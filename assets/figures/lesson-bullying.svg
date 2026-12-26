@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="746" height="295" viewBox="0 0 746 295" role="img" aria-labelledby="t d">
+<title id="t">学校保护与同伴的不同职责</title><desc id="d">发现同学被围堵、嘲弄或持续排斥。在场同学，在安全处及时求助，不围观、不转发。学校，立即制止和保护，调查并按规定报告。有关部门，依法接报、处理，必要时提供专业帮助。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="90" y="13" width="566" height="48" rx="4" fill="#eff4f7"/>
+<text x="373" y="44" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">发现同学被围堵、嘲弄或持续排斥</text>
+<path d="M373 61L373 81" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M126 81L620 81" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M126 81L126 105" fill="none" stroke="#456071" stroke-width="1.4"/>
+<rect x="13" y="105" width="226" height="172" rx="5" fill="#eef7f5"/>
+<circle cx="126" cy="105" r="4" fill="#006c78"/>
+<text x="126" y="150" font-size="20" font-weight="600" text-anchor="middle" fill="#006c78">在场同学</text>
+<text x="126" y="198" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">在安全处及时求助</text>
+<text x="126" y="246" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">不围观、不转发</text>
+<path d="M373 81L373 105" fill="none" stroke="#456071" stroke-width="1.4"/>
+<rect x="260" y="105" width="226" height="172" rx="5" fill="#fdf5ea"/>
+<circle cx="373" cy="105" r="4" fill="#995713"/>
+<text x="373" y="150" font-size="20" font-weight="600" text-anchor="middle" fill="#995713">学校</text>
+<text x="373" y="198" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">立即制止和保护</text>
+<text x="373" y="246" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">调查并按规定报告</text>
+<path d="M620 81L620 105" fill="none" stroke="#456071" stroke-width="1.4"/>
+<rect x="507" y="105" width="226" height="172" rx="5" fill="#fff1ee"/>
+<circle cx="620" cy="105" r="4" fill="#99442c"/>
+<text x="620" y="150" font-size="20" font-weight="600" text-anchor="middle" fill="#99442c">有关部门</text>
+<text x="620" y="198" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">依法接报、处理</text>
+<text x="620" y="246" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">必要时提供专业帮助</text>
+</g></svg>

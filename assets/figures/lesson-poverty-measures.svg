@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="345" viewBox="0 0 770 345" role="img" aria-labelledby="t d">
+<title id="t">中央财政专项扶贫资金与农村贫困发生率</title><desc id="d">专项资金2011年272亿元、2020年1461亿元。农村贫困发生率2012年10.2％、2017年3.1％、2019年0.6％。两组观察年份不同。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="200" y="32" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">中央财政专项扶贫资金（亿元）</text>
+<text x="64" y="282" font-size="17" font-weight="400" text-anchor="end" fill="#456071">0</text>
+<path d="M73 276L353 276" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="64" y="231" font-size="17" font-weight="400" text-anchor="end" fill="#456071">400</text>
+<path d="M73 225L353 225" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="64" y="180" font-size="17" font-weight="400" text-anchor="end" fill="#456071">800</text>
+<path d="M73 174L353 174" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="64" y="129" font-size="17" font-weight="400" text-anchor="end" fill="#456071">1200</text>
+<path d="M73 123L353 123" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="64" y="78" font-size="17" font-weight="400" text-anchor="end" fill="#456071">1600</text>
+<path d="M73 72L353 72" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M98 276L98 241.32" fill="none" stroke="#006c78" stroke-width="3.2"/>
+<circle cx="98" cy="241.32" r="6" fill="#006c78"/>
+<text x="98" y="228.32" font-size="19" font-weight="600" text-anchor="middle" fill="#006c78">272</text>
+<text x="98" y="304" font-size="17" font-weight="400" text-anchor="middle" fill="#183247">2011</text>
+<path d="M323 276L323 89.7225" fill="none" stroke="#006c78" stroke-width="3.2"/>
+<circle cx="323" cy="89.7225" r="6" fill="#006c78"/>
+<text x="323" y="76.7225" font-size="19" font-weight="600" text-anchor="middle" fill="#006c78">1461</text>
+<text x="323" y="304" font-size="17" font-weight="400" text-anchor="middle" fill="#183247">2020</text>
+<text x="213" y="331" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">年份</text>
+<text x="577" y="32" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">年末农村贫困发生率（％）</text>
+<text x="441" y="282" font-size="17" font-weight="400" text-anchor="end" fill="#456071">0</text>
+<path d="M450 276L730 276" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="441" y="231" font-size="17" font-weight="400" text-anchor="end" fill="#456071">3</text>
+<path d="M450 225L730 225" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="441" y="180" font-size="17" font-weight="400" text-anchor="end" fill="#456071">6</text>
+<path d="M450 174L730 174" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="441" y="129" font-size="17" font-weight="400" text-anchor="end" fill="#456071">9</text>
+<path d="M450 123L730 123" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="441" y="78" font-size="17" font-weight="400" text-anchor="end" fill="#456071">12</text>
+<path d="M450 72L730 72" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M500 276L500 102.6" fill="none" stroke="#99442c" stroke-width="3.2"/>
+<circle cx="500" cy="102.6" r="6" fill="#99442c"/>
+<text x="500" y="89.6" font-size="19" font-weight="600" text-anchor="middle" fill="#99442c">10.2</text>
+<text x="500" y="304" font-size="17" font-weight="400" text-anchor="middle" fill="#183247">2012</text>
+<path d="M625 276L625 223.3" fill="none" stroke="#99442c" stroke-width="3.2"/>
+<circle cx="625" cy="223.3" r="6" fill="#99442c"/>
+<text x="625" y="210.3" font-size="19" font-weight="600" text-anchor="middle" fill="#99442c">3.1</text>
+<text x="625" y="304" font-size="17" font-weight="400" text-anchor="middle" fill="#183247">2017</text>
+<path d="M675 276L675 265.8" fill="none" stroke="#99442c" stroke-width="3.2"/>
+<circle cx="675" cy="265.8" r="6" fill="#99442c"/>
+<text x="675" y="252.8" font-size="19" font-weight="600" text-anchor="middle" fill="#99442c">0.6</text>
+<text x="675" y="304" font-size="17" font-weight="400" text-anchor="middle" fill="#183247">2019</text>
+<text x="590" y="331" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">年份</text>
+<path d="M390 47L390 327" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="764" height="466" viewBox="0 0 764 466" role="img" aria-labelledby="t d">
+<title id="t">2018 年全国检察机关立案办理的公益诉讼</title><desc id="d">按诉讼类型和涉及领域分别统计，各为十一万三千一百六十件。民事公益诉讼4393件，行政公益诉讼108767件，生态环境和资源保护59312件，食品药品安全41118件，国有财产保护10025件，国有土地使用权出让2648件，英烈权益保护57件。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="20" y="28" font-size="21" font-weight="600" text-anchor="start" fill="#183247">同一批案件，合计 113 160 件</text>
+<text x="744" y="28" font-size="17" font-weight="400" text-anchor="end" fill="#456071">单位：件</text>
+<path d="M214 50L214 412" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="214" y="442" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">0</text>
+<path d="M326 50L326 412" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="326" y="442" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">30 000</text>
+<path d="M438 50L438 412" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="438" y="442" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">60 000</text>
+<path d="M550 50L550 412" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="550" y="442" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">90 000</text>
+<path d="M662 50L662 412" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="662" y="442" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">120 000</text>
+<text x="20" y="70" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">按诉讼类型</text>
+<text x="200" y="108" font-size="18" font-weight="400" text-anchor="end" fill="#183247">民事公益诉讼</text>
+<rect x="214" y="92" width="16.4005" height="20" rx="0" fill="#006c78"/>
+<text x="744" y="108" font-size="18" font-weight="600" text-anchor="end" fill="#183247">4 393</text>
+<text x="200" y="148" font-size="18" font-weight="400" text-anchor="end" fill="#183247">行政公益诉讼</text>
+<rect x="214" y="132" width="406.063" height="20" rx="0" fill="#006c78"/>
+<text x="744" y="148" font-size="18" font-weight="600" text-anchor="end" fill="#183247">108 767</text>
+<text x="20" y="197" font-size="19" font-weight="600" text-anchor="start" fill="#995713">按涉及领域</text>
+<text x="200" y="235" font-size="18" font-weight="400" text-anchor="end" fill="#183247">生态环境和资源保护</text>
+<rect x="214" y="219" width="221.431" height="20" rx="0" fill="#995713"/>
+<text x="744" y="235" font-size="18" font-weight="600" text-anchor="end" fill="#183247">59 312</text>
+<text x="200" y="275" font-size="18" font-weight="400" text-anchor="end" fill="#183247">食品药品安全</text>
+<rect x="214" y="259" width="153.507" height="20" rx="0" fill="#995713"/>
+<text x="744" y="275" font-size="18" font-weight="600" text-anchor="end" fill="#183247">41 118</text>
+<text x="200" y="315" font-size="18" font-weight="400" text-anchor="end" fill="#183247">国有财产保护</text>
+<rect x="214" y="299" width="37.4267" height="20" rx="0" fill="#995713"/>
+<text x="744" y="315" font-size="18" font-weight="600" text-anchor="end" fill="#183247">10 025</text>
+<text x="200" y="355" font-size="18" font-weight="400" text-anchor="end" fill="#183247">国有土地使用权出让</text>
+<rect x="214" y="339" width="9.88587" height="20" rx="0" fill="#995713"/>
+<text x="744" y="355" font-size="18" font-weight="600" text-anchor="end" fill="#183247">2 648</text>
+<text x="200" y="395" font-size="18" font-weight="400" text-anchor="end" fill="#183247">英烈权益保护</text>
+<rect x="214" y="379" width="0.2128" height="20" rx="0" fill="#995713"/>
+<text x="744" y="395" font-size="18" font-weight="600" text-anchor="end" fill="#183247">57</text>
+<path d="M20 166L744 166" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M214 412L662 412" fill="none" stroke="#456071" stroke-width="1.4"/>
+</g></svg>

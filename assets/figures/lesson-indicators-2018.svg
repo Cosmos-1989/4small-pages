@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="302" viewBox="0 0 720 302" role="img" aria-labelledby="t d">
+<title id="t">2018年的生产、收入和消费指标</title><desc id="d">指标，2018 年，如何理解单位；粮食总产量，65789 万吨，全国一年的实物产量；居民人均可支配收入，28228 元，每人一年可用于消费/和储蓄的收入；居民人均消费支出，19853 元，每人一年用于生活消费/的支出。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="684" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">指标</text>
+<text x="31" y="96.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">粮食总产量</text>
+<text x="31" y="172.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">居民人均可支配收入</text>
+<text x="31" y="248.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">居民人均消费支出</text>
+<text x="266" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">2018 年</text>
+<text x="266" y="96.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">65789 万吨</text>
+<text x="266" y="172.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">28228 元</text>
+<text x="266" y="248.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">19853 元</text>
+<path d="M253 52L253 280" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="450" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">如何理解单位</text>
+<text x="450" y="96.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">全国一年的实物产量</text>
+<text x="450" y="159.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">每人一年可用于消费</text>
+<text x="450" y="184.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">和储蓄的收入</text>
+<text x="450" y="235.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">每人一年用于生活消费</text>
+<text x="450" y="260.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">的支出</text>
+<path d="M437 52L437 280" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L702 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 128L702 128" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 204L702 204" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 280L702 280" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

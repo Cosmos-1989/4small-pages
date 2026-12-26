@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="804" height="564" viewBox="0 0 804 564" role="img" aria-labelledby="t d">
+<title id="t">西欧庄园的用地与村落</title><desc id="d">三组条田围绕村落和教堂，领主住所居北，磨坊靠近溪流，耕地外可见草地、牧场和林地。右侧为地类和设施图例。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<defs>
+<pattern id="woods" width="35" height="30" patternUnits="userSpaceOnUse"><rect width="35" height="30" fill="#dfeada"/><path d="M2 13L7 4L12 13M7 8V17M20 26L25 17L30 26M25 22V30" stroke="#93b798" stroke-width="1.7" fill="none"/></pattern>
+<pattern id="rows0" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(0)"><rect width="48" height="48" fill="#fae9c0"/><rect width="48" height="12" fill="#d5ab6b"/><path d="M0 0H48M0 12H48M0 24H48M0 36H48" stroke="#a8814d" stroke-width="0.8" fill="none"/></pattern>
+<pattern id="rows1" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)"><rect width="48" height="48" fill="#fae9c0"/><rect width="48" height="12" fill="#d5ab6b"/><path d="M0 0H48M0 12H48M0 24H48M0 36H48" stroke="#a8814d" stroke-width="0.8" fill="none"/></pattern>
+<pattern id="rows2" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(33)"><rect width="48" height="48" fill="#fae9c0"/><rect width="48" height="12" fill="#d5ab6b"/><path d="M0 0H48M0 12H48M0 24H48M0 36H48" stroke="#a8814d" stroke-width="0.8" fill="none"/></pattern>
+<pattern id="rows3" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(58)"><rect width="48" height="48" fill="#fae9c0"/><rect width="48" height="12" fill="#d5ab6b"/><path d="M0 0H48M0 12H48M0 24H48M0 36H48" stroke="#a8814d" stroke-width="0.8" fill="none"/></pattern>
+</defs>
+<rect x="12" y="12" width="520" height="536" rx="6" fill="url(#woods)"/>
+<path d="M54 180L118 141L190 133Q251 29 400 88L430 161L519 252L429 357L364 461L236 523L106 485L164 399L49 315Z" fill="#cfe1ab" stroke="#78905c" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M146 175L218 118Q308 70 384 123L434 185L378 344L233 421L150 368L103 272Z" fill="#fbf7ed" stroke="#adc294" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54 180L135 206L112 264L50 242Z" fill="url(#rows2)" stroke="#9a7741" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M50 242L112 264L92 322L49 315Z" fill="url(#rows2)" stroke="#9a7741" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M118 141L190 133L222 188L165 213Z" fill="url(#rows1)" stroke="#9a7741" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M92 322L135 206L165 213L222 188L256 238L152 351Z" fill="url(#rows3)" stroke="#9a7741" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M424 149L462 190L394 277L359 240Z" fill="url(#rows2)" stroke="#9a7741" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M462 190L519 252L471 308L394 277Z" fill="url(#rows3)" stroke="#9a7741" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M394 277L471 308L429 357L363 388L349 340Z" fill="url(#rows0)" stroke="#9a7741" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M164 399L266 349L301 400L235 436L106 485Z" fill="url(#rows2)" stroke="#9a7741" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M266 349L353 334L374 405L301 400Z" fill="url(#rows3)" stroke="#9a7741" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106 485L235 436L301 400L374 405L364 461L222 491Z" fill="url(#rows1)" stroke="#9a7741" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 134L218 118L274 103L272 165L284 260L249 244L220 190Z" fill="#cfe1ab" stroke="none" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M285 12C294 58 254 111 273 169S296 238 273 291S238 362 161 393L32 548" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M285 12C294 58 254 111 273 169S296 238 273 291S238 362 161 393L32 548" fill="none" stroke="#63a4c8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147 13L203 151L234 194L296 279L407 138L452 12" fill="none" stroke="#c3b8a5" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147 13L203 151L234 194L296 279L407 138L452 12" fill="none" stroke="#fffefa" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M395 548L358 370L314 290L284 262L239 273" fill="none" stroke="#c3b8a5" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M395 548L358 370L314 290L284 262L239 273" fill="none" stroke="#fffefa" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="289" y="311" width="10" height="9" rx="1" fill="#ba6950"/>
+<rect x="296" y="299" width="10" height="9" rx="1" fill="#ba6950"/>
+<rect x="315" y="267" width="10" height="9" rx="1" fill="#ba6950"/>
+<rect x="300" y="256" width="10" height="9" rx="1" fill="#ba6950"/>
+<rect x="324" y="307" width="10" height="9" rx="1" fill="#ba6950"/>
+<rect x="337" y="279" width="10" height="9" rx="1" fill="#ba6950"/>
+<rect x="286" y="319" width="10" height="9" rx="1" fill="#ba6950"/>
+<rect x="310" y="329" width="10" height="9" rx="1" fill="#ba6950"/>
+<rect x="343" y="321" width="10" height="9" rx="1" fill="#ba6950"/>
+<rect x="341" y="250" width="10" height="9" rx="1" fill="#ba6950"/>
+<rect x="292" y="137" width="56" height="14" rx="1" fill="#8d442d"/>
+<rect x="344" y="183" width="22" height="14" rx="1" fill="#8d442d"/>
+<rect x="302" y="213" width="27" height="14" rx="1" fill="#8d442d"/>
+<rect x="211" y="328" width="22" height="14" rx="1" fill="#8d442d"/>
+<rect x="311" y="206" width="9" height="28" rx="0" fill="#8d442d"/>
+<circle cx="232" cy="344" r="9" fill="#fff" stroke="#8d442d" stroke-width="2"/>
+<path d="M224 344H240" transform="rotate(0 232 344)" stroke="#8d442d" stroke-width="1.5"/>
+<path d="M224 344H240" transform="rotate(45 232 344)" stroke="#8d442d" stroke-width="1.5"/>
+<path d="M224 344H240" transform="rotate(90 232 344)" stroke="#8d442d" stroke-width="1.5"/>
+<path d="M224 344H240" transform="rotate(135 232 344)" stroke="#8d442d" stroke-width="1.5"/>
+<text x="90" y="76" font-size="18" text-anchor="middle" font-weight="600" stroke="#fffcf6" stroke-width="5.6" stroke-linejoin="round" paint-order="stroke">林地</text>
+<text x="326" y="87" font-size="18" text-anchor="middle" font-weight="600" stroke="#fffcf6" stroke-width="5.6" stroke-linejoin="round" paint-order="stroke">牧场</text>
+<text x="322" y="126" font-size="18" text-anchor="middle" font-weight="600" stroke="#fffcf6" stroke-width="5.6" stroke-linejoin="round" paint-order="stroke">领主住所</text>
+<text x="361" y="170" font-size="18" text-anchor="middle" font-weight="600" stroke="#fffcf6" stroke-width="5.6" stroke-linejoin="round" paint-order="stroke">牧师住所</text>
+<text x="312" y="196" font-size="18" text-anchor="middle" font-weight="600" stroke="#fffcf6" stroke-width="5.6" stroke-linejoin="round" paint-order="stroke">教堂</text>
+<text x="120" y="281" font-size="18" text-anchor="middle" font-weight="600" stroke="#fffcf6" stroke-width="5.6" stroke-linejoin="round" paint-order="stroke">西耕地</text>
+<text x="308" y="294" font-size="18" text-anchor="middle" font-weight="600" stroke="#fffcf6" stroke-width="5.6" stroke-linejoin="round" paint-order="stroke">村舍</text>
+<text x="434" y="247" font-size="18" text-anchor="middle" font-weight="600" stroke="#fffcf6" stroke-width="5.6" stroke-linejoin="round" paint-order="stroke">东耕地</text>
+<text x="208" y="319" font-size="18" text-anchor="middle" font-weight="600" stroke="#fffcf6" stroke-width="5.6" stroke-linejoin="round" paint-order="stroke">磨坊</text>
+<text x="244" y="178" font-size="18" text-anchor="middle" font-weight="600" stroke="#fffcf6" stroke-width="5.6" stroke-linejoin="round" paint-order="stroke">草地</text>
+<text x="265" y="438" font-size="18" text-anchor="middle" font-weight="600" stroke="#fffcf6" stroke-width="5.6" stroke-linejoin="round" paint-order="stroke">南耕地</text>
+<text x="455" y="440" font-size="18" text-anchor="middle" font-weight="600" stroke="#fffcf6" stroke-width="5.6" stroke-linejoin="round" paint-order="stroke">林地</text>
+<text x="568" y="57" font-size="22" font-weight="600" text-anchor="start" fill="#183247">地类与设施</text>
+<path d="M568 75L786 75" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<rect x="568" y="99" width="45" height="24" rx="2" fill="url(#woods)"/>
+<text x="630" y="117" font-size="19" font-weight="400" text-anchor="start" fill="#183247">林地</text>
+<rect x="568" y="147" width="45" height="24" rx="2" fill="#cfe1ab"/>
+<text x="630" y="165" font-size="19" font-weight="400" text-anchor="start" fill="#183247">草地与牧场</text>
+<rect x="568" y="195" width="45" height="24" rx="2" fill="url(#rows0)"/>
+<text x="630" y="213" font-size="19" font-weight="400" text-anchor="start" fill="#183247">条状耕地</text>
+<rect x="568" y="243" width="45" height="24" rx="2" fill="#8d442d"/>
+<text x="630" y="261" font-size="19" font-weight="400" text-anchor="start" fill="#183247">房舍与教堂</text>
+<path d="M568 303L613 303" fill="none" stroke="#63a4c8" stroke-width="7"/>
+<text x="630" y="309" font-size="19" font-weight="400" text-anchor="start" fill="#183247">溪流</text>
+<path d="M568 351L613 351" fill="none" stroke="#c3b8a5" stroke-width="7"/>
+<path d="M568 351L613 351" fill="none" stroke="white" stroke-width="3"/>
+<text x="630" y="357" font-size="19" font-weight="400" text-anchor="start" fill="#183247">道路</text>
+<path d="M568 390L786 390" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="568" y="426" font-size="18" font-weight="400" text-anchor="start" fill="#456071">各块耕地由条田组成。</text>
+<text x="568" y="455" font-size="18" font-weight="400" text-anchor="start" fill="#456071">地条的深浅用来区分</text>
+<text x="568" y="484" font-size="18" font-weight="400" text-anchor="start" fill="#456071">相邻或相间的田块，</text>
+<text x="568" y="513" font-size="18" font-weight="400" text-anchor="start" fill="#456071">不标示实际产权。</text>
+</g></svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="233" viewBox="0 0 744 233" role="img" aria-labelledby="t d">
+<title id="t">公元前后纪年的衔接</title><desc id="d">从公元前3年到公元3年的同月同日，依次跨过五个一年长的间隔。公元前1年之后直接进入公元1年。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="31" y="30" font-size="20" font-weight="600" text-anchor="start" fill="#006c78">公元前</text>
+<text x="713" y="30" font-size="20" font-weight="600" text-anchor="end" fill="#99442c">公元</text>
+<rect x="289" y="45" width="166" height="123" rx="8" fill="#fff6de"/>
+<path d="M67 111L677 111" fill="none" stroke="#183247" stroke-width="2"/>
+<text x="67" y="81" font-size="21" font-weight="600" text-anchor="middle" fill="#006c78">前3年</text>
+<circle cx="67" cy="111" r="6" fill="#006c78"/>
+<text x="128" y="148" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">1 年</text>
+<text x="189" y="81" font-size="21" font-weight="600" text-anchor="middle" fill="#006c78">前2年</text>
+<circle cx="189" cy="111" r="6" fill="#006c78"/>
+<text x="250" y="148" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">1 年</text>
+<text x="311" y="81" font-size="21" font-weight="600" text-anchor="middle" fill="#006c78">前1年</text>
+<circle cx="311" cy="111" r="6" fill="#006c78"/>
+<text x="372" y="148" font-size="18" font-weight="400" text-anchor="middle" fill="#995713">1 年</text>
+<text x="433" y="81" font-size="21" font-weight="600" text-anchor="middle" fill="#99442c">1年</text>
+<circle cx="433" cy="111" r="6" fill="#99442c"/>
+<text x="494" y="148" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">1 年</text>
+<text x="555" y="81" font-size="21" font-weight="600" text-anchor="middle" fill="#99442c">2年</text>
+<circle cx="555" cy="111" r="6" fill="#99442c"/>
+<text x="616" y="148" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">1 年</text>
+<text x="677" y="81" font-size="21" font-weight="600" text-anchor="middle" fill="#99442c">3年</text>
+<circle cx="677" cy="111" r="6" fill="#99442c"/>
+<text x="372" y="204" font-size="19" font-weight="400" text-anchor="middle" fill="#183247">从公元前 3 年到公元 3 年的同一月日，相隔 5 年。</text>
+</g></svg>

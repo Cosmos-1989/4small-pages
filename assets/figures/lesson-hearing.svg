@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="314" viewBox="0 0 730 314" role="img" aria-labelledby="t d">
+<title id="t">公交票价听证中的证据</title><desc id="d">关注对象，拟核查的影响，可供讨论的材料；乘客，常用线路每月支出，换乘次数、优惠条件；运营单位，维持服务的合理成本，成本资料、分时客流；公共财政，补贴支出如何变化，补贴规则、预算安排；乘车服务，高峰时段能否上车，发班间隔、满载情况。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="694" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">关注对象</text>
+<text x="31" y="88.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">乘客</text>
+<text x="31" y="148.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">运营单位</text>
+<text x="31" y="208.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">公共财政</text>
+<text x="31" y="268.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">乘车服务</text>
+<text x="204" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">拟核查的影响</text>
+<text x="204" y="88.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">常用线路每月支出</text>
+<text x="204" y="148.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">维持服务的合理成本</text>
+<text x="204" y="208.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">补贴支出如何变化</text>
+<text x="204" y="268.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">高峰时段能否上车</text>
+<path d="M191 52L191 292" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="455" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">可供讨论的材料</text>
+<text x="455" y="88.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">换乘次数、优惠条件</text>
+<text x="455" y="148.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">成本资料、分时客流</text>
+<text x="455" y="208.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">补贴规则、预算安排</text>
+<text x="455" y="268.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">发班间隔、满载情况</text>
+<path d="M442 52L442 292" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L712 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 112L712 112" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 172L712 172" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 232L712 232" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 292L712 292" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

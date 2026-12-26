@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="284" viewBox="0 0 750 284" role="img" aria-labelledby="t d">
+<title id="t">中国参与三类多边机构的不同时间节点</title><desc id="d">年份，机构，事项；1971 年，联合国，大会解决中国代表权问题；1991 年，亚太经济合作组织，中国以成员经济体身份加入；2001 年，世界贸易组织，中国依加入议定书成为成员。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="714" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">年份</text>
+<text x="31" y="93.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">1971 年</text>
+<text x="31" y="163.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">1991 年</text>
+<text x="31" y="233.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">2001 年</text>
+<text x="155" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">机构</text>
+<text x="155" y="93.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">联合国</text>
+<text x="155" y="163.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">亚太经济合作组织</text>
+<text x="155" y="233.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">世界贸易组织</text>
+<path d="M142 52L142 262" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="390" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">事项</text>
+<text x="390" y="93.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">大会解决中国代表权问题</text>
+<text x="390" y="163.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">中国以成员经济体身份加入</text>
+<text x="390" y="233.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">中国依加入议定书成为成员</text>
+<path d="M377 52L377 262" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L732 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 122L732 122" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 192L732 192" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 262L732 262" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

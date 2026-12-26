@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="747" height="335" viewBox="0 0 747 335" role="img" aria-labelledby="t d">
+<title id="t">相同的亲属关系和两种居住安排</title><desc id="d">祖辈、父母和孩子可同住，也可由祖辈另住。改变同住范围不会自动改变亲属关系。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="196" y="33" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">三代同住</text>
+<rect x="60" y="55" width="272" height="210" rx="10" fill="#e8f2f2"/>
+<path d="M156 87L236 87" fill="none" stroke="#183247" stroke-width="1.8"/>
+<path d="M196 87L196 121" fill="none" stroke="#183247" stroke-width="1.8"/>
+<path d="M156 161L236 161" fill="none" stroke="#183247" stroke-width="1.8"/>
+<path d="M196 161L196 195" fill="none" stroke="#183247" stroke-width="1.8"/>
+<path d="M196 121L127 121" fill="none" stroke="#183247" stroke-width="1.8"/>
+<path d="M127 121L127 143" fill="none" stroke="#183247" stroke-width="1.8"/>
+<path d="M196 195L196 217" fill="none" stroke="#183247" stroke-width="1.8"/>
+<rect x="91" y="68" width="72" height="38" rx="7" fill="#fff"/>
+<text x="127" y="93" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">祖父</text>
+<rect x="229" y="68" width="72" height="38" rx="7" fill="#fff"/>
+<text x="265" y="93" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">祖母</text>
+<rect x="91" y="142" width="72" height="38" rx="7" fill="#fff"/>
+<text x="127" y="167" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">父亲</text>
+<rect x="229" y="142" width="72" height="38" rx="7" fill="#fff"/>
+<text x="265" y="167" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">母亲</text>
+<rect x="160" y="212" width="72" height="38" rx="7" fill="#fff"/>
+<text x="196" y="237" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">孩子</text>
+<text x="552" y="33" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">祖辈另住</text>
+<rect x="416" y="55" width="272" height="65" rx="10" fill="#f8ecda"/>
+<rect x="416" y="134" width="272" height="131" rx="10" fill="#e8f2f2"/>
+<path d="M512 87L592 87" fill="none" stroke="#183247" stroke-width="1.8"/>
+<path d="M552 87L552 121" fill="none" stroke="#183247" stroke-width="1.8"/>
+<path d="M512 161L592 161" fill="none" stroke="#183247" stroke-width="1.8"/>
+<path d="M552 161L552 195" fill="none" stroke="#183247" stroke-width="1.8"/>
+<path d="M552 121L483 121" fill="none" stroke="#183247" stroke-width="1.8"/>
+<path d="M483 121L483 143" fill="none" stroke="#183247" stroke-width="1.8"/>
+<path d="M552 195L552 217" fill="none" stroke="#183247" stroke-width="1.8"/>
+<rect x="447" y="68" width="72" height="38" rx="7" fill="#fff"/>
+<text x="483" y="93" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">祖父</text>
+<rect x="585" y="68" width="72" height="38" rx="7" fill="#fff"/>
+<text x="621" y="93" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">祖母</text>
+<rect x="447" y="142" width="72" height="38" rx="7" fill="#fff"/>
+<text x="483" y="167" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">父亲</text>
+<rect x="585" y="142" width="72" height="38" rx="7" fill="#fff"/>
+<text x="621" y="167" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">母亲</text>
+<rect x="516" y="212" width="72" height="38" rx="7" fill="#fff"/>
+<text x="552" y="237" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">孩子</text>
+<text x="373" y="309" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">线段表示亲属关系，每块底色框出一处住所的同住成员。</text>
+</g></svg>

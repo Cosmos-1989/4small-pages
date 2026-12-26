@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="741" height="266" viewBox="0 0 741 266" role="img" aria-labelledby="t d">
+<title id="t">从入学到持续学习</title><desc id="d">核查内容，可查阅的资料，资料还不能单独说明什么；是否登记，学籍与休复学记录，每周能否参加课程；如何上课，到校或送教记录，课程能否满足学习需要；学习支持，作业与师生反馈，缺课的原因是否已经解决。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="705" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">核查内容</text>
+<text x="31" y="90.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">是否登记</text>
+<text x="31" y="154.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">如何上课</text>
+<text x="31" y="218.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">学习支持</text>
+<text x="186" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">可查阅的资料</text>
+<text x="186" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">学籍与休复学记录</text>
+<text x="186" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">到校或送教记录</text>
+<text x="186" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">作业与师生反馈</text>
+<path d="M173 52L173 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="421" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">资料还不能单独说明什么</text>
+<text x="421" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">每周能否参加课程</text>
+<text x="421" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">课程能否满足学习需要</text>
+<text x="421" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">缺课的原因是否已经解决</text>
+<path d="M408 52L408 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L723 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 116L723 116" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 180L723 180" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 244L723 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

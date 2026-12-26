@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="312" viewBox="0 0 750 312" role="img" aria-labelledby="t d">
+<title id="t">三篇报道与两条资料来源</title><desc id="d">两篇报道都取自同一份公告，另一篇另有访谈记录。新闻数量与独立的资料来源数量有别。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="119" y="32" font-size="19" font-weight="600" text-anchor="middle" fill="#456071">原始材料</text>
+<text x="358" y="32" font-size="19" font-weight="600" text-anchor="middle" fill="#456071">公开报道</text>
+<text x="608" y="32" font-size="19" font-weight="600" text-anchor="middle" fill="#456071">可追查的内容</text>
+<path d="M20 52L730 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<rect x="33" y="100" width="172" height="52" rx="4" fill="#e9f5f4"/>
+<text x="119" y="133" font-size="19" font-weight="600" text-anchor="middle" fill="#006c78">银行公告</text>
+<rect x="33" y="227" width="172" height="52" rx="4" fill="#fbefe7"/>
+<text x="119" y="260" font-size="19" font-weight="600" text-anchor="middle" fill="#99442c">当事人访谈</text>
+<path d="M205 126L290 91" fill="none" stroke="#006c78" stroke-width="1.6"/>
+<circle cx="290" cy="91" r="4" fill="#006c78"/>
+<text x="358" y="97" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">报道甲</text>
+<path d="M422 91L501 91" fill="none" stroke="#456071" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="521" y="97" font-size="18" font-weight="400" text-anchor="start" fill="#183247">公告中的日期</text>
+<path d="M205 126L290 161" fill="none" stroke="#006c78" stroke-width="1.6"/>
+<circle cx="290" cy="161" r="4" fill="#006c78"/>
+<text x="358" y="167" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">报道乙</text>
+<path d="M422 161L501 161" fill="none" stroke="#456071" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="521" y="167" font-size="18" font-weight="400" text-anchor="start" fill="#183247">同一公告的数字</text>
+<path d="M205 253L290 253" fill="none" stroke="#99442c" stroke-width="1.6"/>
+<circle cx="290" cy="253" r="4" fill="#99442c"/>
+<text x="358" y="259" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">报道丙</text>
+<path d="M422 253L501 253" fill="none" stroke="#456071" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="521" y="259" font-size="18" font-weight="400" text-anchor="start" fill="#183247">当事人的办事经历</text>
+</g></svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350" role="img" aria-labelledby="t d">
+<title id="t">2004至2019年中国国内生产总值增长速度</title><desc id="d">折线在2007年达到最高点，2008年回落，2010年回升，此后大体放缓，图示各年均增长。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="18" y="28" font-size="19" font-weight="600" text-anchor="start" fill="#183247">较上年实际增长（％）</text>
+<path d="M42 298L788 298" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="34" y="304" font-size="17" font-weight="400" text-anchor="end" fill="#456071">0</text>
+<path d="M42 238L788 238" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="34" y="244" font-size="17" font-weight="400" text-anchor="end" fill="#456071">4</text>
+<path d="M42 178L788 178" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="34" y="184" font-size="17" font-weight="400" text-anchor="end" fill="#456071">8</text>
+<path d="M42 118L788 118" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="34" y="124" font-size="17" font-weight="400" text-anchor="end" fill="#456071">12</text>
+<path d="M42 58L788 58" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="34" y="64" font-size="17" font-weight="400" text-anchor="end" fill="#456071">16</text>
+<circle cx="65" cy="146.5" r="4.8" fill="#006c78"/>
+<text x="65" y="133.5" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">10.1</text>
+<path d="M65 298L65 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="65" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2004</text>
+<path d="M65 146.5L111.5 127" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="111.5" cy="127" r="4.8" fill="#006c78"/>
+<text x="111.5" y="114" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">11.4</text>
+<path d="M111.5 298L111.5 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="111.5" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2005</text>
+<path d="M111.5 127L158 107.5" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="158" cy="107.5" r="4.8" fill="#006c78"/>
+<text x="158" y="94.5" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">12.7</text>
+<path d="M158 298L158 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="158" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2006</text>
+<path d="M158 107.5L204.5 85" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="204.5" cy="85" r="4.8" fill="#006c78"/>
+<text x="204.5" y="72" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">14.2</text>
+<path d="M204.5 298L204.5 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="204.5" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2007</text>
+<path d="M204.5 85L251 152.5" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="251" cy="152.5" r="4.8" fill="#006c78"/>
+<text x="251" y="139.5" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">9.7</text>
+<path d="M251 298L251 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="251" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2008</text>
+<path d="M251 152.5L297.5 157" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="297.5" cy="157" r="4.8" fill="#006c78"/>
+<text x="297.5" y="144" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">9.4</text>
+<path d="M297.5 298L297.5 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="297.5" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2009</text>
+<path d="M297.5 157L344 139" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="344" cy="139" r="4.8" fill="#006c78"/>
+<text x="344" y="126" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">10.6</text>
+<path d="M344 298L344 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="344" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2010</text>
+<path d="M344 139L390.5 154" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="390.5" cy="154" r="4.8" fill="#006c78"/>
+<text x="390.5" y="141" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">9.6</text>
+<path d="M390.5 298L390.5 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="390.5" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2011</text>
+<path d="M390.5 154L437 179.5" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="437" cy="179.5" r="4.8" fill="#006c78"/>
+<text x="437" y="166.5" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">7.9</text>
+<path d="M437 298L437 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="437" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2012</text>
+<path d="M437 179.5L483.5 181" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="483.5" cy="181" r="4.8" fill="#006c78"/>
+<text x="483.5" y="168" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">7.8</text>
+<path d="M483.5 298L483.5 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="483.5" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2013</text>
+<path d="M483.5 181L530 187" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="530" cy="187" r="4.8" fill="#006c78"/>
+<text x="530" y="174" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">7.4</text>
+<path d="M530 298L530 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="530" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2014</text>
+<path d="M530 187L576.5 193" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="576.5" cy="193" r="4.8" fill="#006c78"/>
+<text x="576.5" y="180" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">7.0</text>
+<path d="M576.5 298L576.5 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="576.5" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2015</text>
+<path d="M576.5 193L623 196" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="623" cy="196" r="4.8" fill="#006c78"/>
+<text x="623" y="183" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">6.8</text>
+<path d="M623 298L623 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="623" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2016</text>
+<path d="M623 196L669.5 194.5" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="669.5" cy="194.5" r="4.8" fill="#006c78"/>
+<text x="669.5" y="181.5" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">6.9</text>
+<path d="M669.5 298L669.5 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="669.5" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2017</text>
+<path d="M669.5 194.5L716 197.5" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="716" cy="197.5" r="4.8" fill="#006c78"/>
+<text x="716" y="184.5" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">6.7</text>
+<path d="M716 298L716 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="716" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2018</text>
+<path d="M716 197.5L762.5 208" fill="none" stroke="#006c78" stroke-width="2.6"/>
+<circle cx="762.5" cy="208" r="4.8" fill="#006c78"/>
+<text x="762.5" y="195" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">6.0</text>
+<path d="M762.5 298L762.5 303" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="762.5" y="328" font-size="16" font-weight="400" text-anchor="middle" fill="#183247">2019</text>
+</g></svg>

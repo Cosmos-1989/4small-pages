@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="775" height="284" viewBox="0 0 775 284" role="img" aria-labelledby="t d">
+<title id="t">三类社会保障安排</title><desc id="d">项目，主要保障对象或条件，给付方式举例；失业保险，符合参保和失业条件者，在规定期间领取失业金；社会救助，生活困难并符合救助条件者，依家庭状况给付补助；公共医疗服务，符合服务资格并有医疗需要者，由公共体系提供诊疗服务。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="739" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">项目</text>
+<text x="31" y="93.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">失业保险</text>
+<text x="31" y="163.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">社会救助</text>
+<text x="31" y="233.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">公共医疗服务</text>
+<text x="195" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">主要保障对象或条件</text>
+<text x="195" y="93.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">符合参保和失业条件者</text>
+<text x="195" y="163.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">生活困难并符合救助条件者</text>
+<text x="195" y="233.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">符合服务资格并有医疗需要者</text>
+<path d="M182 52L182 262" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="504" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">给付方式举例</text>
+<text x="504" y="93.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">在规定期间领取失业金</text>
+<text x="504" y="163.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">依家庭状况给付补助</text>
+<text x="504" y="233.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">由公共体系提供诊疗服务</text>
+<path d="M491 52L491 262" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L757 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 122L757 122" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 192L757 192" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 262L757 262" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

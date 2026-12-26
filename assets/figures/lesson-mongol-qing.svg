@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="761" height="410" viewBox="0 0 761 410" role="img" aria-labelledby="t d">
+<title id="t">政权建立、国号与都城的变化</title><desc id="d">1206 年，铁木真称成吉思汗，大蒙古国建立。1271 年，忽必烈定国号为元，南宋仍以临安为都。1279 年，崖山之战，南宋流亡朝廷覆灭。1616 年，努尔哈赤称汗，后金政权建立。1636 年，皇太极改国号为清，都城仍在盛京。1644 年，清军入关，清廷迁都北京。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<path d="M186 47L186 357" fill="none" stroke="#456071" stroke-width="1.6"/>
+<circle cx="186" cy="47" r="6" fill="#006c78"/>
+<text x="163" y="54" font-size="19" font-weight="600" text-anchor="end" fill="#006c78">1206 年</text>
+<text x="210" y="54" font-size="20" font-weight="600" text-anchor="start" fill="#183247">铁木真称成吉思汗</text>
+<text x="461" y="54" font-size="18" font-weight="400" text-anchor="start" fill="#456071">大蒙古国建立</text>
+<path d="M207 78L738 78" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<circle cx="186" cy="109" r="6" fill="#99442c"/>
+<text x="163" y="116" font-size="19" font-weight="600" text-anchor="end" fill="#99442c">1271 年</text>
+<text x="210" y="116" font-size="20" font-weight="600" text-anchor="start" fill="#183247">忽必烈定国号为元</text>
+<text x="461" y="116" font-size="18" font-weight="400" text-anchor="start" fill="#456071">南宋仍以临安为都</text>
+<path d="M207 140L738 140" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<circle cx="186" cy="171" r="6" fill="#006c78"/>
+<text x="163" y="178" font-size="19" font-weight="600" text-anchor="end" fill="#006c78">1279 年</text>
+<text x="210" y="178" font-size="20" font-weight="600" text-anchor="start" fill="#183247">崖山之战</text>
+<text x="461" y="178" font-size="18" font-weight="400" text-anchor="start" fill="#456071">南宋流亡朝廷覆灭</text>
+<path d="M207 202L738 202" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<circle cx="186" cy="233" r="6" fill="#99442c"/>
+<text x="163" y="240" font-size="19" font-weight="600" text-anchor="end" fill="#99442c">1616 年</text>
+<text x="210" y="240" font-size="20" font-weight="600" text-anchor="start" fill="#183247">努尔哈赤称汗</text>
+<text x="461" y="240" font-size="18" font-weight="400" text-anchor="start" fill="#456071">后金政权建立</text>
+<path d="M207 264L738 264" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<circle cx="186" cy="295" r="6" fill="#006c78"/>
+<text x="163" y="302" font-size="19" font-weight="600" text-anchor="end" fill="#006c78">1636 年</text>
+<text x="210" y="302" font-size="20" font-weight="600" text-anchor="start" fill="#183247">皇太极改国号为清</text>
+<text x="461" y="302" font-size="18" font-weight="400" text-anchor="start" fill="#456071">都城仍在盛京</text>
+<path d="M207 326L738 326" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<circle cx="186" cy="357" r="6" fill="#99442c"/>
+<text x="163" y="364" font-size="19" font-weight="600" text-anchor="end" fill="#99442c">1644 年</text>
+<text x="210" y="364" font-size="20" font-weight="600" text-anchor="start" fill="#183247">清军入关</text>
+<text x="461" y="364" font-size="18" font-weight="400" text-anchor="start" fill="#456071">清廷迁都北京</text>
+</g></svg>

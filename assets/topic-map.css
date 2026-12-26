@@ -79,11 +79,12 @@
   overflow-wrap: anywhere;
 }
 .topic-map-root::after { content: ""; position: absolute; left: 13px; bottom: -26px; height: 25px; border-left: 1px solid var(--map-line); }
-.topic-map .topic-map-root :is(strong,h2) { display: block; margin: 0; padding: 0; border: 0; background: none; color: var(--text, #1c2430); font-size: 18px; font-weight: 700; line-height: 1.45; }
+.topic-map .topic-map-root :is(strong,h2) { text-wrap: balance; display: block; margin: 0; padding: 0; border: 0; background: none; color: var(--text, #1c2430); font-size: 18px; font-weight: 700; line-height: 1.45; }
 .topic-map-root small { display: block; margin-top: 5px; color: var(--text-dim, #5b6675); font-family: var(--sans, sans-serif); font-size: 11px; }
 .topic-map-branches { display: grid; gap: 26px; min-width: 0; margin-left: 15px; padding-left: 23px; border-left: 1px solid var(--map-line); }
 .topic-map-branch { position: relative; display: grid; align-content: start; min-width: 0; }
 .topic-map .topic-map-branch-title {
+  text-wrap: balance;
   position: relative;
   align-self: start;
   margin: 0 0 17px;
@@ -148,7 +149,7 @@
 
 @container (min-width: 720px) {
   .topic-map.is-map-enhanced .topic-map-layout { grid-template-columns: 145px minmax(0, 1fr); column-gap: 36px; padding-top: 26px; }
-  .topic-map.is-map-enhanced .topic-map-root { width: 100%; }
+  .topic-map.is-map-enhanced .topic-map-root { width: 100%; padding-inline: 11px; }
   .topic-map.is-map-enhanced .topic-map-root :is(strong,h2) { font-size: 17px; }
   .topic-map.is-map-enhanced .topic-map-root::after { left: 100%; top: 50%; bottom: auto; width: 18px; height: 0; border-left: 0; border-top: 1px solid var(--map-line); }
   .topic-map.is-map-enhanced .topic-map-branches { position: relative; gap: 32px; margin-left: 0; padding-left: 0; border-left: 0; }

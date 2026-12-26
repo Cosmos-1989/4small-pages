@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="283" viewBox="0 0 736 283" role="img" aria-labelledby="t d">
+<title id="t">印度中央邦农村公路项目的赶集时间调查</title><desc id="d">建设前53.8%的受访者报告需要90至120分钟。建设后57.1%的受访者报告需要30至60分钟。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="22" y="32" font-size="19" font-weight="600" text-anchor="start" fill="#183247">受访者报告的用时（分钟）</text>
+<text x="713" y="32" font-size="18" font-weight="600" text-anchor="end" fill="#183247">该区间占比</text>
+<text x="115" y="69" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">0</text>
+<path d="M115 80L115 216" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="229" y="69" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">30</text>
+<path d="M229 80L229 216" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="343" y="69" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">60</text>
+<path d="M343 80L343 216" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="457" y="69" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">90</text>
+<path d="M457 80L457 216" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="571" y="69" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">120</text>
+<path d="M571 80L571 216" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="22" y="118" font-size="19" font-weight="400" text-anchor="start" fill="#183247">建设前</text>
+<path d="M457 112L571 112" fill="none" stroke="#99442c" stroke-width="5"/>
+<path d="M457 103L457 121" fill="none" stroke="#99442c" stroke-width="3"/>
+<path d="M571 103L571 121" fill="none" stroke="#99442c" stroke-width="3"/>
+<text x="698" y="118" font-size="19" font-weight="600" text-anchor="end" fill="#99442c">53.8％</text>
+<text x="22" y="190" font-size="19" font-weight="400" text-anchor="start" fill="#183247">建设后</text>
+<path d="M229 184L343 184" fill="none" stroke="#006c78" stroke-width="5"/>
+<path d="M229 175L229 193" fill="none" stroke="#006c78" stroke-width="3"/>
+<path d="M343 175L343 193" fill="none" stroke="#006c78" stroke-width="3"/>
+<text x="698" y="190" font-size="19" font-weight="600" text-anchor="end" fill="#006c78">57.1％</text>
+<path d="M20 222L715 222" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="22" y="257" font-size="18" font-weight="400" text-anchor="start" fill="#456071">调查范围为 100 个村庄的 800 户家庭。线段标出报告所列的时间区间。</text>
+</g></svg>

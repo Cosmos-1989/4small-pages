@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="302" viewBox="0 0 740 302" role="img" aria-labelledby="t d">
+<title id="t">全体代表为三千人时的最低人数</title><desc id="d">代表联名提议修宪至少需六百人，表决通过修正案至少需两千张赞成票。图中以三千名全体代表为基数。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="20" y="31" font-size="21" font-weight="600" text-anchor="start" fill="#183247">假设全体代表共 3 000 人</text>
+<text x="720" y="31" font-size="17" font-weight="400" text-anchor="end" fill="#456071">单位：人</text>
+<path d="M182 57L182 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="182" y="269" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">0</text>
+<path d="M267 57L267 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="267" y="269" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">500</text>
+<path d="M352 57L352 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="352" y="269" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">1 000</text>
+<path d="M437 57L437 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="437" y="269" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">1 500</text>
+<path d="M522 57L522 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="522" y="269" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">2 000</text>
+<path d="M607 57L607 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="607" y="269" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">2 500</text>
+<path d="M692 57L692 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="692" y="269" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">3 000</text>
+<text x="20" y="105" font-size="20" font-weight="400" text-anchor="start" fill="#183247">代表联名提议</text>
+<rect x="182" y="82" width="102" height="32" rx="0" fill="#006c78"/>
+<text x="295" y="105" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">600  （五分之一）</text>
+<text x="20" y="199" font-size="20" font-weight="400" text-anchor="start" fill="#183247">表决赞成</text>
+<rect x="182" y="176" width="340" height="32" rx="0" fill="#99442c"/>
+<text x="533" y="199" font-size="18" font-weight="600" text-anchor="start" fill="#99442c">2 000  （三分之二）</text>
+<path d="M182 57L182 244" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M182 244L692 244" fill="none" stroke="#456071" stroke-width="1.4"/>
+</g></svg>

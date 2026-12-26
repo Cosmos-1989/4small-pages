@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="318" viewBox="0 0 736 318" role="img" aria-labelledby="t d">
+<title id="t">机器人小车的偏移怎样记录</title><desc id="d">环节，调查设计，能够回答的问题；标定，画出起点、参照线和终点，相对什么判断偏离；重复，按相同起点和距离多次观察，各次偏移是否相近；比较，仅改变待研究的一项条件，改变条件后有什么差别；复查，记录反例，核对测量过程，原有解释能否成立。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="700" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">环节</text>
+<text x="31" y="88.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">标定</text>
+<text x="31" y="149.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">重复</text>
+<text x="31" y="210.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">比较</text>
+<text x="31" y="271.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">复查</text>
+<text x="139" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">调查设计</text>
+<text x="139" y="88.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">画出起点、参照线和终点</text>
+<text x="139" y="149.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">按相同起点和距离多次观察</text>
+<text x="139" y="210.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">仅改变待研究的一项条件</text>
+<text x="139" y="271.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">记录反例，核对测量过程</text>
+<path d="M126 52L126 296" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="449" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">能够回答的问题</text>
+<text x="449" y="88.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">相对什么判断偏离</text>
+<text x="449" y="149.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">各次偏移是否相近</text>
+<text x="449" y="210.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">改变条件后有什么差别</text>
+<text x="449" y="271.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">原有解释能否成立</text>
+<path d="M436 52L436 296" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L718 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 113L718 113" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 174L718 174" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 235L718 235" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 296L718 296" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="721" height="266" viewBox="0 0 721 266" role="img" aria-labelledby="t d">
+<title id="t">学校生活中的价值判断</title><desc id="d">层面，价值举例，学校生活中的问题；国家，文明，怎样发展教育，传承优秀文化；社会，平等、公正，考试能否给考生公平的机会；公民，诚信，答卷能否如实反映个人所学。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="685" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">层面</text>
+<text x="31" y="90.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">国家</text>
+<text x="31" y="154.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">社会</text>
+<text x="31" y="218.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">公民</text>
+<text x="157" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">价值举例</text>
+<text x="157" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">文明</text>
+<text x="157" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">平等、公正</text>
+<text x="157" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">诚信</text>
+<path d="M144 52L144 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="314" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">学校生活中的问题</text>
+<text x="314" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">怎样发展教育，传承优秀文化</text>
+<text x="314" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">考试能否给考生公平的机会</text>
+<text x="314" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">答卷能否如实反映个人所学</text>
+<path d="M301 52L301 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L703 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 116L703 116" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 180L703 180" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 244L703 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

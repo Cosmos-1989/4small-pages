@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="454" viewBox="0 0 760 454" role="img" aria-labelledby="t d">
+<title id="t">2024年全国研究与试验发展经费</title><desc id="d">同一笔经费分别按执行主体和活动类型排列。企业执行的经费最多，按活动类型看试验发展占比最大。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="20" y="33" font-size="22" font-weight="600" text-anchor="start" fill="#183247">2024 年全国研究与试验发展经费</text>
+<text x="738" y="33" font-size="18" font-weight="400" text-anchor="end" fill="#456071">单位为亿元</text>
+<path d="M165 74L165 414" fill="none" stroke="#456071" stroke-width="1"/>
+<text x="165" y="65" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">0</text>
+<path d="M319 74L319 414" fill="none" stroke="#dbe5ea" stroke-width="1"/>
+<text x="319" y="65" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">10000</text>
+<path d="M473 74L473 414" fill="none" stroke="#dbe5ea" stroke-width="1"/>
+<text x="473" y="65" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">20000</text>
+<path d="M627 74L627 414" fill="none" stroke="#dbe5ea" stroke-width="1"/>
+<text x="627" y="65" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">30000</text>
+<text x="20" y="98" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">按执行主体</text>
+<text x="150" y="129" font-size="18" font-weight="400" text-anchor="end" fill="#183247">各类企业</text>
+<rect x="165" y="114" width="434.459" height="18" rx="0" fill="#006c78"/>
+<text x="738" y="129" font-size="19" font-weight="600" text-anchor="end" fill="#006c78">28,211.6</text>
+<text x="150" y="166" font-size="18" font-weight="400" text-anchor="end" fill="#183247">政府属研究机构</text>
+<rect x="165" y="151" width="65.1666" height="18" rx="0" fill="#006c78"/>
+<text x="738" y="166" font-size="19" font-weight="600" text-anchor="end" fill="#006c78">4,231.6</text>
+<text x="150" y="203" font-size="18" font-weight="400" text-anchor="end" fill="#183247">高等学校</text>
+<rect x="165" y="188" width="47.2087" height="18" rx="0" fill="#006c78"/>
+<text x="738" y="203" font-size="19" font-weight="600" text-anchor="end" fill="#006c78">3,065.5</text>
+<text x="150" y="240" font-size="18" font-weight="400" text-anchor="end" fill="#183247">其他主体</text>
+<rect x="165" y="225" width="12.5987" height="18" rx="0" fill="#006c78"/>
+<text x="738" y="240" font-size="19" font-weight="600" text-anchor="end" fill="#006c78">818.1</text>
+<text x="20" y="287" font-size="19" font-weight="600" text-anchor="start" fill="#99442c">按活动类型</text>
+<text x="150" y="318" font-size="18" font-weight="400" text-anchor="end" fill="#183247">基础研究</text>
+<rect x="165" y="303" width="38.5139" height="18" rx="0" fill="#99442c"/>
+<text x="738" y="318" font-size="19" font-weight="600" text-anchor="end" fill="#99442c">2,500.9</text>
+<text x="150" y="355" font-size="18" font-weight="400" text-anchor="end" fill="#183247">应用研究</text>
+<rect x="165" y="340" width="66.3047" height="18" rx="0" fill="#99442c"/>
+<text x="738" y="355" font-size="19" font-weight="600" text-anchor="end" fill="#99442c">4,305.5</text>
+<text x="150" y="392" font-size="18" font-weight="400" text-anchor="end" fill="#183247">试验发展</text>
+<rect x="165" y="377" width="454.614" height="18" rx="0" fill="#99442c"/>
+<text x="738" y="392" font-size="19" font-weight="600" text-anchor="end" fill="#99442c">29,520.4</text>
+<path d="M20 259L738 259" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="20" y="441" font-size="17" font-weight="400" text-anchor="start" fill="#456071">两组各合计 36,326.8 亿元，分类角度不同。</text>
+</g></svg>

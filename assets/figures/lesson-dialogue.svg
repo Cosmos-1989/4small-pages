@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="733" height="266" viewBox="0 0 733 266" role="img" aria-labelledby="t d">
+<title id="t">迟归争议中的两方关切</title><desc id="d">讨论事项，孩子的陈述，照护者的陈述；可核实的经过，公交车临时绕行，到约定时间没有见到人；各自的关切，希望能自己安排回程，需要知道孩子是否安全；下次的约定，线路有变时主动联系，先询问经过，再商量路线。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="697" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">讨论事项</text>
+<text x="31" y="90.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">可核实的经过</text>
+<text x="31" y="154.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">各自的关切</text>
+<text x="31" y="218.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">下次的约定</text>
+<text x="199" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">孩子的陈述</text>
+<text x="199" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">公交车临时绕行</text>
+<text x="199" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">希望能自己安排回程</text>
+<text x="199" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">线路有变时主动联系</text>
+<path d="M186 52L186 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="446" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">照护者的陈述</text>
+<text x="446" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">到约定时间没有见到人</text>
+<text x="446" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">需要知道孩子是否安全</text>
+<text x="446" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">先询问经过，再商量路线</text>
+<path d="M433 52L433 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L715 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 116L715 116" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 180L715 180" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 244L715 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

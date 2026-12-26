@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="305" viewBox="0 0 736 305" role="img" aria-labelledby="t d">
+<title id="t">自我认识中的四种信息</title><desc id="d">自己知道、他人知道，公开区，双方都听见我朗读。自己知道、他人尚不知道，秘密区，我心里有些紧张。自己未察觉、他人知道，盲目区，同伴发现我越读越快。自己未察觉、他人尚不知道，未知区，尚未尝试的朗诵方式。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="124" y="116" font-size="20" font-weight="600" text-anchor="end" fill="#183247">自己知道</text>
+<text x="282" y="36" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">他人知道</text>
+<rect x="140" y="57" width="285" height="108" rx="5" fill="#e5f4ef"/>
+<text x="282" y="100" font-size="21" font-weight="600" text-anchor="middle" fill="#006c78">公开区</text>
+<text x="282" y="136" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">双方都听见我朗读</text>
+<text x="575" y="36" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">他人尚不知道</text>
+<rect x="433" y="57" width="285" height="108" rx="5" fill="#fdf1e5"/>
+<text x="575" y="100" font-size="21" font-weight="600" text-anchor="middle" fill="#99442c">秘密区</text>
+<text x="575" y="136" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">我心里有些紧张</text>
+<text x="124" y="232" font-size="20" font-weight="600" text-anchor="end" fill="#183247">自己未察觉</text>
+<rect x="140" y="173" width="285" height="108" rx="5" fill="#eff3fa"/>
+<text x="282" y="216" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">盲目区</text>
+<text x="282" y="252" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">同伴发现我越读越快</text>
+<rect x="433" y="173" width="285" height="108" rx="5" fill="#f4f4f1"/>
+<text x="575" y="216" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">未知区</text>
+<text x="575" y="252" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">尚未尝试的朗诵方式</text>
+</g></svg>

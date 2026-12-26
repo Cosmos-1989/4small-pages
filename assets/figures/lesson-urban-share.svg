@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="297" viewBox="0 0 740 297" role="img" aria-labelledby="t d">
+<title id="t">教材所列英国城乡人口构成</title><desc id="d">1750年、1851年、1870年城市人口占比分别为16%、54%、70%。横条总长分别代表各年的总人口。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="438" y="14" width="25" height="18" rx="1" fill="#006c78"/>
+<text x="474" y="30" font-size="20" font-weight="400" text-anchor="start" fill="#183247">城市</text>
+<rect x="582" y="14" width="25" height="18" rx="1" fill="#ebd4ac"/>
+<text x="618" y="30" font-size="20" font-weight="400" text-anchor="start" fill="#183247">农村</text>
+<text x="18" y="31" font-size="19" font-weight="600" text-anchor="start" fill="#183247">占当年总人口的比重</text>
+<text x="118" y="67" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">0%</text>
+<path d="M118 78L118 276" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="235" y="67" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">20%</text>
+<path d="M235 78L235 276" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="352" y="67" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">40%</text>
+<path d="M352 78L352 276" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="469" y="67" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">60%</text>
+<path d="M469 78L469 276" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="586" y="67" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">80%</text>
+<path d="M586 78L586 276" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="703" y="67" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">100%</text>
+<path d="M703 78L703 276" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="20" y="116" font-size="20" font-weight="400" text-anchor="start" fill="#183247">1750 年</text>
+<rect x="118" y="87" width="93.6" height="44" rx="0" fill="#006c78"/>
+<rect x="211.6" y="87" width="491.4" height="44" rx="0" fill="#ebd4ac"/>
+<text x="164.8" y="117" font-size="21" font-weight="600" text-anchor="middle" fill="white">16%</text>
+<text x="457.3" y="117" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">84%</text>
+<text x="20" y="184" font-size="20" font-weight="400" text-anchor="start" fill="#183247">1851 年</text>
+<rect x="118" y="155" width="315.9" height="44" rx="0" fill="#006c78"/>
+<rect x="433.9" y="155" width="269.1" height="44" rx="0" fill="#ebd4ac"/>
+<text x="275.95" y="185" font-size="21" font-weight="600" text-anchor="middle" fill="white">54%</text>
+<text x="568.45" y="185" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">46%</text>
+<text x="20" y="252" font-size="20" font-weight="400" text-anchor="start" fill="#183247">1870 年</text>
+<rect x="118" y="223" width="409.5" height="44" rx="0" fill="#006c78"/>
+<rect x="527.5" y="223" width="175.5" height="44" rx="0" fill="#ebd4ac"/>
+<text x="322.75" y="253" font-size="21" font-weight="600" text-anchor="middle" fill="white">70%</text>
+<text x="615.25" y="253" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">30%</text>
+</g></svg>

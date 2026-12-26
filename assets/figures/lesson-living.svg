@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="250" viewBox="0 0 710 250" role="img" aria-labelledby="t d">
+<title id="t">全国居民人均可支配收入与城乡收入比</title><desc id="d">指标，2010 年，2020 年；全国居民人均可支配收入指数/扣除价格变动，以 2010 年为 100，100，200.8；城镇与农村居民人均可支配收入比/城镇均值除以农村均值，2.99，2.56。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="674" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">指标</text>
+<text x="31" y="89.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">全国居民人均可支配收入指数</text>
+<text x="31" y="114.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">扣除价格变动，以 2010 年为 100</text>
+<text x="31" y="177.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">城镇与农村居民人均可支配收入比</text>
+<text x="31" y="202.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">城镇均值除以农村均值</text>
+<text x="421" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">2010 年</text>
+<text x="421" y="102.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">100</text>
+<text x="421" y="190.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">2.99</text>
+<path d="M408 52L408 228" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="563" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">2020 年</text>
+<text x="563" y="102.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">200.8</text>
+<text x="563" y="190.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">2.56</text>
+<path d="M550 52L550 228" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L692 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 140L692 140" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 228L692 228" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

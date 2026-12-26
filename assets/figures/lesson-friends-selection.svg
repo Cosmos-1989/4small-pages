@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="755" height="266" viewBox="0 0 755 266" role="img" aria-labelledby="t d">
+<title id="t">朋友参加同一次选拔</title><desc id="d">时间，仍能一起做的事，各自决定或完成的事；准备时，查阅公开规则，轮流模拟提问，各自选择准备方法；选拔时，遵守同样的时间与材料限制，独立完成指定任务；公布后，约定是否愿意一起回顾经过，可以接受邀请，也可暂缓。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="719" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">时间</text>
+<text x="31" y="90.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">准备时</text>
+<text x="31" y="154.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">选拔时</text>
+<text x="31" y="218.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">公布后</text>
+<text x="154" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">仍能一起做的事</text>
+<text x="154" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">查阅公开规则，轮流模拟提问</text>
+<text x="154" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">遵守同样的时间与材料限制</text>
+<text x="154" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">约定是否愿意一起回顾经过</text>
+<path d="M141 52L141 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="469" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">各自决定或完成的事</text>
+<text x="469" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">各自选择准备方法</text>
+<text x="469" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">独立完成指定任务</text>
+<text x="469" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">可以接受邀请，也可暂缓</text>
+<path d="M456 52L456 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L737 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 116L737 116" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 180L737 180" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 244L737 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

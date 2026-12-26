@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="749" height="272" viewBox="0 0 749 272" role="img" aria-labelledby="t d">
+<title id="t">网络交流中的表露与边界</title><desc id="d">交流情境，可能到达的受众，发送前的选择；公开书评，读者、陌生访客，介绍作品，略去个人行程；社团群发照片，群成员及后续接收者，征求被拍者意见，去除定位；朋友私信求助，原本只有收信人，需要保护时，向可信成人求助。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="713" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.12" font-size="18" font-weight="600" text-anchor="start" fill="#456071">交流情境</text>
+<text x="31" y="91.12" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">公开书评</text>
+<text x="31" y="157.12" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">社团群发照片</text>
+<text x="31" y="223.12" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">朋友私信求助</text>
+<text x="199" y="36.12" font-size="18" font-weight="600" text-anchor="start" fill="#456071">可能到达的受众</text>
+<text x="199" y="91.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">读者、陌生访客</text>
+<text x="199" y="157.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">群成员及后续接收者</text>
+<text x="199" y="223.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">原本只有收信人</text>
+<path d="M186 52L186 250" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="435" y="36.12" font-size="18" font-weight="600" text-anchor="start" fill="#456071">发送前的选择</text>
+<text x="435" y="91.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">介绍作品，略去个人行程</text>
+<text x="435" y="157.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">征求被拍者意见，去除定位</text>
+<text x="435" y="223.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">需要保护时，向可信成人求助</text>
+<path d="M422 52L422 250" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L731 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 118L731 118" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 184L731 184" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 250L731 250" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

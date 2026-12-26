@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="748" height="262" viewBox="0 0 748 262" role="img" aria-labelledby="t d">
+<title id="t">聆听条件和测验顺序</title><desc id="d">假设将参加者随机分成两组，甲组先安静后有音乐，乙组先有音乐后安静。两次任务采用难度相近的不同试题。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="79" y="34" font-size="19" font-weight="600" text-anchor="middle" fill="#456071">随机分组</text>
+<text x="298" y="34" font-size="19" font-weight="600" text-anchor="middle" fill="#456071">第一轮任务</text>
+<text x="590" y="34" font-size="19" font-weight="600" text-anchor="middle" fill="#456071">第二轮任务</text>
+<text x="79" y="95" font-size="19" font-weight="400" text-anchor="middle" fill="#183247">甲组</text>
+<path d="M410 88L475 88" fill="none" stroke="#456071" stroke-width="2"/>
+<rect x="181" y="62" width="234" height="52" rx="5" fill="#e5f1f1"/>
+<text x="298" y="95" font-size="19" font-weight="600" text-anchor="middle" fill="#006c78">保持安静</text>
+<rect x="473" y="62" width="234" height="52" rx="5" fill="#f9eadf"/>
+<text x="590" y="95" font-size="19" font-weight="600" text-anchor="middle" fill="#99442c">播放同一段音乐</text>
+<text x="79" y="170" font-size="19" font-weight="400" text-anchor="middle" fill="#183247">乙组</text>
+<path d="M410 163L475 163" fill="none" stroke="#456071" stroke-width="2"/>
+<rect x="181" y="137" width="234" height="52" rx="5" fill="#f9eadf"/>
+<text x="298" y="170" font-size="19" font-weight="600" text-anchor="middle" fill="#99442c">播放同一段音乐</text>
+<rect x="473" y="137" width="234" height="52" rx="5" fill="#e5f1f1"/>
+<text x="590" y="170" font-size="19" font-weight="600" text-anchor="middle" fill="#006c78">保持安静</text>
+<path d="M19 210L729 210" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="374" y="239" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">每轮两组做同一套题，两轮使用难度相近的不同题目。</text>
+</g></svg>

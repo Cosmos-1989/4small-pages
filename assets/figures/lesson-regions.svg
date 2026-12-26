@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="284" viewBox="0 0 760 284" role="img" aria-labelledby="t d">
+<title id="t">五个自治区的成立年份</title><desc id="d">内蒙古自治区，1947 年。新疆维吾尔自治区，1955 年。广西壮族自治区，1958 年。宁夏回族自治区，1958 年。西藏自治区，1965 年。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="17" y="27" font-size="18" font-weight="600" text-anchor="start" fill="#456071">成立年份</text>
+<text x="302" y="27" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">1945</text>
+<path d="M302 41L302 258" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="392" y="27" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">1950</text>
+<path d="M392 41L392 258" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="482" y="27" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">1955</text>
+<path d="M482 41L482 258" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="572" y="27" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">1960</text>
+<path d="M572 41L572 258" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="662" y="27" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">1965</text>
+<path d="M662 41L662 258" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M302 41L662 41" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M16 85L744 85" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="17" y="71" font-size="18" font-weight="400" text-anchor="start" fill="#183247">内蒙古自治区</text>
+<path d="M302 65L338 65" fill="none" stroke="#006c78" stroke-width="1" stroke-dasharray="5 5"/>
+<circle cx="338" cy="65" r="6" fill="#006c78"/>
+<text x="744" y="71" font-size="18" font-weight="600" text-anchor="end" fill="#006c78">1947 年</text>
+<path d="M16 127L744 127" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="17" y="113" font-size="18" font-weight="400" text-anchor="start" fill="#183247">新疆维吾尔自治区</text>
+<path d="M302 107L482 107" fill="none" stroke="#006c78" stroke-width="1" stroke-dasharray="5 5"/>
+<circle cx="482" cy="107" r="6" fill="#006c78"/>
+<text x="744" y="113" font-size="18" font-weight="600" text-anchor="end" fill="#006c78">1955 年</text>
+<path d="M16 169L744 169" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="17" y="155" font-size="18" font-weight="400" text-anchor="start" fill="#183247">广西壮族自治区</text>
+<path d="M302 149L536 149" fill="none" stroke="#006c78" stroke-width="1" stroke-dasharray="5 5"/>
+<circle cx="536" cy="149" r="6" fill="#006c78"/>
+<text x="744" y="155" font-size="18" font-weight="600" text-anchor="end" fill="#006c78">1958 年</text>
+<path d="M16 211L744 211" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="17" y="197" font-size="18" font-weight="400" text-anchor="start" fill="#183247">宁夏回族自治区</text>
+<path d="M302 191L536 191" fill="none" stroke="#006c78" stroke-width="1" stroke-dasharray="5 5"/>
+<circle cx="536" cy="191" r="6" fill="#006c78"/>
+<text x="744" y="197" font-size="18" font-weight="600" text-anchor="end" fill="#006c78">1958 年</text>
+<path d="M16 253L744 253" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="17" y="239" font-size="18" font-weight="400" text-anchor="start" fill="#183247">西藏自治区</text>
+<path d="M302 233L662 233" fill="none" stroke="#006c78" stroke-width="1" stroke-dasharray="5 5"/>
+<circle cx="662" cy="233" r="6" fill="#006c78"/>
+<text x="744" y="239" font-size="18" font-weight="600" text-anchor="end" fill="#006c78">1965 年</text>
+</g></svg>

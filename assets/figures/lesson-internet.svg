@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="788" height="469" viewBox="0 0 788 469" role="img" aria-labelledby="t d">
+<title id="t">2013年部分国家和国家组的网民规模</title><desc id="d">单位为万人。中国61758，美国26649，印度19320，日本11424，巴西10425，俄罗斯9754，经合组织成员国95795，欧盟国家38373。各国与国家组有重叠。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="19" y="30" font-size="20" font-weight="600" text-anchor="start" fill="#183247">网民人数（万人）</text>
+<text x="769" y="30" font-size="17" font-weight="400" text-anchor="end" fill="#456071">按 2013 年统计范围</text>
+<path d="M176 74L176 445" fill="none" stroke="#456071" stroke-width="1.15"/>
+<text x="176" y="62" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">0</text>
+<path d="M285 74L285 445" fill="none" stroke="#dbe5ea" stroke-width="1.15"/>
+<text x="285" y="62" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">20,000</text>
+<path d="M394 74L394 445" fill="none" stroke="#dbe5ea" stroke-width="1.15"/>
+<text x="394" y="62" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">40,000</text>
+<path d="M503 74L503 445" fill="none" stroke="#dbe5ea" stroke-width="1.15"/>
+<text x="503" y="62" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">60,000</text>
+<path d="M612 74L612 445" fill="none" stroke="#dbe5ea" stroke-width="1.15"/>
+<text x="612" y="62" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">80,000</text>
+<path d="M721 74L721 445" fill="none" stroke="#dbe5ea" stroke-width="1.15"/>
+<text x="721" y="62" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">100,000</text>
+<text x="157" y="101" font-size="19" font-weight="400" text-anchor="end" fill="#006c78">中国</text>
+<rect x="176" y="83" width="336.581" height="23" rx="0" fill="#006c78"/>
+<text x="522.581" y="101" font-size="19" font-weight="600" text-anchor="start" fill="#183247">61,758</text>
+<text x="157" y="145" font-size="19" font-weight="400" text-anchor="end" fill="#006c78">美国</text>
+<rect x="176" y="127" width="145.237" height="23" rx="0" fill="#006c78"/>
+<text x="331.237" y="145" font-size="19" font-weight="600" text-anchor="start" fill="#183247">26,649</text>
+<text x="157" y="189" font-size="19" font-weight="400" text-anchor="end" fill="#006c78">印度</text>
+<rect x="176" y="171" width="105.294" height="23" rx="0" fill="#006c78"/>
+<text x="291.294" y="189" font-size="19" font-weight="600" text-anchor="start" fill="#183247">19,320</text>
+<text x="157" y="233" font-size="19" font-weight="400" text-anchor="end" fill="#006c78">日本</text>
+<rect x="176" y="215" width="62.2608" height="23" rx="0" fill="#006c78"/>
+<text x="248.261" y="233" font-size="19" font-weight="600" text-anchor="start" fill="#183247">11,424</text>
+<text x="157" y="277" font-size="19" font-weight="400" text-anchor="end" fill="#006c78">巴西</text>
+<rect x="176" y="259" width="56.8162" height="23" rx="0" fill="#006c78"/>
+<text x="242.816" y="277" font-size="19" font-weight="600" text-anchor="start" fill="#183247">10,425</text>
+<text x="157" y="321" font-size="19" font-weight="400" text-anchor="end" fill="#006c78">俄罗斯</text>
+<rect x="176" y="303" width="53.1593" height="23" rx="0" fill="#006c78"/>
+<text x="239.159" y="321" font-size="19" font-weight="600" text-anchor="start" fill="#183247">9,754</text>
+<text x="157" y="389" font-size="19" font-weight="400" text-anchor="end" fill="#99442c">经合组织成员国</text>
+<rect x="176" y="371" width="522.083" height="23" rx="0" fill="#99442c"/>
+<text x="708.083" y="389" font-size="19" font-weight="600" text-anchor="start" fill="#183247">95,795</text>
+<text x="157" y="433" font-size="19" font-weight="400" text-anchor="end" fill="#99442c">欧盟国家</text>
+<rect x="176" y="415" width="209.133" height="23" rx="0" fill="#99442c"/>
+<text x="395.133" y="433" font-size="19" font-weight="600" text-anchor="start" fill="#183247">38,373</text>
+<path d="M18 348L765 348" fill="none" stroke="#456071" stroke-width="1" stroke-dasharray="5 5"/>
+</g></svg>

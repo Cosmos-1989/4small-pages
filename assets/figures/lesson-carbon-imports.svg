@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="318" viewBox="0 0 740 318" role="img" aria-labelledby="t d">
+<title id="t">两地生产端和消费端的碳排放归属</title><desc id="d">示例中甲地为本地生产排放五十吨，为乙地生产排放二十吨。乙地为本地生产排放三十吨。两种核算合计都是一百吨。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="20" y="31" font-size="19" font-weight="600" text-anchor="start" fill="#183247">二氧化碳排放量（吨）</text>
+<text x="21" y="112" font-size="19" font-weight="600" text-anchor="start" fill="#183247">按生产地</text>
+<rect x="126" y="84" width="290" height="42" rx="0" fill="#006c78"/>
+<text x="271" y="112" font-size="20" font-weight="600" text-anchor="middle" fill="#fff">50</text>
+<rect x="416" y="84" width="116" height="42" rx="0" fill="#995713"/>
+<text x="474" y="112" font-size="20" font-weight="600" text-anchor="middle" fill="#fff">20</text>
+<rect x="532" y="84" width="174" height="42" rx="0" fill="#99442c"/>
+<text x="619" y="112" font-size="20" font-weight="600" text-anchor="middle" fill="#fff">30</text>
+<path d="M128 77L530 77" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M128 73L128 81" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M530 73L530 81" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="329" y="67" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">甲地  70</text>
+<path d="M534 77L704 77" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M534 73L534 81" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M704 73L704 81" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="619" y="67" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">乙地  30</text>
+<text x="21" y="211" font-size="19" font-weight="600" text-anchor="start" fill="#183247">按消费地</text>
+<rect x="126" y="183" width="290" height="42" rx="0" fill="#006c78"/>
+<text x="271" y="211" font-size="20" font-weight="600" text-anchor="middle" fill="#fff">50</text>
+<rect x="416" y="183" width="116" height="42" rx="0" fill="#995713"/>
+<text x="474" y="211" font-size="20" font-weight="600" text-anchor="middle" fill="#fff">20</text>
+<rect x="532" y="183" width="174" height="42" rx="0" fill="#99442c"/>
+<text x="619" y="211" font-size="20" font-weight="600" text-anchor="middle" fill="#fff">30</text>
+<path d="M128 176L414 176" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M128 172L128 180" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M414 172L414 180" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="271" y="166" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">甲地  50</text>
+<path d="M418 176L704 176" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M418 172L418 180" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M704 172L704 180" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="561" y="166" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">乙地  50</text>
+<rect x="31" y="265" width="20" height="17" rx="0" fill="#006c78"/>
+<text x="61" y="280" font-size="18" font-weight="400" text-anchor="start" fill="#183247">甲生产，甲消费</text>
+<rect x="277" y="265" width="20" height="17" rx="0" fill="#995713"/>
+<text x="307" y="280" font-size="18" font-weight="400" text-anchor="start" fill="#183247">甲生产，乙消费</text>
+<rect x="521" y="265" width="20" height="17" rx="0" fill="#99442c"/>
+<text x="551" y="280" font-size="18" font-weight="400" text-anchor="start" fill="#183247">乙生产，乙消费</text>
+</g></svg>

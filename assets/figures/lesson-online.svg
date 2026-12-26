@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="732" height="295" viewBox="0 0 732 295" role="img" aria-labelledby="t d">
+<title id="t">互联网普及率和网络购物用户占比</title><desc id="d">2021年12月，我国互联网普及率为百分之七十三，网购用户占网民的百分之八十一点六。两行采用不同分母。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="18" y="33" font-size="19" font-weight="600" text-anchor="start" fill="#456071">2021 年 12 月　中国</text>
+<text x="18" y="106" font-size="20" font-weight="600" text-anchor="start" fill="#183247">互联网普及率</text>
+<text x="18" y="138" font-size="17" font-weight="400" text-anchor="start" fill="#456071">分母为全国人口</text>
+<text x="188" y="77" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">网民 10.32 亿人</text>
+<rect x="188" y="86" width="510" height="32" rx="3" fill="#edf2f5"/>
+<rect x="188" y="86" width="372.3" height="32" rx="3" fill="#006c78"/>
+<text x="550.3" y="109" font-size="19" font-weight="600" text-anchor="end" fill="white">73.0%</text>
+<path d="M188 120L188 125" fill="none" stroke="#456071" stroke-width="1"/>
+<text x="188" y="144" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">0%</text>
+<path d="M315.5 120L315.5 125" fill="none" stroke="#456071" stroke-width="1"/>
+<text x="315.5" y="144" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">25%</text>
+<path d="M443 120L443 125" fill="none" stroke="#456071" stroke-width="1"/>
+<text x="443" y="144" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">50%</text>
+<path d="M570.5 120L570.5 125" fill="none" stroke="#456071" stroke-width="1"/>
+<text x="570.5" y="144" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">75%</text>
+<path d="M698 120L698 125" fill="none" stroke="#456071" stroke-width="1"/>
+<text x="698" y="144" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">100%</text>
+<text x="18" y="220" font-size="20" font-weight="600" text-anchor="start" fill="#183247">网购用户占比</text>
+<text x="18" y="252" font-size="17" font-weight="400" text-anchor="start" fill="#456071">分母为全体网民</text>
+<text x="188" y="191" font-size="18" font-weight="600" text-anchor="start" fill="#99442c">网络购物用户 8.42 亿人</text>
+<rect x="188" y="200" width="510" height="32" rx="3" fill="#edf2f5"/>
+<rect x="188" y="200" width="416.16" height="32" rx="3" fill="#99442c"/>
+<text x="594.16" y="223" font-size="19" font-weight="600" text-anchor="end" fill="white">81.6%</text>
+<path d="M188 234L188 239" fill="none" stroke="#456071" stroke-width="1"/>
+<text x="188" y="258" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">0%</text>
+<path d="M315.5 234L315.5 239" fill="none" stroke="#456071" stroke-width="1"/>
+<text x="315.5" y="258" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">25%</text>
+<path d="M443 234L443 239" fill="none" stroke="#456071" stroke-width="1"/>
+<text x="443" y="258" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">50%</text>
+<path d="M570.5 234L570.5 239" fill="none" stroke="#456071" stroke-width="1"/>
+<text x="570.5" y="258" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">75%</text>
+<path d="M698 234L698 239" fill="none" stroke="#456071" stroke-width="1"/>
+<text x="698" y="258" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">100%</text>
+</g></svg>

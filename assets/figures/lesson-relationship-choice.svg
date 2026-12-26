@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="783" height="266" viewBox="0 0 783 266" role="img" aria-labelledby="t d">
+<title id="t">交往中已经知道和仍需询问的事</title><desc id="d">已经发生的事，可以知道什么，不能替对方决定什么；两人常一起自习，愿意共同学习，是否想发展更亲密的关系；一方写信表达好感，写信人表达了自己的心意，收信人有无相同感受；对方希望暂停联系，对方此刻需要空间，何时愿意恢复联系。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="747" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.12" font-size="18" font-weight="600" text-anchor="start" fill="#456071">已经发生的事</text>
+<text x="31" y="90.12" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">两人常一起自习</text>
+<text x="31" y="154.12" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">一方写信表达好感</text>
+<text x="31" y="218.12" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">对方希望暂停联系</text>
+<text x="245" y="36.12" font-size="18" font-weight="600" text-anchor="start" fill="#456071">可以知道什么</text>
+<text x="245" y="90.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">愿意共同学习</text>
+<text x="245" y="154.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">写信人表达了自己的心意</text>
+<text x="245" y="218.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">对方此刻需要空间</text>
+<path d="M232 52L232 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="498" y="36.12" font-size="18" font-weight="600" text-anchor="start" fill="#456071">不能替对方决定什么</text>
+<text x="498" y="90.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">是否想发展更亲密的关系</text>
+<text x="498" y="154.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">收信人有无相同感受</text>
+<text x="498" y="218.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">何时愿意恢复联系</text>
+<path d="M485 52L485 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L765 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 116L765 116" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 180L765 180" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 244L765 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="738" height="346" viewBox="0 0 738 346" role="img" aria-labelledby="t d">
+<title id="t">同一个村庄中的两类会议</title><desc id="d">要核查的内容，村民会议，农村集体经济组织/成员大会；所议事项举例，本村公益事业的/筹资筹劳方案，本组织的/收益分配方案；参加资格，本村年满十八周岁/的村民，具有完全民事行为能力/的本组织成员；怎样由代表议决，村民会议依法授权/村民代表会议，依法律及章程确定/成员代表大会的权限。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="702" height="70" rx="4" fill="#edf4f7"/>
+<text x="31" y="49.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">要核查的内容</text>
+<text x="31" y="125.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">所议事项举例</text>
+<text x="31" y="207.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">参加资格</text>
+<text x="31" y="289.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">怎样由代表议决</text>
+<text x="221" y="49.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">村民会议</text>
+<text x="221" y="112.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">本村公益事业的</text>
+<text x="221" y="137.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">筹资筹劳方案</text>
+<text x="221" y="194.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">本村年满十八周岁</text>
+<text x="221" y="219.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">的村民</text>
+<text x="221" y="276.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">村民会议依法授权</text>
+<text x="221" y="301.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">村民代表会议</text>
+<path d="M208 78L208 324" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="459" y="36.96" font-size="19" font-weight="600" text-anchor="start" fill="#456071">农村集体经济组织</text>
+<text x="459" y="61.96" font-size="19" font-weight="600" text-anchor="start" fill="#456071">成员大会</text>
+<text x="459" y="112.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">本组织的</text>
+<text x="459" y="137.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">收益分配方案</text>
+<text x="459" y="194.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">具有完全民事行为能力</text>
+<text x="459" y="219.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">的本组织成员</text>
+<text x="459" y="276.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">依法律及章程确定</text>
+<text x="459" y="301.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">成员代表大会的权限</text>
+<path d="M446 78L446 324" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 78L720 78" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 160L720 160" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 242L720 242" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 324L720 324" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

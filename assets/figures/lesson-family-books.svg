@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="266" viewBox="0 0 770 266" role="img" aria-labelledby="t d">
+<title id="t">一个家庭怎样对待借来的书</title><desc id="d">观察对象，例子，可以追问；家规，借书时记下归还日期，谁来记，延期怎样办理；家训，长辈解释为什么要爱惜借来的书，怎样向晚辈说明理由；家风，一家人长期按期归还借来的物品，无人提醒时是否也做到。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="734" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">观察对象</text>
+<text x="31" y="90.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">家规</text>
+<text x="31" y="154.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">家训</text>
+<text x="31" y="218.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">家风</text>
+<text x="166" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">例子</text>
+<text x="166" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">借书时记下归还日期</text>
+<text x="166" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">长辈解释为什么要爱惜借来的书</text>
+<text x="166" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">一家人长期按期归还借来的物品</text>
+<path d="M153 52L153 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="505" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">可以追问</text>
+<text x="505" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">谁来记，延期怎样办理</text>
+<text x="505" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">怎样向晚辈说明理由</text>
+<text x="505" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">无人提醒时是否也做到</text>
+<path d="M492 52L492 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L752 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 116L752 116" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 180L752 180" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 244L752 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="254" viewBox="0 0 750 254" role="img" aria-labelledby="t d">
+<title id="t">宪法宣誓中的不同角色</title><desc id="d">程序，有关人员的行动，可核对的资料；选举或者任命，有关机关依权限作出决定，选举结果或任命公告；就职宣誓，宣誓人公开承诺依宪履职，誓词和仪式记录；履行职责，依法行使职权并接受监督，决定、办理记录和答复。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="714" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">程序</text>
+<text x="31" y="88.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">选举或者任命</text>
+<text x="31" y="148.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">就职宣誓</text>
+<text x="31" y="208.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">履行职责</text>
+<text x="211" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">有关人员的行动</text>
+<text x="211" y="88.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">有关机关依权限作出决定</text>
+<text x="211" y="148.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">宣誓人公开承诺依宪履职</text>
+<text x="211" y="208.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">依法行使职权并接受监督</text>
+<path d="M198 52L198 232" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="491" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">可核对的资料</text>
+<text x="491" y="88.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">选举结果或任命公告</text>
+<text x="491" y="148.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">誓词和仪式记录</text>
+<text x="491" y="208.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">决定、办理记录和答复</text>
+<path d="M478 52L478 232" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L732 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 112L732 112" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 172L732 172" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 232L732 232" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

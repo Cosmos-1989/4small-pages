@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="305" viewBox="0 0 736 305" role="img" aria-labelledby="t d">
+<title id="t">学习任务的轻重缓急</title><desc id="d">重要、暂不紧急，及早安排，下周要完成的实验报告。重要、紧急，及时处理，今天截止的报名确认。较不重要、暂不紧急，有余力再做，整理旧笔记的封面。较不重要、紧急，先判断能否放下，即将结束的非必要投票。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="124" y="116" font-size="20" font-weight="600" text-anchor="end" fill="#183247">重要</text>
+<text x="282" y="36" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">暂不紧急</text>
+<rect x="140" y="57" width="285" height="108" rx="5" fill="#e5f4ef"/>
+<text x="282" y="100" font-size="21" font-weight="600" text-anchor="middle" fill="#006c78">及早安排</text>
+<text x="282" y="136" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">下周要完成的实验报告</text>
+<text x="575" y="36" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">紧急</text>
+<rect x="433" y="57" width="285" height="108" rx="5" fill="#fdf1e5"/>
+<text x="575" y="100" font-size="21" font-weight="600" text-anchor="middle" fill="#99442c">及时处理</text>
+<text x="575" y="136" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">今天截止的报名确认</text>
+<text x="124" y="232" font-size="20" font-weight="600" text-anchor="end" fill="#183247">较不重要</text>
+<rect x="140" y="173" width="285" height="108" rx="5" fill="#eff3fa"/>
+<text x="282" y="216" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">有余力再做</text>
+<text x="282" y="252" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">整理旧笔记的封面</text>
+<rect x="433" y="173" width="285" height="108" rx="5" fill="#f4f4f1"/>
+<text x="575" y="216" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">先判断能否放下</text>
+<text x="575" y="252" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">即将结束的非必要投票</text>
+</g></svg>

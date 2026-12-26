@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="746" height="295" viewBox="0 0 746 295" role="img" aria-labelledby="t d">
+<title id="t">餐馆欠税案中三类金额</title><desc id="d">教材给出的 5 万元指哪一项。补缴税款，原有纳税义务，已知欠税 5 万元。滞纳金，与滞纳税款及天数有关，缺少滞纳起止时间。罚款，行政处罚，须核对处罚决定。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="90" y="13" width="566" height="48" rx="4" fill="#eff4f7"/>
+<text x="373" y="44" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">教材给出的 5 万元指哪一项</text>
+<path d="M373 61L373 81" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M126 81L620 81" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M126 81L126 105" fill="none" stroke="#456071" stroke-width="1.4"/>
+<rect x="13" y="105" width="226" height="172" rx="5" fill="#eef7f5"/>
+<circle cx="126" cy="105" r="4" fill="#006c78"/>
+<text x="126" y="150" font-size="20" font-weight="600" text-anchor="middle" fill="#006c78">补缴税款</text>
+<text x="126" y="198" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">原有纳税义务</text>
+<text x="126" y="246" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">已知欠税 5 万元</text>
+<path d="M373 81L373 105" fill="none" stroke="#456071" stroke-width="1.4"/>
+<rect x="260" y="105" width="226" height="172" rx="5" fill="#fdf5ea"/>
+<circle cx="373" cy="105" r="4" fill="#995713"/>
+<text x="373" y="150" font-size="20" font-weight="600" text-anchor="middle" fill="#995713">滞纳金</text>
+<text x="373" y="198" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">与滞纳税款及天数有关</text>
+<text x="373" y="246" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">缺少滞纳起止时间</text>
+<path d="M620 81L620 105" fill="none" stroke="#456071" stroke-width="1.4"/>
+<rect x="507" y="105" width="226" height="172" rx="5" fill="#fff1ee"/>
+<circle cx="620" cy="105" r="4" fill="#99442c"/>
+<text x="620" y="150" font-size="20" font-weight="600" text-anchor="middle" fill="#99442c">罚款</text>
+<text x="620" y="198" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">行政处罚</text>
+<text x="620" y="246" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">须核对处罚决定</text>
+</g></svg>

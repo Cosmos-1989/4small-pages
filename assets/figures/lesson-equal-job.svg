@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="269" viewBox="0 0 750 269" role="img" aria-labelledby="t d">
+<title id="t">招聘条件与岗位要求</title><desc id="d">简历中的信息，需要核实的问题，可比较的依据；居住地、籍贯，是否与履行任务有关，实际到岗需求与安排；技术资格，岗位是否需要相应资格，法定条件与工作内容；身高，有无具体、必要的限制，同类岗位与替代测试。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="714" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">简历中的信息</text>
+<text x="31" y="90.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">居住地、籍贯</text>
+<text x="31" y="155.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">技术资格</text>
+<text x="31" y="220.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">身高</text>
+<text x="215" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">需要核实的问题</text>
+<text x="215" y="90.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">是否与履行任务有关</text>
+<text x="215" y="155.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">岗位是否需要相应资格</text>
+<text x="215" y="220.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">有无具体、必要的限制</text>
+<path d="M202 52L202 247" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="489" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">可比较的依据</text>
+<text x="489" y="90.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">实际到岗需求与安排</text>
+<text x="489" y="155.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">法定条件与工作内容</text>
+<text x="489" y="220.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">同类岗位与替代测试</text>
+<path d="M476 52L476 247" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L732 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 117L732 117" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 182L732 182" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 247L732 247" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

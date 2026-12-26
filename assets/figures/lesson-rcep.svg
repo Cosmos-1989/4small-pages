@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="732" height="229" viewBox="0 0 732 229" role="img" aria-labelledby="t d">
+<title id="t">签署协定的十五国占世界人口和生产总值的比重</title><desc id="d">按读本资料卡，人口比重为百分之二十九点七，国内生产总值比重为百分之二十八点九。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="18" y="32" font-size="19" font-weight="600" text-anchor="start" fill="#183247">占全球同项总量的比重（％）</text>
+<text x="205" y="69" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">0</text>
+<path d="M205 79L205 211" fill="none" stroke="#183247" stroke-width="1.4"/>
+<text x="326.25" y="69" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">25</text>
+<path d="M326.25 79L326.25 211" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="447.5" y="69" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">50</text>
+<path d="M447.5 79L447.5 211" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="568.75" y="69" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">75</text>
+<path d="M568.75 79L568.75 211" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="690" y="69" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">100</text>
+<path d="M690 79L690 211" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="182" y="119" font-size="20" font-weight="400" text-anchor="end" fill="#183247">人口</text>
+<rect x="205" y="99" width="485" height="26" rx="0" fill="#eaf0f4"/>
+<rect x="205" y="99" width="144.045" height="26" rx="0" fill="#006c78"/>
+<text x="362.045" y="119" font-size="20" font-weight="600" text-anchor="start" fill="#006c78">29.7％</text>
+<text x="182" y="184" font-size="20" font-weight="400" text-anchor="end" fill="#183247">国内生产总值</text>
+<rect x="205" y="164" width="485" height="26" rx="0" fill="#eaf0f4"/>
+<rect x="205" y="164" width="140.165" height="26" rx="0" fill="#99442c"/>
+<text x="358.165" y="184" font-size="20" font-weight="600" text-anchor="start" fill="#99442c">28.9％</text>
+</g></svg>

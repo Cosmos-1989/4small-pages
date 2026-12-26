@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="391" viewBox="0 0 780 391" role="img" aria-labelledby="t d">
+<title id="t">逆温和近地面的污染积聚</title><desc id="d">左侧为有烟尘的低层大气，右侧是气温随高度变化的示意剖面。逆温层内越高越暖，下面的冷空气难以上升。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="17" y="31" font-size="20" font-weight="600" text-anchor="start" fill="#183247">低层大气剖面</text>
+<text x="518" y="31" font-size="20" font-weight="600" text-anchor="start" fill="#183247">气温随高度的变化</text>
+<rect x="17" y="49" width="454" height="99" rx="0" fill="#eff5f9"/>
+<rect x="17" y="148" width="454" height="61" rx="0" fill="#f9e8d9"/>
+<rect x="17" y="209" width="454" height="130" rx="0" fill="#d4e1ea"/>
+<path d="M16 148L745 148" fill="none" stroke="#a77d65" stroke-width="1" stroke-dasharray="5 5"/>
+<path d="M16 209L745 209" fill="none" stroke="#a77d65" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="244" y="92" font-size="19" font-weight="400" text-anchor="middle" fill="#456071">上层空气</text>
+<text x="244" y="185" font-size="20" font-weight="600" text-anchor="middle" fill="#99442c">逆温层</text>
+<text x="244" y="237" font-size="20" font-weight="600" text-anchor="middle" fill="#183247">冷空气与烟雾滞留</text>
+<path d="M17 299Q68 278 104 281T180 269T308 279T471 262V339H17Z" fill="#a2b2bc"/>
+<path d="M17 315Q84 300 129 304T219 289T340 297T471 285V339H17Z" fill="#80949e"/>
+<path d="M83 291 q-15 -7 1 -15 t-8 -20" stroke="#576d7e" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M343 291 q-15 -7 1 -15 t-8 -20" stroke="#576d7e" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M24 339V316l18 -11 18 11V339Z" fill="#485e6e"/>
+<rect x="31" y="318" width="6" height="8" rx="0" fill="#eed5a7"/>
+<path d="M99 339V307l18 -11 18 11V339Z" fill="#485e6e"/>
+<rect x="106" y="309" width="6" height="8" rx="0" fill="#eed5a7"/>
+<path d="M181 339V326l18 -11 18 11V339Z" fill="#485e6e"/>
+<rect x="188" y="328" width="6" height="8" rx="0" fill="#eed5a7"/>
+<path d="M236 339V311l18 -11 18 11V339Z" fill="#485e6e"/>
+<rect x="243" y="313" width="6" height="8" rx="0" fill="#eed5a7"/>
+<path d="M293 339V320l18 -11 18 11V339Z" fill="#485e6e"/>
+<rect x="300" y="322" width="6" height="8" rx="0" fill="#eed5a7"/>
+<path d="M380 339V308l18 -11 18 11V339Z" fill="#485e6e"/>
+<rect x="387" y="310" width="6" height="8" rx="0" fill="#eed5a7"/>
+<rect x="77" y="288" width="12" height="51" rx="0" fill="#485e6e"/>
+<rect x="337" y="288" width="12" height="51" rx="0" fill="#485e6e"/>
+<path d="M16 339L471 339" fill="none" stroke="#183247" stroke-width="2"/>
+<text x="244" y="369" font-size="19" font-weight="400" text-anchor="middle" fill="#183247">地面排放源</text>
+<path d="M536 340L536 60" fill="none" stroke="#183247" stroke-width="1.7"/>
+<path d="M536 340L750 340" fill="none" stroke="#183247" stroke-width="1.7"/>
+<path fill="#183247" d="M536 51l-5 12h10zm220 289l-12 -5v10z"/>
+<text x="524" y="78" font-size="17" font-weight="400" text-anchor="end" fill="#183247">高度</text>
+<text x="744" y="368" font-size="17" font-weight="400" text-anchor="end" fill="#183247">气温</text>
+<path d="M695 331L597 209" fill="none" stroke="#006c78" stroke-width="3"/>
+<path d="M597 209L673 148" fill="none" stroke="#99442c" stroke-width="4"/>
+<path d="M673 148L592 62" fill="none" stroke="#006c78" stroke-width="3"/>
+<circle cx="597" cy="209" r="5" fill="#99442c"/>
+<circle cx="673" cy="148" r="5" fill="#99442c"/>
+<text x="698" y="191" font-size="17" font-weight="400" text-anchor="middle" fill="#99442c">上暖下冷</text>
+</g></svg>

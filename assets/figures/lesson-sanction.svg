@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="308" viewBox="0 0 736 308" role="img" aria-labelledby="t d">
+<title id="t">名称相近的三种处理</title><desc id="d">情境举例，决定主体，性质；观众向场内扔杂物/不听制止，受警告，公安机关，行政处罚；公职人员违法/受到警告，监察机关，政务处分；被告人构成犯罪/依法被判罚金，人民法院，刑罚中的附加刑。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="700" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">情境举例</text>
+<text x="31" y="84.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">观众向场内扔杂物</text>
+<text x="31" y="109.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">不听制止，受警告</text>
+<text x="31" y="162.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">公职人员违法</text>
+<text x="31" y="187.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">受到警告</text>
+<text x="31" y="240.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">被告人构成犯罪</text>
+<text x="31" y="265.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">依法被判罚金</text>
+<text x="308" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">决定主体</text>
+<text x="308" y="97.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">公安机关</text>
+<text x="308" y="175.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">监察机关</text>
+<text x="308" y="253.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">人民法院</text>
+<path d="M295 52L295 286" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="519" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">性质</text>
+<text x="519" y="97.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">行政处罚</text>
+<text x="519" y="175.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">政务处分</text>
+<text x="519" y="253.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">刑罚中的附加刑</text>
+<path d="M506 52L506 286" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L718 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 130L718 130" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 208L718 208" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 286L718 286" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

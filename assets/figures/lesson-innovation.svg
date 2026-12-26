@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="746" height="310" viewBox="0 0 746 310" role="img" aria-labelledby="t d">
+<title id="t">从想法到应用</title><desc id="d">阶段，可以观察的变化，判断依据；设想，提出按物品类别检索，设计草图、使用需求；试制，做出可试用的登记系统，样机与测试记录；应用，新的检索方式实际启用，使用记录、改进前的流程；成效，核对查找速度和误领情况，同类任务的前后对照。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="710" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">阶段</text>
+<text x="31" y="87.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">设想</text>
+<text x="31" y="146.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">试制</text>
+<text x="31" y="205.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">应用</text>
+<text x="31" y="264.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">成效</text>
+<text x="170" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">可以观察的变化</text>
+<text x="170" y="87.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">提出按物品类别检索</text>
+<text x="170" y="146.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">做出可试用的登记系统</text>
+<text x="170" y="205.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">新的检索方式实际启用</text>
+<text x="170" y="264.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">核对查找速度和误领情况</text>
+<path d="M157 52L157 288" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="461" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">判断依据</text>
+<text x="461" y="87.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">设计草图、使用需求</text>
+<text x="461" y="146.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">样机与测试记录</text>
+<text x="461" y="205.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">使用记录、改进前的流程</text>
+<text x="461" y="264.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">同类任务的前后对照</text>
+<path d="M448 52L448 288" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L728 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 111L728 111" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 170L728 170" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 229L728 229" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 288L728 288" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

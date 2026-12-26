@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="766" height="370" viewBox="0 0 766 370" role="img" aria-labelledby="t d">
+<title id="t">教材所列英国输入中国的鸦片数量</title><desc id="d">横条长度表示每年平均箱数。第一项为四千多箱，最后一项为一八三九年一年的四万零二百箱。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="26" y="27" font-size="18" font-weight="600" text-anchor="start" fill="#183247">年份</text>
+<text x="174" y="27" font-size="18" font-weight="600" text-anchor="start" fill="#183247">年均输入量（箱）</text>
+<path d="M174 44L174 319" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="174" y="347" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">0</text>
+<path d="M294 44L294 319" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="294" y="347" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">10,000</text>
+<path d="M414 44L414 319" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="414" y="347" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">20,000</text>
+<path d="M534 44L534 319" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="534" y="347" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">30,000</text>
+<path d="M654 44L654 319" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="654" y="347" font-size="16" font-weight="400" text-anchor="middle" fill="#456071">40,000</text>
+<text x="150" y="70" font-size="18" font-weight="400" text-anchor="end" fill="#183247">1795—1819</text>
+<rect x="174" y="54" width="48" height="20" rx="1" fill="#006c78"/>
+<path d="M222 64L229 64" fill="none" stroke="#006c78" stroke-width="1.8"/>
+<path d="M229 60L229 68" fill="none" stroke="#006c78" stroke-width="1.8"/>
+<text x="237" y="70" font-size="17" font-weight="400" text-anchor="start" fill="#183247">4,000 多</text>
+<text x="150" y="116" font-size="18" font-weight="400" text-anchor="end" fill="#183247">1820—1824</text>
+<rect x="174" y="100" width="94.668" height="20" rx="1" fill="#006c78"/>
+<text x="283.668" y="116" font-size="17" font-weight="400" text-anchor="start" fill="#183247">7,889</text>
+<text x="150" y="162" font-size="18" font-weight="400" text-anchor="end" fill="#183247">1825—1829</text>
+<rect x="174" y="146" width="150.912" height="20" rx="1" fill="#006c78"/>
+<text x="339.912" y="162" font-size="17" font-weight="400" text-anchor="start" fill="#183247">12,576</text>
+<text x="150" y="208" font-size="18" font-weight="400" text-anchor="end" fill="#183247">1830—1834</text>
+<rect x="174" y="192" width="243.972" height="20" rx="1" fill="#006c78"/>
+<text x="432.972" y="208" font-size="17" font-weight="400" text-anchor="start" fill="#183247">20,331</text>
+<text x="150" y="254" font-size="18" font-weight="400" text-anchor="end" fill="#183247">1835—1838</text>
+<rect x="174" y="238" width="425.34" height="20" rx="1" fill="#006c78"/>
+<text x="614.34" y="254" font-size="17" font-weight="400" text-anchor="start" fill="#183247">35,445</text>
+<text x="150" y="300" font-size="18" font-weight="400" text-anchor="end" fill="#183247">1839</text>
+<rect x="174" y="284" width="482.4" height="20" rx="1" fill="#99442c"/>
+<text x="671.4" y="300" font-size="17" font-weight="400" text-anchor="start" fill="#183247">40,200</text>
+</g></svg>

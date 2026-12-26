@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="786" height="366" viewBox="0 0 786 366" role="img" aria-labelledby="t d">
+<title id="t">五个年份的中国国内生产总值</title><desc id="d">单位为亿元，按当年价格计算。1978 年 3678.7，1990 年 18872.9，2000 年 100280.1，2010 年 413030.3，2017 年 827121.7。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="21" y="30" font-size="19" font-weight="600" text-anchor="start" fill="#456071">年份</text>
+<text x="124" y="30" font-size="19" font-weight="600" text-anchor="start" fill="#456071">国内生产总值（亿元，当年价格）</text>
+<text x="756" y="30" font-size="18" font-weight="600" text-anchor="end" fill="#456071">数值（亿元）</text>
+<path d="M120 54L120 311" fill="none" stroke="#183247" stroke-width="1.4"/>
+<text x="120" y="340" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">0</text>
+<path d="M231.111 54L231.111 311" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="231.111" y="340" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">200,000</text>
+<path d="M342.222 54L342.222 311" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="342.222" y="340" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">400,000</text>
+<path d="M453.333 54L453.333 311" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="453.333" y="340" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">600,000</text>
+<path d="M564.444 54L564.444 311" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="564.444" y="340" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">800,000</text>
+<path d="M120 311L620 311" fill="none" stroke="#456071" stroke-width="1"/>
+<text x="21" y="86" font-size="20" font-weight="400" text-anchor="start" fill="#183247">1978</text>
+<rect x="120" y="68" width="2.04372" height="22" rx="0" fill="#006c78"/>
+<text x="756" y="86" font-size="20" font-weight="600" text-anchor="end" fill="#183247">3,678.7</text>
+<text x="21" y="137" font-size="20" font-weight="400" text-anchor="start" fill="#183247">1990</text>
+<rect x="120" y="119" width="10.4849" height="22" rx="0" fill="#006c78"/>
+<text x="756" y="137" font-size="20" font-weight="600" text-anchor="end" fill="#183247">18,872.9</text>
+<text x="21" y="188" font-size="20" font-weight="400" text-anchor="start" fill="#183247">2000</text>
+<rect x="120" y="170" width="55.7112" height="22" rx="0" fill="#006c78"/>
+<text x="756" y="188" font-size="20" font-weight="600" text-anchor="end" fill="#183247">100,280.1</text>
+<text x="21" y="239" font-size="20" font-weight="400" text-anchor="start" fill="#183247">2010</text>
+<rect x="120" y="221" width="229.461" height="22" rx="0" fill="#006c78"/>
+<text x="756" y="239" font-size="20" font-weight="600" text-anchor="end" fill="#183247">413,030.3</text>
+<text x="21" y="290" font-size="20" font-weight="400" text-anchor="start" fill="#183247">2017</text>
+<rect x="120" y="272" width="459.512" height="22" rx="0" fill="#006c78"/>
+<text x="756" y="290" font-size="20" font-weight="600" text-anchor="end" fill="#183247">827,121.7</text>
+</g></svg>

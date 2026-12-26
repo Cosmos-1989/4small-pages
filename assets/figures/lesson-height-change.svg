@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="739" height="344" viewBox="0 0 739 344" role="img" aria-labelledby="t d">
+<title id="t">身高与一年内的身高增量</title><desc id="d">假设甲身高由150厘米增至158厘米，乙由155厘米增至160厘米。第二次测量时乙较高，甲在一年中长得更多。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="19" y="28" font-size="18" font-weight="600" text-anchor="start" fill="#456071">身高（厘米）</text>
+<text x="54" y="277" font-size="16" font-weight="400" text-anchor="end" fill="#456071">148</text>
+<path d="M69 271L345 271" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="54" y="247" font-size="16" font-weight="400" text-anchor="end" fill="#456071">150</text>
+<path d="M69 241L345 241" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="54" y="217" font-size="16" font-weight="400" text-anchor="end" fill="#456071">152</text>
+<path d="M69 211L345 211" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="54" y="187" font-size="16" font-weight="400" text-anchor="end" fill="#456071">154</text>
+<path d="M69 181L345 181" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="54" y="157" font-size="16" font-weight="400" text-anchor="end" fill="#456071">156</text>
+<path d="M69 151L345 151" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="54" y="127" font-size="16" font-weight="400" text-anchor="end" fill="#456071">158</text>
+<path d="M69 121L345 121" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="54" y="97" font-size="16" font-weight="400" text-anchor="end" fill="#456071">160</text>
+<path d="M69 91L345 91" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="54" y="67" font-size="16" font-weight="400" text-anchor="end" fill="#456071">162</text>
+<path d="M69 61L345 61" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M69 271L69 61" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M127 241L339 121" fill="none" stroke="#006c78" stroke-width="2.5"/>
+<circle cx="127" cy="241" r="5" fill="#006c78"/>
+<text x="114" y="247" font-size="17" font-weight="600" text-anchor="end" fill="#006c78">150</text>
+<circle cx="339" cy="121" r="5" fill="#006c78"/>
+<text x="352" y="127" font-size="17" font-weight="600" text-anchor="start" fill="#006c78">158</text>
+<path d="M127 166L339 91" fill="none" stroke="#99442c" stroke-width="2.5"/>
+<circle cx="127" cy="166" r="5" fill="#99442c"/>
+<text x="114" y="172" font-size="17" font-weight="600" text-anchor="end" fill="#99442c">155</text>
+<circle cx="339" cy="91" r="5" fill="#99442c"/>
+<text x="352" y="97" font-size="17" font-weight="600" text-anchor="start" fill="#99442c">160</text>
+<text x="127" y="302" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">第一次</text>
+<text x="339" y="302" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">一年后</text>
+<text x="560" y="302" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">同一时段的增量</text>
+<rect x="433" y="172" width="281" height="65" rx="6" fill="#e7f5f3"/>
+<text x="464" y="211" font-size="19" font-weight="600" text-anchor="middle" fill="#006c78">甲</text>
+<text x="598" y="211" font-size="19" font-weight="400" text-anchor="middle" fill="#006c78">158 − 150 ＝ 8 厘米</text>
+<text x="405" y="127" font-size="17" font-weight="400" text-anchor="middle" fill="#006c78">甲</text>
+<rect x="433" y="82" width="281" height="65" rx="6" fill="#fbefe7"/>
+<text x="464" y="121" font-size="19" font-weight="600" text-anchor="middle" fill="#99442c">乙</text>
+<text x="598" y="121" font-size="19" font-weight="400" text-anchor="middle" fill="#99442c">160 − 155 ＝ 5 厘米</text>
+<text x="405" y="97" font-size="17" font-weight="400" text-anchor="middle" fill="#99442c">乙</text>
+</g></svg>

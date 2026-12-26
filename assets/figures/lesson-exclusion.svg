@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="746" height="311" viewBox="0 0 746 311" role="img" aria-labelledby="t d">
+<title id="t">刑事证据排除的两类情形</title><desc id="d">证据种类，违法情形，处理规则；嫌疑人或被告人/的供述，刑讯逼供等非法方法/取得供述，应当排除；证人证言/被害人陈述，暴力、威胁等非法方法/取得陈述，应当排除；物证、书证，收集程序违法，可能/严重影响司法公正，应补正或作合理解释/不能做到的，予以排除。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="710" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">证据种类</text>
+<text x="31" y="85.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">嫌疑人或被告人</text>
+<text x="31" y="110.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">的供述</text>
+<text x="31" y="164.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">证人证言</text>
+<text x="31" y="189.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">被害人陈述</text>
+<text x="31" y="255.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">物证、书证</text>
+<text x="231" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">违法情形</text>
+<text x="231" y="85.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">刑讯逼供等非法方法</text>
+<text x="231" y="110.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">取得供述</text>
+<text x="231" y="164.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">暴力、威胁等非法方法</text>
+<text x="231" y="189.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">取得陈述</text>
+<text x="231" y="243.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">收集程序违法，可能</text>
+<text x="231" y="268.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">严重影响司法公正</text>
+<path d="M218 52L218 289" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="491" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">处理规则</text>
+<text x="491" y="97.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">应当排除</text>
+<text x="491" y="176.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">应当排除</text>
+<text x="491" y="243.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">应补正或作合理解释</text>
+<text x="491" y="268.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">不能做到的，予以排除</text>
+<path d="M478 52L478 289" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L728 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 131L728 131" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 210L728 210" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 289L728 289" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

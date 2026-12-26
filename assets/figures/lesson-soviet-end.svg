@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="310" viewBox="0 0 730 310" role="img" aria-labelledby="t d">
+<title id="t">边界开放、国家统一与联盟解体</title><desc id="d">日期，事件，变化的对象；1989 年 11 月 9 日，柏林墙检查站开放，人员通行的限制；1990 年 10 月 3 日，德国统一，两个德国的国家关系；1991 年 12 月 25 日，戈尔巴乔夫辞职，苏联总统的职位；1991 年 12 月 26 日，苏联停止存在的宣告，联盟国家本身。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="694" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">日期</text>
+<text x="31" y="87.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">1989 年 11 月 9 日</text>
+<text x="31" y="146.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">1990 年 10 月 3 日</text>
+<text x="31" y="205.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">1991 年 12 月 25 日</text>
+<text x="31" y="264.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">1991 年 12 月 26 日</text>
+<text x="248" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">事件</text>
+<text x="248" y="87.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">柏林墙检查站开放</text>
+<text x="248" y="146.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">德国统一</text>
+<text x="248" y="205.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">戈尔巴乔夫辞职</text>
+<text x="248" y="264.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">苏联停止存在的宣告</text>
+<path d="M235 52L235 288" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="500" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">变化的对象</text>
+<text x="500" y="87.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">人员通行的限制</text>
+<text x="500" y="146.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">两个德国的国家关系</text>
+<text x="500" y="205.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">苏联总统的职位</text>
+<text x="500" y="264.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">联盟国家本身</text>
+<path d="M487 52L487 288" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L712 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 111L712 111" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 170L712 170" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 229L712 229" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 288L712 288" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

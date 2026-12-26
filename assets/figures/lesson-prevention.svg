@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="739" height="302" viewBox="0 0 739 302" role="img" aria-labelledby="t d">
+<title id="t">三类事实分别需要查明什么</title><desc id="d">观察到的情况，还要了解，可能涉及的事项；连续多天没来上学，有无请假或受到威胁，学习支持与安全保护；多次旷课、逃学，行为原因与照护条件，不良行为的干预；因未到法定年龄/依法不予刑事处罚，已查明的行为、年龄/及所适用的法律，严重不良行为的/矫治教育。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="703" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">观察到的情况</text>
+<text x="31" y="96.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">连续多天没来上学</text>
+<text x="31" y="172.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">多次旷课、逃学</text>
+<text x="31" y="235.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">因未到法定年龄</text>
+<text x="31" y="260.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">依法不予刑事处罚</text>
+<text x="246" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">还要了解</text>
+<text x="246" y="96.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">有无请假或受到威胁</text>
+<text x="246" y="172.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">行为原因与照护条件</text>
+<text x="246" y="235.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">已查明的行为、年龄</text>
+<text x="246" y="260.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">及所适用的法律</text>
+<path d="M233 52L233 280" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="490" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">可能涉及的事项</text>
+<text x="490" y="96.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">学习支持与安全保护</text>
+<text x="490" y="172.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">不良行为的干预</text>
+<text x="490" y="235.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">严重不良行为的</text>
+<text x="490" y="260.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">矫治教育</text>
+<path d="M477 52L477 280" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L721 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 128L721 128" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 204L721 204" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 280L721 280" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

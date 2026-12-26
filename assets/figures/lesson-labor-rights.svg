@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="722" height="272" viewBox="0 0 722 272" role="img" aria-labelledby="t d">
+<title id="t">工作场所的权利和责任</title><desc id="d">事项，劳动者的权利举例，履职要求举例；工作任务，依法获得劳动报酬，完成约定的劳动任务；劳动保护，获得安全卫生保护，遵守安全卫生规程；职业发展，接受职业技能培训，提高职业技能。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="686" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">事项</text>
+<text x="31" y="91.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">工作任务</text>
+<text x="31" y="157.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">劳动保护</text>
+<text x="31" y="223.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">职业发展</text>
+<text x="185" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">劳动者的权利举例</text>
+<text x="185" y="91.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">依法获得劳动报酬</text>
+<text x="185" y="157.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">获得安全卫生保护</text>
+<text x="185" y="223.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">接受职业技能培训</text>
+<path d="M172 52L172 250" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="471" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">履职要求举例</text>
+<text x="471" y="91.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">完成约定的劳动任务</text>
+<text x="471" y="157.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">遵守安全卫生规程</text>
+<text x="471" y="223.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">提高职业技能</text>
+<path d="M458 52L458 250" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L704 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 118L704 118" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 184L704 184" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 250L704 250" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

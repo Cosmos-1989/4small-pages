@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="302" viewBox="0 0 752 302" role="img" aria-labelledby="t d">
+<title id="t">转载与独立信源</title><desc id="d">一张早期通知被转到两个群，三个转述都指向同一出处。另行核对当天校方公告，才能查清通知的时效。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="117" y="35" font-size="19" font-weight="400" text-anchor="middle" fill="#456071">最初的材料</text>
+<text x="373" y="35" font-size="19" font-weight="400" text-anchor="middle" fill="#456071">中间转述</text>
+<text x="628" y="35" font-size="19" font-weight="400" text-anchor="middle" fill="#456071">收到的消息</text>
+<path d="M201 126L282 77" fill="none" stroke="#456071" stroke-width="1.4"/>
+<rect x="282" y="57" width="182" height="40" rx="6" fill="#eef6f7"/>
+<text x="373" y="83" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">家长群甲</text>
+<path d="M464 77L545 126" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M201 126L282 126" fill="none" stroke="#456071" stroke-width="1.4"/>
+<rect x="282" y="106" width="182" height="40" rx="6" fill="#eef6f7"/>
+<text x="373" y="132" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">家长群乙</text>
+<path d="M464 126L545 126" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M201 126L282 175" fill="none" stroke="#456071" stroke-width="1.4"/>
+<rect x="282" y="155" width="182" height="40" rx="6" fill="#eef6f7"/>
+<text x="373" y="181" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">截取标题的帖子</text>
+<path d="M464 175L545 126" fill="none" stroke="#456071" stroke-width="1.4"/>
+<rect x="18" y="88" width="198" height="76" rx="5" fill="#e8f3f3"/>
+<text x="117" y="118" font-size="21" font-weight="600" text-anchor="middle" fill="#006c78">一份旧通知</text>
+<text x="117" y="146" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">日期可以核对</text>
+<rect x="529" y="88" width="198" height="76" rx="5" fill="#e8f3f3"/>
+<text x="628" y="118" font-size="21" font-weight="600" text-anchor="middle" fill="#006c78">三次转述</text>
+<text x="628" y="146" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">仍然只有一个来源</text>
+<path d="M25 218L727 218" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="376" y="256" font-size="20" font-weight="600" text-anchor="middle" fill="#99442c">另查学校最新公告，将校名、适用年级和生效日期逐项对齐。</text>
+</g></svg>

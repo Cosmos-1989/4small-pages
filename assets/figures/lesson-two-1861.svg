@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="264" viewBox="0 0 752 264" role="img" aria-labelledby="t d">
+<title id="t">1861年颁布的法令与1861年开始的战争</title><desc id="d">按年份排列，1861年俄国颁布废除农奴制的法令。美国内战从1861年延续至1865年。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="19" y="32" font-size="18" font-weight="600" text-anchor="start" fill="#456071">时间单位为年</text>
+<path d="M278 55L278 217" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="278" y="33" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">1861</text>
+<path d="M381 55L381 217" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="381" y="33" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">1862</text>
+<path d="M484 55L484 217" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="484" y="33" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">1863</text>
+<path d="M587 55L587 217" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="587" y="33" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">1864</text>
+<path d="M690 55L690 217" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="690" y="33" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">1865</text>
+<path d="M18 58L733 58" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="19" y="106" font-size="19" font-weight="400" text-anchor="start" fill="#183247">俄国废除农奴制</text>
+<circle cx="278" cy="100" r="7" fill="#006c78"/>
+<text x="302" y="107" font-size="18" font-weight="400" text-anchor="start" fill="#006c78">法令颁布</text>
+<path d="M18 141L733 141" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="19" y="189" font-size="19" font-weight="400" text-anchor="start" fill="#183247">美国内战</text>
+<path d="M278 183L690 183" fill="none" stroke="#99442c" stroke-width="5"/>
+<circle cx="690" cy="183" r="5" fill="#99442c"/>
+<circle cx="278" cy="183" r="7" fill="#99442c"/>
+<text x="484" y="168" font-size="18" font-weight="400" text-anchor="middle" fill="#99442c">战争持续</text>
+<path d="M18 225L733 225" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

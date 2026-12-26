@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="781" height="362" viewBox="0 0 781 362" role="img" aria-labelledby="t d">
+<title id="t">十五至十六世纪几次远洋航行</title><desc id="d">时段，人物或船队，重要航段或到达地点；1487—1488 年，迪亚士，沿非洲西岸南下，绕过非洲南端；1492 年，哥伦布首次西航，从大西洋东岸向西抵达加勒比海；1497—1498 年，达·伽马的去程，经好望角、东非抵达印度西岸；1519—1522 年，麦哲伦和埃尔卡诺/先后率领的远征队，经南美洲南端海峡进入太平洋，/余部经印度洋和大西洋返回西班牙。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="745" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">时段</text>
+<text x="31" y="94.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">1487—1488 年</text>
+<text x="31" y="166.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">1492 年</text>
+<text x="31" y="238.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">1497—1498 年</text>
+<text x="31" y="310.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">1519—1522 年</text>
+<text x="208" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">人物或船队</text>
+<text x="208" y="94.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">迪亚士</text>
+<text x="208" y="166.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">哥伦布首次西航</text>
+<text x="208" y="238.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">达·伽马的去程</text>
+<text x="208" y="297.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">麦哲伦和埃尔卡诺</text>
+<text x="208" y="322.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">先后率领的远征队</text>
+<path d="M195 52L195 340" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="415" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">重要航段或到达地点</text>
+<text x="415" y="94.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">沿非洲西岸南下，绕过非洲南端</text>
+<text x="415" y="166.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">从大西洋东岸向西抵达加勒比海</text>
+<text x="415" y="238.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">经好望角、东非抵达印度西岸</text>
+<text x="415" y="297.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">经南美洲南端海峡进入太平洋，</text>
+<text x="415" y="322.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">余部经印度洋和大西洋返回西班牙</text>
+<path d="M402 52L402 340" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L763 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 124L763 124" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 196L763 196" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 268L763 268" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 340L763 340" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

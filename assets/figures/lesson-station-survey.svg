@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="766" height="315" viewBox="0 0 766 315" role="img" aria-labelledby="t d">
+<title id="t">一座旧车站的两次记录</title><desc id="d">假设的同一车站，旧照片和后来的现场图都有山墙、左窗和中门。现场图中右窗位置已成门洞。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="194" y="35" font-size="20" font-weight="600" text-anchor="middle" fill="#183247">较早的照片</text>
+<path d="M24 228L363 228" fill="none" stroke="#183247" stroke-width="2"/>
+<rect x="43" y="135" width="301" height="92" rx="0" fill="#f2e8d7"/>
+<path d="M43 135L43 228" fill="none" stroke="#456071" stroke-width="2"/>
+<path d="M344 135L344 228" fill="none" stroke="#456071" stroke-width="2"/>
+<path d="M31 135H356L317 92H70Z" fill="#b8c9cd" stroke="#486678" stroke-width="2"/>
+<path d="M135 135V104L194 59L253 104V135" fill="#f2e8d7" stroke="#486678" stroke-width="2"/>
+<circle cx="194" cy="103" r="10" fill="#456071"/>
+<circle cx="194" cy="103" r="7" fill="#fff"/>
+<rect x="68" y="150" width="42" height="51" rx="0" fill="#006c78"/>
+<rect x="72" y="154" width="34" height="43" rx="0" fill="#fbfcfc"/>
+<path d="M89 154L89 201" fill="none" stroke="#006c78" stroke-width="2"/>
+<path d="M72 169L106 169" fill="none" stroke="#006c78" stroke-width="2"/>
+<rect x="173" y="150" width="42" height="79" rx="0" fill="#006c78"/>
+<rect x="177" y="154" width="34" height="71" rx="0" fill="#fbfcfc"/>
+<path d="M194 154L194 229" fill="none" stroke="#006c78" stroke-width="2"/>
+<path d="M177 169L211 169" fill="none" stroke="#006c78" stroke-width="2"/>
+<rect x="278" y="150" width="42" height="51" rx="0" fill="#006c78"/>
+<rect x="282" y="154" width="34" height="43" rx="0" fill="#fbfcfc"/>
+<path d="M299 154L299 201" fill="none" stroke="#006c78" stroke-width="2"/>
+<path d="M282 169L316 169" fill="none" stroke="#006c78" stroke-width="2"/>
+<path d="M299 232L299 254" fill="none" stroke="#006c78" stroke-width="1.4"/>
+<text x="299" y="278" font-size="19" font-weight="600" text-anchor="middle" fill="#006c78">窗洞</text>
+<text x="89" y="278" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">左窗</text>
+<text x="194" y="278" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">中门</text>
+<text x="572" y="35" font-size="20" font-weight="600" text-anchor="middle" fill="#183247">后来的现场记录</text>
+<path d="M402 228L741 228" fill="none" stroke="#183247" stroke-width="2"/>
+<rect x="421" y="135" width="301" height="92" rx="0" fill="#f2e8d7"/>
+<path d="M421 135L421 228" fill="none" stroke="#456071" stroke-width="2"/>
+<path d="M722 135L722 228" fill="none" stroke="#456071" stroke-width="2"/>
+<path d="M409 135H734L695 92H448Z" fill="#b8c9cd" stroke="#486678" stroke-width="2"/>
+<path d="M513 135V104L572 59L631 104V135" fill="#f2e8d7" stroke="#486678" stroke-width="2"/>
+<circle cx="572" cy="103" r="10" fill="#456071"/>
+<circle cx="572" cy="103" r="7" fill="#fff"/>
+<rect x="446" y="150" width="42" height="51" rx="0" fill="#006c78"/>
+<rect x="450" y="154" width="34" height="43" rx="0" fill="#fbfcfc"/>
+<path d="M467 154L467 201" fill="none" stroke="#006c78" stroke-width="2"/>
+<path d="M450 169L484 169" fill="none" stroke="#006c78" stroke-width="2"/>
+<rect x="551" y="150" width="42" height="79" rx="0" fill="#006c78"/>
+<rect x="555" y="154" width="34" height="71" rx="0" fill="#fbfcfc"/>
+<path d="M572 154L572 229" fill="none" stroke="#006c78" stroke-width="2"/>
+<path d="M555 169L589 169" fill="none" stroke="#006c78" stroke-width="2"/>
+<rect x="656" y="150" width="42" height="79" rx="0" fill="#99442c"/>
+<rect x="660" y="154" width="34" height="71" rx="0" fill="#fbfcfc"/>
+<path d="M677 154L677 229" fill="none" stroke="#99442c" stroke-width="2"/>
+<path d="M660 169L694 169" fill="none" stroke="#99442c" stroke-width="2"/>
+<path d="M677 232L677 254" fill="none" stroke="#99442c" stroke-width="1.4"/>
+<text x="677" y="278" font-size="19" font-weight="600" text-anchor="middle" fill="#99442c">门洞</text>
+<text x="467" y="278" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">左窗</text>
+<text x="572" y="278" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">中门</text>
+</g></svg>

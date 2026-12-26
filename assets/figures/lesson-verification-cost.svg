@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="749" height="259" viewBox="0 0 749 259" role="img" aria-labelledby="t d">
+<title id="t">两份采购方案的时间成本</title><desc id="d">假设甲乙两份报价相同。甲核对和验收各用二十分钟，乙另需四十分钟核对资料。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="18" y="27" font-size="18" font-weight="600" text-anchor="start" fill="#456071">同一笔采购</text>
+<text x="724" y="27" font-size="18" font-weight="600" text-anchor="end" fill="#456071">耗时（分）</text>
+<path d="M165 59L165 214" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="165" y="239" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">0</text>
+<path d="M300 59L300 214" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="300" y="239" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">20</text>
+<path d="M435 59L435 214" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="435" y="239" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">40</text>
+<path d="M570 59L570 214" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="570" y="239" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">60</text>
+<path d="M705 59L705 214" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="705" y="239" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">80</text>
+<text x="20" y="100" font-size="19" font-weight="400" text-anchor="start" fill="#183247">凭证齐全</text>
+<rect x="165" y="72" width="135" height="44" rx="0" fill="#e0f0ef"/>
+<text x="232.5" y="101" font-size="19" font-weight="400" text-anchor="middle" fill="#006c78">核对 20</text>
+<rect x="300" y="72" width="135" height="44" rx="0" fill="#e5eaf2"/>
+<text x="367.5" y="101" font-size="19" font-weight="400" text-anchor="middle" fill="#183247">验收 20</text>
+<text x="20" y="182" font-size="19" font-weight="400" text-anchor="start" fill="#183247">凭证不一致</text>
+<rect x="165" y="154" width="135" height="44" rx="0" fill="#e0f0ef"/>
+<text x="232.5" y="183" font-size="19" font-weight="400" text-anchor="middle" fill="#006c78">核对 20</text>
+<rect x="300" y="154" width="270" height="44" rx="0" fill="#fbecde"/>
+<text x="435" y="183" font-size="19" font-weight="400" text-anchor="middle" fill="#99442c">另查凭证 40</text>
+<rect x="570" y="154" width="135" height="44" rx="0" fill="#e5eaf2"/>
+<text x="637.5" y="183" font-size="19" font-weight="400" text-anchor="middle" fill="#183247">验收 20</text>
+<path d="M165 214L705 214" fill="none" stroke="#456071" stroke-width="1.4"/>
+</g></svg>

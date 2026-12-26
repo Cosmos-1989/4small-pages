@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="390" viewBox="0 0 760 390" role="img" aria-labelledby="t d">
+<title id="t">当季果肉、种皮和种子里的胚</title><desc id="d">南瓜剖面的果肉、种子外层的种皮来自母株，胚由受精卵发育，兼有父母本的遗传物质。右图放大一粒种子的纵切面。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="190" y="35" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">当季南瓜纵切面</text>
+<text x="567" y="35" font-size="21" font-weight="600" text-anchor="middle" fill="#183247">种子纵切面（放大）</text>
+<path d="M374 14L374 362" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+
+    <g stroke-linejoin="round">
+      <path d="M168 90Q188 57 210 59L216 75Q191 79 204 105L168 105Z" fill="#728343" stroke="#4e643b" stroke-width="2.5"/>
+      <path d="M183 92C65 28 -20 178 57 274C84 309 119 317 185 301C254 320 305 301 326 248C374 110 276 48 183 92Z"
+       fill="#ffd690" stroke="#b56414" stroke-width="6"/>
+      <path d="M187 139C120 83 79 163 96 215C114 269 150 257 187 236C220 259 266 273 280 201C291 140 239 98 187 139Z"
+       fill="#ffefce" stroke="#d59339" stroke-width="2.4"/>
+      <path d="M120 137Q173 184 175 225M259 139Q206 182 201 226M110 209L164 200M214 200L270 209" stroke="#ce8b29" fill="none" stroke-width="2.5"/>
+    </g>
+<path transform="translate(128,155) rotate(-40)" d="M0 -16C-25 13 1 24 8 11C12 3 6 -9 0 -16Z" fill="#fffdf1" stroke="#a8772d" stroke-width="1.6"/>
+<path transform="translate(154,181) rotate(-37)" d="M0 -16C-25 13 1 24 8 11C12 3 6 -9 0 -16Z" fill="#fffdf1" stroke="#a8772d" stroke-width="1.6"/>
+<path transform="translate(125,194) rotate(32)" d="M0 -16C-25 13 1 24 8 11C12 3 6 -9 0 -16Z" fill="#fffdf1" stroke="#a8772d" stroke-width="1.6"/>
+<path transform="translate(142,216) rotate(48)" d="M0 -16C-25 13 1 24 8 11C12 3 6 -9 0 -16Z" fill="#fffdf1" stroke="#a8772d" stroke-width="1.6"/>
+<path transform="translate(174,210) rotate(-32)" d="M0 -16C-25 13 1 24 8 11C12 3 6 -9 0 -16Z" fill="#fffdf1" stroke="#a8772d" stroke-width="1.6"/>
+<path transform="translate(239,154) rotate(35)" d="M0 -16C-25 13 1 24 8 11C12 3 6 -9 0 -16Z" fill="#fffdf1" stroke="#a8772d" stroke-width="1.6"/>
+<path transform="translate(219,184) rotate(40)" d="M0 -16C-25 13 1 24 8 11C12 3 6 -9 0 -16Z" fill="#fffdf1" stroke="#a8772d" stroke-width="1.6"/>
+<path transform="translate(249,186) rotate(-45)" d="M0 -16C-25 13 1 24 8 11C12 3 6 -9 0 -16Z" fill="#fffdf1" stroke="#a8772d" stroke-width="1.6"/>
+<path transform="translate(236,221) rotate(-39)" d="M0 -16C-25 13 1 24 8 11C12 3 6 -9 0 -16Z" fill="#fffdf1" stroke="#a8772d" stroke-width="1.6"/>
+<path transform="translate(205,214) rotate(28)" d="M0 -16C-25 13 1 24 8 11C12 3 6 -9 0 -16Z" fill="#fffdf1" stroke="#a8772d" stroke-width="1.6"/>
+<path d="M67 178L32 139" fill="none" stroke="#183247" stroke-width="1.4"/>
+<path d="M32 139L32 102" fill="none" stroke="#183247" stroke-width="1.4"/>
+<circle cx="67" cy="178" r="3" fill="#183247"/>
+<text x="35" y="94" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">果肉</text>
+<path d="M249 186L301 166" fill="none" stroke="#183247" stroke-width="1.4"/>
+<circle cx="249" cy="186" r="3" fill="#183247"/>
+<text x="308" y="160" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">种子</text>
+
+      <path d="M540 64C499 125 458 199 481 265C499 325 578 333 601 271C634 188 568 95 540 64Z" fill="#f9dda7" stroke="#b26213" stroke-width="3"/>
+      <path d="M540 85C526 112 518 117 532 147L549 147C558 116 553 106 540 85Z" fill="#7eb3a0" stroke="#15776e" stroke-width="2"/>
+      <path d="M534 137C511 103 470 232 507 275C542 316 545 268 539 205Z" fill="#bde4d4" stroke="#15776e" stroke-width="2"/>
+      <path d="M547 135C563 114 615 224 578 278C543 324 542 254 544 202Z" fill="#9fd6c2" stroke="#15776e" stroke-width="2"/>
+<circle cx="583" cy="133" r="3" fill="#183247"/>
+<path d="M583 133L647 100" fill="none" stroke="#183247" stroke-width="1.4"/>
+<text x="655" y="106" font-size="19" font-weight="400" text-anchor="start" fill="#183247">种皮</text>
+<circle cx="540" cy="99" r="3" fill="#183247"/>
+<path d="M540 99L461 90" fill="none" stroke="#183247" stroke-width="1.4"/>
+<text x="453" y="96" font-size="19" font-weight="400" text-anchor="end" fill="#183247">胚根</text>
+<circle cx="564" cy="229" r="3" fill="#183247"/>
+<path d="M564 229L644 230" fill="none" stroke="#183247" stroke-width="1.4"/>
+<text x="652" y="236" font-size="19" font-weight="400" text-anchor="start" fill="#183247">子叶</text>
+<text x="614" y="295" font-size="17" font-weight="600" text-anchor="start" fill="#006c78">绿色部分为胚</text>
+<text x="193" y="353" font-size="19" font-weight="600" text-anchor="middle" fill="#995713">果肉组织来自母株</text>
+<text x="572" y="353" font-size="19" font-weight="600" text-anchor="middle" fill="#006c78">胚的核基因来自双亲</text>
+</g></svg>

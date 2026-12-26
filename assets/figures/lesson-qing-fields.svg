@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="381" viewBox="0 0 750 381" role="img" aria-labelledby="t d">
+<title id="t">清代四个年份的耕地面积</title><desc id="d">以年为横轴，以万顷为纵轴。四个离散点自一六六一年的约五百四十九万顷增至一七六六年的约七百四十一万顷。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="19" y="30" font-size="19" font-weight="600" text-anchor="start" fill="#183247">耕地面积（万顷）</text>
+<text x="56" y="322" font-size="17" font-weight="400" text-anchor="end" fill="#456071">0</text>
+<path d="M69 316L732 316" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="56" y="260" font-size="17" font-weight="400" text-anchor="end" fill="#456071">200</text>
+<path d="M69 254L732 254" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="56" y="198" font-size="17" font-weight="400" text-anchor="end" fill="#456071">400</text>
+<path d="M69 192L732 192" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="56" y="136" font-size="17" font-weight="400" text-anchor="end" fill="#456071">600</text>
+<path d="M69 130L732 130" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="56" y="74" font-size="17" font-weight="400" text-anchor="end" fill="#456071">800</text>
+<path d="M69 68L732 68" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M69 52L69 316" fill="none" stroke="#456071" stroke-width="1.4"/>
+<path d="M125.1 145.699L125.1 316" fill="none" stroke="#92b7bb" stroke-width="1.6" stroke-dasharray="5 5"/>
+<circle cx="125.1" cy="145.699" r="6.5" fill="#006c78"/>
+<text x="125.1" y="130.699" font-size="20" font-weight="600" text-anchor="middle" fill="#006c78">549.4</text>
+<text x="125.1" y="342" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">1661</text>
+<path d="M247.5 127.569L247.5 316" fill="none" stroke="#92b7bb" stroke-width="1.6" stroke-dasharray="5 5"/>
+<circle cx="247.5" cy="127.569" r="6.5" fill="#006c78"/>
+<text x="247.5" y="112.569" font-size="20" font-weight="600" text-anchor="middle" fill="#006c78">607.8</text>
+<text x="247.5" y="342" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">1685</text>
+<path d="M446.4 104.025L446.4 316" fill="none" stroke="#92b7bb" stroke-width="1.6" stroke-dasharray="5 5"/>
+<circle cx="446.4" cy="104.025" r="6.5" fill="#006c78"/>
+<text x="446.4" y="89.0247" font-size="20" font-weight="600" text-anchor="middle" fill="#006c78">683.8</text>
+<text x="446.4" y="342" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">1724</text>
+<path d="M660.6 86.1507L660.6 316" fill="none" stroke="#92b7bb" stroke-width="1.6" stroke-dasharray="5 5"/>
+<circle cx="660.6" cy="86.1507" r="6.5" fill="#006c78"/>
+<text x="660.6" y="71.1507" font-size="20" font-weight="600" text-anchor="middle" fill="#006c78">741.4</text>
+<text x="660.6" y="342" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">1766</text>
+<text x="730" y="369" font-size="16" font-weight="400" text-anchor="end" fill="#456071">年份（年）</text>
+</g></svg>

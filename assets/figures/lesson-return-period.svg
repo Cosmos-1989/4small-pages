@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="212" viewBox="0 0 750 212" role="img" aria-labelledby="t d">
+<title id="t">网购商品无理由退货通知期间</title><desc id="d">以普通成衣周一签收为例，从周二算第一日，第七日为下一周的周一。图示假定期间届满日不是法定休假日。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="16" y="30" font-size="20" font-weight="600" text-anchor="start" fill="#99442c">签收</text>
+<text x="413" y="30" font-size="20" font-weight="600" text-anchor="middle" fill="#006c78">通知退货的七日</text>
+<path d="M107 51L722 51" fill="none" stroke="#006c78" stroke-width="2"/>
+<path d="M107 44L107 58" fill="none" stroke="#006c78" stroke-width="2"/>
+<path d="M722 44L722 58" fill="none" stroke="#006c78" stroke-width="2"/>
+<rect x="10" y="70" width="78" height="91" rx="4" fill="#fbefe8"/>
+<text x="49" y="101" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">周一</text>
+<text x="49" y="142" font-size="18" font-weight="400" text-anchor="middle" fill="#99442c">不计入</text>
+<rect x="103" y="70" width="78" height="91" rx="4" fill="#edf6f5"/>
+<text x="142" y="101" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">周二</text>
+<text x="142" y="142" font-size="18" font-weight="400" text-anchor="middle" fill="#006c78">第 1 日</text>
+<rect x="196" y="70" width="78" height="91" rx="4" fill="#edf6f5"/>
+<text x="235" y="101" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">周三</text>
+<text x="235" y="142" font-size="18" font-weight="400" text-anchor="middle" fill="#006c78">第 2 日</text>
+<rect x="289" y="70" width="78" height="91" rx="4" fill="#edf6f5"/>
+<text x="328" y="101" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">周四</text>
+<text x="328" y="142" font-size="18" font-weight="400" text-anchor="middle" fill="#006c78">第 3 日</text>
+<rect x="382" y="70" width="78" height="91" rx="4" fill="#edf6f5"/>
+<text x="421" y="101" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">周五</text>
+<text x="421" y="142" font-size="18" font-weight="400" text-anchor="middle" fill="#006c78">第 4 日</text>
+<rect x="475" y="70" width="78" height="91" rx="4" fill="#edf6f5"/>
+<text x="514" y="101" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">周六</text>
+<text x="514" y="142" font-size="18" font-weight="400" text-anchor="middle" fill="#006c78">第 5 日</text>
+<rect x="568" y="70" width="78" height="91" rx="4" fill="#edf6f5"/>
+<text x="607" y="101" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">周日</text>
+<text x="607" y="142" font-size="18" font-weight="400" text-anchor="middle" fill="#006c78">第 6 日</text>
+<rect x="661" y="70" width="78" height="91" rx="4" fill="#edf6f5"/>
+<text x="700" y="101" font-size="19" font-weight="600" text-anchor="middle" fill="#183247">下周一</text>
+<text x="700" y="142" font-size="18" font-weight="400" text-anchor="middle" fill="#006c78">第 7 日</text>
+<text x="375" y="194" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">发出退货通知的期限与商家收到退回商品后的退款期限分别计算。</text>
+</g></svg>

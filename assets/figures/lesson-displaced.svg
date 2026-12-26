@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="263" viewBox="0 0 710 263" role="img" aria-labelledby="t d">
+<title id="t">被迫离家后的处境与保护</title><desc id="d">同一家人在不同时点，所处地点，适合使用的称呼；因武装冲突逃往邻省，本国境内，境内流离失所者；到邻国提出保护申请，越过国界，寻求庇护者；经审查符合难民条件，庇护国，难民。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="674" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">同一家人在不同时点</text>
+<text x="31" y="89.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">因武装冲突逃往邻省</text>
+<text x="31" y="152.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">到邻国提出保护申请</text>
+<text x="31" y="215.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">经审查符合难民条件</text>
+<text x="292" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">所处地点</text>
+<text x="292" y="89.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">本国境内</text>
+<text x="292" y="152.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">越过国界</text>
+<text x="292" y="215.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">庇护国</text>
+<path d="M279 52L279 241" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="469" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">适合使用的称呼</text>
+<text x="469" y="89.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">境内流离失所者</text>
+<text x="469" y="152.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">寻求庇护者</text>
+<text x="469" y="215.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">难民</text>
+<path d="M456 52L456 241" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L692 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 115L692 115" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 178L692 178" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 241L692 241" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

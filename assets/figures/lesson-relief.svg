@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="741" height="302" viewBox="0 0 741 302" role="img" aria-labelledby="t d">
+<title id="t">三种制度在受害人求助中的作用</title><desc id="d">制度，面对的问题，可提供的帮助；法律援助，难以获得法律服务，符合法定条件时提供/免费法律服务；国家司法救助，因案致困且难获有效赔偿，依法核查后适用/辅助性救助；社会救助，基本生活等面临困难，按相应制度的条件/提供生活等保障。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="705" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">制度</text>
+<text x="31" y="96.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">法律援助</text>
+<text x="31" y="172.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">国家司法救助</text>
+<text x="31" y="248.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">社会救助</text>
+<text x="212" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">面对的问题</text>
+<text x="212" y="96.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">难以获得法律服务</text>
+<text x="212" y="172.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">因案致困且难获有效赔偿</text>
+<text x="212" y="248.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">基本生活等面临困难</text>
+<path d="M199 52L199 280" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="497" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">可提供的帮助</text>
+<text x="497" y="83.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">符合法定条件时提供</text>
+<text x="497" y="108.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">免费法律服务</text>
+<text x="497" y="159.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">依法核查后适用</text>
+<text x="497" y="184.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">辅助性救助</text>
+<text x="497" y="235.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">按相应制度的条件</text>
+<text x="497" y="260.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">提供生活等保障</text>
+<path d="M484 52L484 280" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L723 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 128L723 128" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 204L723 204" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 280L723 280" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

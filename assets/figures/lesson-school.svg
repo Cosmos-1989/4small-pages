@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="754" height="272" viewBox="0 0 754 272" role="img" aria-labelledby="t d">
+<title id="t">中学适应的三个观察角度</title><desc id="d">所见的变化，需要了解的问题，学校可提供的帮助；常迟交新科作业，知道每项作业的期限吗，共同梳理一周的任务；很少参加分组，能选到合适的同伴吗，提供几种可选的分工；午休时常独处，是想安静还是遭到排斥，私下询问意愿和处境。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="718" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">所见的变化</text>
+<text x="31" y="91.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">常迟交新科作业</text>
+<text x="31" y="157.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">很少参加分组</text>
+<text x="31" y="223.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">午休时常独处</text>
+<text x="222" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">需要了解的问题</text>
+<text x="222" y="91.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">知道每项作业的期限吗</text>
+<text x="222" y="157.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">能选到合适的同伴吗</text>
+<text x="222" y="223.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">是想安静还是遭到排斥</text>
+<path d="M209 52L209 250" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="484" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">学校可提供的帮助</text>
+<text x="484" y="91.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">共同梳理一周的任务</text>
+<text x="484" y="157.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">提供几种可选的分工</text>
+<text x="484" y="223.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">私下询问意愿和处境</text>
+<path d="M471 52L471 250" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L736 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 118L736 118" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 184L736 184" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 250L736 250" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

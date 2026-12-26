@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="796" height="395" viewBox="0 0 796 395" role="img" aria-labelledby="t d">
+<title id="t">嫦娥四号与鹊桥中继星的通信路径</title><desc id="d">月球遮挡着陆区与地球之间的直接视线。鹊桥在地月第二拉格朗日点附近的轨道上，可同时看见地球与月背着陆区。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<circle cx="110" cy="222" r="82" fill="#d1e7ef"/>
+<circle cx="110" cy="222" r="71" fill="#97c1ce"/>
+<text x="104" y="229" font-size="22" font-weight="600" text-anchor="middle" fill="#183247">地球</text>
+<path d="M187 194L477 235" fill="none" stroke="#456071" stroke-width="1.6" stroke-dasharray="5 5"/>
+<circle cx="432" cy="211" r="51" fill="#d9dee3"/>
+<path d="M432 160 A51 51 0 0 1 432 262Z" fill="#b1bfca"/>
+<text x="426" y="217" font-size="18" font-weight="600" text-anchor="middle" fill="#183247">月球</text>
+<circle cx="477" cy="235" r="5" fill="#99442c"/>
+<ellipse cx="640" cy="211" rx="37" ry="153" fill="none" stroke="#687e90" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="640" cy="211" r="4" fill="#456071"/>
+<path d="M645 211L698 211" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="709" y="218" font-size="20" font-weight="400" text-anchor="start" fill="#183247">L₂</text>
+<path d="M187 194L640 58" fill="none" stroke="#006c78" stroke-width="3"/>
+<path d="M640 58L477 235" fill="none" stroke="#006c78" stroke-width="3"/>
+<circle cx="187" cy="194" r="5" fill="#006c78"/>
+<circle cx="477" cy="235" r="5" fill="#99442c"/>
+<circle cx="640" cy="58" r="7" fill="#006c78"/>
+<text x="640" y="32" font-size="20" font-weight="600" text-anchor="middle" fill="#006c78">“鹊桥”中继星</text>
+<text x="311" y="120" font-size="18" font-weight="400" text-anchor="middle" fill="#006c78">地面站与中继星</text>
+<path d="M520 188L554 203" fill="none" stroke="#456071" stroke-width="1.1"/>
+<text x="554" y="226" font-size="18" font-weight="400" text-anchor="middle" fill="#006c78">中继星</text>
+<text x="554" y="250" font-size="18" font-weight="400" text-anchor="middle" fill="#006c78">与着陆器</text>
+<path d="M187 194L186 126" fill="none" stroke="#456071" stroke-width="1.1"/>
+<text x="180" y="111" font-size="18" font-weight="400" text-anchor="middle" fill="#183247">地面站</text>
+<path d="M477 239L491 289" fill="none" stroke="#456071" stroke-width="1.3"/>
+<text x="489" y="315" font-size="19" font-weight="400" text-anchor="middle" fill="#99442c">月背着陆区</text>
+<text x="278" y="285" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">直接视线受阻</text>
+<path d="M278 259L278 208" fill="none" stroke="#456071" stroke-width="1.2"/>
+<text x="379" y="375" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">位置示意，天体大小与间距未按比例绘制。</text>
+</g></svg>

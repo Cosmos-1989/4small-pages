@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="732" height="266" viewBox="0 0 732 266" role="img" aria-labelledby="t d">
+<title id="t">语言使用的三种观察</title><desc id="d">调查中要问，可记录的资料，还不能确定；谁能使用，年龄、理解与表达能力，平日使用频率；在什么场合使用，家庭、学校、工作、网络，下一代是否学会；怎样教给孩子，交谈、故事、游戏和课程，长大后能否经常使用。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="696" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">调查中要问</text>
+<text x="31" y="90.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">谁能使用</text>
+<text x="31" y="154.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">在什么场合使用</text>
+<text x="31" y="218.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">怎样教给孩子</text>
+<text x="236" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">可记录的资料</text>
+<text x="236" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">年龄、理解与表达能力</text>
+<text x="236" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">家庭、学校、工作、网络</text>
+<text x="236" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">交谈、故事、游戏和课程</text>
+<path d="M223 52L223 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="507" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">还不能确定</text>
+<text x="507" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">平日使用频率</text>
+<text x="507" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">下一代是否学会</text>
+<text x="507" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">长大后能否经常使用</text>
+<path d="M494 52L494 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L714 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 116L714 116" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 180L714 180" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 244L714 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

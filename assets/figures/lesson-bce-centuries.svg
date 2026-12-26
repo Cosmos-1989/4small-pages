@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="776" height="205" viewBox="0 0 776 205" role="img" aria-labelledby="t d">
+<title id="t">公元前八世纪到公元前五世纪</title><desc id="d">公元前八世纪自公元前800年至前701年，七世纪从前700年到前601年，六世纪从前600年到前501年，五世纪从前500年到前401年。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="21" y="31" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">较早</text>
+<text x="755" y="31" font-size="18" font-weight="600" text-anchor="end" fill="#99442c">较晚</text>
+<path d="M25 52L749 52" fill="none" stroke="#456071" stroke-width="2"/>
+<path d="M739 46L749 52" fill="none" stroke="#456071" stroke-width="2"/>
+<path d="M739 58L749 52" fill="none" stroke="#456071" stroke-width="2"/>
+<rect x="21" y="75" width="182" height="98" rx="4" fill="#e6f4f3"/>
+<text x="112" y="112" font-size="20" font-weight="600" text-anchor="middle" fill="#183247">公元前八世纪</text>
+<text x="112" y="149" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">前800—前701年</text>
+<rect x="205" y="75" width="182" height="98" rx="4" fill="#eff4f5"/>
+<text x="296" y="112" font-size="20" font-weight="600" text-anchor="middle" fill="#183247">公元前七世纪</text>
+<text x="296" y="149" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">前700—前601年</text>
+<rect x="389" y="75" width="182" height="98" rx="4" fill="#fff6e7"/>
+<text x="480" y="112" font-size="20" font-weight="600" text-anchor="middle" fill="#183247">公元前六世纪</text>
+<text x="480" y="149" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">前600—前501年</text>
+<rect x="573" y="75" width="182" height="98" rx="4" fill="#fbede6"/>
+<text x="664" y="112" font-size="20" font-weight="600" text-anchor="middle" fill="#183247">公元前五世纪</text>
+<text x="664" y="149" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">前500—前401年</text>
+</g></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="754" height="284" viewBox="0 0 754 284" role="img" aria-labelledby="t d">
+<title id="t">罗马法文本怎样传到今天</title><desc id="d">材料，今天可以读到什么，须辨别什么；原始表板，古代作者对立法的叙述，原物没有完整传世；后世引文，古代著作引用的部分条款，引述原句或概括大意；现代辑本，按表次和主题排列的残文，缺文、补字和编排依据。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="718" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">材料</text>
+<text x="31" y="93.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">原始表板</text>
+<text x="31" y="163.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">后世引文</text>
+<text x="31" y="233.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">现代辑本</text>
+<text x="191" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">今天可以读到什么</text>
+<text x="191" y="93.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">古代作者对立法的叙述</text>
+<text x="191" y="163.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">古代著作引用的部分条款</text>
+<text x="191" y="233.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">按表次和主题排列的残文</text>
+<path d="M178 52L178 262" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="484" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">须辨别什么</text>
+<text x="484" y="93.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">原物没有完整传世</text>
+<text x="484" y="163.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">引述原句或概括大意</text>
+<text x="484" y="233.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">缺文、补字和编排依据</text>
+<path d="M471 52L471 262" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L736 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 122L736 122" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 192L736 192" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 262L736 262" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

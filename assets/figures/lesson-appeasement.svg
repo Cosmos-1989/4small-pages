@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="761" height="224" viewBox="0 0 761 224" role="img" aria-labelledby="t d">
+<title id="t">从慕尼黑会议到德国入侵波兰</title><desc id="d">1938 年 9 月，四国举行慕尼黑会议，同意将苏台德地区割让给德国。1939 年 3 月，德军进入布拉格，占领捷克地区。1939 年 9 月，德军入侵波兰，英国、法国对德宣战。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<path d="M186 47L186 171" fill="none" stroke="#456071" stroke-width="1.6"/>
+<circle cx="186" cy="47" r="6" fill="#006c78"/>
+<text x="163" y="54" font-size="19" font-weight="600" text-anchor="end" fill="#006c78">1938 年 9 月</text>
+<text x="210" y="54" font-size="20" font-weight="600" text-anchor="start" fill="#183247">四国举行慕尼黑会议</text>
+<text x="461" y="54" font-size="18" font-weight="400" text-anchor="start" fill="#456071">同意将苏台德地区割让给德国</text>
+<path d="M207 78L738 78" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<circle cx="186" cy="109" r="6" fill="#99442c"/>
+<text x="163" y="116" font-size="19" font-weight="600" text-anchor="end" fill="#99442c">1939 年 3 月</text>
+<text x="210" y="116" font-size="20" font-weight="600" text-anchor="start" fill="#183247">德军进入布拉格</text>
+<text x="461" y="116" font-size="18" font-weight="400" text-anchor="start" fill="#456071">占领捷克地区</text>
+<path d="M207 140L738 140" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<circle cx="186" cy="171" r="6" fill="#006c78"/>
+<text x="163" y="178" font-size="19" font-weight="600" text-anchor="end" fill="#006c78">1939 年 9 月</text>
+<text x="210" y="178" font-size="20" font-weight="600" text-anchor="start" fill="#183247">德军入侵波兰</text>
+<text x="461" y="178" font-size="18" font-weight="400" text-anchor="start" fill="#456071">英国、法国对德宣战</text>
+</g></svg>

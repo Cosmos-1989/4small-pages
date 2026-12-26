@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="746" height="408" viewBox="0 0 746 408" role="img" aria-labelledby="t d">
+<title id="t">运输受阻对蔬菜供给和市场均衡的影响</title><desc id="d">需求不变，供给曲线向左上方移动。新交点的均衡价格上升，均衡数量下降。虚线将两个交点分别投影到横、纵轴。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<path d="M90 26L90 351" fill="none" stroke="#183247" stroke-width="1.6"/>
+<path d="M90 351L575 351" fill="none" stroke="#183247" stroke-width="1.6"/>
+<text x="26" y="39" font-size="19" font-weight="400" text-anchor="start" fill="#183247">价格</text>
+<text x="576" y="386" font-size="19" font-weight="400" text-anchor="middle" fill="#183247">数量</text>
+<path d="M90 61L550 351" fill="none" stroke="#183247" stroke-width="2.8"/>
+<path d="M90 351L550 61" fill="none" stroke="#006c78" stroke-width="2.8"/>
+<path d="M90 293L458 61" fill="none" stroke="#99442c" stroke-width="2.8"/>
+<text x="458" y="41" font-size="17" font-weight="600" text-anchor="middle" fill="#99442c">受阻后的供给</text>
+<text x="561" y="66" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">原供给</text>
+<text x="513" y="316" font-size="18" font-weight="600" text-anchor="start" fill="#183247">需求</text>
+<path d="M320 206L90 206" fill="none" stroke="#006c78" stroke-width="1.6" stroke-dasharray="5 5"/>
+<path d="M320 206L320 351" fill="none" stroke="#006c78" stroke-width="1.6" stroke-dasharray="5 5"/>
+<circle cx="320" cy="206" r="6" fill="#006c78"/>
+<text x="80" y="212" font-size="17" font-weight="600" text-anchor="end" fill="#006c78">原价</text>
+<text x="320" y="383" font-size="17" font-weight="600" text-anchor="middle" fill="#006c78">原量</text>
+<path d="M274 177L90 177" fill="none" stroke="#99442c" stroke-width="1.6" stroke-dasharray="5 5"/>
+<path d="M274 177L274 351" fill="none" stroke="#99442c" stroke-width="1.6" stroke-dasharray="5 5"/>
+<circle cx="274" cy="177" r="6" fill="#99442c"/>
+<text x="80" y="183" font-size="17" font-weight="600" text-anchor="end" fill="#99442c">新价</text>
+<text x="274" y="383" font-size="17" font-weight="600" text-anchor="middle" fill="#99442c">新量</text>
+<text x="634" y="178" font-size="18" font-weight="600" text-anchor="middle" fill="#183247">需求不变</text>
+<path d="M558 196L711 196" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="634" y="232" font-size="19" font-weight="600" text-anchor="middle" fill="#99442c">均衡价格上升</text>
+<text x="634" y="268" font-size="19" font-weight="600" text-anchor="middle" fill="#006c78">均衡数量下降</text>
+</g></svg>

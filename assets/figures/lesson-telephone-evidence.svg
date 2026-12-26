@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="266" viewBox="0 0 740 266" role="img" aria-labelledby="t d">
+<title id="t">家里何时装上电话</title><desc id="d">材料举例，上面有什么，能确定到哪一步；家人回忆，大约在搬家后第二年，找到大致年份，仍需核对；家庭照片，照片里有一部座机，拍摄时有机器，开通与否待查；电话账单，地址、月份、通话费，该址当月已有通话记录。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="704" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">材料举例</text>
+<text x="31" y="90.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">家人回忆</text>
+<text x="31" y="154.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">家庭照片</text>
+<text x="31" y="218.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">电话账单</text>
+<text x="186" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">上面有什么</text>
+<text x="186" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">大约在搬家后第二年</text>
+<text x="186" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">照片里有一部座机</text>
+<text x="186" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">地址、月份、通话费</text>
+<path d="M173 52L173 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="420" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">能确定到哪一步</text>
+<text x="420" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">找到大致年份，仍需核对</text>
+<text x="420" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">拍摄时有机器，开通与否待查</text>
+<text x="420" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">该址当月已有通话记录</text>
+<path d="M407 52L407 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L722 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 116L722 116" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 180L722 180" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 244L722 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

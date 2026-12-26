@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="657" height="263" viewBox="0 0 657 263" role="img" aria-labelledby="t d">
+<title id="t">民事审判中的回避决定</title><desc id="d">申请涉及的人员，决定回避的主体；担任审判长或独任审判员的院长，审判委员会；其他审判人员，院长；书记员等其他人员，审判长或独任审判员。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="621" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">申请涉及的人员</text>
+<text x="31" y="89.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">担任审判长或独任审判员的院长</text>
+<text x="31" y="152.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">其他审判人员</text>
+<text x="31" y="215.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">书记员等其他人员</text>
+<text x="382" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">决定回避的主体</text>
+<text x="382" y="89.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">审判委员会</text>
+<text x="382" y="152.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">院长</text>
+<text x="382" y="215.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">审判长或独任审判员</text>
+<path d="M369 52L369 241" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L639 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 115L639 115" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 178L639 178" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 241L639 241" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

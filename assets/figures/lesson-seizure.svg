@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="747" height="245" viewBox="0 0 747 245" role="img" aria-labelledby="t d">
+<title id="t">扣押、没收与强制执行</title><desc id="d">行为，主要目的，判断依据；扣押财物，依法暂时控制财物，有无扣押依据和必要；没收非法财物，惩戒违法行为，是否符合处罚条件；行政强制执行，强制履行已确定的义务，是否具备法定执行条件。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="711" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.8" font-size="20" font-weight="600" text-anchor="start" fill="#456071">行为</text>
+<text x="31" y="87.3" font-size="20" font-weight="600" text-anchor="start" fill="#006c78">扣押财物</text>
+<text x="31" y="144.3" font-size="20" font-weight="600" text-anchor="start" fill="#006c78">没收非法财物</text>
+<text x="31" y="201.3" font-size="20" font-weight="600" text-anchor="start" fill="#006c78">行政强制执行</text>
+<text x="213" y="36.8" font-size="20" font-weight="600" text-anchor="start" fill="#456071">主要目的</text>
+<text x="213" y="87.3" font-size="20" font-weight="400" text-anchor="start" fill="#183247">依法暂时控制财物</text>
+<text x="213" y="144.3" font-size="20" font-weight="400" text-anchor="start" fill="#183247">惩戒违法行为</text>
+<text x="213" y="201.3" font-size="20" font-weight="400" text-anchor="start" fill="#183247">强制履行已确定的义务</text>
+<path d="M200 52L200 223" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="482" y="36.8" font-size="20" font-weight="600" text-anchor="start" fill="#456071">判断依据</text>
+<text x="482" y="87.3" font-size="20" font-weight="400" text-anchor="start" fill="#183247">有无扣押依据和必要</text>
+<text x="482" y="144.3" font-size="20" font-weight="400" text-anchor="start" fill="#183247">是否符合处罚条件</text>
+<text x="482" y="201.3" font-size="20" font-weight="400" text-anchor="start" fill="#183247">是否具备法定执行条件</text>
+<path d="M469 52L469 223" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L729 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 109L729 109" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 166L729 166" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 223L729 223" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

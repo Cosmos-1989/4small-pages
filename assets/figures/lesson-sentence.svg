@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="734" height="305" viewBox="0 0 734 305" role="img" aria-labelledby="t d">
+<title id="t">我国刑法中的刑罚种类</title><desc id="d">类别，种类，适用说明；主刑，管制、拘役、有期徒刑/无期徒刑、死刑，犯罪时未满十八周岁/不适用死刑；附加刑，罚金、剥夺政治权利/没收财产，可以独立适用；驱逐出境，适用于犯罪的外国人，可以独立适用/也可附加适用。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="698" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">类别</text>
+<text x="31" y="96.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">主刑</text>
+<text x="31" y="173.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">附加刑</text>
+<text x="31" y="250.96" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">驱逐出境</text>
+<text x="172" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">种类</text>
+<text x="172" y="84.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">管制、拘役、有期徒刑</text>
+<text x="172" y="109.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">无期徒刑、死刑</text>
+<text x="172" y="161.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">罚金、剥夺政治权利</text>
+<text x="172" y="186.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">没收财产</text>
+<text x="172" y="250.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">适用于犯罪的外国人</text>
+<path d="M159 52L159 283" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="454" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">适用说明</text>
+<text x="454" y="84.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">犯罪时未满十八周岁</text>
+<text x="454" y="109.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">不适用死刑</text>
+<text x="454" y="173.96" font-size="19" font-weight="400" text-anchor="start" fill="#183247">可以独立适用</text>
+<text x="454" y="238.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">可以独立适用</text>
+<text x="454" y="263.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">也可附加适用</text>
+<path d="M441 52L441 283" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L716 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 129L716 129" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 206L716 206" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 283L716 283" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

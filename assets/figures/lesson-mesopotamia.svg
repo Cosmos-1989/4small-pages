@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="773" height="266" viewBox="0 0 773 266" role="img" aria-labelledby="t d">
+<title id="t">同一地区的不同地名</title><desc id="d">名称，所指对象，可以怎样查图；美索不达米亚，两河流域一带的地域名称，查底格里斯河和幼发拉底河；巴比伦城，一座城市，找幼发拉底河畔的城址；古巴比伦王国，以巴比伦为中心的政权，对照不同时期的统治范围。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="737" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">名称</text>
+<text x="31" y="90.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">美索不达米亚</text>
+<text x="31" y="154.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">巴比伦城</text>
+<text x="31" y="218.46" font-size="19" font-weight="600" text-anchor="start" fill="#006c78">古巴比伦王国</text>
+<text x="211" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">所指对象</text>
+<text x="211" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">两河流域一带的地域名称</text>
+<text x="211" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">一座城市</text>
+<text x="211" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">以巴比伦为中心的政权</text>
+<path d="M198 52L198 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="468" y="36.46" font-size="19" font-weight="600" text-anchor="start" fill="#456071">可以怎样查图</text>
+<text x="468" y="90.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">查底格里斯河和幼发拉底河</text>
+<text x="468" y="154.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">找幼发拉底河畔的城址</text>
+<text x="468" y="218.46" font-size="19" font-weight="400" text-anchor="start" fill="#183247">对照不同时期的统治范围</text>
+<path d="M455 52L455 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L755 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 116L755 116" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 180L755 180" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 244L755 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-labelledby="t d">
+<title id="t">第一个五年计划前后的人均钢产量与发电量</title><desc id="d">人均钢产量由二点三七千克增至八点三九千克，人均发电量由十二点八三千瓦时增至三十点二八千瓦时。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<path d="M380 19L380 276" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="18" y="32" font-size="20" font-weight="600" text-anchor="start" fill="#183247">人均钢产量（千克）</text>
+<text x="90" y="255" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">0</text>
+<path d="M90 59L90 231" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="215" y="255" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">5</text>
+<path d="M215 59L215 231" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="340" y="255" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">10</text>
+<path d="M340 59L340 231" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="18" y="104" font-size="18" font-weight="400" text-anchor="start" fill="#183247">1952</text>
+<rect x="90" y="85" width="59.25" height="26" rx="1" fill="#006c78"/>
+<text x="158.25" y="104" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">2.37</text>
+<text x="18" y="192" font-size="18" font-weight="400" text-anchor="start" fill="#183247">1957</text>
+<rect x="90" y="173" width="209.75" height="26" rx="1" fill="#006c78"/>
+<text x="308.75" y="192" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">8.39</text>
+<text x="397" y="32" font-size="20" font-weight="600" text-anchor="start" fill="#183247">人均发电量（千瓦时）</text>
+<text x="469" y="255" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">0</text>
+<path d="M469 59L469 231" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="594" y="255" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">20</text>
+<path d="M594 59L594 231" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="719" y="255" font-size="17" font-weight="400" text-anchor="middle" fill="#456071">40</text>
+<path d="M719 59L719 231" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="397" y="104" font-size="18" font-weight="400" text-anchor="start" fill="#183247">1952</text>
+<rect x="469" y="85" width="80.1875" height="26" rx="1" fill="#99442c"/>
+<text x="558.188" y="104" font-size="18" font-weight="600" text-anchor="start" fill="#99442c">12.83</text>
+<text x="397" y="192" font-size="18" font-weight="400" text-anchor="start" fill="#183247">1957</text>
+<rect x="469" y="173" width="189.25" height="26" rx="1" fill="#99442c"/>
+<text x="667.25" y="192" font-size="18" font-weight="600" text-anchor="start" fill="#99442c">30.28</text>
+</g></svg>

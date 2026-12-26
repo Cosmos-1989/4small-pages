@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="712" height="308" viewBox="0 0 712 308" role="img" aria-labelledby="t d">
+<title id="t">同盟会纲领与三民主义</title><desc id="d">前两句阐明民族主张，第三句对应民权，第四句对应民生。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="24" y="32" font-size="19" font-weight="600" text-anchor="start" fill="#456071">同盟会纲领</text>
+<text x="292" y="32" font-size="19" font-weight="600" text-anchor="start" fill="#456071">三民主义</text>
+<text x="465" y="32" font-size="19" font-weight="600" text-anchor="start" fill="#456071">涉及的问题</text>
+<path d="M24 48L689 48" fill="none" stroke="#456071" stroke-width="1.4"/>
+<text x="28" y="82" font-size="21" font-weight="400" text-anchor="start" fill="#183247">驱除鞑虏</text>
+<path d="M135 75L210 75" fill="none" stroke="#006c78" stroke-width="1.8"/>
+<text x="28" y="143" font-size="21" font-weight="400" text-anchor="start" fill="#183247">恢复中华</text>
+<path d="M135 136L210 136" fill="none" stroke="#006c78" stroke-width="1.8"/>
+<text x="28" y="204" font-size="21" font-weight="400" text-anchor="start" fill="#183247">创立民国</text>
+<path d="M135 197L270 197" fill="none" stroke="#006c78" stroke-width="1.8"/>
+<text x="28" y="265" font-size="21" font-weight="400" text-anchor="start" fill="#183247">平均地权</text>
+<path d="M135 258L270 258" fill="none" stroke="#006c78" stroke-width="1.8"/>
+<path d="M210 75L210 136" fill="none" stroke="#006c78" stroke-width="1.8"/>
+<path d="M210 105.5L270 105.5" fill="none" stroke="#006c78" stroke-width="1.8"/>
+<circle cx="270" cy="105.5" r="4" fill="#006c78"/>
+<text x="306" y="112.5" font-size="21" font-weight="600" text-anchor="start" fill="#006c78">民族</text>
+<text x="465" y="111.5" font-size="18" font-weight="400" text-anchor="start" fill="#183247">推翻清朝统治与民族独立</text>
+<circle cx="270" cy="197" r="4" fill="#006c78"/>
+<text x="306" y="204" font-size="21" font-weight="600" text-anchor="start" fill="#006c78">民权</text>
+<text x="465" y="203" font-size="18" font-weight="400" text-anchor="start" fill="#183247">共和政体与人民的权利</text>
+<circle cx="270" cy="258" r="4" fill="#006c78"/>
+<text x="306" y="265" font-size="21" font-weight="600" text-anchor="start" fill="#006c78">民生</text>
+<text x="465" y="264" font-size="18" font-weight="400" text-anchor="start" fill="#183247">土地及其增值收益的分配</text>
+</g></svg>

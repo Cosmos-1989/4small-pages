@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="733" height="322" viewBox="0 0 733 322" role="img" aria-labelledby="t d">
+<title id="t">四个自信的讨论对象</title><desc id="d">讨论对象，问题，以基础教育为例；道路，发展走什么路，本国怎样普及义务教育；理论，根据什么解释和指导实践，为什么要促进教育公平；制度，靠什么安排保障实施，入学权利和经费怎样保障；文化，价值和精神资源从何而来，地方文献怎样进入课堂。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="697" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.12" font-size="18" font-weight="600" text-anchor="start" fill="#456071">讨论对象</text>
+<text x="31" y="89.12" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">道路</text>
+<text x="31" y="151.12" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">理论</text>
+<text x="31" y="213.12" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">制度</text>
+<text x="31" y="275.12" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">文化</text>
+<text x="179" y="36.12" font-size="18" font-weight="600" text-anchor="start" fill="#456071">问题</text>
+<text x="179" y="89.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">发展走什么路</text>
+<text x="179" y="151.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">根据什么解释和指导实践</text>
+<text x="179" y="213.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">靠什么安排保障实施</text>
+<text x="179" y="275.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">价值和精神资源从何而来</text>
+<path d="M166 52L166 300" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="453" y="36.12" font-size="18" font-weight="600" text-anchor="start" fill="#456071">以基础教育为例</text>
+<text x="453" y="89.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">本国怎样普及义务教育</text>
+<text x="453" y="151.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">为什么要促进教育公平</text>
+<text x="453" y="213.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">入学权利和经费怎样保障</text>
+<text x="453" y="275.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">地方文献怎样进入课堂</text>
+<path d="M440 52L440 300" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L715 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 114L715 114" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 176L715 176" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 238L715 238" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 300L715 300" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

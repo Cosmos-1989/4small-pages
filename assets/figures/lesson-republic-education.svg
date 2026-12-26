@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="804" height="266" viewBox="0 0 804 266" role="img" aria-labelledby="t d">
+<title id="t">近代教育与政局的两组时间线</title><desc id="d">时段，政局变化举例，教育变化举例；十九世纪中叶，第二次鸦片战争结束（1860），京师同文馆开办（1862）；清末，清廷推行新政（1901 年起），下诏停止科举（1905）；民国初年，中华民国临时政府成立（1912），教育部颁布新学制（1912 起）。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<rect x="18" y="8" width="768" height="44" rx="4" fill="#edf4f7"/>
+<text x="31" y="36.12" font-size="18" font-weight="600" text-anchor="start" fill="#456071">时段</text>
+<text x="31" y="90.12" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">十九世纪中叶</text>
+<text x="31" y="154.12" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">清末</text>
+<text x="31" y="218.12" font-size="18" font-weight="600" text-anchor="start" fill="#006c78">民国初年</text>
+<text x="189" y="36.12" font-size="18" font-weight="600" text-anchor="start" fill="#456071">政局变化举例</text>
+<text x="189" y="90.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">第二次鸦片战争结束（1860）</text>
+<text x="189" y="154.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">清廷推行新政（1901 年起）</text>
+<text x="189" y="218.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">中华民国临时政府成立（1912）</text>
+<path d="M176 52L176 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="499" y="36.12" font-size="18" font-weight="600" text-anchor="start" fill="#456071">教育变化举例</text>
+<text x="499" y="90.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">京师同文馆开办（1862）</text>
+<text x="499" y="154.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">下诏停止科举（1905）</text>
+<text x="499" y="218.12" font-size="18" font-weight="400" text-anchor="start" fill="#183247">教育部颁布新学制（1912 起）</text>
+<path d="M486 52L486 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 52L786 52" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 116L786 116" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 180L786 180" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<path d="M18 244L786 244" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+</g></svg>

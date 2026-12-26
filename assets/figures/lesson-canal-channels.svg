@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="707" height="388" viewBox="0 0 707 388" role="img" aria-labelledby="t d">
+<title id="t">隋代大运河的四段与五大水系</title><desc id="d">从北向南依次由永济渠、通济渠、邗沟、江南河联系海河、黄河、淮河、长江和钱塘江五个水系。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="27" y="30" font-size="18" font-weight="600" text-anchor="start" fill="#456071">水系（自北向南）</text>
+<text x="359" y="30" font-size="18" font-weight="600" text-anchor="middle" fill="#456071">运河分段</text>
+<text x="529" y="30" font-size="18" font-weight="600" text-anchor="start" fill="#456071">沿线地点举例</text>
+<path d="M21 43L685 43" fill="none" stroke="#dbe5ea" stroke-width="1.4"/>
+<text x="110" y="81" font-size="21" font-weight="600" text-anchor="middle" fill="#006c78">海河</text>
+<path d="M164 74L511 74" fill="none" stroke="#94cbd5" stroke-width="10"/>
+<path d="M164 74L511 74" fill="none" stroke="#006c78" stroke-width="1.2"/>
+<path d="M248 74L248 144" fill="none" stroke="#99442c" stroke-width="7"/>
+<rect x="288" y="89" width="142" height="40" rx="6" fill="#fbefe7"/>
+<text x="359" y="116" font-size="20" font-weight="600" text-anchor="middle" fill="#99442c">永济渠</text>
+<path d="M255 109L288 109" fill="none" stroke="#99442c" stroke-width="1.4"/>
+<circle cx="248" cy="74" r="6" fill="#183247"/>
+<text x="529" y="81" font-size="20" font-weight="400" text-anchor="start" fill="#183247">涿郡</text>
+<text x="110" y="151" font-size="21" font-weight="600" text-anchor="middle" fill="#006c78">黄河</text>
+<path d="M164 144L511 144" fill="none" stroke="#94cbd5" stroke-width="10"/>
+<path d="M164 144L511 144" fill="none" stroke="#006c78" stroke-width="1.2"/>
+<path d="M248 144L248 214" fill="none" stroke="#99442c" stroke-width="7"/>
+<rect x="288" y="159" width="142" height="40" rx="6" fill="#fbefe7"/>
+<text x="359" y="186" font-size="20" font-weight="600" text-anchor="middle" fill="#99442c">通济渠</text>
+<path d="M255 179L288 179" fill="none" stroke="#99442c" stroke-width="1.4"/>
+<circle cx="248" cy="144" r="6" fill="#183247"/>
+<text x="529" y="151" font-size="20" font-weight="400" text-anchor="start" fill="#183247">洛阳</text>
+<text x="110" y="221" font-size="21" font-weight="600" text-anchor="middle" fill="#006c78">淮河</text>
+<path d="M164 214L511 214" fill="none" stroke="#94cbd5" stroke-width="10"/>
+<path d="M164 214L511 214" fill="none" stroke="#006c78" stroke-width="1.2"/>
+<path d="M248 214L248 284" fill="none" stroke="#99442c" stroke-width="7"/>
+<rect x="288" y="229" width="142" height="40" rx="6" fill="#fbefe7"/>
+<text x="359" y="256" font-size="20" font-weight="600" text-anchor="middle" fill="#99442c">邗沟</text>
+<path d="M255 249L288 249" fill="none" stroke="#99442c" stroke-width="1.4"/>
+<circle cx="248" cy="214" r="6" fill="#183247"/>
+<text x="529" y="221" font-size="20" font-weight="400" text-anchor="start" fill="#183247">山阳</text>
+<text x="110" y="291" font-size="21" font-weight="600" text-anchor="middle" fill="#006c78">长江</text>
+<path d="M164 284L511 284" fill="none" stroke="#94cbd5" stroke-width="10"/>
+<path d="M164 284L511 284" fill="none" stroke="#006c78" stroke-width="1.2"/>
+<path d="M248 284L248 354" fill="none" stroke="#99442c" stroke-width="7"/>
+<rect x="288" y="299" width="142" height="40" rx="6" fill="#fbefe7"/>
+<text x="359" y="326" font-size="20" font-weight="600" text-anchor="middle" fill="#99442c">江南河</text>
+<path d="M255 319L288 319" fill="none" stroke="#99442c" stroke-width="1.4"/>
+<circle cx="248" cy="284" r="6" fill="#183247"/>
+<text x="529" y="291" font-size="20" font-weight="400" text-anchor="start" fill="#183247">江都</text>
+<text x="110" y="361" font-size="21" font-weight="600" text-anchor="middle" fill="#006c78">钱塘江</text>
+<path d="M164 354L511 354" fill="none" stroke="#94cbd5" stroke-width="10"/>
+<path d="M164 354L511 354" fill="none" stroke="#006c78" stroke-width="1.2"/>
+<circle cx="248" cy="354" r="6" fill="#183247"/>
+<text x="529" y="361" font-size="20" font-weight="400" text-anchor="start" fill="#183247">余杭</text>
+</g></svg>

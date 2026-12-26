@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="288" viewBox="0 0 752 288" role="img" aria-labelledby="t d">
+<title id="t">稻谷和大米怎样到达厨房</title><desc id="d">农户收获稻谷，米厂脱壳碾米。大米运到门店，家庭购买后烹调。运输和贮存可发生在多个环节。</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif" fill="#183247">
+<text x="375" y="34" font-size="20" font-weight="600" text-anchor="middle" fill="#183247">从一粒稻谷到一碗米饭</text>
+<text x="103" y="82" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">种植户</text>
+<rect x="32" y="99" width="142" height="55" rx="4" fill="#e6f2f1"/>
+<text x="103" y="133" font-size="20" font-weight="600" text-anchor="middle" fill="#006c78">收获稻谷</text>
+<path d="M174 126L213 126" fill="none" stroke="#183247" stroke-width="1.4"/>
+<path d="M205 120L213 126" fill="none" stroke="#183247" stroke-width="1.4"/>
+<path d="M205 132L213 126" fill="none" stroke="#183247" stroke-width="1.4"/>
+<path d="M103 154L103 201" fill="none" stroke="#995713" stroke-width="1.3" stroke-dasharray="5 5"/>
+<text x="285" y="82" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">米厂</text>
+<rect x="214" y="99" width="142" height="55" rx="4" fill="#e6f2f1"/>
+<text x="285" y="133" font-size="20" font-weight="600" text-anchor="middle" fill="#006c78">脱壳、碾米</text>
+<path d="M356 126L395 126" fill="none" stroke="#183247" stroke-width="1.4"/>
+<path d="M387 120L395 126" fill="none" stroke="#183247" stroke-width="1.4"/>
+<path d="M387 132L395 126" fill="none" stroke="#183247" stroke-width="1.4"/>
+<path d="M285 154L285 201" fill="none" stroke="#995713" stroke-width="1.3" stroke-dasharray="5 5"/>
+<text x="467" y="82" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">商店</text>
+<rect x="396" y="99" width="142" height="55" rx="4" fill="#e6f2f1"/>
+<text x="467" y="133" font-size="20" font-weight="600" text-anchor="middle" fill="#006c78">零售大米</text>
+<path d="M538 126L577 126" fill="none" stroke="#183247" stroke-width="1.4"/>
+<path d="M569 120L577 126" fill="none" stroke="#183247" stroke-width="1.4"/>
+<path d="M569 132L577 126" fill="none" stroke="#183247" stroke-width="1.4"/>
+<path d="M467 154L467 201" fill="none" stroke="#995713" stroke-width="1.3" stroke-dasharray="5 5"/>
+<text x="649" y="82" font-size="18" font-weight="400" text-anchor="middle" fill="#456071">家庭</text>
+<rect x="578" y="99" width="142" height="55" rx="4" fill="#e6f2f1"/>
+<text x="649" y="133" font-size="20" font-weight="600" text-anchor="middle" fill="#006c78">淘米、烹煮</text>
+<rect x="34" y="201" width="501" height="56" rx="4" fill="#f9eddc"/>
+<text x="285" y="235" font-size="18" font-weight="600" text-anchor="middle" fill="#995713">储藏和运输可贯穿多个环节</text>
+</g></svg>
