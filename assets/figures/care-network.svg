@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" role="img" aria-labelledby="t d"><title id="t">就医路线的通行时间</title><desc id="d">去西岸诊所用时十八分钟。去东岸诊所经北桥用时十五分钟，经南桥用时二十二分钟。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M404 0 C428 90 398 160 407 237 S443 336 406 420 H508 C538 348 510 307 497 229 S526 64 493 0Z" stroke="none" stroke-width="0" fill="#e4f2f9"/>
+<path d="M404 0 C428 90 398 160 407 237 S443 336 406 420 M493 0 C526 64 484 152 497 229 S538 348 508 420" stroke="#91bed5" stroke-width="1.7" fill="none"/>
+<text x="451" y="218" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">河流</text>
+<path d="M71 105L71 56" stroke="#20354a" stroke-width="2" fill="none" marker-end="url(#a20354a)"/>
+<text x="71" y="42" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">北</text>
+<text x="802" y="41" fill="#527087" font-size="19" font-weight="400" text-anchor="end">通行时间（分钟）</text>
+<path d="M241 197L368 108" stroke="#147463" stroke-width="4" fill="none"/>
+<path d="M546 108L667 197" stroke="#147463" stroke-width="4" fill="none"/>
+<path d="M368 108L546 108" stroke="#147463" stroke-width="12" fill="none"/>
+<path d="M368 108L546 108" stroke="white" stroke-width="6" fill="none"/>
+<ellipse cx="368" cy="108" rx="6" ry="6" fill="white" stroke="#147463" stroke-width="2.7"/>
+<ellipse cx="546" cy="108" rx="6" ry="6" fill="white" stroke="#147463" stroke-width="2.7"/>
+<text x="457" y="87" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">北桥</text>
+<text x="457" y="146" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">2</text>
+<text x="302" y="137.5" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">7</text>
+<text x="611" y="137.5" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">6</text>
+<path d="M241 197L368 306" stroke="#a9611e" stroke-width="4" fill="none"/>
+<path d="M546 306L667 197" stroke="#a9611e" stroke-width="4" fill="none"/>
+<path d="M368 306L546 306" stroke="#a9611e" stroke-width="12" fill="none"/>
+<path d="M368 306L546 306" stroke="white" stroke-width="6" fill="none"/>
+<ellipse cx="368" cy="306" rx="6" ry="6" fill="white" stroke="#a9611e" stroke-width="2.7"/>
+<ellipse cx="546" cy="306" rx="6" ry="6" fill="white" stroke="#a9611e" stroke-width="2.7"/>
+<text x="457" y="285" fill="#a9611e" font-size="21" font-weight="400" text-anchor="middle">南桥</text>
+<text x="457" y="344" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">5</text>
+<text x="302" y="281.5" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">8</text>
+<text x="611" y="281.5" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">9</text>
+<path d="M241 197L99 319" stroke="#735188" stroke-width="4" fill="none"/>
+<text x="144" y="241" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">18</text>
+<ellipse cx="241" cy="197" rx="9" ry="9" fill="#20354a" stroke="white" stroke-width="1.5"/>
+<text x="221" y="178" fill="#20354a" font-size="23" font-weight="400" text-anchor="end">村庄</text>
+<rect x="89" y="309" width="20" height="20" rx="2" fill="#186599" stroke="white" stroke-width="1.5"/>
+<rect x="657" y="187" width="20" height="20" rx="2" fill="#186599" stroke="white" stroke-width="1.5"/>
+<text x="99" y="363" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">西岸诊所</text>
+<text x="691" y="204" fill="#20354a" font-size="22" font-weight="400" text-anchor="start">东岸诊所</text>
+</g>
+</svg>

@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 872 470" role="img" aria-labelledby="t d"><title id="t">《本草纲目》的卷次</title><desc id="d">每格一卷。卷一至四为序例和主治，此后各部依次列出。卷三十三收“莲藕”。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="91" y="37" fill="#527087" font-size="21" font-weight="600" text-anchor="middle">序例</text>
+<path d="M38 47L144 47" stroke="#527087" stroke-width="2.4" fill="none"/>
+<rect x="36" y="56" width="52" height="46" rx="2" fill="#527087" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="62" y="87" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">1</text>
+<rect x="93" y="56" width="52" height="46" rx="2" fill="#527087" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="119" y="87" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2</text>
+<text x="205" y="37" fill="#527087" font-size="21" font-weight="600" text-anchor="middle">主治</text>
+<path d="M152 47L258 47" stroke="#527087" stroke-width="2.4" fill="none"/>
+<rect x="150" y="56" width="52" height="46" rx="2" fill="#527087" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="176" y="87" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">3</text>
+<rect x="207" y="56" width="52" height="46" rx="2" fill="#527087" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="233" y="87" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">4</text>
+<text x="290.5" y="37" fill="#186599" font-size="21" font-weight="600" text-anchor="middle">水</text>
+<path d="M266 47L315 47" stroke="#186599" stroke-width="2.4" fill="none"/>
+<rect x="264" y="56" width="52" height="46" rx="2" fill="#186599" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="290" y="87" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">5</text>
+<text x="347.5" y="37" fill="#a9611e" font-size="21" font-weight="600" text-anchor="middle">火</text>
+<path d="M323 47L372 47" stroke="#a9611e" stroke-width="2.4" fill="none"/>
+<rect x="321" y="56" width="52" height="46" rx="2" fill="#a9611e" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="347" y="87" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">6</text>
+<text x="404.5" y="37" fill="#147463" font-size="21" font-weight="600" text-anchor="middle">土</text>
+<path d="M380 47L429 47" stroke="#147463" stroke-width="2.4" fill="none"/>
+<rect x="378" y="56" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="404" y="87" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">7</text>
+<text x="547" y="37" fill="#186599" font-size="21" font-weight="600" text-anchor="middle">金石</text>
+<path d="M437 47L657 47" stroke="#186599" stroke-width="2.4" fill="none"/>
+<rect x="435" y="56" width="52" height="46" rx="2" fill="#186599" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="461" y="87" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">8</text>
+<rect x="492" y="56" width="52" height="46" rx="2" fill="#186599" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="518" y="87" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">9</text>
+<rect x="549" y="56" width="52" height="46" rx="2" fill="#186599" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="575" y="87" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">10</text>
+<rect x="606" y="56" width="52" height="46" rx="2" fill="#186599" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="632" y="87" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">11</text>
+<text x="319" y="147" fill="#147463" font-size="21" font-weight="600" text-anchor="middle">草</text>
+<path d="M38 157L600 157" stroke="#147463" stroke-width="2.4" fill="none"/>
+<rect x="36" y="166" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="62" y="197" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">12</text>
+<rect x="93" y="166" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="119" y="197" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">13</text>
+<rect x="150" y="166" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="176" y="197" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">14</text>
+<rect x="207" y="166" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="233" y="197" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">15</text>
+<rect x="264" y="166" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="290" y="197" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">16</text>
+<rect x="321" y="166" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="347" y="197" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">17</text>
+<rect x="378" y="166" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="404" y="197" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">18</text>
+<rect x="435" y="166" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="461" y="197" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">19</text>
+<rect x="492" y="166" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="518" y="197" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">20</text>
+<rect x="549" y="166" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="575" y="197" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">21</text>
+<text x="718" y="147" fill="#a9611e" font-size="21" font-weight="600" text-anchor="middle">谷</text>
+<path d="M608 157L828 157" stroke="#a9611e" stroke-width="2.4" fill="none"/>
+<rect x="606" y="166" width="52" height="46" rx="2" fill="#a9611e" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="632" y="197" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">22</text>
+<rect x="663" y="166" width="52" height="46" rx="2" fill="#a9611e" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="689" y="197" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">23</text>
+<rect x="720" y="166" width="52" height="46" rx="2" fill="#a9611e" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="746" y="197" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">24</text>
+<rect x="777" y="166" width="52" height="46" rx="2" fill="#a9611e" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="803" y="197" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">25</text>
+<text x="119.5" y="257" fill="#147463" font-size="21" font-weight="600" text-anchor="middle">菜</text>
+<path d="M38 267L201 267" stroke="#147463" stroke-width="2.4" fill="none"/>
+<rect x="36" y="276" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="62" y="307" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">26</text>
+<rect x="93" y="276" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="119" y="307" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">27</text>
+<rect x="150" y="276" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="176" y="307" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">28</text>
+<text x="347.5" y="257" fill="#186599" font-size="21" font-weight="600" text-anchor="middle">果</text>
+<path d="M209 267L486 267" stroke="#186599" stroke-width="2.4" fill="none"/>
+<rect x="207" y="276" width="52" height="46" rx="2" fill="#186599" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="233" y="307" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">29</text>
+<rect x="264" y="276" width="52" height="46" rx="2" fill="#186599" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="290" y="307" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">30</text>
+<rect x="321" y="276" width="52" height="46" rx="2" fill="#186599" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="347" y="307" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">31</text>
+<rect x="378" y="276" width="52" height="46" rx="2" fill="#186599" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="404" y="307" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">32</text>
+<rect x="435" y="276" width="52" height="46" rx="2" fill="#a43f3e" stroke="none" stroke-width="1" fill-opacity="1"/>
+<text x="461" y="307" fill="white" font-size="22" font-weight="600" text-anchor="middle">33</text>
+<text x="604" y="257" fill="#147463" font-size="21" font-weight="600" text-anchor="middle">木</text>
+<path d="M494 267L714 267" stroke="#147463" stroke-width="2.4" fill="none"/>
+<rect x="492" y="276" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="518" y="307" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">34</text>
+<rect x="549" y="276" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="575" y="307" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">35</text>
+<rect x="606" y="276" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="632" y="307" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">36</text>
+<rect x="663" y="276" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="689" y="307" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">37</text>
+<text x="746.5" y="257" fill="#527087" font-size="21" font-weight="600" text-anchor="middle">服器</text>
+<path d="M722 267L771 267" stroke="#527087" stroke-width="2.4" fill="none"/>
+<rect x="720" y="276" width="52" height="46" rx="2" fill="#527087" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="746" y="307" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">38</text>
+<text x="148" y="367" fill="#735188" font-size="21" font-weight="600" text-anchor="middle">虫</text>
+<path d="M38 377L258 377" stroke="#735188" stroke-width="2.4" fill="none"/>
+<rect x="36" y="386" width="52" height="46" rx="2" fill="#735188" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="62" y="417" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">39</text>
+<rect x="93" y="386" width="52" height="46" rx="2" fill="#735188" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="119" y="417" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">40</text>
+<rect x="150" y="386" width="52" height="46" rx="2" fill="#735188" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="176" y="417" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">41</text>
+<rect x="207" y="386" width="52" height="46" rx="2" fill="#735188" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="233" y="417" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">42</text>
+<text x="319" y="367" fill="#527087" font-size="21" font-weight="600" text-anchor="middle">鳞</text>
+<path d="M266 377L372 377" stroke="#527087" stroke-width="2.4" fill="none"/>
+<rect x="264" y="386" width="52" height="46" rx="2" fill="#527087" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="290" y="417" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">43</text>
+<rect x="321" y="386" width="52" height="46" rx="2" fill="#527087" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="347" y="417" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">44</text>
+<text x="433" y="367" fill="#186599" font-size="21" font-weight="600" text-anchor="middle">介</text>
+<path d="M380 377L486 377" stroke="#186599" stroke-width="2.4" fill="none"/>
+<rect x="378" y="386" width="52" height="46" rx="2" fill="#186599" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="404" y="417" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">45</text>
+<rect x="435" y="386" width="52" height="46" rx="2" fill="#186599" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="461" y="417" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">46</text>
+<text x="575.5" y="367" fill="#147463" font-size="21" font-weight="600" text-anchor="middle">禽</text>
+<path d="M494 377L657 377" stroke="#147463" stroke-width="2.4" fill="none"/>
+<rect x="492" y="386" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="518" y="417" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">47</text>
+<rect x="549" y="386" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="575" y="417" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">48</text>
+<rect x="606" y="386" width="52" height="46" rx="2" fill="#147463" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="632" y="417" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">49</text>
+<text x="718" y="367" fill="#a9611e" font-size="21" font-weight="600" text-anchor="middle">兽</text>
+<path d="M665 377L771 377" stroke="#a9611e" stroke-width="2.4" fill="none"/>
+<rect x="663" y="386" width="52" height="46" rx="2" fill="#a9611e" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="689" y="417" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">50</text>
+<rect x="720" y="386" width="52" height="46" rx="2" fill="#a9611e" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="746" y="417" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">51</text>
+<text x="803.5" y="367" fill="#527087" font-size="21" font-weight="600" text-anchor="middle">人</text>
+<path d="M779 377L828 377" stroke="#527087" stroke-width="2.4" fill="none"/>
+<rect x="777" y="386" width="52" height="46" rx="2" fill="#527087" stroke="none" stroke-width="1" fill-opacity="0.09"/>
+<text x="803" y="417" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">52</text>
+<rect x="687" y="40" width="32" height="28" rx="2" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<text x="703" y="61" fill="white" font-size="17" font-weight="600" text-anchor="middle">33</text>
+<text x="735" y="61" fill="#a43f3e" font-size="20" font-weight="400" text-anchor="start">“莲藕”条</text>
+</g>
+</svg>

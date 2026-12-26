@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 832 339" role="img" aria-labelledby="t d"><title id="t">2022年全球癌症人群归因分值</title><desc id="d">总体为37.8%，女性为29.7%，男性为45.4%。每组的分母均为对应人群的新发癌症病例数。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="39" y="40" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">可归因于所研究因素的新发病例占比（%）</text>
+<path d="M127 70L127 272" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="127" y="304" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<path d="M243 70L243 272" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="243" y="304" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">10</text>
+<path d="M359 70L359 272" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="359" y="304" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">20</text>
+<path d="M475 70L475 272" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="475" y="304" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">30</text>
+<path d="M591 70L591 272" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="591" y="304" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">40</text>
+<path d="M707 70L707 272" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="707" y="304" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">50</text>
+<text x="100" y="111" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">总体</text>
+<rect x="127" y="86" width="438.48" height="34" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="577.48" y="110" fill="#20354a" font-size="21" font-weight="600" text-anchor="start" stroke="white" stroke-width="5" paint-order="stroke">37.8%</text>
+<text x="100" y="175" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">女性</text>
+<rect x="127" y="150" width="344.52" height="34" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="483.52" y="174" fill="#20354a" font-size="21" font-weight="600" text-anchor="start" stroke="white" stroke-width="5" paint-order="stroke">29.7%</text>
+<text x="100" y="239" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">男性</text>
+<rect x="127" y="214" width="526.64" height="34" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="665.64" y="238" fill="#20354a" font-size="21" font-weight="600" text-anchor="start" stroke="white" stroke-width="5" paint-order="stroke">45.4%</text>
+<path d="M127 272L707 272" stroke="#527087" stroke-width="1.3" fill="none"/>
+</g>
+</svg>

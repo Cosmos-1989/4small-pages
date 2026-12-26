@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 506" role="img" aria-labelledby="t d"><title id="t">两片莲叶之间的一条通气路径</title><desc id="d">气体可经叶柄向下，通过根状茎再经另一叶柄向上排出。箭头示意特定条件下的一条路径。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="water" x2="0" y2="1"><stop offset="0.0" stop-color="#e2f2f8"/><stop offset="1.0" stop-color="#f2f8f9"/></linearGradient><linearGradient id="mud" x2="0" y2="1"><stop offset="0.0" stop-color="#efe4c9"/><stop offset="1.0" stop-color="#f8f3e8"/></linearGradient><linearGradient id="rhizome" x2="0" y2="1"><stop offset="0.0" stop-color="#f3dfaf"/><stop offset="0.5" stop-color="#fff3d7"/><stop offset="1.0" stop-color="#c39b64"/></linearGradient><linearGradient id="leaf250" x2="1" y2="0"><stop offset="0.0" stop-color="#9ac89b"/><stop offset="0.5" stop-color="#5b9e7a"/><stop offset="1.0" stop-color="#8cbb87"/></linearGradient><linearGradient id="leaf603" x2="1" y2="0"><stop offset="0.0" stop-color="#9ac89b"/><stop offset="0.5" stop-color="#5b9e7a"/><stop offset="1.0" stop-color="#8cbb87"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="197" width="822" height="150" rx="2" fill="url(#water)" stroke="none" stroke-width="1"/>
+<path d="M24 197L846 197" stroke="#7cb0c4" stroke-width="1.8" fill="none"/>
+<path d="M24 316 C91 302 163 333 236 316 S326 329 435 313 S640 321 710 315 Q778 311 846 326 V449 H24Z" stroke="#bea77b" stroke-width="1.4" fill="url(#mud)"/>
+<text x="50" y="230" fill="#186599" font-size="20" font-weight="400" text-anchor="start">水</text>
+<text x="50" y="352" fill="#a9611e" font-size="20" font-weight="400" text-anchor="start">泥</text>
+<path d="M277 368 q-28 16 -20 35 t-18 31" stroke="#8e7146" stroke-width="2" fill="none"/>
+<path d="M280 368 q-17 16 -10 35 t-9 31" stroke="#8e7146" stroke-width="2" fill="none"/>
+<path d="M283 368 q-6 16 0 35 t0 31" stroke="#8e7146" stroke-width="2" fill="none"/>
+<path d="M286 368 q5 16 10 35 t9 31" stroke="#8e7146" stroke-width="2" fill="none"/>
+<path d="M289 368 q16 16 20 35 t18 31" stroke="#8e7146" stroke-width="2" fill="none"/>
+<path d="M574 368 q-28 16 -20 35 t-18 31" stroke="#8e7146" stroke-width="2" fill="none"/>
+<path d="M577 368 q-17 16 -10 35 t-9 31" stroke="#8e7146" stroke-width="2" fill="none"/>
+<path d="M580 368 q-6 16 0 35 t0 31" stroke="#8e7146" stroke-width="2" fill="none"/>
+<path d="M583 368 q5 16 10 35 t9 31" stroke="#8e7146" stroke-width="2" fill="none"/>
+<path d="M586 368 q16 16 20 35 t18 31" stroke="#8e7146" stroke-width="2" fill="none"/>
+<path d="M119 355 Q206 329 278 354 Q417 321 579 354 C639 340 702 332 753 355 Q764 362 754 373 Q687 395 580 375 Q434 409 281 375 Q176 395 119 376 Q106 366 119 355Z" stroke="#87683f" stroke-width="1.8" fill="url(#rhizome)"/>
+<ellipse cx="282" cy="364" rx="11" ry="19" fill="#b39364" stroke="#87683f" stroke-width="1.6"/>
+<ellipse cx="580" cy="364" rx="11" ry="19" fill="#b39364" stroke="#87683f" stroke-width="1.6"/>
+<path d="M283 365 C276 269 253 201 251 101" stroke="#36694e" stroke-width="29" fill="none"/>
+<path d="M283 365 C276 269 253 201 251 101" stroke="#92bb80" stroke-width="25" fill="none"/>
+<path d="M283 365 C276 269 253 201 251 101" stroke="#eaf5dd" stroke-width="16" fill="none"/>
+<path d="M580 365 C591 256 609 198 603 100" stroke="#36694e" stroke-width="29" fill="none"/>
+<path d="M580 365 C591 256 609 198 603 100" stroke="#92bb80" stroke-width="25" fill="none"/>
+<path d="M580 365 C591 256 609 198 603 100" stroke="#eaf5dd" stroke-width="16" fill="none"/>
+<g transform="translate(250,102) rotate(-7)">
+<path d="M-133 -12 Q-113 -48 -59 -40 Q-18 -56 11 -42 C62 -55 137 -26 134 -1 Q127 17 90 23 Q58 49 10 34 Q-21 49 -52 32 Q-102 33 -125 16 Q-140 14 -133 -12Z" stroke="#2b6b51" stroke-width="2" fill="url(#leaf250)"/>
+<path d="M0 0 Q-85.09 -3.15 -127 -9" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q-69.68 6.3 -104 18" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q-41.54 10.149999999999999 -62 29" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q-30.150000000000002 -12.6 -45 -36" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q-6.03 11.2 -9 32" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q13.4 -12.25 20 -35" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q34.17 11.2 51 32" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q56.95 -9.45 85 -27" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q77.05000000000001 3.15 115 9" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q85.76 -2.4499999999999997 128 -7" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="0" rx="15" ry="7" fill="#e5e6a1" stroke="#47715c" stroke-width="1.6"/>
+</g>
+<g transform="translate(603,102) rotate(7)">
+<path d="M-133 -12 Q-113 -48 -59 -40 Q-18 -56 11 -42 C62 -55 137 -26 134 -1 Q127 17 90 23 Q58 49 10 34 Q-21 49 -52 32 Q-102 33 -125 16 Q-140 14 -133 -12Z" stroke="#2b6b51" stroke-width="2" fill="url(#leaf603)"/>
+<path d="M0 0 Q-85.09 -3.15 -127 -9" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q-69.68 6.3 -104 18" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q-41.54 10.149999999999999 -62 29" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q-30.150000000000002 -12.6 -45 -36" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q-6.03 11.2 -9 32" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q13.4 -12.25 20 -35" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q34.17 11.2 51 32" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q56.95 -9.45 85 -27" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q77.05000000000001 3.15 115 9" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<path d="M0 0 Q85.76 -2.4499999999999997 128 -7" stroke="#d3eab7" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="0" rx="15" ry="7" fill="#e5e6a1" stroke="#47715c" stroke-width="1.6"/>
+</g>
+<path d="M163 53 L184 99 Q201 117 250 115 C255 173 260 191 267 232" stroke="white" stroke-width="7.5" fill="none"/>
+<path d="M163 53 L184 99 Q201 117 250 115 C255 173 260 191 267 232" stroke="#186599" stroke-width="3.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M270 244 Q282 319 283 364 H424" stroke="white" stroke-width="7.5" fill="none"/>
+<path d="M270 244 Q282 319 283 364 H424" stroke="#186599" stroke-width="3.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M438 364 H580 Q585 302 594 236" stroke="white" stroke-width="7.5" fill="none"/>
+<path d="M438 364 H580 Q585 302 594 236" stroke="#186599" stroke-width="3.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M595 223 Q607 149 603 104 V36" stroke="white" stroke-width="7.5" fill="none"/>
+<path d="M595 223 Q607 149 603 104 V36" stroke="#186599" stroke-width="3.6" fill="none" marker-end="url(#a186599)"/>
+<text x="123" y="40" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">空气进入</text>
+<text x="669" y="34" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">气体排出</text>
+<text x="187" y="264.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">叶柄</text>
+<path d="M197 257H227L287 279" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="287" cy="279" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="661" y="254.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">气道</text>
+<path d="M651 247H637L596 210" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="596" cy="210" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="706" y="155.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">中央区</text>
+<path d="M696 148H687L611 101" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="611" cy="101" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M432 380L432 451" stroke="#527087" stroke-width="1.4" fill="none"/>
+<ellipse cx="432" cy="380" rx="3" ry="3" fill="#20354a" stroke="white" stroke-width="0.8"/>
+<text x="432" y="480" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">根状茎</text>
+<text x="45" y="174" fill="#527087" font-size="19" font-weight="400" text-anchor="start">水面</text>
+</g>
+</svg>

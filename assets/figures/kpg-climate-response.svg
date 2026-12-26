@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 596" role="img" aria-labelledby="t d"><title id="t">撞击后光照与温度的模拟变化</title><desc id="d">曲线按连续365日平均。两种情景下，光合有效辐射均先于地表温度接近之前的水平。两种线形在辐射恢复后多有重合。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M423 30L466 30" stroke="#186599" stroke-width="2.8" fill="none"/>
+<ellipse cx="444" cy="30" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<text x="479" y="37" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">尘、硫与烟炱</text>
+<path d="M663 30L706 30" stroke="#a9611e" stroke-width="2.8" fill="none" stroke-dasharray="7 5"/>
+<rect x="679.6" y="25.6" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<text x="719" y="37" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">仅硅酸盐尘</text>
+<text x="37" y="37" fill="#527087" font-size="21" font-weight="400" text-anchor="start">全球平均值 · 模拟</text>
+<text x="37" y="82" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">光合有效辐射（瓦／平方米）</text>
+<path d="M93 270L828 270" stroke="#527087" stroke-width="1.35" fill="none"/>
+<text x="76" y="276" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M93 238.6L828 238.6" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="76" y="244.6" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M93 207.2L828 207.2" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="76" y="213.2" fill="#527087" font-size="18" font-weight="400" text-anchor="end">40</text>
+<path d="M93 175.8L828 175.8" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="76" y="181.8" fill="#527087" font-size="18" font-weight="400" text-anchor="end">60</text>
+<path d="M93 144.4L828 144.4" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="76" y="150.4" fill="#527087" font-size="18" font-weight="400" text-anchor="end">80</text>
+<path d="M93 113L828 113" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="76" y="119" fill="#527087" font-size="18" font-weight="400" text-anchor="end">100</text>
+<path d="M93 113L93 270" stroke="#527087" stroke-width="1.35" fill="none"/>
+<path d="M117.5 113L117.5 270" stroke="#527087" stroke-width="1.1" fill="none" stroke-dasharray="3 4"/>
+<path d="M93 270L93 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="93" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">前</text>
+<path d="M142 270L142 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="142" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<path d="M191 270L191 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="191" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<path d="M240 270L240 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="240" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">3</text>
+<path d="M289 270L289 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="289" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">4</text>
+<path d="M338 270L338 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="338" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">5</text>
+<path d="M387 270L387 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="387" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">6</text>
+<path d="M436 270L436 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="436" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">7</text>
+<path d="M485 270L485 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="485" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">8</text>
+<path d="M534 270L534 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="534" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">9</text>
+<path d="M583 270L583 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="583" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<path d="M632 270L632 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="632" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">11</text>
+<path d="M681 270L681 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="681" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">12</text>
+<path d="M730 270L730 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="730" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">13</text>
+<path d="M779 270L779 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="779" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">14</text>
+<path d="M828 270L828 275" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="828" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">15</text>
+<path d="M93 130.605 L142 268.354 L191 256.890 L240 176.343 L289 134.498 L338 130.409 L387 130.195 L436 130.365 L485 130.483 L534 130.556 L583 130.603 L632 130.634 L681 130.746 L730 130.668 L779 130.827 L828 130.804" stroke="#a9611e" stroke-width="2.75" fill="none" stroke-dasharray="7 4"/>
+<rect x="88.6" y="126.205" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="137.6" y="263.954" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="186.6" y="252.49" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="235.6" y="171.943" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="284.6" y="130.098" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="333.6" y="126.009" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="382.6" y="125.795" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="431.6" y="125.965" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="480.6" y="126.083" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="529.6" y="126.156" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="578.6" y="126.203" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="627.6" y="126.234" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="676.6" y="126.346" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="725.6" y="126.268" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="774.6" y="126.427" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="823.6" y="126.404" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<path d="M93 130.582 L142 269.291 L191 236.793 L240 150.921 L289 132.529 L338 130.057 L387 130.033 L436 130.242 L485 130.300 L534 130.385 L583 130.517 L632 130.495 L681 130.527 L730 130.572 L779 130.698 L828 130.653" stroke="#186599" stroke-width="2.75" fill="none"/>
+<ellipse cx="93" cy="130.582" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="142" cy="269.291" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="191" cy="236.793" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="240" cy="150.921" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="289" cy="132.529" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="338" cy="130.057" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="387" cy="130.033" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="436" cy="130.242" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="485" cy="130.3" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="534" cy="130.385" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="583" cy="130.517" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="632" cy="130.495" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="681" cy="130.527" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="730" cy="130.572" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="779" cy="130.698" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="828" cy="130.653" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<text x="37" y="340" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">地表温度（摄氏度）</text>
+<path d="M93 528L828 528" stroke="#527087" stroke-width="1.35" fill="none"/>
+<text x="76" y="534" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M93 496.6L828 496.6" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="76" y="502.6" fill="#527087" font-size="18" font-weight="400" text-anchor="end">4</text>
+<path d="M93 465.2L828 465.2" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="76" y="471.2" fill="#527087" font-size="18" font-weight="400" text-anchor="end">8</text>
+<path d="M93 433.8L828 433.8" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="76" y="439.8" fill="#527087" font-size="18" font-weight="400" text-anchor="end">12</text>
+<path d="M93 402.4L828 402.4" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="76" y="408.4" fill="#527087" font-size="18" font-weight="400" text-anchor="end">16</text>
+<path d="M93 371L828 371" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="76" y="377" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M93 371L93 528" stroke="#527087" stroke-width="1.35" fill="none"/>
+<path d="M117.5 371L117.5 528" stroke="#527087" stroke-width="1.1" fill="none" stroke-dasharray="3 4"/>
+<path d="M93 528L93 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="93" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">前</text>
+<path d="M142 528L142 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="142" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<path d="M191 528L191 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="191" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<path d="M240 528L240 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="240" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">3</text>
+<path d="M289 528L289 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="289" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">4</text>
+<path d="M338 528L338 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="338" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">5</text>
+<path d="M387 528L387 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="387" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">6</text>
+<path d="M436 528L436 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="436" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">7</text>
+<path d="M485 528L485 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="485" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">8</text>
+<path d="M534 528L534 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="534" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">9</text>
+<path d="M583 528L583 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="583" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<path d="M632 528L632 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="632" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">11</text>
+<path d="M681 528L681 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="681" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">12</text>
+<path d="M730 528L730 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="730" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">13</text>
+<path d="M779 528L779 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="779" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">14</text>
+<path d="M828 528L828 533" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="828" y="553" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">15</text>
+<path d="M93 398.777 L142 433.371 L191 459.959 L240 454.922 L289 444.068 L338 433.942 L387 426.064 L436 419.986 L485 415.008 L534 410.996 L583 407.622 L632 405.140 L681 403.077 L730 401.443 L779 399.925 L828 398.857" stroke="#a9611e" stroke-width="2.75" fill="none" stroke-dasharray="7 4"/>
+<rect x="88.6" y="394.377" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="137.6" y="428.971" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="186.6" y="455.559" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="235.6" y="450.522" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="284.6" y="439.668" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="333.6" y="429.542" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="382.6" y="421.664" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="431.6" y="415.586" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="480.6" y="410.608" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="529.6" y="406.596" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="578.6" y="403.222" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="627.6" y="400.74" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="676.6" y="398.677" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="725.6" y="397.043" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="774.6" y="395.525" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<rect x="823.6" y="394.457" width="8.8" height="8.8" rx="0" fill="white" stroke="#a9611e" stroke-width="2.3"/>
+<path d="M93 398.781 L142 470.959 L191 495.506 L240 470.509 L289 455.950 L338 444.186 L387 434.730 L436 426.946 L485 421.129 L534 416.083 L583 412.486 L632 408.879 L681 406.375 L730 404.023 L779 402.289 L828 400.633" stroke="#186599" stroke-width="2.75" fill="none"/>
+<ellipse cx="93" cy="398.781" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="142" cy="470.959" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="191" cy="495.506" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="240" cy="470.509" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="289" cy="455.95" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="338" cy="444.186" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="387" cy="434.73" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="436" cy="426.946" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="485" cy="421.129" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="534" cy="416.083" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="583" cy="412.486" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="632" cy="408.879" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="681" cy="406.375" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="730" cy="404.023" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="779" cy="402.289" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<ellipse cx="828" cy="400.633" rx="4.3" ry="4.3" fill="#186599" stroke="white" stroke-width="1.1"/>
+<text x="463" y="583" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">撞击后年段</text>
+</g>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 359" role="img" aria-labelledby="t d"><title id="t">院前医疗急救时间记录示例</title><desc id="d">假想记录。派车、抵达现场和接触患者分别发生于第2、10、13分钟。第35分钟在医院交接。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="80" y="117" width="40" height="22" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<rect x="120" y="117" width="160" height="22" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="280" y="117" width="60" height="22" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<rect x="340" y="117" width="200" height="22" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="540" y="117" width="240" height="22" rx="0" fill="#735188" stroke="none" stroke-width="1"/>
+<path d="M80 128L80 94" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<ellipse cx="80" cy="128" rx="5.5" ry="5.5" fill="#20354a" stroke="white" stroke-width="1.5"/>
+<text x="80" y="50" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">接听呼救</text>
+<text x="80" y="79" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">0 分钟</text>
+<path d="M120 128L120 164" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<ellipse cx="120" cy="128" rx="5.5" ry="5.5" fill="#20354a" stroke="white" stroke-width="1.5"/>
+<text x="120" y="189" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">派车</text>
+<text x="120" y="218" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">2 分钟</text>
+<path d="M280 128L280 94" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<ellipse cx="280" cy="128" rx="5.5" ry="5.5" fill="#20354a" stroke="white" stroke-width="1.5"/>
+<text x="280" y="50" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">到达现场</text>
+<text x="280" y="79" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">10 分钟</text>
+<path d="M340 128L340 164" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<ellipse cx="340" cy="128" rx="5.5" ry="5.5" fill="#20354a" stroke="white" stroke-width="1.5"/>
+<text x="340" y="189" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">接触患者</text>
+<text x="340" y="218" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">13 分钟</text>
+<path d="M540 128L540 94" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<ellipse cx="540" cy="128" rx="5.5" ry="5.5" fill="#20354a" stroke="white" stroke-width="1.5"/>
+<text x="540" y="50" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">离开现场</text>
+<text x="540" y="79" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">23 分钟</text>
+<path d="M780 128L780 164" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<ellipse cx="780" cy="128" rx="5.5" ry="5.5" fill="#20354a" stroke="white" stroke-width="1.5"/>
+<text x="780" y="189" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">医院交接</text>
+<text x="780" y="218" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">35 分钟</text>
+<path d="M80 265L780 265" stroke="#527087" stroke-width="1.6" fill="none"/>
+<path d="M80 265L80 274" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="80" y="297" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<path d="M100 265L100 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M120 265L120 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M140 265L140 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M160 265L160 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M180 265L180 274" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="180" y="297" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">5</text>
+<path d="M200 265L200 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M220 265L220 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M240 265L240 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M260 265L260 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M280 265L280 274" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="280" y="297" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">10</text>
+<path d="M300 265L300 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M320 265L320 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M340 265L340 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M360 265L360 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M380 265L380 274" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="380" y="297" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">15</text>
+<path d="M400 265L400 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M420 265L420 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M440 265L440 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M460 265L460 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M480 265L480 274" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="480" y="297" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">20</text>
+<path d="M500 265L500 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M520 265L520 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M540 265L540 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M560 265L560 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M580 265L580 274" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="580" y="297" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">25</text>
+<path d="M600 265L600 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M620 265L620 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M640 265L640 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M660 265L660 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M680 265L680 274" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="680" y="297" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">30</text>
+<path d="M700 265L700 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M720 265L720 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M740 265L740 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M760 265L760 269" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M780 265L780 274" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="780" y="297" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">35</text>
+<text x="430" y="335" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">自接听呼救起经过的时间（分钟）</text>
+</g>
+</svg>

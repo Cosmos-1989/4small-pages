@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 396" role="img" aria-labelledby="t d"><title id="t">固定金额与等均值风险</title><desc id="d">确定情形下金额为两千元。不确定情形下可得一千元或三千元，二者等可能。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="37" y="42" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">下期可用金额（元）</text>
+<path d="M463 51L463 323" stroke="#9e6174" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<text x="463" y="38" fill="#85465a" font-size="21" font-weight="400" text-anchor="middle">期望值 2000</text>
+<path d="M191 111L735 111" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="136" y="118" fill="#147463" font-size="22" font-weight="600" text-anchor="end">确定</text>
+<ellipse cx="463" cy="111" rx="8" ry="8" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="431" y="68" width="64" height="29" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="463" y="89" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">2000</text>
+<rect x="431.5" y="129" width="63" height="29" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="463" y="150" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">概率 1</text>
+<path d="M191 252L735 252" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="136" y="259" fill="#186599" font-size="22" font-weight="600" text-anchor="end">不确定</text>
+<ellipse cx="327" cy="252" rx="8" ry="8" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="295" y="209" width="64" height="29" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="327" y="230" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">1000</text>
+<rect x="286" y="270" width="82" height="29" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="327" y="291" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">概率 1/2</text>
+<ellipse cx="599" cy="252" rx="8" ry="8" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="567" y="209" width="64" height="29" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="599" y="230" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">3000</text>
+<rect x="558" y="270" width="82" height="29" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="599" y="291" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">概率 1/2</text>
+<path d="M191 323L735 323" stroke="#527087" stroke-width="1.6" fill="none"/>
+<path d="M191 323L191 331" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="191" y="355" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<path d="M327 323L327 331" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="327" y="355" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">1000</text>
+<path d="M463 323L463 331" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="463" y="355" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">2000</text>
+<path d="M599 323L599 331" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="599" y="355" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">3000</text>
+<path d="M735 323L735 331" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="735" y="355" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">4000</text>
+</g>
+</svg>

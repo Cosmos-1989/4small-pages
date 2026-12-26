@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 387" role="img" aria-labelledby="t d"><title id="t">缝叶吸蜜鸟卵的孵化结局</title><desc id="d">全部卵中有1438枚未孵出。仅在这部分卵中，约83%发生了胚胎死亡，约17%未受精。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="60" y="42" fill="#20354a" font-size="23" font-weight="600" text-anchor="start">全部卵</text>
+<text x="780" y="42" fill="#527087" font-size="20" font-weight="400" text-anchor="end">共 4371 枚</text>
+<path d="M543.1297185998627 123 H780 V236 H60Z" stroke="none" stroke-width="0" fill="#f5efe6"/>
+<path d="M543.13 123L60 236" stroke="#a9611e" stroke-width="1.3" fill="none" stroke-dasharray="5 6"/>
+<path d="M780 123L780 236" stroke="#a9611e" stroke-width="1.3" fill="none" stroke-dasharray="5 6"/>
+<text x="767" y="190" fill="#a9611e" font-size="21" font-weight="400" text-anchor="end">只看未孵出的卵</text>
+<text x="60" y="177" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">失败原因的估计构成</text>
+<rect x="60" y="63" width="483.13" height="60" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="301.565" y="101" fill="white" font-size="22" font-weight="600" text-anchor="middle">孵出  2933 枚</text>
+<rect x="543.13" y="63" width="236.87" height="60" rx="0" fill="#965423" stroke="none" stroke-width="1"/>
+<text x="661.565" y="101" fill="white" font-size="22" font-weight="600" text-anchor="middle">未孵出  1438 枚</text>
+<path d="M543.13 63L543.13 123" stroke="white" stroke-width="2" fill="none"/>
+<rect x="60" y="236" width="597.6" height="60" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="358.8" y="274" fill="white" font-size="22" font-weight="600" text-anchor="middle">胚胎死亡  约 83%</text>
+<rect x="657.6" y="236" width="122.4" height="60" rx="0" fill="#85547a" stroke="none" stroke-width="1"/>
+<text x="718.8" y="274" fill="white" font-size="22" font-weight="600" text-anchor="middle">约 17%</text>
+<path d="M657.6 236L657.6 296" stroke="white" stroke-width="2" fill="none"/>
+<path d="M718.8 296L718.8 320" stroke="#85547a" stroke-width="1.7" fill="none"/>
+<text x="718.8" y="347" fill="#85547a" font-size="21" font-weight="400" text-anchor="middle">未受精</text>
+<text x="60" y="346" fill="#527087" font-size="20" font-weight="400" text-anchor="start">分母为 1438 枚</text>
+</g>
+</svg>

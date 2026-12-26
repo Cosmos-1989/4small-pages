@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 892 530" role="img" aria-labelledby="t d"><title id="t">撞击坑峰环钻孔中的薄层</title><desc id="d">浅绿色泥灰岩约三厘米厚。铱质量分数接近十亿分之一的区间约五厘米厚，包括下伏过渡层顶部。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><pattern id="marl" width="17" height="13" patternUnits="userSpaceOnUse">
+<rect width="17" height="13" fill="#b3d4c7"/><path d="M0 4H9M8 10H16" stroke="#659a90" stroke-width="1.3"/></pattern>
+<pattern id="breccia" width="43" height="39" patternUnits="userSpaceOnUse">
+<rect width="43" height="39" fill="#a0978c"/><path d="M2 2L19 8L11 15L3 13Z M21 19L30 7L41 7L37 18L24 22Z M6 26L16 21L25 35L7 36Z M32 30L41 24L40 37Z" fill="#d9d3bd" stroke="#695f54" stroke-width="1.3"/></pattern>
+<pattern id="graded" width="32" height="18" patternUnits="userSpaceOnUse">
+<rect width="32" height="18" fill="#d4b88d"/><path d="M0 3H32 M0 12H20" stroke="#9f764b" stroke-width="1.2"/><circle cx="24" cy="8" r="1.5" fill="#916941"/></pattern>
+<pattern id="lime" width="54" height="24" patternUnits="userSpaceOnUse">
+<rect width="54" height="24" fill="#f8f5e9"/><path d="M0 0H54M0 12H54M16 0V12M43 12V24" stroke="#c9bda0" stroke-width="1.2"/></pattern></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="28" y="39" fill="#20354a" font-size="23" font-weight="600" text-anchor="start">岩芯层序</text>
+<text x="444" y="39" fill="#20354a" font-size="23" font-weight="600" text-anchor="start">界面附近的局部放大</text>
+<text x="28" y="72" fill="#527087" font-size="19" font-weight="400" text-anchor="start">海底以下深度（米）</text>
+<text x="444" y="72" fill="#527087" font-size="19" font-weight="400" text-anchor="start">海底以下深度（米）</text>
+<rect x="125" y="105" width="99" height="77.5" rx="0" fill="url(#lime)" stroke="#20354a" stroke-width="1.1"/>
+<rect x="125" y="182.5" width="99" height="7.5" rx="0" fill="url(#marl)" stroke="#20354a" stroke-width="1.1"/>
+<rect x="125" y="190" width="99" height="187.5" rx="0" fill="url(#graded)" stroke="#20354a" stroke-width="1.1"/>
+<rect x="125" y="377.5" width="99" height="87.5" rx="0" fill="url(#breccia)" stroke="#20354a" stroke-width="1.1"/>
+<path d="M125 105.0 L112 105.0 H106" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="101" y="111" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">616.24</text>
+<path d="M125 182.5 L112 172.5 H106" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="101" y="178.5" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">616.55</text>
+<path d="M125 190.0 L112 203.0 H106" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="101" y="209" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">616.58</text>
+<path d="M125 377.5 L112 377.5 H106" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="101" y="383.5" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">617.33</text>
+<path d="M125 465.0 L112 465.0 H106" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="101" y="471" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">617.68</text>
+<rect x="120" y="175" width="109" height="30" rx="0" fill="none" stroke="#186599" stroke-width="2.5"/>
+<path d="M229 175L394 105" stroke="#186599" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+<path d="M229 205L394 465" stroke="#186599" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+<path d="M396 105L396 465" stroke="#186599" stroke-width="1.2" fill="none"/>
+<rect x="519" y="105" width="112" height="90" rx="0" fill="url(#lime)" stroke="#20354a" stroke-width="1.1"/>
+<rect x="519" y="195" width="112" height="90" rx="0" fill="url(#marl)" stroke="#20354a" stroke-width="1.1"/>
+<rect x="519" y="285" width="112" height="180" rx="0" fill="url(#graded)" stroke="#20354a" stroke-width="1.1"/>
+<path d="M519 105 L506 105 H500" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="495" y="111" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">616.52</text>
+<path d="M519 195 L506 195 H500" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="495" y="201" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">616.55</text>
+<path d="M519 285 L506 285 H500" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="495" y="291" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">616.58</text>
+<path d="M519 345 L506 345 H500" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="495" y="351" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">616.60</text>
+<path d="M519 465 L506 465 H500" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="495" y="471" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">616.64</text>
+<text x="651" y="150" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">白色灰岩</text>
+<text x="651" y="246" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">灰绿色泥灰岩</text>
+<text x="651" y="418" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">过渡层</text>
+<path d="M808 195 H823 V345 H808" stroke="#a43f3e" stroke-width="3" fill="none"/>
+<path d="M620 195L807 195" stroke="#a43f3e" stroke-width="1.75" fill="none" stroke-dasharray="5 4"/>
+<path d="M620 345L807 345" stroke="#a43f3e" stroke-width="1.75" fill="none" stroke-dasharray="5 4"/>
+<text x="739" y="323" fill="#a43f3e" font-size="19" font-weight="600" text-anchor="middle">富铱段约 5 厘米</text>
+<rect x="140" y="118" width="68" height="52" rx="1" fill="#fdfaf1" stroke="none" stroke-width="1"/>
+<text x="174" y="139" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">白色</text>
+<text x="174" y="162" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">灰岩</text>
+<rect x="131" y="273" width="86" height="34" rx="1" fill="#fbf5e9" stroke="none" stroke-width="1"/>
+<text x="174" y="297" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">过渡层</text>
+<rect x="138" y="389" width="73" height="60" rx="1" fill="#fbf5e9" stroke="none" stroke-width="1"/>
+<text x="174" y="412.365" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">撞击</text>
+<text x="174" y="437.635" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">角砾岩</text>
+<text x="446" y="508" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">纵向比例尺不同，深度向下增加</text>
+</g>
+</svg>

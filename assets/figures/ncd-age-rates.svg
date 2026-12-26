@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 478" role="img" aria-labelledby="t d"><title id="t">非传染性疾病粗死亡率及标化死亡率</title><desc id="d">粗死亡率由534.6升至748.0，标化死亡率由967.5降至575.5。单位为每10万人，线段表示95%不确定区间。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="32" y="39" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">每 10 万人口死亡数</text>
+<path d="M498 31L563 31" stroke="#527087" stroke-width="2.5" fill="none"/>
+<ellipse cx="530" cy="31" rx="5.6" ry="5.6" fill="#527087" stroke="white" stroke-width="1.3"/>
+<text x="578" y="39" fill="#527087" font-size="20" font-weight="400" text-anchor="start">95% 不确定区间</text>
+<path d="M152 79L152 412" stroke="#527087" stroke-width="1.3" fill="none"/>
+<text x="152" y="441" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<path d="M258 79L258 412" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="258" y="441" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">200</text>
+<path d="M364 79L364 412" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="364" y="441" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">400</text>
+<path d="M470 79L470 412" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="470" y="441" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">600</text>
+<path d="M576 79L576 412" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="576" y="441" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">800</text>
+<path d="M682 79L682 412" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="682" y="441" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">1000</text>
+<path d="M788 79L788 412" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="788" y="441" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">1200</text>
+<path d="M152 412L788 412" stroke="#527087" stroke-width="1.3" fill="none"/>
+<text x="30" y="98" fill="#147463" font-size="21" font-weight="600" text-anchor="start">粗死亡率</text>
+<text x="30" y="267" fill="#186599" font-size="21" font-weight="600" text-anchor="start" stroke="white" stroke-width="6" paint-order="stroke">年龄标准化死亡率</text>
+<text x="125" y="151" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">1990 年</text>
+<path d="M407.142 144L464.647 144" stroke="#147463" stroke-width="3.6" fill="none"/>
+<path d="M407.142 137L407.142 151" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M464.647 137L464.647 151" stroke="#147463" stroke-width="2" fill="none"/>
+<ellipse cx="435.338" cy="144" rx="7.8" ry="7.8" fill="#147463" stroke="white" stroke-width="1.8"/>
+<text x="480.647" y="151" fill="#147463" font-size="20" font-weight="600" text-anchor="start" stroke="white" stroke-width="5" paint-order="stroke">534.6</text>
+<text x="125" y="207" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">2021 年</text>
+<path d="M489.08 200L607.111 200" stroke="#147463" stroke-width="3.6" fill="none"/>
+<path d="M489.08 193L489.08 207" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M607.111 193L607.111 207" stroke="#147463" stroke-width="2" fill="none"/>
+<ellipse cx="548.44" cy="200" rx="7.8" ry="7.8" fill="#147463" stroke="white" stroke-width="1.8"/>
+<text x="623.111" y="207" fill="#147463" font-size="20" font-weight="600" text-anchor="start" stroke="white" stroke-width="5" paint-order="stroke">748.0</text>
+<text x="125" y="320" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">1990 年</text>
+<path d="M619.036 313L710.726 313" stroke="#186599" stroke-width="3.6" fill="none"/>
+<path d="M619.036 306L619.036 320" stroke="#186599" stroke-width="2" fill="none"/>
+<path d="M710.726 306L710.726 320" stroke="#186599" stroke-width="2" fill="none"/>
+<ellipse cx="664.775" cy="313" rx="7.8" ry="7.8" fill="#186599" stroke="white" stroke-width="1.8"/>
+<text x="726.726" y="320" fill="#186599" font-size="20" font-weight="600" text-anchor="start" stroke="white" stroke-width="5" paint-order="stroke">967.5</text>
+<text x="125" y="376" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">2021 年</text>
+<path d="M413.502 369L500.157 369" stroke="#186599" stroke-width="3.6" fill="none"/>
+<path d="M413.502 362L413.502 376" stroke="#186599" stroke-width="2" fill="none"/>
+<path d="M500.157 362L500.157 376" stroke="#186599" stroke-width="2" fill="none"/>
+<ellipse cx="457.015" cy="369" rx="7.8" ry="7.8" fill="#186599" stroke="white" stroke-width="1.8"/>
+<text x="516.157" y="376" fill="#186599" font-size="20" font-weight="600" text-anchor="start" stroke="white" stroke-width="5" paint-order="stroke">575.5</text>
+</g>
+</svg>

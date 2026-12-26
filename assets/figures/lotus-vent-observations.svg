@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 806 386" role="img" aria-labelledby="t d"><title id="t">莲叶中央区的气体排出</title><desc id="d">观测中叶片排气比例在八时、十四时和十八时依次为53%、13%和47%。横轴按时刻间隔排列。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="44" y="43" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">测得中央区向外排气的叶片比例（%）</text>
+<path d="M86 304L750 304" stroke="#527087" stroke-width="1.2" fill="none"/>
+<text x="69" y="310" fill="#527087" font-size="20" font-weight="400" text-anchor="end">0</text>
+<path d="M86 247.75L750 247.75" stroke="#dce6ec" stroke-width="1.2" fill="none"/>
+<text x="69" y="253.75" fill="#527087" font-size="20" font-weight="400" text-anchor="end">15</text>
+<path d="M86 191.5L750 191.5" stroke="#dce6ec" stroke-width="1.2" fill="none"/>
+<text x="69" y="197.5" fill="#527087" font-size="20" font-weight="400" text-anchor="end">30</text>
+<path d="M86 135.25L750 135.25" stroke="#dce6ec" stroke-width="1.2" fill="none"/>
+<text x="69" y="141.25" fill="#527087" font-size="20" font-weight="400" text-anchor="end">45</text>
+<path d="M86 79L750 79" stroke="#dce6ec" stroke-width="1.2" fill="none"/>
+<text x="69" y="85" fill="#527087" font-size="20" font-weight="400" text-anchor="end">60</text>
+<path d="M108 304L108 310" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="108" y="337" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">8</text>
+<path d="M230 304L230 310" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="230" y="337" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">10</text>
+<path d="M352 304L352 310" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="352" y="337" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">12</text>
+<path d="M474 304L474 310" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="474" y="337" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">14</text>
+<path d="M596 304L596 310" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="596" y="337" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">16</text>
+<path d="M718 304L718 310" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="718" y="337" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">18</text>
+<text x="407" y="372" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">观测时刻（时）</text>
+<path d="M108 105.25L108 304" stroke="#afd6ce" stroke-width="3.2" fill="none"/>
+<ellipse cx="108" cy="105.25" rx="7.8" ry="7.8" fill="#147463" stroke="white" stroke-width="1.2"/>
+<text x="128" y="112.25" fill="#147463" font-size="21" font-weight="600" text-anchor="start">53%</text>
+<path d="M474 255.25L474 304" stroke="#afd6ce" stroke-width="3.2" fill="none"/>
+<ellipse cx="474" cy="255.25" rx="7.8" ry="7.8" fill="#147463" stroke="white" stroke-width="1.2"/>
+<text x="494" y="262.25" fill="#147463" font-size="21" font-weight="600" text-anchor="start">13%</text>
+<path d="M718 127.75L718 304" stroke="#afd6ce" stroke-width="3.2" fill="none"/>
+<ellipse cx="718" cy="127.75" rx="7.8" ry="7.8" fill="#147463" stroke="white" stroke-width="1.2"/>
+<text x="698" y="134.75" fill="#147463" font-size="21" font-weight="600" text-anchor="end">47%</text>
+</g>
+</svg>
