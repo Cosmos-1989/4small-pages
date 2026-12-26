@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">工业增长率（%）与各项计划的制定年份</title><desc id="d">各列对应六项不同的经济计划，计划覆盖的年份相互重叠。前五项计划实际工业增长高于目标，后一项低于目标。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">工业增长率（%）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">各项计划的制定年份</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 308.6L780 308.6" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 308.6L92 308.6" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="315.6" fill="#527087" font-size="18" font-weight="400" text-anchor="end">4</text>
+<path d="M92 253.2L780 253.2" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 253.2L92 253.2" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="260.2" fill="#527087" font-size="18" font-weight="400" text-anchor="end">8</text>
+<path d="M92 197.8L780 197.8" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 197.8L92 197.8" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="204.8" fill="#527087" font-size="18" font-weight="400" text-anchor="end">12</text>
+<path d="M92 142.4L780 142.4" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 142.4L92 142.4" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="149.4" fill="#527087" font-size="18" font-weight="400" text-anchor="end">16</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M149.33 364L149.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="149.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1955年</text>
+<path d="M264 364L264 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="264" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1957年</text>
+<path d="M378.67 364L378.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="378.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1960年</text>
+<path d="M493.33 364L493.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="493.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1965年</text>
+<path d="M608 364L608 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="608" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1967年</text>
+<path d="M722.67 364L722.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="722.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1970年</text>
+<text x="785" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="end">实绩</text>
+<rect x="710" y="23" width="27" height="15" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="150.17" y="147.94" width="39.6" height="216.06" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="169.97" y="133.94" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">15.6</text>
+<rect x="264.84" y="177.02" width="39.6" height="186.98" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="284.64" y="163.02" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">13.5</text>
+<rect x="379.51" y="172.87" width="39.6" height="191.13" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="399.31" y="158.87" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">13.8</text>
+<rect x="494.17" y="175.64" width="39.6" height="188.36" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="513.97" y="161.64" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">13.6</text>
+<rect x="608.84" y="181.18" width="39.6" height="182.82" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="628.64" y="167.18" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">13.2</text>
+<rect x="723.51" y="314.14" width="39.6" height="49.86" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="743.31" y="300.14" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">3.6</text>
+<text x="682" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">计划目标</text>
+<rect x="571" y="23" width="27" height="15" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="108.89" y="261.51" width="39.6" height="102.49" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="128.69" y="247.51" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">7.4</text>
+<rect x="223.56" y="250.43" width="39.6" height="113.57" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="243.36" y="236.43" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">8.2</text>
+<rect x="338.23" y="218.57" width="39.6" height="145.43" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="358.03" y="204.57" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">10.5</text>
+<rect x="452.89" y="226.88" width="39.6" height="137.12" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="472.69" y="212.88" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">9.9</text>
+<rect x="567.56" y="222.73" width="39.6" height="141.27" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="587.36" y="208.73" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">10.2</text>
+<rect x="682.23" y="192.26" width="39.6" height="171.74" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="702.03" y="178.26" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">12.4</text>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 408" role="img" aria-labelledby="t d"><title id="t">成人突然倒地后的识别和响应</title><desc id="d">确认现场安全，若成人无反应、无正常呼吸或仅有濒死喘息，立即呼救、开始胸外按压并尽快使用自动体外除颤器。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="66" cy="66" rx="9" ry="9" fill="white" stroke="#147463" stroke-width="2.3"/>
+<ellipse cx="66" cy="66" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="108" y="73.14" fill="#147463" font-size="21" font-weight="600" text-anchor="start">安全与识别</text>
+<text x="362" y="59.5" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">确认现场安全。成人无反应且没有正常呼吸</text>
+<text x="362" y="86.1" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">或只有濒死喘息，按心搏骤停处理</text>
+<path d="M66 81L66 142" stroke="#147463" stroke-width="2.15" fill="none" marker-end="url(#a147463)"/>
+<path d="M105 112L812 112" stroke="#dce6ec" stroke-width="1.25" fill="none"/>
+<ellipse cx="66" cy="158" rx="9" ry="9" fill="white" stroke="#147463" stroke-width="2.3"/>
+<ellipse cx="66" cy="158" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="108" y="165.14" fill="#147463" font-size="21" font-weight="600" text-anchor="start">呼救</text>
+<text x="362" y="151.5" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">立即呼叫急救，中国大陆拨打 120</text>
+<text x="362" y="178.1" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">请旁人取自动体外除颤器（AED）</text>
+<path d="M66 173L66 234" stroke="#147463" stroke-width="2.15" fill="none" marker-end="url(#a147463)"/>
+<path d="M105 204L812 204" stroke="#dce6ec" stroke-width="1.25" fill="none"/>
+<ellipse cx="66" cy="250" rx="9" ry="9" fill="white" stroke="#147463" stroke-width="2.3"/>
+<ellipse cx="66" cy="250" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="108" y="257.14" fill="#147463" font-size="21" font-weight="600" text-anchor="start">心肺复苏</text>
+<text x="362" y="243.5" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">立即开始胸外按压，尽量减少中断</text>
+<text x="362" y="270.1" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">按受训内容和调度指导施救</text>
+<path d="M66 265L66 326" stroke="#147463" stroke-width="2.15" fill="none" marker-end="url(#a147463)"/>
+<path d="M105 296L812 296" stroke="#dce6ec" stroke-width="1.25" fill="none"/>
+<ellipse cx="66" cy="342" rx="9" ry="9" fill="white" stroke="#147463" stroke-width="2.3"/>
+<ellipse cx="66" cy="342" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="108" y="349.14" fill="#147463" font-size="21" font-weight="600" text-anchor="start">尽早除颤</text>
+<text x="362" y="335.825" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">设备到达后按语音提示使用</text>
+<text x="362" y="361.095" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">分析心律和电击时无人接触患者，随后尽快恢复按压</text>
+</g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 407" role="img" aria-labelledby="t d"><title id="t">生境斑块之间的连通</title><desc id="d">核心生境的大小和位置相同，比较彼此隔离、连续廊道与间隔较小的中继生境。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="148" y="45" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">隔离</text>
+<rect x="27" y="77" width="242" height="251" rx="6" fill="#f4ecdf" stroke="none" stroke-width="1"/>
+<ellipse cx="79" cy="145" rx="41" ry="61" fill="#77b79a" stroke="#147463" stroke-width="1.6"/>
+<ellipse cx="64" cy="131" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="94" cy="120" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="84" cy="160" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="60" cy="163" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="93" cy="183" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="217" cy="255" rx="41" ry="61" fill="#77b79a" stroke="#147463" stroke-width="1.6"/>
+<ellipse cx="202" cy="241" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="232" cy="230" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="222" cy="270" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="198" cy="273" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="231" cy="293" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="417" y="45" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">廊道相接</text>
+<rect x="296" y="77" width="242" height="251" rx="6" fill="#f4ecdf" stroke="none" stroke-width="1"/>
+<path d="M343 157L486 247" stroke="#147463" stroke-width="22" fill="none"/>
+<ellipse cx="348" cy="145" rx="41" ry="61" fill="#77b79a" stroke="#147463" stroke-width="1.6"/>
+<ellipse cx="333" cy="131" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="363" cy="120" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="353" cy="160" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="329" cy="163" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="362" cy="183" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="486" cy="255" rx="41" ry="61" fill="#77b79a" stroke="#147463" stroke-width="1.6"/>
+<ellipse cx="471" cy="241" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="501" cy="230" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="491" cy="270" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="467" cy="273" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="500" cy="293" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<path d="M361 155L468 242" stroke="#20354a" stroke-width="2" fill="none" marker-end="url(#a20354a)" marker-start="url(#a20354a)" stroke-dasharray="6 4"/>
+<text x="686" y="45" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">踏脚石斑块</text>
+<rect x="565" y="77" width="242" height="251" rx="6" fill="#f4ecdf" stroke="none" stroke-width="1"/>
+<ellipse cx="664" cy="187" rx="14" ry="14" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="708" cy="217" rx="14" ry="14" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="617" cy="145" rx="41" ry="61" fill="#77b79a" stroke="#147463" stroke-width="1.6"/>
+<ellipse cx="602" cy="131" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="632" cy="120" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="622" cy="160" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="598" cy="163" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="631" cy="183" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="755" cy="255" rx="41" ry="61" fill="#77b79a" stroke="#147463" stroke-width="1.6"/>
+<ellipse cx="740" cy="241" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="770" cy="230" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="760" cy="270" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="736" cy="273" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="769" cy="293" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<path d="M630 155L737 242" stroke="#20354a" stroke-width="2" fill="none" marker-end="url(#a20354a)" marker-start="url(#a20354a)" stroke-dasharray="6 4"/>
+<text x="420" y="378" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">黑点代表个体，虚线代表可能的迁移通道。</text>
+</g>
+</svg>

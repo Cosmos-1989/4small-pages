@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" role="img" aria-labelledby="t d"><title id="t">一个假想的二代家系</title><desc id="d">双亲均不表现目标性状，三名子女中的一名女儿表现目标性状。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="90" y="99" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">Ⅰ</text>
+<text x="90" y="270" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">Ⅱ</text>
+<rect x="285" y="63" width="54" height="54" rx="0" fill="white" stroke="#20354a" stroke-width="2.3"/>
+<text x="312" y="153" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<ellipse cx="560" cy="90" rx="28" ry="28" fill="white" stroke="#20354a" stroke-width="2.3"/>
+<text x="560" y="153" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<path d="M340 90H531M437 90V189M226 189H649M226 189V239M437 189V239M649 189V239" stroke="#20354a" stroke-width="2" fill="none"/>
+<ellipse cx="226" cy="267" rx="28" ry="28" fill="#147463" stroke="#20354a" stroke-width="2.3"/>
+<text x="226" y="330" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<rect x="410" y="240" width="54" height="54" rx="0" fill="white" stroke="#20354a" stroke-width="2.3"/>
+<text x="437" y="330" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<ellipse cx="649" cy="267" rx="28" ry="28" fill="white" stroke="#20354a" stroke-width="2.3"/>
+<text x="649" y="330" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">3</text>
+<text x="420" y="379" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">方形表示男性，圆形表示女性，实心表示具有所观察的表型。</text>
+</g>
+</svg>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 345" role="img" aria-labelledby="t d"><title id="t">外液张力与动物细胞体积</title><desc id="d">只考虑不能穿膜的溶质。外液低渗时水净移入细胞，高渗时水净移出细胞，等渗时双向水量相抵。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="62" width="246" height="203" rx="6" fill="#edf5fb" stroke="none" stroke-width="1"/>
+<text x="147" y="36" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">低渗外液</text>
+<ellipse cx="147" cy="159" rx="90" ry="80" fill="#ffdbcf" stroke="#a43f3e" stroke-width="2.6"/>
+<ellipse cx="189.3" cy="162" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="176.911" cy="194.467" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="147" cy="210.4" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="117.089" cy="200.467" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="104.7" cy="156" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="117.089" cy="117.533" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="147" cy="107.6" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="176.911" cy="117.533" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="167.7" cy="156" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="161.637" cy="174.445" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="147" cy="173.6" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="132.363" cy="168.445" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="83" cy="238" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="226" cy="227" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="256" cy="245" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="231" cy="246" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="257" cy="86" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="67" cy="239" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="44" cy="165" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="196" cy="246" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="52" cy="110" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="36" cy="86" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="257" cy="121" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="209" cy="239" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="38" cy="195" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M33 157L91 157" stroke="#186599" stroke-width="3" fill="none" marker-end="url(#a186599)"/>
+<text x="147" y="304" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">净吸水，体积增大</text>
+<rect x="297" y="62" width="246" height="203" rx="6" fill="#edf5fb" stroke="none" stroke-width="1"/>
+<text x="420" y="36" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">等渗外液</text>
+<ellipse cx="420" cy="159" rx="79" ry="53" fill="#ffdbcf" stroke="#a43f3e" stroke-width="2.6"/>
+<ellipse cx="457.13" cy="162" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="446.255" cy="181.484" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="420" cy="192.04" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="393.745" cy="187.484" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="382.87" cy="156" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="393.745" cy="130.516" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="420" cy="125.96" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="446.255" cy="130.516" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="438.17" cy="156" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="432.848" cy="170.245" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="420" cy="167.66" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="407.152" cy="164.245" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="458" cy="79" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="524" cy="130" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="316" cy="171" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="402" cy="88" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="519" cy="111" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="397" cy="228" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="309" cy="111" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="501" cy="206" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="331" cy="87" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="489" cy="87" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="513" cy="171" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="351" cy="222" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="457" cy="243" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="516" cy="185" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="388" cy="89" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="335" cy="221" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="499" cy="228" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="506" cy="119" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="380" cy="72" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="510" cy="86" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="339" cy="200" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M468 157L532 157" stroke="#186599" stroke-width="2.5" fill="none" marker-end="url(#a186599)" marker-start="url(#a186599)"/>
+<text x="420" y="304" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">水的净移动为零</text>
+<rect x="570" y="62" width="246" height="203" rx="6" fill="#edf5fb" stroke="none" stroke-width="1"/>
+<text x="693" y="36" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">高渗外液</text>
+<ellipse cx="693" cy="159" rx="56" ry="44" fill="#ffdbcf" stroke="#a43f3e" stroke-width="2.6"/>
+<ellipse cx="719.32" cy="162" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="711.611" cy="177.157" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="693" cy="185.92" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="674.389" cy="183.157" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="666.68" cy="156" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="674.389" cy="134.843" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="693" cy="132.08" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="711.611" cy="134.843" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="705.88" cy="156" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="702.108" cy="168.845" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="693" cy="165.68" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="683.892" cy="162.845" rx="4.3" ry="4.3" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<ellipse cx="774" cy="105" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="773" cy="159" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="803" cy="111" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="646" cy="217" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="597" cy="206" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="775" cy="142" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="788" cy="221" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="675" cy="74" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="713" cy="74" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="669" cy="244" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="587" cy="132" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="665" cy="92" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="622" cy="159" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="624" cy="216" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="798" cy="164" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="603" cy="147" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="601" cy="244" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="769" cy="184" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="790" cy="198" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="710" cy="214" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="775" cy="83" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="793" cy="101" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="607" cy="90" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="756" cy="73" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="766" cy="128" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="586" cy="242" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="611" cy="116" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="588" cy="104" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="761" cy="196" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="739" cy="229" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="789" cy="85" rx="4" ry="4" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M730 157L794 157" stroke="#186599" stroke-width="3" fill="none" marker-end="url(#a186599)"/>
+<text x="693" y="304" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">净失水，体积减小</text>
+</g>
+</svg>

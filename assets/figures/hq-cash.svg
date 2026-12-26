@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 369" role="img" aria-labelledby="t d"><title id="t">五铢钱的形制与测量项目</title><desc id="d">以方穿、内外郭和钱文说明测量项目，钱文为今字释读。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="217" cy="186" rx="134" ry="134" fill="#b2ccc4" stroke="#147463" stroke-width="2.2"/>
+<ellipse cx="217" cy="186" rx="122" ry="122" fill="#d5e5dd" stroke="#147463" stroke-width="1.5"/>
+<rect x="177" y="146" width="80" height="80" rx="1" fill="#b2ccc4" stroke="#147463" stroke-width="1.6"/>
+<rect x="185" y="154" width="64" height="64" rx="1" fill="white" stroke="#147463" stroke-width="1.5"/>
+<text x="127" y="196" fill="#147463" font-size="28" font-weight="400" text-anchor="middle">铢</text>
+<text x="304" y="196" fill="#147463" font-size="28" font-weight="400" text-anchor="middle">五</text>
+<path d="M83 44L351 44" stroke="#527087" stroke-width="1.7" fill="none" marker-end="url(#a527087)" marker-start="url(#a527087)"/>
+<path d="M83 40L83 183" stroke="#527087" stroke-width="1.3" fill="none" stroke-dasharray="4 4"/>
+<path d="M351 40L351 183" stroke="#527087" stroke-width="1.3" fill="none" stroke-dasharray="4 4"/>
+<text x="218" y="30" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">外径</text>
+<text x="442" y="67.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">外郭</text>
+<path d="M432 60H343L321 108" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="321" cy="108" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="442" y="134.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">钱文</text>
+<path d="M432 127H327L305 165" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="305" cy="165" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="442" y="224.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">方穿</text>
+<path d="M432 217H376L233 210" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="233" cy="210" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="442" y="305.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">内郭</text>
+<path d="M432 298H354L244 222" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="244" cy="222" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M548 47L548 321" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="591" y="79" fill="#147463" font-size="22" font-weight="600" text-anchor="start">形制</text>
+<text x="591" y="115" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">直径、穿宽与轮郭</text>
+<text x="591" y="176" fill="#147463" font-size="22" font-weight="600" text-anchor="start">质量</text>
+<text x="591" y="212" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">多枚实测，比较分布</text>
+<text x="591" y="273" fill="#147463" font-size="22" font-weight="600" text-anchor="start">成分</text>
+<text x="591" y="309" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">合金与微量元素</text>
+</g>
+</svg>

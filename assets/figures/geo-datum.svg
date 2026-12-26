@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 437" role="img" aria-labelledby="t d"><title id="t">地面、重力等位面和参考椭球</title><desc id="d">地表点可相对不同的基准面测量高度。示意形变与间距经过夸大，各高度在不同横向位置示意。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M33 94C74 110 158 103 220 65C310 10 375 71 493 85C568 92 581 193 626 211Q701 280 788 286V388H33Z" stroke="none" stroke-width="0" fill="#ede0c7"/>
+<path d="M33 94C74 110 158 103 220 65C310 10 375 71 493 85C568 92 581 193 626 211Q701 280 788 286" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="597" y="198" width="191" height="126" rx="0" fill="#cae4ee" stroke="none" stroke-width="1"/>
+<path d="M572 143C594 165 600 200 626 211Q701 280 790 286V389H572Z" stroke="none" stroke-width="0" fill="#ede0c7"/>
+<path d="M33 94C74 110 158 103 220 65C310 10 375 71 493 85C568 92 581 193 626 211Q701 280 788 286" stroke="#147463" stroke-width="3" fill="none"/>
+<path d="M25 205C241 192 500 185 792 200" stroke="#186599" stroke-width="2.3" fill="none" stroke-dasharray="6 4"/>
+<path d="M25 348Q440 379 795 343" stroke="#735188" stroke-width="2.1" fill="none"/>
+<path d="M207 75L207 193" stroke="#20354a" stroke-width="2" fill="none" marker-end="url(#a20354a)" marker-start="url(#a20354a)"/>
+<text x="183" y="143" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">海拔</text>
+<path d="M377 63L377 359" stroke="#735188" stroke-width="2" fill="none" marker-end="url(#a735188)" marker-start="url(#a735188)"/>
+<text x="350" y="270" fill="#735188" font-size="20" font-weight="400" text-anchor="end">椭球高</text>
+<path d="M491 198L491 356" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)" marker-start="url(#a186599)"/>
+<text x="512" y="285" fill="#186599" font-size="18" font-weight="400" text-anchor="start">基准面间隔</text>
+<text x="520" y="417" fill="#735188" font-size="18" font-weight="400" text-anchor="middle">参考椭球面</text>
+<text x="682" y="129" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">大地水准面</text>
+<path d="M674 143L678 193" stroke="#186599" stroke-width="1.6" fill="none"/>
+<text x="735" y="228" fill="#186599" font-size="17" font-weight="400" text-anchor="middle">海水</text>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" role="img" aria-labelledby="t d"><title id="t">利率变化与债务率变动</title><desc id="d">初始债务率为百分之六十，名义增长率为百分之五。名义利率为百分之一、五、九时，债务率分别改变约负2.29、零与正2.29个百分点。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="39" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">利率与名义增长率之差对债务率的影响</text>
+<text x="805" y="39" fill="#527087" font-size="18" font-weight="400" text-anchor="end">变动　百分点</text>
+<path d="M150 77L150 308" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="150" y="334" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">−3</text>
+<path d="M255 77L255 308" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="255" y="334" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">−2</text>
+<path d="M360 77L360 308" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="360" y="334" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">−1</text>
+<path d="M465 77L465 308" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="465" y="334" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M570 77L570 308" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="570" y="334" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<path d="M675 77L675 308" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="675" y="334" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<path d="M780 77L780 308" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="780" y="334" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">3</text>
+<text x="26" y="125" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">名义利率 1%</text>
+<rect x="225" y="104" width="240" height="30" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="215" y="125" fill="#147463" font-size="19" font-weight="400" text-anchor="end">−2.29</text>
+<text x="26" y="201" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">名义利率 5%</text>
+<rect x="465" y="180" width="0" height="30" rx="0" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="465" cy="195" rx="5.8" ry="5.8" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="475" y="201" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">0</text>
+<text x="26" y="277" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">名义利率 9%</text>
+<rect x="465" y="256" width="240" height="30" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="715" y="277" fill="#a9611e" font-size="19" font-weight="400" text-anchor="start">+2.29</text>
+<path d="M26 354L811 354" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="24" y="393" fill="#527087" font-size="18" font-weight="400" text-anchor="start">初始债务率为60%，名义增长率为5%，假定初级收支平衡且无其他调整。</text>
+</g>
+</svg>

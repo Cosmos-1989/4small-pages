@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 472" role="img" aria-labelledby="t d"><title id="t">水下辐照度的垂直衰减</title><desc id="d">以水面下的辐照度为百分之一百，衰减系数每米二点五时，约一点八四米还剩百分之一。系数每米七点五时，约零点六一米已降到百分之一。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="425" y="35" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">水下辐照度相对于表层的百分比（对数刻度）</text>
+<path d="M103 96L103 413" stroke="#dce6ec" stroke-width="1.65" fill="none"/>
+<text x="103" y="80" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">0.1％</text>
+<path d="M313 96L313 413" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="6 6"/>
+<text x="313" y="80" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">1％</text>
+<path d="M523 96L523 413" stroke="#dce6ec" stroke-width="1.65" fill="none"/>
+<text x="523" y="80" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">10％</text>
+<path d="M733 96L733 413" stroke="#dce6ec" stroke-width="1.65" fill="none"/>
+<text x="733" y="80" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">100％</text>
+<path d="M96 105L733 105" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="79" y="112" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">0</text>
+<path d="M96 182L733 182" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="79" y="189" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">0.5</text>
+<path d="M96 259L733 259" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="79" y="266" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">1</text>
+<path d="M96 336L733 336" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="79" y="343" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">1.5</text>
+<path d="M96 413L733 413" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="79" y="420" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">2</text>
+<path d="M103 105L733 105" stroke="#527087" stroke-width="1.7" fill="none"/>
+<path d="M103 105L103 413" stroke="#527087" stroke-width="1.7" fill="none"/>
+<path d="M733 105L276.991 413" stroke="#186599" stroke-width="3.5" fill="none"/>
+<ellipse cx="313" cy="388.678" rx="6" ry="6" fill="#186599" stroke="white" stroke-width="1.4"/>
+<text x="364" y="394.678" fill="#186599" font-size="20" font-weight="400" text-anchor="start">1.84 米</text>
+<path d="M733 105L103 246.839" stroke="#a9611e" stroke-width="3.5" fill="none" stroke-dasharray="8 6"/>
+<ellipse cx="313" cy="199.559" rx="6" ry="6" fill="#a9611e" stroke="white" stroke-width="1.4"/>
+<text x="364" y="205.559" fill="#a9611e" font-size="20" font-weight="400" text-anchor="start">0.61 米</text>
+<text x="103" y="454" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">水深（米）</text>
+<text x="625" y="291" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">衰减系数 2.5 米⁻¹</text>
+<text x="202" y="145" fill="#a9611e" font-size="20" font-weight="400" text-anchor="middle">衰减系数 7.5 米⁻¹</text>
+<text x="730" y="450" fill="#527087" font-size="19" font-weight="400" text-anchor="end">同一百分比对应不同深度</text>
+</g>
+</svg>

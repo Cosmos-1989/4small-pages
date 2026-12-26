@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 273" role="img" aria-labelledby="t d"><title id="t">企业分类所据的事实</title><desc id="d">法律组织形式、控制关系和企业规模各需查不同资料。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="115" y="143.98" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">同一经营者</text>
+<path d="M219 136.5L253 136.5" stroke="#147463" stroke-width="2.1" fill="none"/>
+<path d="M253 57.5L253 215.5" stroke="#147463" stroke-width="2.1" fill="none"/>
+<path d="M253 57.5L285 57.5" stroke="#147463" stroke-width="2.1" fill="none"/>
+<ellipse cx="285" cy="57.5" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="309" y="64.3" fill="#186599" font-size="20" font-weight="600" text-anchor="start">组织形式</text>
+<text x="478" y="63.96" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">登记为公司、合伙企业还是个体工商户</text>
+<path d="M253 136.5L285 136.5" stroke="#147463" stroke-width="2.1" fill="none"/>
+<ellipse cx="285" cy="136.5" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="309" y="143.3" fill="#186599" font-size="20" font-weight="600" text-anchor="start">控制关系</text>
+<text x="478" y="142.96" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">谁拥有表决权，谁能实际支配有关决策</text>
+<path d="M306 97L814 97" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M253 215.5L285 215.5" stroke="#147463" stroke-width="2.1" fill="none"/>
+<ellipse cx="285" cy="215.5" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="309" y="222.3" fill="#186599" font-size="20" font-weight="600" text-anchor="start">规模指标</text>
+<text x="478" y="221.62" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">按相应行业查从业人员、营业收入或资产</text>
+<path d="M306 176L814 176" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+</g>
+</svg>

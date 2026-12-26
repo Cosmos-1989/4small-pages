@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 443" role="img" aria-labelledby="t d"><title id="t">金合欢幼苗与蚂蚁</title><desc id="d">无蚂蚁组和有蚂蚁组十个月内存活率分别为百分之四十三和百分之七十二。六月十六日高度分别为六点二和三十一厘米，八月三日为十点二和七十二点九厘米。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="43" y="40" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">十个月内的存活率</text>
+<text x="445" y="40" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">幼苗高度（厘米）</text>
+<path d="M387 38L387 351" stroke="#dce6ec" stroke-width="1.8" fill="none"/>
+<path d="M66 316L333 316" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="59" y="322" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">0％</text>
+<path d="M66 260L333 260" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="59" y="266" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">25％</text>
+<path d="M66 204L333 204" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="59" y="210" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">50％</text>
+<path d="M66 148L333 148" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="59" y="154" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">75％</text>
+<path d="M66 92L333 92" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="59" y="98" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">100％</text>
+<path d="M71 316L71 80" stroke="#527087" stroke-width="1.7" fill="none"/>
+<path d="M71 316L333 316" stroke="#527087" stroke-width="1.7" fill="none"/>
+<rect x="89" y="219.68" width="72" height="96.32" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="125" y="207.68" fill="#527087" font-size="21" font-weight="400" text-anchor="middle">43％</text>
+<text x="125" y="348" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">无蚂蚁</text>
+<rect x="233" y="154.72" width="72" height="161.28" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="269" y="142.72" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">72％</text>
+<text x="269" y="348" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">有蚂蚁</text>
+<path d="M458 316L802 316" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="451" y="322" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M458 260L802 260" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="451" y="266" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M458 204L802 204" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="451" y="210" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">40</text>
+<path d="M458 148L802 148" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="451" y="154" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">60</text>
+<path d="M458 92L802 92" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="451" y="98" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">80</text>
+<path d="M463 316L463 80" stroke="#527087" stroke-width="1.7" fill="none"/>
+<path d="M463 316L802 316" stroke="#527087" stroke-width="1.7" fill="none"/>
+<path d="M532 298.64L532 229.2" stroke="#dce6ec" stroke-width="4" fill="none"/>
+<ellipse cx="532" cy="229.2" rx="6.8" ry="6.8" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="526.2" y="292.84" width="11.6" height="11.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="549" y="235.2" fill="#147463" font-size="21" font-weight="400" text-anchor="start">31.0</text>
+<text x="549" y="304.64" fill="#527087" font-size="21" font-weight="400" text-anchor="start">6.2</text>
+<text x="532" y="348" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">6月16日</text>
+<path d="M709 287.44L709 111.88" stroke="#dce6ec" stroke-width="4" fill="none"/>
+<ellipse cx="709" cy="111.88" rx="6.8" ry="6.8" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="703.2" y="281.64" width="11.6" height="11.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="726" y="117.88" fill="#147463" font-size="21" font-weight="400" text-anchor="start">72.9</text>
+<text x="726" y="293.44" fill="#527087" font-size="21" font-weight="400" text-anchor="start">10.2</text>
+<text x="709" y="348" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">8月3日</text>
+<ellipse cx="245" cy="404" rx="6.8" ry="6.8" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="263" y="411" fill="#147463" font-size="20" font-weight="400" text-anchor="start">有蚂蚁生活的植株</text>
+<rect x="471" y="398" width="12" height="12" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="497" y="411" fill="#527087" font-size="20" font-weight="400" text-anchor="start">无蚂蚁生活的植株</text>
+</g>
+</svg>

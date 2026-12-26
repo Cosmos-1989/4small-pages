@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 541" role="img" aria-labelledby="t d"><title id="t">全国居民消费价格指数的八个大类权数</title><desc id="d">国家统计局公布的2025年基期权数，按统计分类排列。食品烟酒及在外餐饮29.5%，衣着5.4%，居住22.1%，生活用品及服务5.5%，交通通信14.3%，教育文化娱乐11.4%，医疗保健8.9%，其他用品及服务2.9%。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="34" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">全国居民消费价格指数　2025年基期权数</text>
+<text x="809" y="34" fill="#527087" font-size="18" font-weight="400" text-anchor="end">单位　%</text>
+<path d="M252 66L252 479" stroke="#527087" stroke-width="1.3" fill="none"/>
+<text x="252" y="512" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M336 66L336 479" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="336" y="512" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">5</text>
+<path d="M420 66L420 479" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="420" y="512" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<path d="M504 66L504 479" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="504" y="512" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">15</text>
+<path d="M588 66L588 479" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="588" y="512" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">20</text>
+<path d="M672 66L672 479" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="672" y="512" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">25</text>
+<path d="M756 66L756 479" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="756" y="512" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">30</text>
+<text x="230" y="101" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">食品烟酒及在外餐饮</text>
+<rect x="252" y="82" width="495.6" height="26" rx="1.4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="757.6" y="101" fill="#147463" font-size="19" font-weight="400" text-anchor="start">29.5</text>
+<text x="230" y="152" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">衣着</text>
+<rect x="252" y="133" width="90.72" height="26" rx="1.4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="352.72" y="152" fill="#147463" font-size="19" font-weight="400" text-anchor="start">5.4</text>
+<text x="230" y="203" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">居住</text>
+<rect x="252" y="184" width="371.28" height="26" rx="1.4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="633.28" y="203" fill="#147463" font-size="19" font-weight="400" text-anchor="start">22.1</text>
+<text x="230" y="254" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">生活用品及服务</text>
+<rect x="252" y="235" width="92.4" height="26" rx="1.4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="354.4" y="254" fill="#147463" font-size="19" font-weight="400" text-anchor="start">5.5</text>
+<text x="230" y="305" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">交通通信</text>
+<rect x="252" y="286" width="240.24" height="26" rx="1.4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="502.24" y="305" fill="#147463" font-size="19" font-weight="400" text-anchor="start">14.3</text>
+<text x="230" y="356" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">教育文化娱乐</text>
+<rect x="252" y="337" width="191.52" height="26" rx="1.4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="453.52" y="356" fill="#147463" font-size="19" font-weight="400" text-anchor="start">11.4</text>
+<text x="230" y="407" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">医疗保健</text>
+<rect x="252" y="388" width="149.52" height="26" rx="1.4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="411.52" y="407" fill="#147463" font-size="19" font-weight="400" text-anchor="start">8.9</text>
+<text x="230" y="458" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">其他用品及服务</text>
+<rect x="252" y="439" width="48.72" height="26" rx="1.4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="310.72" y="458" fill="#147463" font-size="19" font-weight="400" text-anchor="start">2.9</text>
+</g>
+</svg>

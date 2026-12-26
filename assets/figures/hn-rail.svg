@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 342" role="img" aria-labelledby="t d"><title id="t">汕头的铁路腹地与海运联系</title><desc id="d">潮汕铁路在潮安与汕头之间联系多个市镇并延伸到意溪，汕头港另有通往厦门和新加坡等地的航线。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="28" y="42" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">潮汕铁路所经地点</text>
+<path d="M69 110H774" stroke="#147463" stroke-width="6" fill="none"/>
+<ellipse cx="69" cy="110" rx="7.5" ry="7.5" fill="#fff" stroke="#147463" stroke-width="3.4"/>
+<text x="69" y="89" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">汕头</text>
+<ellipse cx="147.333" cy="110" rx="7.5" ry="7.5" fill="#fff" stroke="#147463" stroke-width="3.4"/>
+<text x="147.333" y="150" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">庵埠</text>
+<ellipse cx="225.667" cy="110" rx="7.5" ry="7.5" fill="#fff" stroke="#147463" stroke-width="3.4"/>
+<text x="225.667" y="89" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">华美</text>
+<ellipse cx="304" cy="110" rx="7.5" ry="7.5" fill="#fff" stroke="#147463" stroke-width="3.4"/>
+<text x="304" y="150" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">彩塘</text>
+<ellipse cx="382.333" cy="110" rx="7.5" ry="7.5" fill="#fff" stroke="#147463" stroke-width="3.4"/>
+<text x="382.333" y="89" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">鹳巢</text>
+<ellipse cx="460.667" cy="110" rx="7.5" ry="7.5" fill="#fff" stroke="#147463" stroke-width="3.4"/>
+<text x="460.667" y="150" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">浮洋</text>
+<ellipse cx="539" cy="110" rx="7.5" ry="7.5" fill="#fff" stroke="#147463" stroke-width="3.4"/>
+<text x="539" y="89" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">乌洋</text>
+<ellipse cx="617.333" cy="110" rx="7.5" ry="7.5" fill="#fff" stroke="#147463" stroke-width="3.4"/>
+<text x="617.333" y="150" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">枫溪</text>
+<ellipse cx="695.667" cy="110" rx="7.5" ry="7.5" fill="#fff" stroke="#147463" stroke-width="3.4"/>
+<text x="695.667" y="89" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">潮安</text>
+<ellipse cx="774" cy="110" rx="7.5" ry="7.5" fill="#fff" stroke="#147463" stroke-width="3.4"/>
+<text x="774" y="150" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">意溪</text>
+<path d="M69 122V250H706" stroke="#186599" stroke-width="2.3" fill="none" stroke-dasharray="9 6"/>
+<path d="M391 250V293H704" stroke="#186599" stroke-width="2.3" fill="none" stroke-dasharray="9 6"/>
+<text x="88" y="216" fill="#186599" font-size="20" font-weight="400" text-anchor="start">由汕头转接轮船航线</text>
+<ellipse cx="69" cy="250" rx="6" ry="6" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="706" cy="250" rx="6" ry="6" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="736" y="257" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">厦门</text>
+<ellipse cx="706" cy="293" rx="6" ry="6" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="736" y="300" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">新加坡</text>
+</g>
+</svg>

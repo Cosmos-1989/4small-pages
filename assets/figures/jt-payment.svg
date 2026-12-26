@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 410" role="img" aria-labelledby="t d"><title id="t">软件项目的合同与付款争议</title><desc id="d">大型软件公司与中小科技公司订立分包合同，子项目验收后，双方对能否等待上游付款发生争议。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="66" cy="57" rx="9" ry="9" fill="white" stroke="#147463" stroke-width="2.3"/>
+<ellipse cx="66" cy="57" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="108" y="64.14" fill="#147463" font-size="21" font-weight="600" text-anchor="start">合同订立</text>
+<text x="362" y="63.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">2020年1月，软件公司将子项目分包给科技公司</text>
+<path d="M66 72L66 115" stroke="#147463" stroke-width="2.15" fill="none" marker-end="url(#a147463)"/>
+<path d="M105 94L812 94" stroke="#dce6ec" stroke-width="1.25" fill="none"/>
+<ellipse cx="66" cy="131" rx="9" ry="9" fill="white" stroke="#147463" stroke-width="2.3"/>
+<ellipse cx="66" cy="131" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="108" y="138.14" fill="#147463" font-size="21" font-weight="600" text-anchor="start">履约情况</text>
+<text x="362" y="137.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">科技公司完成开发，子项目于2022年12月通过验收</text>
+<path d="M66 146L66 189" stroke="#147463" stroke-width="2.15" fill="none" marker-end="url(#a147463)"/>
+<path d="M105 168L812 168" stroke="#dce6ec" stroke-width="1.25" fill="none"/>
+<ellipse cx="66" cy="205" rx="9" ry="9" fill="white" stroke="#147463" stroke-width="2.3"/>
+<ellipse cx="66" cy="205" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="108" y="212.14" fill="#147463" font-size="21" font-weight="600" text-anchor="start">争议形成</text>
+<text x="362" y="211.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">软件公司称上游尚未付款、整体项目尚未完成相关程序</text>
+<path d="M66 220L66 263" stroke="#147463" stroke-width="2.15" fill="none" marker-end="url(#a147463)"/>
+<path d="M105 242L812 242" stroke="#dce6ec" stroke-width="1.25" fill="none"/>
+<ellipse cx="66" cy="279" rx="9" ry="9" fill="white" stroke="#147463" stroke-width="2.3"/>
+<ellipse cx="66" cy="279" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="108" y="286.14" fill="#147463" font-size="21" font-weight="600" text-anchor="start">法院审查</text>
+<text x="362" y="285.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">查明企业规模、风险归属和具体付款条件</text>
+<path d="M66 294L66 337" stroke="#147463" stroke-width="2.15" fill="none" marker-end="url(#a147463)"/>
+<path d="M105 316L812 316" stroke="#dce6ec" stroke-width="1.25" fill="none"/>
+<ellipse cx="66" cy="353" rx="9" ry="9" fill="white" stroke="#147463" stroke-width="2.3"/>
+<ellipse cx="66" cy="353" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="108" y="360.14" fill="#147463" font-size="21" font-weight="600" text-anchor="start">裁判要点</text>
+<text x="362" y="359.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">认定以所列上游付款等事项作为付款条件的约定无效</text>
+</g>
+</svg>

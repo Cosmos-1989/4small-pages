@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 386" role="img" aria-labelledby="t d"><title id="t">两条产氮通路的原子来源</title><desc id="d">由亚硝酸根出发的反硝化中，氮气两个氮原子都来自氮氧化物。厌氧氨氧化中，一个氮原子来自铵，一个来自亚硝酸根。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="27" y="54" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">反硝化</text>
+<ellipse cx="100" cy="110" rx="23" ry="23" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="100" y="117" fill="#fff" font-size="22" font-weight="400" text-anchor="middle">N</text>
+<text x="139" y="117" fill="#186599" font-size="20" font-weight="400" text-anchor="start">亚硝酸根</text>
+<ellipse cx="618" cy="110" rx="24" ry="24" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="618" y="117" fill="#fff" font-size="22" font-weight="400" text-anchor="middle">N</text>
+<ellipse cx="331" cy="110" rx="23" ry="23" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="331" y="117" fill="#fff" font-size="22" font-weight="400" text-anchor="middle">N</text>
+<text x="370" y="117" fill="#186599" font-size="20" font-weight="400" text-anchor="start">亚硝酸根</text>
+<ellipse cx="671" cy="110" rx="24" ry="24" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="671" y="117" fill="#fff" font-size="22" font-weight="400" text-anchor="middle">N</text>
+<text x="248" y="117" fill="#527087" font-size="22" font-weight="400" text-anchor="middle">＋</text>
+<path d="M470 110L572 110" stroke="#20354a" stroke-width="2" fill="none" marker-end="url(#a20354a)"/>
+<text x="724" y="117" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">氮气</text>
+<text x="650" y="175" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">来自同一种氮库</text>
+<text x="27" y="229" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">厌氧氨氧化</text>
+<ellipse cx="100" cy="285" rx="23" ry="23" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="100" y="292" fill="#fff" font-size="22" font-weight="400" text-anchor="middle">N</text>
+<text x="139" y="292" fill="#147463" font-size="20" font-weight="400" text-anchor="start">铵</text>
+<ellipse cx="618" cy="285" rx="24" ry="24" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="618" y="292" fill="#fff" font-size="22" font-weight="400" text-anchor="middle">N</text>
+<ellipse cx="331" cy="285" rx="23" ry="23" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="331" y="292" fill="#fff" font-size="22" font-weight="400" text-anchor="middle">N</text>
+<text x="370" y="292" fill="#186599" font-size="20" font-weight="400" text-anchor="start">亚硝酸根</text>
+<ellipse cx="671" cy="285" rx="24" ry="24" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="671" y="292" fill="#fff" font-size="22" font-weight="400" text-anchor="middle">N</text>
+<text x="248" y="292" fill="#527087" font-size="22" font-weight="400" text-anchor="middle">＋</text>
+<path d="M470 285L572 285" stroke="#20354a" stroke-width="2" fill="none" marker-end="url(#a20354a)"/>
+<text x="724" y="292" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">氮气</text>
+<text x="650" y="350" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">来自两种氮库</text>
+<path d="M30 200L810 200" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+</g>
+</svg>

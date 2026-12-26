@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">环境下泄水量（万立方米）与时段（等长）</title><desc id="d">两种方案总量均为二十万立方米。来水较多的第二期存下五，后两期分别补一和四。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">环境下泄水量（万立方米）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">时段（等长）</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 317.83L780 317.83" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 317.83L92 317.83" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="324.83" fill="#527087" font-size="18" font-weight="400" text-anchor="end">2</text>
+<path d="M92 271.67L780 271.67" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 271.67L92 271.67" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="278.67" fill="#527087" font-size="18" font-weight="400" text-anchor="end">4</text>
+<path d="M92 225.5L780 225.5" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 225.5L92 225.5" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="232.5" fill="#527087" font-size="18" font-weight="400" text-anchor="end">6</text>
+<path d="M92 179.33L780 179.33" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 179.33L92 179.33" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="186.33" fill="#527087" font-size="18" font-weight="400" text-anchor="end">8</text>
+<path d="M92 133.17L780 133.17" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 133.17L92 133.17" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="140.17" fill="#527087" font-size="18" font-weight="400" text-anchor="end">10</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">12</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M178 364L178 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="178" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">第一期</text>
+<path d="M350 364L350 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="350" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">第二期</text>
+<path d="M522 364L522 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="522" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">第三期</text>
+<path d="M694 364L694 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="694" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">第四期</text>
+<text x="785" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="end">利用库容调节</text>
+<rect x="638" y="23" width="27" height="15" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="179.26" y="271.67" width="59.4" height="92.33" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="208.96" y="257.67" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">4</text>
+<rect x="351.26" y="248.58" width="59.4" height="115.42" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="380.96" y="234.58" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">5</text>
+<rect x="523.26" y="248.58" width="59.4" height="115.42" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="552.96" y="234.58" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">5</text>
+<rect x="695.26" y="225.5" width="59.4" height="138.5" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="724.96" y="211.5" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">6</text>
+<text x="610" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">随来水下泄</text>
+<rect x="481" y="23" width="27" height="15" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="117.34" y="271.67" width="59.4" height="92.33" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="147.04" y="257.67" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">4</text>
+<rect x="289.34" y="133.17" width="59.4" height="230.83" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="319.04" y="119.17" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<rect x="461.34" y="271.67" width="59.4" height="92.33" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="491.04" y="257.67" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">4</text>
+<rect x="633.34" y="317.83" width="59.4" height="46.17" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="663.04" y="303.83" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">2</text>
+</g>
+</svg>

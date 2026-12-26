@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 904 399" role="img" aria-labelledby="t d"><title id="t">相同记录数与不同的观测时长</title><desc id="d">两台相机分别工作十二日和六日，各记录六次并不说明事件发生的频率相同。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="344" y="35" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">日期（同一月）</text>
+<text x="658" y="35" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">工作日</text>
+<text x="748" y="35" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">记录数</text>
+<text x="843" y="35" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">每百日</text>
+<text x="104" y="74" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">1</text>
+<text x="146" y="74" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">2</text>
+<text x="188" y="74" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">3</text>
+<text x="230" y="74" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">4</text>
+<text x="272" y="74" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">5</text>
+<text x="314" y="74" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">6</text>
+<text x="356" y="74" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">7</text>
+<text x="398" y="74" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">8</text>
+<text x="440" y="74" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">9</text>
+<text x="482" y="74" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">10</text>
+<text x="524" y="74" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">11</text>
+<text x="566" y="74" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">12</text>
+<text x="43" y="124" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">甲站</text>
+<rect x="85" y="93" width="38" height="48" rx="3" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="104" y="124" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">2</text>
+<rect x="127" y="93" width="38" height="48" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="146" y="124" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">0</text>
+<rect x="169" y="93" width="38" height="48" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="188" y="124" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">0</text>
+<rect x="211" y="93" width="38" height="48" rx="3" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="230" y="124" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">1</text>
+<rect x="253" y="93" width="38" height="48" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="272" y="124" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">0</text>
+<rect x="295" y="93" width="38" height="48" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="314" y="124" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">0</text>
+<rect x="337" y="93" width="38" height="48" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="356" y="124" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">0</text>
+<rect x="379" y="93" width="38" height="48" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="398" y="124" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">0</text>
+<rect x="421" y="93" width="38" height="48" rx="3" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="440" y="124" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">3</text>
+<rect x="463" y="93" width="38" height="48" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="482" y="124" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">0</text>
+<rect x="505" y="93" width="38" height="48" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="524" y="124" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">0</text>
+<rect x="547" y="93" width="38" height="48" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="566" y="124" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">0</text>
+<text x="658" y="124" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">12</text>
+<text x="748" y="124" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">6</text>
+<text x="843" y="124" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">50</text>
+<text x="43" y="193" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">乙站</text>
+<rect x="85" y="162" width="38" height="48" rx="3" fill="#dce6ec" stroke="none" stroke-width="1"/>
+<text x="104" y="193" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">—</text>
+<rect x="127" y="162" width="38" height="48" rx="3" fill="#dce6ec" stroke="none" stroke-width="1"/>
+<text x="146" y="193" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">—</text>
+<rect x="169" y="162" width="38" height="48" rx="3" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="188" y="193" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">1</text>
+<rect x="211" y="162" width="38" height="48" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="230" y="193" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">0</text>
+<rect x="253" y="162" width="38" height="48" rx="3" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="272" y="193" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">2</text>
+<rect x="295" y="162" width="38" height="48" rx="3" fill="#dce6ec" stroke="none" stroke-width="1"/>
+<text x="314" y="193" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">—</text>
+<rect x="337" y="162" width="38" height="48" rx="3" fill="#dce6ec" stroke="none" stroke-width="1"/>
+<text x="356" y="193" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">—</text>
+<rect x="379" y="162" width="38" height="48" rx="3" fill="#dce6ec" stroke="none" stroke-width="1"/>
+<text x="398" y="193" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">—</text>
+<rect x="421" y="162" width="38" height="48" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="440" y="193" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">0</text>
+<rect x="463" y="162" width="38" height="48" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="482" y="193" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">0</text>
+<rect x="505" y="162" width="38" height="48" rx="3" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="524" y="193" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">3</text>
+<rect x="547" y="162" width="38" height="48" rx="3" fill="#dce6ec" stroke="none" stroke-width="1"/>
+<text x="566" y="193" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">—</text>
+<text x="658" y="193" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">6</text>
+<text x="748" y="193" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">6</text>
+<text x="843" y="193" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">100</text>
+<path d="M600 51L600 219" stroke="#527087" stroke-width="1.5" fill="none"/>
+<rect x="85" y="246" width="36" height="36" rx="3" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="103" y="271" fill="white" font-size="20" font-weight="400" text-anchor="middle">2</text>
+<text x="137" y="271" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">记录两次</text>
+<rect x="344" y="246" width="36" height="36" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="362" y="271" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">0</text>
+<text x="396" y="271" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">工作但未记录到</text>
+<rect x="641" y="246" width="36" height="36" rx="3" fill="#dce6ec" stroke="none" stroke-width="1"/>
+<text x="659" y="271" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">—</text>
+<text x="693" y="271" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">未工作</text>
+<path d="M18 306L887 306" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="238" y="357" fill="#186599" font-size="23" font-weight="400" text-anchor="middle">甲站　6 ÷ 12 × 100 = 50</text>
+<text x="660" y="357" fill="#186599" font-size="23" font-weight="400" text-anchor="middle">乙站　6 ÷ 6 × 100 = 100</text>
+</g>
+</svg>

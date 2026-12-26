@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 419" role="img" aria-labelledby="t d"><title id="t">南平市一份已废止的入库评分表</title><desc id="d">按地域给十分、五分、三分、一分，最高最低相差九分。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="24" y="35" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">南平市一份已废止的入库评分表</text>
+<text x="811" y="35" fill="#527087" font-size="17" font-weight="400" text-anchor="end">区位项目得分（分）</text>
+<path d="M176 64L176 318" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="176" y="343" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<path d="M286.8 64L286.8 318" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="286.8" y="343" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">2</text>
+<path d="M397.6 64L397.6 318" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="397.6" y="343" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">4</text>
+<path d="M508.4 64L508.4 318" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="508.4" y="343" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">6</text>
+<path d="M619.2 64L619.2 318" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="619.2" y="343" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">8</text>
+<path d="M730 64L730 318" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="730" y="343" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">10</text>
+<text x="154" y="105" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">建阳区内</text>
+<rect x="176" y="81" width="554" height="34" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="740" y="105" fill="#147463" font-size="17" font-weight="400" text-anchor="start">10</text>
+<text x="154" y="163" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">南平市其他区县</text>
+<rect x="176" y="139" width="277" height="34" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="463" y="163" fill="#186599" font-size="17" font-weight="400" text-anchor="start">5</text>
+<text x="154" y="221" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">福建省其他地区</text>
+<rect x="176" y="197" width="166.2" height="34" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="352.2" y="221" fill="#147463" font-size="17" font-weight="400" text-anchor="start">3</text>
+<text x="154" y="279" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">福建省外</text>
+<rect x="176" y="255" width="55.4" height="34" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="241.4" y="279" fill="#186599" font-size="17" font-weight="400" text-anchor="start">1</text>
+<text x="24" y="393" fill="#527087" font-size="17" font-weight="400" text-anchor="start">按原评分档位由内向外排列，仅列一个项目。入库还取决于其他项目。</text>
+</g>
+</svg>

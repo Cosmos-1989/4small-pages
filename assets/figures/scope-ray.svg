@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 398" role="img" aria-labelledby="t d"><title id="t">有限筒长显微镜的成像光路</title><desc id="d">同一物点的三条近轴光线先由物镜会聚于倒立实像的同一点。中间像在目镜前焦面上，光线经目镜后平行出射。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M205 87q-25 103 0 213q25-110 0-213Z" stroke="#728fa4" stroke-width="1.6" fill="#dcebf1"/>
+<path d="M205 87L205 315" stroke="#97bfcc" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<path d="M615 87q-25 103 0 213q25-110 0-213Z" stroke="#728fa4" stroke-width="1.6" fill="#dcebf1"/>
+<path d="M615 87L615 315" stroke="#97bfcc" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<path d="M29 190L848 190" stroke="#527087" stroke-width="1.35" fill="none" marker-end="url(#a527087)" stroke-dasharray="6 5"/>
+<text x="850" y="172" fill="#527087" font-size="17" font-weight="400" text-anchor="end">光轴</text>
+<path d="M115 184L115 196" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M295 184L295 196" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M475 184L475 196" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M755 184L755 196" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="115" y="219" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">物方焦点</text>
+<text x="299" y="152" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">像方焦点</text>
+<text x="475" y="149" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">目镜前焦点</text>
+<text x="755" y="162" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">后焦点</text>
+<path d="M475 158L475 310" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="3 5"/>
+<path d="M70 190L70 163" stroke="#20354a" stroke-width="3.8" fill="none" marker-end="url(#a20354a)"/>
+<path d="M475 190L475 244" stroke="#20354a" stroke-width="3.8" fill="none" marker-end="url(#a20354a)"/>
+<text x="70" y="132" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">物体</text>
+<text x="475" y="340" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">倒立的中间实像</text>
+<text x="205" y="55" fill="#20354a" font-size="24" font-weight="400" text-anchor="middle">物镜</text>
+<text x="615" y="55" fill="#20354a" font-size="24" font-weight="400" text-anchor="middle">目镜</text>
+<path d="M70 163L205 163L475 244L615 286.0L805 212.71428571428572" stroke="#186599" stroke-width="2.3" fill="none" marker-end="url(#a186599)"/>
+<path d="M337 202.6L370 212.5" stroke="#186599" stroke-width="2.35" fill="none" marker-end="url(#a186599)"/>
+<path d="M70 163L205 190L475 244L615 272.0L805 198.71428571428572" stroke="#a9611e" stroke-width="2.3" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M337 216.4L370 223" stroke="#a9611e" stroke-width="2.35" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M70 163L205 217L475 244L615 258.0L805 184.71428571428572" stroke="#147463" stroke-width="2.3" fill="none" marker-end="url(#a147463)"/>
+<path d="M337 230.2L370 233.5" stroke="#147463" stroke-width="2.35" fill="none" marker-end="url(#a147463)"/>
+<text x="706" y="327" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">平行出射</text>
+<text x="706" y="354" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">眼睛放松观察</text>
+<text x="207" y="354" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">物体略远于物镜前焦点</text>
+</g>
+</svg>

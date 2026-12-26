@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 336" role="img" aria-labelledby="t d"><title id="t">必要遗产份额的认定</title><desc id="d">查明遗产和继承人后，要同时判断是否缺乏劳动能力、是否没有生活来源，再确定需要保留的遗产。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="66" cy="57" rx="9" ry="9" fill="white" stroke="#147463" stroke-width="2.3"/>
+<ellipse cx="66" cy="57" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="108" y="64.14" fill="#147463" font-size="21" font-weight="600" text-anchor="start">财产范围</text>
+<text x="362" y="63.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">先分出其他人的财产，查明被继承人遗产</text>
+<path d="M66 72L66 115" stroke="#147463" stroke-width="2.15" fill="none" marker-end="url(#a147463)"/>
+<path d="M105 94L812 94" stroke="#dce6ec" stroke-width="1.25" fill="none"/>
+<ellipse cx="66" cy="131" rx="9" ry="9" fill="white" stroke="#147463" stroke-width="2.3"/>
+<ellipse cx="66" cy="131" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="108" y="138.14" fill="#147463" font-size="21" font-weight="600" text-anchor="start">身份与时点</text>
+<text x="362" y="137.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">确认继承人身份，考察遗嘱生效时的具体情况</text>
+<path d="M66 146L66 189" stroke="#147463" stroke-width="2.15" fill="none" marker-end="url(#a147463)"/>
+<path d="M105 168L812 168" stroke="#dce6ec" stroke-width="1.25" fill="none"/>
+<ellipse cx="66" cy="205" rx="9" ry="9" fill="white" stroke="#147463" stroke-width="2.3"/>
+<ellipse cx="66" cy="205" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="108" y="212.14" fill="#147463" font-size="21" font-weight="600" text-anchor="start">两个条件</text>
+<text x="362" y="211.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">既缺乏劳动能力，又没有生活来源</text>
+<path d="M66 220L66 263" stroke="#147463" stroke-width="2.15" fill="none" marker-end="url(#a147463)"/>
+<path d="M105 242L812 242" stroke="#dce6ec" stroke-width="1.25" fill="none"/>
+<ellipse cx="66" cy="279" rx="9" ry="9" fill="white" stroke="#147463" stroke-width="2.3"/>
+<ellipse cx="66" cy="279" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="108" y="286.14" fill="#147463" font-size="21" font-weight="600" text-anchor="start">遗嘱未保留时</text>
+<text x="362" y="285.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">先留下必要遗产，剩余部分再参照遗嘱分配原则处理</text>
+</g>
+</svg>

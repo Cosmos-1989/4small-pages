@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 383" role="img" aria-labelledby="t d"><title id="t">刘徽割圆术的几何解释</title><desc id="d">半径相同，内接正多边形边数每次加倍，圆内未覆盖的面积随之减小。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="145" cy="165" rx="116" ry="116" fill="#fbebd2" stroke="none" stroke-width="1"/>
+<path d="M145.00 49.00L245.46 107.00L245.46 223.00L145.00 281.00L44.54 223.00L44.54 107.00Z" stroke="#147463" stroke-width="1.9" fill="#e7f5f2"/>
+<ellipse cx="145" cy="165" rx="116" ry="116" fill="none" stroke="#a9611e" stroke-width="1.5"/>
+<path d="M145 165L145 49" stroke="#147463" stroke-width="1.6" fill="none"/>
+<path d="M145 165L245.459 107" stroke="#147463" stroke-width="1.6" fill="none"/>
+<ellipse cx="145" cy="165" rx="3.6" ry="3.6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="145" y="323" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">正6边形</text>
+<text x="145" y="357" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">面积约为 2.5981</text>
+<ellipse cx="420" cy="165" rx="116" ry="116" fill="#fbebd2" stroke="none" stroke-width="1"/>
+<path d="M420.00 49.00L478.00 64.54L520.46 107.00L536.00 165.00L520.46 223.00L478.00 265.46L420.00 281.00L362.00 265.46L319.54 223.00L304.00 165.00L319.54 107.00L362.00 64.54Z" stroke="#147463" stroke-width="1.9" fill="#e7f5f2"/>
+<ellipse cx="420" cy="165" rx="116" ry="116" fill="none" stroke="#a9611e" stroke-width="1.5"/>
+<path d="M420 165L420 49" stroke="#147463" stroke-width="1.6" fill="none"/>
+<path d="M420 165L478 64.5411" stroke="#147463" stroke-width="1.6" fill="none"/>
+<ellipse cx="420" cy="165" rx="3.6" ry="3.6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="420" y="323" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">正12边形</text>
+<text x="420" y="357" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">面积约为 3.0000</text>
+<ellipse cx="695" cy="165" rx="116" ry="116" fill="#fbebd2" stroke="none" stroke-width="1"/>
+<path d="M695.00 49.00L725.02 52.95L753.00 64.54L777.02 82.98L795.46 107.00L807.05 134.98L811.00 165.00L807.05 195.02L795.46 223.00L777.02 247.02L753.00 265.46L725.02 277.05L695.00 281.00L664.98 277.05L637.00 265.46L612.98 247.02L594.54 223.00L582.95 195.02L579.00 165.00L582.95 134.98L594.54 107.00L612.98 82.98L637.00 64.54L664.98 52.95Z" stroke="#147463" stroke-width="1.9" fill="#e7f5f2"/>
+<ellipse cx="695" cy="165" rx="116" ry="116" fill="none" stroke="#a9611e" stroke-width="1.5"/>
+<path d="M695 165L695 49" stroke="#147463" stroke-width="1.6" fill="none"/>
+<path d="M695 165L725.023 52.9526" stroke="#147463" stroke-width="1.6" fill="none"/>
+<ellipse cx="695" cy="165" rx="3.6" ry="3.6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="695" y="323" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">正24边形</text>
+<text x="695" y="357" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">面积约为 3.1058</text>
+</g>
+</svg>

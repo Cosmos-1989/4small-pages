@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 465" role="img" aria-labelledby="t d"><title id="t">免疫球蛋白G的分子结构</title><desc id="d">两条重链和两条轻链组成一个分子。每臂末端的重链可变区和轻链可变区共同形成一个抗原结合部位。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(435 255)">
+<g transform="scale(-1 1)">
+<path d="M19 160V14Q19 -2 54 -36" stroke="#186599" stroke-width="5" fill="none"/>
+<rect x="3" y="23" width="32" height="68" rx="11" fill="#b9d7ec" stroke="#186599" stroke-width="2.25"/>
+<rect x="3" y="103" width="32" height="68" rx="11" fill="#b9d7ec" stroke="#186599" stroke-width="2.25"/>
+<g transform="translate(46 -28) rotate(43)">
+<path d="M0 -13V-187" stroke="#186599" stroke-width="5" fill="none"/>
+<path d="M46 -19V-187" stroke="#147463" stroke-width="5" fill="none"/>
+<rect x="-17" y="-99" width="34" height="80" rx="10" fill="#b9d7ec" stroke="#186599" stroke-width="2.2"/>
+<rect x="-17" y="-187" width="34" height="80" rx="10" fill="#186599" stroke="#186599" stroke-width="2.2"/>
+<rect x="29" y="-99" width="34" height="80" rx="10" fill="#b9e5d8" stroke="#147463" stroke-width="2.2"/>
+<rect x="29" y="-187" width="34" height="80" rx="10" fill="#147463" stroke="#147463" stroke-width="2.2"/>
+<path d="M17 -49L29 -49" stroke="#a9611e" stroke-width="5.8" fill="none"/>
+<path d="M-18 -191Q20 -206 64 -191" stroke="#a43f3e" stroke-width="4" fill="none"/>
+</g></g>
+<g transform="scale(1 1)">
+<path d="M19 160V14Q19 -2 54 -36" stroke="#186599" stroke-width="5" fill="none"/>
+<rect x="3" y="23" width="32" height="68" rx="11" fill="#b9d7ec" stroke="#186599" stroke-width="2.25"/>
+<rect x="3" y="103" width="32" height="68" rx="11" fill="#b9d7ec" stroke="#186599" stroke-width="2.25"/>
+<g transform="translate(46 -28) rotate(43)">
+<path d="M0 -13V-187" stroke="#186599" stroke-width="5" fill="none"/>
+<path d="M46 -19V-187" stroke="#147463" stroke-width="5" fill="none"/>
+<rect x="-17" y="-99" width="34" height="80" rx="10" fill="#b9d7ec" stroke="#186599" stroke-width="2.2"/>
+<rect x="-17" y="-187" width="34" height="80" rx="10" fill="#186599" stroke="#186599" stroke-width="2.2"/>
+<rect x="29" y="-99" width="34" height="80" rx="10" fill="#b9e5d8" stroke="#147463" stroke-width="2.2"/>
+<rect x="29" y="-187" width="34" height="80" rx="10" fill="#147463" stroke="#147463" stroke-width="2.2"/>
+<path d="M17 -49L29 -49" stroke="#a9611e" stroke-width="5.8" fill="none"/>
+<path d="M-18 -191Q20 -206 64 -191" stroke="#a43f3e" stroke-width="4" fill="none"/>
+</g></g>
+<path d="M-19 0L19 0" stroke="#a9611e" stroke-width="4" fill="none"/>
+<path d="M-19 9L19 9" stroke="#a9611e" stroke-width="4" fill="none"/>
+</g>
+<text x="174" y="53.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">抗原结合部位</text>
+<path d="M184 46H206L237.87429999999995 97.19669999999999" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="237.874" cy="97.1967" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="157" y="161.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">轻链</text>
+<path d="M167 154H211L313.0739 213.0283" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="313.074" cy="213.028" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="184" y="272.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">链间二硫键</text>
+<path d="M194 265H318L430 264" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="430" cy="264" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="238" y="371.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">重链</text>
+<path d="M248 364H345L416 391" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="416" cy="391" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="713" y="63.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">可变区</text>
+<path d="M703 56H643L583.3 117.29750000000001" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="583.3" cy="117.298" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="713" y="212.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">恒定区</text>
+<path d="M703 205H627L519.874 185.31305" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="519.874" cy="185.313" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M487 277h12v153h-12" stroke="#527087" stroke-width="1.8" fill="none"/>
+<text x="521" y="359" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">重链尾部（Fc）</text>
+</g>
+</svg>

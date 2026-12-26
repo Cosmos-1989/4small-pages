@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 370" role="img" aria-labelledby="t d"><title id="t">康藏公路早期工程的两类路段</title><desc id="d">按国家档案局所列建设档案，雅安至马尼干戈一段以修复为主，其西侧到拉萨一段以新建为主。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="20" width="792" height="58" rx="2" fill="#ecf5f8" stroke="none" stroke-width="1"/>
+<text x="120" y="56.48" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">路段与任务</text>
+<text x="365" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">工程档案举例</text>
+<text x="665" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">可查证的问题</text>
+<path d="M25 78L815 78" stroke="#147463" stroke-width="1.45" fill="none"/>
+<text x="120" y="116.5" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">雅安至马尼干戈</text>
+<text x="120" y="143.1" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">修复</text>
+<text x="365" y="129.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">大渡河钢索吊桥等工程报告</text>
+<text x="665" y="129.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">哪些河段需要恢复跨河交通</text>
+<path d="M25 168L815 168" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="206.5" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">马尼干戈至拉萨</text>
+<text x="120" y="233.1" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">新建</text>
+<text x="365" y="219.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">测设规程与技术设计文件</text>
+<text x="665" y="219.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">新路线怎样适应地形</text>
+<path d="M25 258L815 258" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="309.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">全线联系</text>
+<text x="365" y="309.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">来往文书与工程总结</text>
+<text x="665" y="309.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">各段施工如何配合</text>
+<path d="M215 31L215 348" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M515 31L515 348" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M25 348L815 348" stroke="#527087" stroke-width="1.5" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 396" role="img" aria-labelledby="t d"><title id="t">消费金额与居民消费率</title><desc id="d">假设居民消费从40增至44，国内生产总值从100增至120，则居民消费率从百分之四十降至约百分之三十六点七。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="23" y="36" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">两年居民消费支出与国内生产总值</text>
+<text x="812" y="36" fill="#527087" font-size="18" font-weight="400" text-anchor="end">金额　同一货币单位</text>
+<path d="M148 84L148 276" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="148" y="298" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M250 84L250 276" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="250" y="298" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">20</text>
+<path d="M352 84L352 276" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="352" y="298" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">40</text>
+<path d="M454 84L454 276" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="454" y="298" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">60</text>
+<path d="M556 84L556 276" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="556" y="298" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">80</text>
+<path d="M658 84L658 276" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="658" y="298" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">100</text>
+<path d="M760 84L760 276" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="760" y="298" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">120</text>
+<text x="133" y="138" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">第一年</text>
+<rect x="148" y="109" width="510" height="48" rx="0" fill="#e4ebf0" stroke="none" stroke-width="1"/>
+<rect x="148" y="109" width="204" height="48" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="250" y="140" fill="white" font-size="18" font-weight="400" text-anchor="middle">居民消费 40</text>
+<text x="505" y="140" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">其余部分 60</text>
+<text x="667" y="140" fill="#20354a" font-size="19" font-weight="600" text-anchor="start">100</text>
+<text x="250" y="98" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">占比 40.0%</text>
+<text x="133" y="238" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">第二年</text>
+<rect x="148" y="209" width="612" height="48" rx="0" fill="#e4ebf0" stroke="none" stroke-width="1"/>
+<rect x="148" y="209" width="224.4" height="48" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="260.2" y="240" fill="white" font-size="18" font-weight="400" text-anchor="middle">居民消费 44</text>
+<text x="566.2" y="240" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">其余部分 76</text>
+<text x="769" y="240" fill="#20354a" font-size="19" font-weight="600" text-anchor="start">120</text>
+<text x="260.2" y="198" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">占比 36.7%</text>
+<path d="M28 324L810 324" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="25" y="362" fill="#527087" font-size="18" font-weight="400" text-anchor="start">每条色带代表当年的国内生产总值，两年采用相同的金额刻度。</text>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 380" role="img" aria-labelledby="t d"><title id="t">清代不同地区的治理机构举例</title><desc id="d">蒙古部分地区设盟旗，西藏有驻藏大臣，新疆设伊犁将军并在晚清建省。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="20" width="792" height="58" rx="2" fill="#ecf5f8" stroke="none" stroke-width="1"/>
+<text x="120" y="56.48" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">地区与时期</text>
+<text x="365" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">机构或职官</text>
+<text x="665" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">观察事项</text>
+<path d="M25 78L815 78" stroke="#147463" stroke-width="1.45" fill="none"/>
+<text x="120" y="119.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">清代蒙古部分地区</text>
+<text x="365" y="119.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">盟、旗与札萨克</text>
+<text x="665" y="119.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">会盟、旗内事务管理</text>
+<path d="M25 148L815 148" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="189.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">18世纪的西藏</text>
+<text x="365" y="189.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">驻藏大臣</text>
+<text x="665" y="189.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">同地方机构交涉，参与军政</text>
+<path d="M25 218L815 218" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="259.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">18世纪后期新疆</text>
+<text x="365" y="259.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">伊犁将军</text>
+<text x="665" y="259.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">统辖驻防，处理边务</text>
+<path d="M25 288L815 288" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="329.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">1884年起新疆</text>
+<text x="365" y="329.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">设省</text>
+<text x="665" y="329.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">省级文官系统调整</text>
+<path d="M215 31L215 358" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M515 31L515 358" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M25 358L815 358" stroke="#527087" stroke-width="1.5" fill="none"/>
+</g>
+</svg>

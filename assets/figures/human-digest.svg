@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 572" role="img" aria-labelledby="t d"><title id="t">消化道及主要消化腺</title><desc id="d">食物沿消化道移动。胆汁经胆管、胰液经胰管进入十二指肠，食物不穿行于肝和胰。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><linearGradient id="sto" x2="1" y2="0"><stop offset="0.0" stop-color="#fbe4d6"/><stop offset="1.0" stop-color="#edb29c"/></linearGradient><linearGradient id="liv" x2="1" y2="0"><stop offset="0.0" stop-color="#aa4537"/><stop offset="0.5" stop-color="#c85a45"/><stop offset="1.0" stop-color="#914033"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M370 32Q406 15 454 36Q414 68 370 32Z" stroke="#a43f3e" stroke-width="1.75" fill="#efb9a9"/>
+<path d="M444 40C458 99 435 166 464 194" stroke="#a43f3e" stroke-width="22" fill="none"/>
+<path d="M444 40C458 99 435 166 464 194" stroke="#f7dad1" stroke-width="19" fill="none"/>
+<ellipse cx="350" cy="59" rx="9" ry="7" fill="#acced5" stroke="#186599" stroke-width="1.15"/>
+<ellipse cx="360" cy="59" rx="9" ry="7" fill="#acced5" stroke="#186599" stroke-width="1.15"/>
+<ellipse cx="355" cy="52" rx="9" ry="7" fill="#acced5" stroke="#186599" stroke-width="1.15"/>
+<path d="M355 55L398 42" stroke="#186599" stroke-width="1.6" fill="none"/>
+<ellipse cx="353" cy="33" rx="9" ry="7" fill="#acced5" stroke="#186599" stroke-width="1.15"/>
+<ellipse cx="363" cy="33" rx="9" ry="7" fill="#acced5" stroke="#186599" stroke-width="1.15"/>
+<ellipse cx="358" cy="26" rx="9" ry="7" fill="#acced5" stroke="#186599" stroke-width="1.15"/>
+<path d="M358 29L398 42" stroke="#186599" stroke-width="1.6" fill="none"/>
+<ellipse cx="465" cy="41" rx="9" ry="7" fill="#acced5" stroke="#186599" stroke-width="1.15"/>
+<ellipse cx="475" cy="41" rx="9" ry="7" fill="#acced5" stroke="#186599" stroke-width="1.15"/>
+<ellipse cx="470" cy="34" rx="9" ry="7" fill="#acced5" stroke="#186599" stroke-width="1.15"/>
+<path d="M470 37L398 42" stroke="#186599" stroke-width="1.6" fill="none"/>
+<path d="M447 175Q467 189 487 162C521 123 568 161 562 200Q554 254 500 264Q472 272 427 254L398 242L407 215Q450 234 469 218L449 196Z" stroke="#a43f3e" stroke-width="2.3" fill="url(#sto)"/>
+<path d="M412 229C339 205 338 325 416 292C447 277 467 283 487 316" stroke="#a43f3e" stroke-width="28" fill="none"/>
+<path d="M412 229C339 205 338 325 416 292C447 277 467 283 487 316" stroke="#f5ccba" stroke-width="25" fill="none"/>
+<path d="M376 256Q399 241 418 246L524 252L536 256Q503 270 426 265C410 263 397 287 378 280Q365 276 376 256Z" stroke="#a9611e" stroke-width="1.9" fill="#f7d9a3"/>
+<path d="M515 256L403 256L366 268" stroke="#a9611e" stroke-width="2.8" fill="none"/>
+<path d="M238 193Q233 139 304 117Q374 91 477 141Q456 195 381 190Q332 186 272 230C235 251 237 208 238 193Z" stroke="#973e39" stroke-width="2.1" fill="url(#liv)"/>
+<path d="M296 196Q272 226 298 220Q310 218 330 182L320 181Z" stroke="#147463" stroke-width="2.1" fill="#99c59b"/>
+<path d="M297 215L325 178L345 203M376 170L345 203L365 268" stroke="#147463" stroke-width="3.5" fill="none"/>
+<path d="M489 319C614 317 500 334 374 329C291 326 309 373 379 362S555 336 523 377S300 375 332 417S545 391 501 445S366 425 270 450" stroke="#a43f3e" stroke-width="25" fill="none"/>
+<path d="M489 319C614 317 500 334 374 329C291 326 309 373 379 362S555 336 523 377S300 375 332 417S545 391 501 445S366 425 270 450" stroke="#f2c5ae" stroke-width="22" fill="none"/>
+<path d="M271 461L271 329Q265 290 303 298L393 311Q498 317 558 291Q587 277 584 326L587 434Q593 482 525 466C462 457 397 482 427 538" stroke="#735188" stroke-width="36" fill="none"/>
+<path d="M271 461L271 329Q265 290 303 298L393 311Q498 317 558 291Q587 277 584 326L587 434Q593 482 525 466C462 457 397 482 427 538" stroke="#d6bed2" stroke-width="33" fill="none"/>
+<path d="M254 331q17 6 32 1" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M569 331q17 6 32 1" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M254 353q17 6 32 1" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M569 353q17 6 32 1" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M254 375q17 6 32 1" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M569 375q17 6 32 1" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M254 397q17 6 32 1" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M569 397q17 6 32 1" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M254 419q17 6 32 1" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M569 419q17 6 32 1" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M254 441q17 6 32 1" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M569 441q17 6 32 1" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M309 284q-6 16 3 31" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M336 288q-6 16 3 31" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M363 292q-6 16 3 31" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M390 295q-6 16 3 31" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M417 296q-6 16 3 31" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M444 295q-6 16 3 31" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M471 294q-6 16 3 31" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M498 291q-6 16 3 31" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M525 286q-6 16 3 31" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M551 279q-6 16 3 31" stroke="#735188" stroke-width="1.4" fill="none"/>
+<path d="M275 477Q285 490 251 498" stroke="#735188" stroke-width="11" fill="none"/>
+<path d="M275 477Q285 490 251 498" stroke="#eeddea" stroke-width="8" fill="none"/>
+<text x="169" y="46.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">口腔</text>
+<path d="M179 39H205L398 33" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="398" cy="33" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="169" y="149.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">肝</text>
+<path d="M179 142H205L326 149" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="326" cy="149" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="169" y="227.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">胆囊</text>
+<path d="M179 220H205L295 211" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="295" cy="211" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="169" y="275.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">十二指肠</text>
+<path d="M179 268H205L353 275" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="353" cy="275" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="169" y="379.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">大肠</text>
+<path d="M179 372H205L269 380" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="269" cy="380" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="169" y="505.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">阑尾</text>
+<path d="M179 498H205L264 492" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="264" cy="492" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="676" y="49.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">唾液腺</text>
+<path d="M666 42H627L471 40" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="471" cy="40" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="676" y="106.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">食管</text>
+<path d="M666 99H627L447 97" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="447" cy="97" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="676" y="197.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">胃</text>
+<path d="M666 190H627L532 203" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="532" cy="203" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="676" y="265.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">胰</text>
+<path d="M666 258H627L484 260" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="484" cy="260" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="676" y="381.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">小肠</text>
+<path d="M666 374H627L509 365" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="509" cy="365" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="676" y="532.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">直肠</text>
+<path d="M666 525H627L420 519" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="420" cy="519" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+</g>
+</svg>

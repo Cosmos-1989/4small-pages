@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 487" role="img" aria-labelledby="t d"><title id="t">胡夫金字塔原有外轮廓的正投影</title><desc id="d">据原高约146.5米和底边长约230米绘制的立面。横纵同尺度，不描绘今天缺损处。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M99.7 394 L378 39.5 L656.3 394Z" stroke="#936325" stroke-width="2" fill="#f5e3c0"/>
+<path d="M378 39.5L378 394" stroke="#186599" stroke-width="1.25" fill="none" stroke-dasharray="6 6"/>
+<path d="M378 39.5L745 39.5" stroke="#527087" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+<path d="M656.3 394L745 394" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M708 42.5L708 391" stroke="#186599" stroke-width="1.5" fill="none" marker-end="url(#a186599)" marker-start="url(#a186599)"/>
+<text x="774" y="190.07" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">原高</text>
+<text x="774" y="218" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">约146.5</text>
+<text x="774" y="245.93" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">米</text>
+<path d="M99.7 399L99.7 447" stroke="#527087" stroke-width="1" fill="none"/>
+<path d="M656.3 399L656.3 447" stroke="#527087" stroke-width="1" fill="none"/>
+<path d="M101.7 433L654.3 433" stroke="#20354a" stroke-width="1.5" fill="none" marker-end="url(#a20354a)" marker-start="url(#a20354a)"/>
+<rect x="276" y="411" width="204" height="47" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="378" y="440" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">底边约230米</text>
+<path d="M76 86L197 86" stroke="#20354a" stroke-width="3.4" fill="none"/>
+<path d="M76 78L76 94" stroke="#20354a" stroke-width="2" fill="none"/>
+<path d="M197 78L197 94" stroke="#20354a" stroke-width="2" fill="none"/>
+<text x="136.5" y="68" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">50米</text>
+<path d="M394 394v-16h-16" stroke="#186599" stroke-width="1.5" fill="none"/>
+<text x="280" y="352" fill="#78532a" font-size="21" font-weight="400" text-anchor="middle">石砌塔身</text>
+</g>
+</svg>

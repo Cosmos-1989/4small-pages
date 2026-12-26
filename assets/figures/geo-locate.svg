@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 370" role="img" aria-labelledby="t d"><title id="t">坐标、位置与路径</title><desc id="d">卫星定位给出带时间的坐标，电子地图提供道路，路径模型给出代价较小的路线。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="20" width="792" height="58" rx="2" fill="#ecf5f8" stroke="none" stroke-width="1"/>
+<text x="120" y="56.48" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">环节</text>
+<text x="365" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">使用的信息</text>
+<text x="665" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">主要不确定性</text>
+<path d="M25 78L815 78" stroke="#147463" stroke-width="1.45" fill="none"/>
+<text x="120" y="129.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">位置测定</text>
+<text x="365" y="129.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">多颗卫星的时间与轨道</text>
+<text x="665" y="129.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">遮挡、反射与钟差</text>
+<path d="M25 168L815 168" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="219.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">道路匹配</text>
+<text x="365" y="219.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">连续定位点和道路几何</text>
+<text x="665" y="219.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">平行道路或多层立交</text>
+<path d="M25 258L815 258" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="309.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">路径选择</text>
+<text x="365" y="296.5" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">路段连通、通行方向</text>
+<text x="365" y="323.1" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">与时间代价</text>
+<text x="665" y="309.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">临时封闭和交通变化</text>
+<path d="M215 31L215 348" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M515 31L515 348" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M25 348L815 348" stroke="#527087" stroke-width="1.5" fill="none"/>
+</g>
+</svg>

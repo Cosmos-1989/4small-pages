@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 447" role="img" aria-labelledby="t d"><title id="t">不同变异的频率可以有不同的空间格局</title><desc id="d">假想样带上的七个群体，两个变异的频率沿地理方向并不同步。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="52" y="43" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">某一遗传变异的频率（%）</text>
+<path d="M77 339L786 339" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="61" y="346" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M77 279L786 279" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="61" y="286" fill="#527087" font-size="18" font-weight="400" text-anchor="end">25</text>
+<path d="M77 219L786 219" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="61" y="226" fill="#527087" font-size="18" font-weight="400" text-anchor="end">50</text>
+<path d="M77 159L786 159" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="61" y="166" fill="#527087" font-size="18" font-weight="400" text-anchor="end">75</text>
+<path d="M77 99L786 99" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="61" y="106" fill="#527087" font-size="18" font-weight="400" text-anchor="end">100</text>
+<path d="M77 88V339H786" stroke="#20354a" stroke-width="1.7" fill="none"/>
+<text x="121" y="370" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">甲</text>
+<ellipse cx="121" cy="317.4" rx="6.4" ry="6.4" fill="#147463" stroke="white" stroke-width="1"/>
+<rect x="115" y="155.4" width="12" height="12" rx="0" fill="#735188" stroke="white" stroke-width="1"/>
+<text x="224" y="370" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">乙</text>
+<ellipse cx="224" cy="281.4" rx="6.4" ry="6.4" fill="#147463" stroke="white" stroke-width="1"/>
+<rect x="218" y="198.6" width="12" height="12" rx="0" fill="#735188" stroke="white" stroke-width="1"/>
+<text x="327" y="370" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">丙</text>
+<ellipse cx="327" cy="262.2" rx="6.4" ry="6.4" fill="#147463" stroke="white" stroke-width="1"/>
+<rect x="321" y="193.8" width="12" height="12" rx="0" fill="#735188" stroke="white" stroke-width="1"/>
+<text x="430" y="370" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">丁</text>
+<ellipse cx="430" cy="226.2" rx="6.4" ry="6.4" fill="#147463" stroke="white" stroke-width="1"/>
+<rect x="424" y="239.4" width="12" height="12" rx="0" fill="#735188" stroke="white" stroke-width="1"/>
+<text x="533" y="370" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">戊</text>
+<ellipse cx="533" cy="214.2" rx="6.4" ry="6.4" fill="#147463" stroke="white" stroke-width="1"/>
+<rect x="527" y="222.6" width="12" height="12" rx="0" fill="#735188" stroke="white" stroke-width="1"/>
+<text x="636" y="370" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">己</text>
+<ellipse cx="636" cy="168.6" rx="6.4" ry="6.4" fill="#147463" stroke="white" stroke-width="1"/>
+<rect x="630" y="241.8" width="12" height="12" rx="0" fill="#735188" stroke="white" stroke-width="1"/>
+<text x="739" y="370" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">庚</text>
+<ellipse cx="739" cy="137.4" rx="6.4" ry="6.4" fill="#147463" stroke="white" stroke-width="1"/>
+<rect x="733" y="253.8" width="12" height="12" rx="0" fill="#735188" stroke="white" stroke-width="1"/>
+<text x="420" y="417" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">沿地理样带排列的采样点</text>
+<ellipse cx="572" cy="36" rx="6.4" ry="6.4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="586" y="43" fill="#147463" font-size="19" font-weight="400" text-anchor="start">变异一</text>
+<rect x="683" y="30" width="12" height="12" rx="0" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="705" y="43" fill="#735188" font-size="19" font-weight="400" text-anchor="start">变异二</text>
+</g>
+</svg>

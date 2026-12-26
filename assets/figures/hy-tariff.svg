@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 343" role="img" aria-labelledby="t d"><title id="t">斯穆特—霍利关税后的美国出口变化</title><desc id="d">据NBER工作论文28616号，对提出抗议的国家出口降幅估计为15%至22%，对采取报复的国家为28%至33%。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="480" y="42" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">美国对相应国家的出口降幅估计（%）</text>
+<path d="M182 76L182 239" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="182" y="268" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<path d="M258.25 76L258.25 239" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="258.25" y="268" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">5</text>
+<path d="M334.5 76L334.5 239" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="334.5" y="268" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">10</text>
+<path d="M410.75 76L410.75 239" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="410.75" y="268" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">15</text>
+<path d="M487 76L487 239" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="487" y="268" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">20</text>
+<path d="M563.25 76L563.25 239" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="563.25" y="268" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">25</text>
+<path d="M639.5 76L639.5 239" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="639.5" y="268" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">30</text>
+<path d="M715.75 76L715.75 239" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="715.75" y="268" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">35</text>
+<path d="M792 76L792 239" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="792" y="268" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">40</text>
+<text x="154" y="128" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">抗议组</text>
+<path d="M410.75 122L517.5 122" stroke="#147463" stroke-width="4" fill="none"/>
+<ellipse cx="410.75" cy="122" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="410.75" y="105" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">15</text>
+<ellipse cx="517.5" cy="122" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="517.5" y="105" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">22</text>
+<text x="154" y="209" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">报复组</text>
+<path d="M609 203L685.25 203" stroke="#186599" stroke-width="4" fill="none"/>
+<ellipse cx="609" cy="203" rx="6" ry="6" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="609" y="186" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">28</text>
+<ellipse cx="685.25" cy="203" rx="6" ry="6" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="685.25" y="186" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">33</text>
+<text x="423" y="317" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">线段两端是不同估计给出的降幅范围，并非置信区间。</text>
+</g>
+</svg>

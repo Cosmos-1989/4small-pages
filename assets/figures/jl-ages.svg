@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 527" role="img" aria-labelledby="t d"><title id="t">未成年人在不同部门法中的年龄条件</title><desc id="d">横轴从出生至十八周岁。民事行为能力以八周岁为重要界限，十六周岁起另看劳动收入。治安处罚与行政拘留执行分开判断。刑事责任另有十二、十四及十六周岁等界限。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="24" y="33" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">与未成年人有关的年龄条件</text>
+<text x="810" y="33" fill="#527087" font-size="18" font-weight="400" text-anchor="end">单位　周岁</text>
+<path d="M163 87L163 455" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="163" y="75" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<path d="M435 87L435 455" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="435" y="75" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">8</text>
+<path d="M571 87L571 455" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="571" y="75" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">12</text>
+<path d="M639 87L639 455" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="639" y="75" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">14</text>
+<path d="M707 87L707 455" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="707" y="75" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">16</text>
+<path d="M775 87L775 455" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="775" y="75" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">18</text>
+<text x="144" y="142" fill="#20354a" font-size="19" font-weight="600" text-anchor="end">民事行为能力</text>
+<rect x="164" y="106" width="270" height="60" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<path d="M166 107L432 107" stroke="#527087" stroke-width="4" fill="none"/>
+<text x="299" y="142" fill="#527087" font-size="17.8" font-weight="400" text-anchor="middle">无民事行为能力</text>
+<rect x="436" y="106" width="270" height="60" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<path d="M438 107L704 107" stroke="#186599" stroke-width="4" fill="none"/>
+<text x="571" y="142" fill="#186599" font-size="17.8" font-weight="400" text-anchor="middle">通常为限制民事行为能力</text>
+<rect x="708" y="106" width="66" height="60" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<path d="M710 107L772 107" stroke="#147463" stroke-width="4" fill="none"/>
+<text x="741" y="130.163" fill="#147463" font-size="17.8" font-weight="400" text-anchor="middle">生活</text>
+<text x="741" y="153.837" fill="#147463" font-size="17.8" font-weight="400" text-anchor="middle">来源</text>
+<text x="144" y="237" fill="#20354a" font-size="19" font-weight="600" text-anchor="end">治安处罚</text>
+<rect x="164" y="201" width="474" height="60" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<path d="M166 202L636 202" stroke="#527087" stroke-width="4" fill="none"/>
+<text x="401" y="237" fill="#527087" font-size="17.8" font-weight="400" text-anchor="middle">不予处罚，责令监护人严加管教</text>
+<rect x="640" y="201" width="134" height="60" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<path d="M642 202L772 202" stroke="#147463" stroke-width="4" fill="none"/>
+<text x="707" y="237" fill="#147463" font-size="17.8" font-weight="400" text-anchor="middle">从轻或者减轻</text>
+<text x="144" y="332" fill="#20354a" font-size="19" font-weight="600" text-anchor="end">行政拘留执行</text>
+<rect x="164" y="296" width="474" height="60" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<path d="M166 297L636 297" stroke="#527087" stroke-width="4" fill="none"/>
+<text x="401" y="332" fill="#527087" font-size="17.8" font-weight="400" text-anchor="middle">不予处罚，因而不执行</text>
+<rect x="640" y="296" width="66" height="60" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<path d="M642 297L704 297" stroke="#a9611e" stroke-width="4" fill="none"/>
+<text x="673" y="320.163" fill="#a9611e" font-size="17.8" font-weight="400" text-anchor="middle">原则上</text>
+<text x="673" y="343.837" fill="#a9611e" font-size="17.8" font-weight="400" text-anchor="middle">不执行</text>
+<rect x="708" y="296" width="66" height="60" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<path d="M710 297L772 297" stroke="#a9611e" stroke-width="4" fill="none"/>
+<text x="741" y="320.163" fill="#a9611e" font-size="17.8" font-weight="400" text-anchor="middle">是否</text>
+<text x="741" y="343.837" fill="#a9611e" font-size="17.8" font-weight="400" text-anchor="middle">初次</text>
+<text x="144" y="427" fill="#20354a" font-size="19" font-weight="600" text-anchor="end">刑事责任</text>
+<rect x="164" y="391" width="406" height="60" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<path d="M166 392L568 392" stroke="#527087" stroke-width="4" fill="none"/>
+<text x="367" y="427" fill="#527087" font-size="17.8" font-weight="400" text-anchor="middle">不负刑事责任</text>
+<rect x="572" y="391" width="66" height="60" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<path d="M574 392L636 392" stroke="#a43f3e" stroke-width="4" fill="none"/>
+<text x="605" y="415.163" fill="#a43f3e" font-size="17.8" font-weight="400" text-anchor="middle">严格</text>
+<text x="605" y="438.837" fill="#a43f3e" font-size="17.8" font-weight="400" text-anchor="middle">特例</text>
+<rect x="640" y="391" width="66" height="60" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<path d="M642 392L704 392" stroke="#a9611e" stroke-width="4" fill="none"/>
+<text x="673" y="415.163" fill="#a9611e" font-size="17.8" font-weight="400" text-anchor="middle">法定</text>
+<text x="673" y="438.837" fill="#a9611e" font-size="17.8" font-weight="400" text-anchor="middle">列举</text>
+<rect x="708" y="391" width="66" height="60" rx="3" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<path d="M710 392L772 392" stroke="#147463" stroke-width="4" fill="none"/>
+<text x="741" y="415.163" fill="#147463" font-size="17.8" font-weight="400" text-anchor="middle">一般</text>
+<text x="741" y="438.837" fill="#147463" font-size="17.8" font-weight="400" text-anchor="middle">年龄</text>
+<path d="M27 468L814 468" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="25" y="503" fill="#527087" font-size="18" font-weight="400" text-anchor="start">每段含左端年龄，不含右端。达到年龄仅是判断的一项条件，例外见正文。</text>
+</g>
+</svg>

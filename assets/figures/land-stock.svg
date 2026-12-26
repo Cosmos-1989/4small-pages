@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 858 410" role="img" aria-labelledby="t d"><title id="t">不同生产通量可以维持不同的生物量</title><desc id="d">假设两处植被，甲的平均现存量为70，每年生产与损失各240。乙的现存量为210，每年生产与损失各60。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="60" y="148" fill="#20354a" font-size="24" font-weight="600" text-anchor="middle">甲</text>
+<path d="M116 140L304 140" stroke="#147463" stroke-width="2.5" fill="none" marker-end="url(#a147463)"/>
+<text x="207" y="124" fill="#147463" font-size="23" font-weight="400" text-anchor="middle">240</text>
+<rect x="317" y="99" width="224" height="82" rx="4" fill="#f3f8fa" stroke="#527087" stroke-width="1.4"/>
+<rect x="329" y="147" width="66.6667" height="21" rx="1" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="429" y="131" fill="#186599" font-size="23" font-weight="400" text-anchor="middle">70</text>
+<path d="M557 140L749 140" stroke="#a9611e" stroke-width="2.5" fill="none" marker-end="url(#aa9611e)"/>
+<text x="658" y="124" fill="#a9611e" font-size="23" font-weight="400" text-anchor="middle">240</text>
+<text x="60" y="299" fill="#20354a" font-size="24" font-weight="600" text-anchor="middle">乙</text>
+<path d="M116 291L304 291" stroke="#147463" stroke-width="2.5" fill="none" marker-end="url(#a147463)"/>
+<text x="207" y="275" fill="#147463" font-size="23" font-weight="400" text-anchor="middle">60</text>
+<rect x="317" y="250" width="224" height="82" rx="4" fill="#f3f8fa" stroke="#527087" stroke-width="1.4"/>
+<rect x="329" y="298" width="200" height="21" rx="1" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="429" y="282" fill="#186599" font-size="23" font-weight="400" text-anchor="middle">210</text>
+<path d="M557 291L749 291" stroke="#a9611e" stroke-width="2.5" fill="none" marker-end="url(#aa9611e)"/>
+<text x="658" y="275" fill="#a9611e" font-size="23" font-weight="400" text-anchor="middle">60</text>
+<text x="201" y="39" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">年净初级生产量</text>
+<text x="429" y="39" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">平均现存量</text>
+<text x="661" y="39" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">年损失量</text>
+<path d="M31 212L822 212" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="430" y="380" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">以每平方米的碳量（克）计。两处年初与年末的现存量均不变。</text>
+</g>
+</svg>

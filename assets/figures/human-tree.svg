@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 473" role="img" aria-labelledby="t d"><title id="t">人类与其他现生大猿的亲缘关系</title><desc id="d">人与黑猩猩属互为姐妹群。右侧将骨骼的功能推断和足迹的直接行为证据分列。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="281" y="81" fill="#20354a" font-size="21" font-weight="500" text-anchor="start">人</text>
+<text x="281" y="165" fill="#20354a" font-size="21" font-weight="500" text-anchor="start">黑猩猩</text>
+<text x="281" y="234" fill="#20354a" font-size="21" font-weight="500" text-anchor="start">倭黑猩猩</text>
+<text x="281" y="322" fill="#20354a" font-size="21" font-weight="500" text-anchor="start">大猩猩</text>
+<text x="281" y="400" fill="#20354a" font-size="21" font-weight="500" text-anchor="start">猩猩</text>
+<path d="M31 306H65V176H121V124H178V74H260" stroke="#147463" stroke-width="2.9" fill="none"/>
+<path d="M178 124V192H226V158H260" stroke="#147463" stroke-width="2.9" fill="none"/>
+<path d="M226 192V227H260" stroke="#147463" stroke-width="2.9" fill="none"/>
+<path d="M121 176V315H260" stroke="#147463" stroke-width="2.9" fill="none"/>
+<path d="M65 306V393H260" stroke="#147463" stroke-width="2.9" fill="none"/>
+<ellipse cx="65" cy="306" rx="5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="121" cy="176" rx="5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="178" cy="124" rx="5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="226" cy="192" rx="5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M396 35L396 430" stroke="#dce6ec" stroke-width="1.8" fill="none"/>
+<text x="615" y="61" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">双足行走的证据</text>
+<path d="M434 91L792 91" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="438" y="119" fill="#186599" font-size="21" font-weight="600" text-anchor="start">骨盆</text>
+<text x="438" y="152" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">髂骨宽短，肌肉附着位置改变</text>
+<text x="438" y="181" fill="#527087" font-size="19" font-weight="400" text-anchor="start">单腿支撑时有助于稳定躯干</text>
+<path d="M434 207L792 207" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="438" y="235" fill="#186599" font-size="21" font-weight="600" text-anchor="start">股骨与膝</text>
+<text x="438" y="268" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">股骨干向膝部内斜</text>
+<text x="438" y="297" fill="#527087" font-size="19" font-weight="400" text-anchor="start">膝部更接近身体重心下方</text>
+<path d="M434 323L792 323" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="438" y="351" fill="#186599" font-size="21" font-weight="600" text-anchor="start">足迹</text>
+<text x="438" y="384" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">步序、压力分布与趾痕</text>
+<text x="438" y="413" fill="#527087" font-size="19" font-weight="400" text-anchor="start">反映留下足迹时的运动方式</text>
+</g>
+</svg>

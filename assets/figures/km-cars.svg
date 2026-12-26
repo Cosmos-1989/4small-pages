@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 386" role="img" aria-labelledby="t d"><title id="t">旧车质量与买卖双方的估价</title><desc id="d">买方对普通车估价四万元，对优质车估价十万元。优质车卖方至少要求八万元，面对七万元的混合报价会退出。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="27" y="39" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">同一报价下的两类旧车</text>
+<text x="803" y="39" fill="#527087" font-size="18" font-weight="400" text-anchor="end">金额　万元</text>
+<path d="M134 91L134 281" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="134" y="308" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M196 91L196 281" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="196" y="308" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<path d="M258 91L258 281" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="258" y="308" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<path d="M320 91L320 281" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="320" y="308" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">3</text>
+<path d="M382 91L382 281" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="382" y="308" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">4</text>
+<path d="M444 91L444 281" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="444" y="308" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">5</text>
+<path d="M506 91L506 281" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="506" y="308" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">6</text>
+<path d="M568 91L568 281" stroke="#a9611e" stroke-width="1.5" fill="none" stroke-dasharray="5,4"/>
+<text x="568" y="308" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">7</text>
+<path d="M630 91L630 281" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="630" y="308" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">8</text>
+<path d="M692 91L692 281" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="692" y="308" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">9</text>
+<path d="M754 91L754 281" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="754" y="308" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<text x="568" y="83" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">混合报价</text>
+<text x="117" y="152" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">普通车</text>
+<path d="M320 146L382 146" stroke="#147463" stroke-width="4" fill="none"/>
+<ellipse cx="320" cy="146" rx="6.5" ry="6.5" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="382" cy="146" rx="6.5" ry="6.5" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="306" y="152" fill="#186599" font-size="18" font-weight="400" text-anchor="end">要价 3</text>
+<text x="382" y="126" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">估值 4</text>
+<ellipse cx="568" cy="146" rx="6.5" ry="6.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="117" y="237" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">优质车</text>
+<path d="M630 231L754 231" stroke="#147463" stroke-width="4" fill="none"/>
+<ellipse cx="630" cy="231" rx="6.5" ry="6.5" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="754" cy="231" rx="6.5" ry="6.5" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="616" y="237" fill="#186599" font-size="18" font-weight="400" text-anchor="end">要价 8</text>
+<text x="754" y="211" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">估值 10</text>
+<ellipse cx="568" cy="231" rx="6.5" ry="6.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M23 333L812 333" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="24" y="367" fill="#527087" font-size="18" font-weight="400" text-anchor="start">两类车原来各占一半。买方在不知车况时，按平均估值报价7万元。</text>
+</g>
+</svg>

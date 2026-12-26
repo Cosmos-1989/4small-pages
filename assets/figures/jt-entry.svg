@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" role="img" aria-labelledby="t d"><title id="t">附加注册地要求的影响</title><desc id="d">区内和区外各四家企业均可提供服务，附加本区注册要求后，区外四家失去报名资格。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="36" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">准入条件对企业资格的影响</text>
+<text x="217" y="89" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">经营范围符合要求</text>
+<text x="614" y="89" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">另附本区注册条件</text>
+<rect x="23" y="118" width="380" height="198" rx="5" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1"/>
+<text x="136" y="176" fill="#147463" font-size="18" font-weight="400" text-anchor="end">区内注册</text>
+<ellipse cx="181" cy="170" rx="19" ry="19" fill="#147463" stroke="#147463" stroke-width="1.5"/>
+<ellipse cx="240" cy="170" rx="19" ry="19" fill="#147463" stroke="#147463" stroke-width="1.5"/>
+<ellipse cx="299" cy="170" rx="19" ry="19" fill="#147463" stroke="#147463" stroke-width="1.5"/>
+<ellipse cx="358" cy="170" rx="19" ry="19" fill="#147463" stroke="#147463" stroke-width="1.5"/>
+<text x="136" y="266" fill="#147463" font-size="18" font-weight="400" text-anchor="end">区外注册</text>
+<ellipse cx="181" cy="260" rx="19" ry="19" fill="#147463" stroke="#147463" stroke-width="1.5"/>
+<ellipse cx="240" cy="260" rx="19" ry="19" fill="#147463" stroke="#147463" stroke-width="1.5"/>
+<ellipse cx="299" cy="260" rx="19" ry="19" fill="#147463" stroke="#147463" stroke-width="1.5"/>
+<ellipse cx="358" cy="260" rx="19" ry="19" fill="#147463" stroke="#147463" stroke-width="1.5"/>
+<path d="M35 216L390 216" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<rect x="426" y="118" width="380" height="198" rx="5" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1"/>
+<text x="539" y="176" fill="#147463" font-size="18" font-weight="400" text-anchor="end">区内注册</text>
+<ellipse cx="584" cy="170" rx="19" ry="19" fill="#147463" stroke="#147463" stroke-width="1.5"/>
+<ellipse cx="643" cy="170" rx="19" ry="19" fill="#147463" stroke="#147463" stroke-width="1.5"/>
+<ellipse cx="702" cy="170" rx="19" ry="19" fill="#147463" stroke="#147463" stroke-width="1.5"/>
+<ellipse cx="761" cy="170" rx="19" ry="19" fill="#147463" stroke="#147463" stroke-width="1.5"/>
+<text x="539" y="266" fill="#527087" font-size="18" font-weight="400" text-anchor="end">区外注册</text>
+<ellipse cx="584" cy="260" rx="19" ry="19" fill="white" stroke="#527087" stroke-width="1.5"/>
+<path d="M571 273L597 247" stroke="#527087" stroke-width="1.6" fill="none"/>
+<ellipse cx="643" cy="260" rx="19" ry="19" fill="white" stroke="#527087" stroke-width="1.5"/>
+<path d="M630 273L656 247" stroke="#527087" stroke-width="1.6" fill="none"/>
+<ellipse cx="702" cy="260" rx="19" ry="19" fill="white" stroke="#527087" stroke-width="1.5"/>
+<path d="M689 273L715 247" stroke="#527087" stroke-width="1.6" fill="none"/>
+<ellipse cx="761" cy="260" rx="19" ry="19" fill="white" stroke="#527087" stroke-width="1.5"/>
+<path d="M748 273L774 247" stroke="#527087" stroke-width="1.6" fill="none"/>
+<path d="M438 216L793 216" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="22" y="355" fill="#527087" font-size="18" font-weight="400" text-anchor="start">每个圆表示一家假设企业，斜线表示因注册地被排除。</text>
+<text x="22" y="393" fill="#527087" font-size="17" font-weight="400" text-anchor="start">假设同一市内八家企业都能履行服务，其余报名条件相同。</text>
+</g>
+</svg>

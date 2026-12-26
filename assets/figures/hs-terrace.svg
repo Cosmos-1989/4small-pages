@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 446" role="img" aria-labelledby="t d"><title id="t">旱作石堰梯田的坡地剖面</title><desc id="d">石堰支护回填土，较平的田面分段缩短连续坡长，便于入渗。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M32 76L808 372V418H32Z" stroke="#a78f70" stroke-width="1" fill="#ece5d7"/>
+<path d="M32 76H243L258 166H444L459 255H648L665 344H735L808 372L795 390L32 101Z" stroke="#a2845c" stroke-width="1.7" fill="#edc692"/>
+<path d="M35 99L800 393" stroke="#527087" stroke-width="1.6" fill="none" stroke-dasharray="8 6"/>
+<path d="M32 76H243M258 166H444M459 255H648M665 344H735" stroke="#147463" stroke-width="3" fill="none"/>
+<path d="M234 72.0h18l21 107h-43Z" stroke="#5c6970" stroke-width="1.3" fill="#abb4b7"/>
+<path d="M234 72L252 72" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M233.4 89.5L255.55 89.5" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M246.69 89.5L246.69 104.5" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M232.8 107L259.1 107" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M241.742 107L241.742 122" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M232.2 124.5L262.65 124.5" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M250.47 124.5L250.47 139.5" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M231.6 142L266.2 142" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M243.364 142L243.364 157" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M231 159.5L269.75 159.5" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M254.25 159.5L254.25 174.5" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M187 23L182 56" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M197 23L192 56" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M207 23L202 56" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M135 23L130 56" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M145 23L140 56" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M155 23L150 56" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M70 89L70 125" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M84 89L84 116" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)"/>
+<path d="M435 161.5h18l21 107h-43Z" stroke="#5c6970" stroke-width="1.3" fill="#abb4b7"/>
+<path d="M435 161.5L453 161.5" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M434.4 179L456.55 179" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M447.69 179L447.69 194" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M433.8 196.5L460.1 196.5" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M442.742 196.5L442.742 211.5" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M433.2 214L463.65 214" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M451.47 214L451.47 229" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M432.6 231.5L467.2 231.5" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M444.364 231.5L444.364 246.5" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M432 249L470.75 249" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M455.25 249L455.25 264" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M388 112.5L383 145.5" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M398 112.5L393 145.5" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M408 112.5L403 145.5" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M336 112.5L331 145.5" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M346 112.5L341 145.5" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M356 112.5L351 145.5" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M271 178.5L271 214.5" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M285 178.5L285 205.5" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)"/>
+<path d="M639 251.0h18l21 107h-43Z" stroke="#5c6970" stroke-width="1.3" fill="#abb4b7"/>
+<path d="M639 251L657 251" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M638.4 268.5L660.55 268.5" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M651.69 268.5L651.69 283.5" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M637.8 286L664.1 286" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M646.742 286L646.742 301" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M637.2 303.5L667.65 303.5" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M655.47 303.5L655.47 318.5" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M636.6 321L671.2 321" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M648.364 321L648.364 336" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M636 338.5L674.75 338.5" stroke="#5c6970" stroke-width="1" fill="none"/>
+<path d="M659.25 338.5L659.25 353.5" stroke="#5c6970" stroke-width="1.3" fill="none"/>
+<path d="M592 202L587 235" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M602 202L597 235" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M612 202L607 235" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M540 202L535 235" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M550 202L545 235" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M560 202L555 235" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M475 268L475 304" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M489 268L489 295" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)"/>
+<text x="316" y="68.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">石堰</text>
+<path d="M306 61H293L251 111" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="251" cy="111" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="502" y="127.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">整平的田面</text>
+<path d="M492 120H463L367 165" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="367" cy="165" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="573" y="187.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">回填土</text>
+<path d="M563 180H541L392 209" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="392" cy="209" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="164" y="277.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">入渗</text>
+<path d="M174 270H213L271 206" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="271" cy="206" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="216" y="366.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">原坡面（示意）</text>
+<path d="M226 359H284L407 242" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="407" cy="242" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="575" y="393" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">岩土基底</text>
+<text x="586" y="27" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">降水</text>
+<path d="M552 10L548 32" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)"/>
+</g>
+</svg>

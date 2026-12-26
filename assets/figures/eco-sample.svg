@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 452" role="img" aria-labelledby="t d"><title id="t">取样地点的选择</title><desc id="d">两幅图以同一地点为例。红框为陆生植物样方。左图局限在路边，右图分别进入草地和林地，水域另行调查。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="211" y="44" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">只沿道路调查</text>
+<rect x="38" y="77" width="348" height="286" rx="6" fill="#e5ecd0" stroke="none" stroke-width="1"/>
+<path d="M38 77h153Q222 132 175 205t26 158H38Z" stroke="none" stroke-width="0" fill="#b0d6bb"/>
+<path d="M386 203Q233 186 263 363H386Z" stroke="none" stroke-width="0" fill="#b2d7eb"/>
+<text x="96" y="118" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">林地</text>
+<text x="286" y="106" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">草地</text>
+<text x="325" y="309" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">池塘</text>
+<path d="M44 237L380 142" stroke="#fff" stroke-width="15" fill="none"/>
+<path d="M44 237L380 142" stroke="#527087" stroke-width="1.5" fill="none" stroke-dasharray="9 5"/>
+<rect x="48" y="198" width="24" height="24" rx="3" fill="none" stroke="#a43f3e" stroke-width="2.8"/>
+<rect x="112" y="180" width="24" height="24" rx="3" fill="none" stroke="#a43f3e" stroke-width="2.8"/>
+<rect x="163" y="166" width="24" height="24" rx="3" fill="none" stroke="#a43f3e" stroke-width="2.8"/>
+<rect x="219" y="150" width="24" height="24" rx="3" fill="none" stroke="#a43f3e" stroke-width="2.8"/>
+<rect x="285" y="132" width="24" height="24" rx="3" fill="none" stroke="#a43f3e" stroke-width="2.8"/>
+<rect x="340" y="116" width="24" height="24" rx="3" fill="none" stroke="#a43f3e" stroke-width="2.8"/>
+<text x="209" y="410" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">道路边缘样点集中</text>
+<text x="625" y="44" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">分生境布置样方</text>
+<rect x="452" y="77" width="348" height="286" rx="6" fill="#e5ecd0" stroke="none" stroke-width="1"/>
+<path d="M452 77h153Q636 132 589 205t26 158H452Z" stroke="none" stroke-width="0" fill="#b0d6bb"/>
+<path d="M800 203Q647 186 677 363H800Z" stroke="none" stroke-width="0" fill="#b2d7eb"/>
+<text x="510" y="118" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">林地</text>
+<text x="700" y="106" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">草地</text>
+<text x="739" y="309" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">池塘</text>
+<path d="M458 237L794 142" stroke="#fff" stroke-width="15" fill="none"/>
+<path d="M458 237L794 142" stroke="#527087" stroke-width="1.5" fill="none" stroke-dasharray="9 5"/>
+<rect x="462" y="128" width="24" height="24" rx="3" fill="none" stroke="#a43f3e" stroke-width="2.8"/>
+<rect x="545" y="246" width="24" height="24" rx="3" fill="none" stroke="#a43f3e" stroke-width="2.8"/>
+<rect x="474" y="307" width="24" height="24" rx="3" fill="none" stroke="#a43f3e" stroke-width="2.8"/>
+<rect x="608" y="90" width="24" height="24" rx="3" fill="none" stroke="#a43f3e" stroke-width="2.8"/>
+<rect x="637" y="194" width="24" height="24" rx="3" fill="none" stroke="#a43f3e" stroke-width="2.8"/>
+<rect x="612" y="282" width="24" height="24" rx="3" fill="none" stroke="#a43f3e" stroke-width="2.8"/>
+<text x="623" y="410" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">林地、草地分别取样</text>
+</g>
+</svg>

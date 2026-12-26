@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 463" role="img" aria-labelledby="t d"><title id="t">排卵、受精和胚胎向子宫移动的路径</title><desc id="d">卵巢释放的卵母细胞由输卵管伞端拾取。受精一般在输卵管发生，早期胚胎向子宫移动，在子宫内膜着床。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><linearGradient id="endo" x2="0" y2="1"><stop offset="0.0" stop-color="#f6c7ae"/><stop offset="0.5" stop-color="#faeadf"/><stop offset="1.0" stop-color="#edb797"/></linearGradient><linearGradient id="musc" x2="1" y2="0"><stop offset="0.0" stop-color="#ecb5ab"/><stop offset="0.5" stop-color="#f6d2c4"/><stop offset="1.0" stop-color="#dba092"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M565 116C600 89 690 89 736 116C752 160 726 223 687 259Q674 269 678 335L683 392H618L623 327Q626 273 612 260Q544 182 565 116Z" stroke="#a43f3e" stroke-width="2.1" fill="url(#musc)"/>
+<path d="M579 134Q647 162 723 134Q709 197 671 237L665 323H637L630 238Q588 192 579 134Z" stroke="#a6634d" stroke-width="1.9" fill="url(#endo)"/>
+<path d="M574 129Q652 161 725 129L655 244V355H645V244Z" stroke="#a43f3e" stroke-width="1.5" fill="#fffbf8"/>
+<path d="M214 180Q198 195 138 213.0" stroke="#a43f3e" stroke-width="9" fill="none"/>
+<path d="M214 180Q198 195 138 213.0" stroke="#f4c6bd" stroke-width="6" fill="none"/>
+<path d="M214 180Q198 203 159 217.2073549240395" stroke="#a43f3e" stroke-width="9" fill="none"/>
+<path d="M214 180Q198 203 159 217.2073549240395" stroke="#f4c6bd" stroke-width="6" fill="none"/>
+<path d="M214 180Q198 211 180 217.5464871341284" stroke="#a43f3e" stroke-width="9" fill="none"/>
+<path d="M214 180Q198 211 180 217.5464871341284" stroke="#f4c6bd" stroke-width="6" fill="none"/>
+<path d="M214 180Q198 219 201 213.70560004029934" stroke="#a43f3e" stroke-width="9" fill="none"/>
+<path d="M214 180Q198 219 201 213.70560004029934" stroke="#f4c6bd" stroke-width="6" fill="none"/>
+<path d="M214 180Q198 227 222 209.21598752346037" stroke="#a43f3e" stroke-width="9" fill="none"/>
+<path d="M214 180Q198 227 222 209.21598752346037" stroke="#f4c6bd" stroke-width="6" fill="none"/>
+<path d="M192 193Q202 133 287 105C373 76 439 132 513 129L580 129" stroke="#a43f3e" stroke-width="28" fill="none"/>
+<path d="M192 193Q202 133 287 105C373 76 439 132 513 129L580 129" stroke="#f7c2b3" stroke-width="24" fill="none"/>
+<path d="M192 193Q202 133 287 105C373 76 439 132 513 129L580 129" stroke="#fff9ef" stroke-width="9" fill="none"/>
+<ellipse cx="260" cy="292" rx="87" ry="55" fill="url(#endo)" stroke="#a43f3e" stroke-width="2" transform="rotate(-18 260 292)"/>
+<ellipse cx="207" cy="297" rx="18" ry="18" fill="#fff7e9" stroke="#a9611e" stroke-width="1.3"/>
+<ellipse cx="205" cy="298" rx="7.2" ry="7.2" fill="#dda161" stroke="none" stroke-width="1"/>
+<ellipse cx="245" cy="318" rx="9" ry="9" fill="#fff7e9" stroke="#a9611e" stroke-width="1.3"/>
+<ellipse cx="243" cy="319" rx="3.6" ry="3.6" fill="#dda161" stroke="none" stroke-width="1"/>
+<ellipse cx="265" cy="272" rx="15" ry="15" fill="#fff7e9" stroke="#a9611e" stroke-width="1.3"/>
+<ellipse cx="263" cy="273" rx="6" ry="6" fill="#dda161" stroke="none" stroke-width="1"/>
+<ellipse cx="305" cy="278" rx="21" ry="21" fill="#fff7e9" stroke="#a9611e" stroke-width="1.3"/>
+<ellipse cx="303" cy="279" rx="8.4" ry="8.4" fill="#dda161" stroke="none" stroke-width="1"/>
+<ellipse cx="293" cy="309" rx="10" ry="10" fill="#fff7e9" stroke="#a9611e" stroke-width="1.3"/>
+<ellipse cx="291" cy="310" rx="4" ry="4" fill="#dda161" stroke="none" stroke-width="1"/>
+<path d="M211 272Q123 282 182 195" stroke="#186599" stroke-width="2.5" fill="none" marker-end="url(#a186599)" stroke-dasharray="5 4"/>
+<ellipse cx="178" cy="246" rx="12" ry="12" fill="#ffefcc" stroke="#a9611e" stroke-width="1.85"/>
+<ellipse cx="178" cy="246" rx="5.4" ry="5.4" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="296" cy="103" rx="12" ry="12" fill="#ffefcc" stroke="#a9611e" stroke-width="1.85"/>
+<ellipse cx="296" cy="103" rx="5.4" ry="5.4" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="402" cy="109" rx="12" ry="12" fill="#ffefcc" stroke="#a9611e" stroke-width="1.85"/>
+<ellipse cx="396.7" cy="109" rx="5" ry="5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="407.3" cy="109" rx="5" ry="5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="502" cy="129" rx="12" ry="12" fill="#ffefcc" stroke="#a9611e" stroke-width="1.85"/>
+<ellipse cx="509.44" cy="129" rx="2.88" ry="2.88" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="505.72" cy="135.443" rx="2.88" ry="2.88" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="498.28" cy="135.443" rx="2.88" ry="2.88" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="494.56" cy="129" rx="2.88" ry="2.88" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="498.28" cy="122.557" rx="2.88" ry="2.88" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="505.72" cy="122.557" rx="2.88" ry="2.88" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="657" cy="171" rx="16" ry="16" fill="#ffefcc" stroke="#a9611e" stroke-width="1.85"/>
+<ellipse cx="666.92" cy="171" rx="3.84" ry="3.84" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="661.96" cy="179.591" rx="3.84" ry="3.84" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="652.04" cy="179.591" rx="3.84" ry="3.84" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="647.08" cy="171" rx="3.84" ry="3.84" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="652.04" cy="162.409" rx="3.84" ry="3.84" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="661.96" cy="162.409" rx="3.84" ry="3.84" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M211 159L269 117" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)"/>
+<path d="M326 97L377 104" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)"/>
+<path d="M427 116L475 127" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)"/>
+<path d="M526 130L565 130" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)"/>
+<path d="M600 144L636 160" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)"/>
+<text x="121" y="231.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">排卵</text>
+<path d="M131 224H144L166 249" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="166" cy="249" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="140" y="352.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">卵巢</text>
+<path d="M150 345H197L219 315" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="219" cy="315" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="176" y="89.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">输卵管</text>
+<path d="M186 82H220L242 116" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="242" cy="116" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="296" y="48" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">受精</text>
+<path d="M296 57L296 82" stroke="#527087" stroke-width="1.35" fill="none"/>
+<text x="402" y="48" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">卵裂</text>
+<path d="M402 57L402 91" stroke="#527087" stroke-width="1.35" fill="none"/>
+<text x="502" y="48" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">早期胚胎</text>
+<path d="M502 57L502 108" stroke="#527087" stroke-width="1.35" fill="none"/>
+<text x="655" y="48" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">子宫</text>
+<path d="M655 57L655 94" stroke="#527087" stroke-width="1.35" fill="none"/>
+<text x="527" y="252.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">胚泡</text>
+<path d="M537 245H626L648 184" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="648" cy="184" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="530" y="310.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">子宫内膜</text>
+<path d="M540 303H610L632 222" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="632" cy="222" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="536" y="373.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">子宫颈</text>
+<path d="M546 366H605L627 349" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="627" cy="349" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="419" y="437" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">卵母细胞及胚胎均放大示意，省略另一侧附件。</text>
+</g>
+</svg>

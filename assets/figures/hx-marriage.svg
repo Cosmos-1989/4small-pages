@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 374" role="img" aria-labelledby="t d"><title id="t">婚姻关系与礼器移动的一种假设</title><desc id="d">甲族有人为本族成员作器，受器人与乙族成员结婚，器物可能流入乙族。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="200" cy="142" rx="156" ry="93" fill="#f1f5e9" stroke="#147463" stroke-width="1.55"/>
+<ellipse cx="640" cy="142" rx="156" ry="93" fill="#f2f3f9" stroke="#186599" stroke-width="1.55"/>
+<text x="200" y="89" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">甲族</text>
+<text x="640" y="89" fill="#186599" font-size="22" font-weight="600" text-anchor="middle">乙族</text>
+<text x="200" y="131" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">作器人</text>
+<text x="200" y="195" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">受器人</text>
+<path d="M200 143L200 163" stroke="#527087" stroke-width="2" fill="none" marker-end="url(#a527087)"/>
+<text x="640" y="195" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">配偶</text>
+<path d="M248 182L601 182" stroke="#a9611e" stroke-width="2.5" fill="none" marker-end="url(#aa9611e)" marker-start="url(#aa9611e)"/>
+<text x="420" y="163" fill="#a9611e" font-size="19" font-weight="400" text-anchor="middle">婚姻</text>
+<path d="M218 208Q392 327 618 245" stroke="#147463" stroke-width="2.4" fill="none" marker-end="url(#a147463)" stroke-dasharray="7 6"/>
+<text x="430" y="310" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">器物可能随婚姻移动</text>
+<text x="420" y="356" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">出土地点还可能受转赠、继承和迁移影响</text>
+</g>
+</svg>

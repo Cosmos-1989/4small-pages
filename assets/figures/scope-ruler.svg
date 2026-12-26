@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 325" role="img" aria-labelledby="t d"><title id="t">用测微尺标定图像</title><desc id="d">同一成像设置下，测微尺一百微米占二百像素，细胞长轴占六十像素，换算为三十微米。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="14" width="802" height="126" rx="18" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="114" y="64" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">载物台</text>
+<text x="114" y="98" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">测微尺</text>
+<path d="M220 109L220 65" stroke="#20354a" stroke-width="2" fill="none"/>
+<text x="220" y="50" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M246 109L246 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M272 109L272 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M298 109L298 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M324 109L324 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M350 109L350 65" stroke="#20354a" stroke-width="2" fill="none"/>
+<text x="350" y="50" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">25</text>
+<path d="M376 109L376 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M402 109L402 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M428 109L428 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M454 109L454 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M480 109L480 65" stroke="#20354a" stroke-width="2" fill="none"/>
+<text x="480" y="50" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">50</text>
+<path d="M506 109L506 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M532 109L532 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M558 109L558 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M584 109L584 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M610 109L610 65" stroke="#20354a" stroke-width="2" fill="none"/>
+<text x="610" y="50" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">75</text>
+<path d="M636 109L636 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M662 109L662 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M688 109L688 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M714 109L714 85" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M740 109L740 65" stroke="#20354a" stroke-width="2" fill="none"/>
+<text x="740" y="50" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">100</text>
+<text x="795" y="53" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">微米</text>
+<path d="M220 110L740 110" stroke="#20354a" stroke-width="2" fill="none"/>
+<path d="M220 155L740 155" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)" marker-start="url(#a186599)"/>
+<path d="M220 115L220 296" stroke="#527087" stroke-width="1.3" fill="none" stroke-dasharray="4 5"/>
+<path d="M740 115L740 179" stroke="#527087" stroke-width="1.3" fill="none" stroke-dasharray="4 5"/>
+<text x="480" y="185" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">200 像素</text>
+<ellipse cx="298" cy="239" rx="78" ry="35" fill="#e0f3ec" stroke="#147463" stroke-width="2"/>
+<ellipse cx="316" cy="236" rx="19" ry="13" fill="#69b29d" stroke="#147463" stroke-width="1.4"/>
+<path d="M220 293L376 293" stroke="#a9611e" stroke-width="2" fill="none" marker-end="url(#aa9611e)" marker-start="url(#aa9611e)"/>
+<path d="M376 239L376 296" stroke="#527087" stroke-width="1.3" fill="none" stroke-dasharray="4 5"/>
+<text x="117" y="246" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">被测细胞</text>
+<text x="445" y="252" fill="#a9611e" font-size="22" font-weight="400" text-anchor="start">60 像素，对应 30 微米</text>
+</g>
+</svg>

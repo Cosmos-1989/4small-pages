@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 442" role="img" aria-labelledby="t d"><title id="t">辛丑赔款的财政担保</title><desc id="d">海关余款等、有关常关税收及盐税的指定部分用作赔款担保。4.5亿海关两为本金，年息百分之四。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="420" y="38" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">赔款担保的收入范围</text>
+<text x="127" y="105" fill="#147463" font-size="22" font-weight="600" text-anchor="end">海关收入</text>
+<path d="M150 70L150 126" stroke="#147463" stroke-width="3" fill="none"/>
+<text x="172" y="105" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">扣除在先担保后所余及规定的加征部分</text>
+<path d="M572 98L647 98" stroke="#527087" stroke-width="1.6" fill="none" marker-end="url(#a527087)"/>
+<text x="127" y="198" fill="#186599" font-size="22" font-weight="600" text-anchor="end">常关收入</text>
+<path d="M150 163L150 219" stroke="#186599" stroke-width="3" fill="none"/>
+<text x="172" y="198" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">通商口岸由海关管理的常关税收</text>
+<path d="M572 191L647 191" stroke="#527087" stroke-width="1.6" fill="none" marker-end="url(#a527087)"/>
+<text x="127" y="291" fill="#a9611e" font-size="22" font-weight="600" text-anchor="end">盐税收入</text>
+<path d="M150 256L150 312" stroke="#a9611e" stroke-width="3" fill="none"/>
+<text x="172" y="291" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">扣除已作其他外债担保部分</text>
+<path d="M572 284L647 284" stroke="#527087" stroke-width="1.6" fill="none" marker-end="url(#a527087)"/>
+<rect x="658" y="70" width="148" height="244" rx="4" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="732" y="172.74" fill="#186599" font-size="22" font-weight="400" text-anchor="middle">按月汇交</text>
+<text x="732" y="202" fill="#186599" font-size="22" font-weight="400" text-anchor="middle">指定银行</text>
+<text x="732" y="231.26" fill="#186599" font-size="22" font-weight="400" text-anchor="middle">委员会</text>
+<path d="M730 314L730 350" stroke="#527087" stroke-width="1.6" fill="none" marker-end="url(#a527087)"/>
+<text x="420" y="394" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">本金  4.5亿海关两      年利率  4%      分 39 年偿还</text>
+</g>
+</svg>

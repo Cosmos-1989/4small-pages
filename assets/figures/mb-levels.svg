@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 427" role="img" aria-labelledby="t d"><title id="t">货币供应量的三个统计层次</title><desc id="d">2025年1月末，中国流通中货币14.23万亿元，狭义货币112.45万亿元，广义货币318.52万亿元，三者依次包含。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="37" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">中国货币供应量　2025年1月末</text>
+<text x="812" y="37" fill="#527087" font-size="18" font-weight="400" text-anchor="end">单位　万亿元</text>
+<path d="M180 64L180 315" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="180" y="341" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M263.75 64L263.75 315" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="263.75" y="341" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">50</text>
+<path d="M347.5 64L347.5 315" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="347.5" y="341" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">100</text>
+<path d="M431.25 64L431.25 315" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="431.25" y="341" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">150</text>
+<path d="M515 64L515 315" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="515" y="341" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">200</text>
+<path d="M598.75 64L598.75 315" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="598.75" y="341" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">250</text>
+<path d="M682.5 64L682.5 315" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="682.5" y="341" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">300</text>
+<path d="M766.25 64L766.25 315" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="766.25" y="341" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">350</text>
+<text x="156" y="111" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">流通中货币</text>
+<rect x="180" y="83" width="23.8276" height="42" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="212.828" y="110" fill="#20354a" font-size="19" font-weight="600" text-anchor="start">14.23</text>
+<text x="156" y="195" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">狭义货币</text>
+<rect x="180" y="167" width="23.8276" height="42" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<rect x="203.828" y="167" width="164.519" height="42" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="377.347" y="194" fill="#20354a" font-size="19" font-weight="600" text-anchor="start">112.45</text>
+<text x="156" y="279" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">广义货币</text>
+<rect x="180" y="251" width="23.8276" height="42" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<rect x="203.828" y="251" width="164.519" height="42" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="368.347" y="251" width="345.182" height="42" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="722.529" y="278" fill="#20354a" font-size="19" font-weight="600" text-anchor="start">318.52</text>
+<path d="M22 362L808 362" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="27" y="398" fill="#527087" font-size="18" font-weight="400" text-anchor="start">各行右侧为该层总额。相同颜色表示重复包含的部分，三行不能相加。</text>
+</g>
+</svg>

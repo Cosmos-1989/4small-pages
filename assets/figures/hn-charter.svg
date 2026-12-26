@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 478" role="img" aria-labelledby="t d"><title id="t">临时约法下的若干职权</title><desc id="d">参议院选举和监督临时大总统，国务员任命须经参议院同意，重要公文由国务员副署，法官独立审判。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="29" y="41" width="202" height="98" rx="3" fill="#f3f8fa" stroke="#147463" stroke-width="1.6"/>
+<text x="130" y="98" fill="#147463" font-size="24" font-weight="600" text-anchor="middle">临时大总统</text>
+<rect x="603" y="41" width="202" height="98" rx="3" fill="#f3f8fa" stroke="#186599" stroke-width="1.6"/>
+<text x="704" y="98" fill="#186599" font-size="24" font-weight="600" text-anchor="middle">国务员</text>
+<rect x="29" y="322" width="202" height="98" rx="3" fill="#f3f8fa" stroke="#a9611e" stroke-width="1.6"/>
+<text x="130" y="379" fill="#a9611e" font-size="24" font-weight="600" text-anchor="middle">参议院</text>
+<rect x="603" y="322" width="202" height="98" rx="3" fill="#f3f8fa" stroke="#735188" stroke-width="1.6"/>
+<text x="704" y="379" fill="#735188" font-size="24" font-weight="600" text-anchor="middle">法院</text>
+<path d="M232 68L599 68" stroke="#147463" stroke-width="1.7" fill="none" marker-end="url(#a147463)"/>
+<text x="415" y="55" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">任命须经参议院同意</text>
+<path d="M600 121L234 121" stroke="#186599" stroke-width="1.7" fill="none" marker-end="url(#a186599)"/>
+<text x="417" y="108" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">辅佐并依规定副署</text>
+<path d="M106 320L106 142" stroke="#a9611e" stroke-width="1.7" fill="none" marker-end="url(#aa9611e)"/>
+<text x="36" y="225.365" fill="#a9611e" font-size="19" font-weight="400" text-anchor="start">选举与</text>
+<text x="36" y="250.635" fill="#a9611e" font-size="19" font-weight="400" text-anchor="start">监督</text>
+<path d="M160 142L160 318" stroke="#147463" stroke-width="1.7" fill="none" marker-end="url(#a147463)"/>
+<text x="177" y="222.365" fill="#147463" font-size="19" font-weight="400" text-anchor="start">可提案</text>
+<text x="177" y="247.635" fill="#147463" font-size="19" font-weight="400" text-anchor="start">或交复议</text>
+<path d="M231 137L605 321" stroke="#147463" stroke-width="1.7" fill="none" marker-end="url(#a147463)"/>
+<text x="556" y="193" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">与司法总长分别任命法官</text>
+<text x="557" y="221" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">（依所定资格）</text>
+<text x="420" y="374" fill="#735188" font-size="20" font-weight="400" text-anchor="middle">法官独立审判</text>
+<path d="M515 367L581 367" stroke="#735188" stroke-width="1.4" fill="none"/>
+<text x="420" y="460" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">按1912年《中华民国临时约法》选取的职权</text>
+</g>
+</svg>

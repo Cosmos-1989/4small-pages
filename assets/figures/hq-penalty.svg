@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" role="img" aria-labelledby="t d"><title id="t">两类汉简中的规则与案件</title><desc id="d">律令规定如何处理，案例记录如何查明事实和适用规定。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="20" width="792" height="58" rx="2" fill="#ecf5f8" stroke="none" stroke-width="1"/>
+<text x="120" y="56.48" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">资料</text>
+<text x="365" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">重点观察</text>
+<text x="665" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">可作比较</text>
+<path d="M25 78L815 78" stroke="#147463" stroke-width="1.45" fill="none"/>
+<text x="120" y="119.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">《二年律令》</text>
+<text x="365" y="119.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">罪名、数额与刑罚等级</text>
+<text x="665" y="119.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">改革前如何划分轻重</text>
+<path d="M25 148L815 148" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="189.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">《奏谳书》</text>
+<text x="365" y="189.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">供辞、证据与法律疑难</text>
+<text x="665" y="189.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">案件怎样解释条文</text>
+<path d="M25 218L815 218" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="259.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">胡家草场汉简</text>
+<text x="365" y="259.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">新的数额分档与刑罚对应</text>
+<text x="665" y="259.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">改革改变了哪些界限</text>
+<path d="M215 31L215 288" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M515 31L515 288" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M25 288L815 288" stroke="#527087" stroke-width="1.5" fill="none"/>
+</g>
+</svg>

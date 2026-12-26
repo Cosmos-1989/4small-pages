@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">每周参加训练的次数与与原活动场地关闭相隔的周数</title><desc id="d">场地关闭后，甲组第3周恢复到原来的每周四次，乙组第5周恢复到每周三次。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">每周参加训练的次数</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">与原活动场地关闭相隔的周数</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 308.6L780 308.6" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 308.6L92 308.6" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="315.6" fill="#527087" font-size="18" font-weight="400" text-anchor="end">1</text>
+<path d="M92 253.2L780 253.2" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 253.2L92 253.2" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="260.2" fill="#527087" font-size="18" font-weight="400" text-anchor="end">2</text>
+<path d="M92 197.8L780 197.8" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 197.8L92 197.8" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="204.8" fill="#527087" font-size="18" font-weight="400" text-anchor="end">3</text>
+<path d="M92 142.4L780 142.4" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 142.4L92 142.4" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="149.4" fill="#527087" font-size="18" font-weight="400" text-anchor="end">4</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">5</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">−2</text>
+<path d="M190.29 364L190.29 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="190.29" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">−1</text>
+<path d="M288.57 364L288.57 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="288.57" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M386.86 364L386.86 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="386.86" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<path d="M485.14 364L485.14 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="485.14" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M583.43 364L583.43 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="583.43" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">3</text>
+<path d="M681.71 364L681.71 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="681.71" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<path d="M288.57 364L288.57 87" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<text x="785" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="end">乙组</text>
+<ellipse cx="723" cy="32" rx="5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M92.0 197.8L190.29 197.8L288.57 364.0L386.86 364.0L485.14 308.6L583.43 308.6L681.71 253.2L780.0 197.8" stroke="#186599" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<ellipse cx="92" cy="197.8" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="190.29" cy="197.8" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="288.57" cy="364" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="386.86" cy="364" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="485.14" cy="308.6" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="583.43" cy="308.6" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="681.71" cy="253.2" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="780" cy="197.8" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<text x="682" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">甲组</text>
+<ellipse cx="620" cy="32" rx="5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M92.0 142.4L190.29 142.4L288.57 308.6L386.86 253.2L485.14 197.8L583.43 142.4L681.71 142.4L780.0 142.4" stroke="#147463" stroke-width="3" fill="none"/>
+<ellipse cx="92" cy="142.4" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="190.29" cy="142.4" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="288.57" cy="308.6" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="386.86" cy="253.2" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="485.14" cy="197.8" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="583.43" cy="142.4" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="681.71" cy="142.4" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="780" cy="142.4" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="357.37" y="114.7" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">场地关闭</text>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 386" role="img" aria-labelledby="t d"><title id="t">良渚外围水利设施与地形</title><desc id="d">示意山地谷口和山前低地的坝体与可能的蓄水空间。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="18" y="290" width="804" height="75" rx="0" fill="#e5ddd2" stroke="none" stroke-width="1"/>
+<path d="M18 289Q60 298 133 245T264 212T390 233T516 240L584 283L676 295L740 298L822 310V366H18Z" stroke="none" stroke-width="0" fill="#dacdb6"/>
+<path d="M18 289Q60 298 133 245T264 212T390 233T516 240L584 283L676 295L740 298L822 310" stroke="#8d7455" stroke-width="2" fill="none"/>
+<path d="M18 278L101 126L168 73L229 127L262 211Q202 195 133 247T18 289Z" stroke="#147463" stroke-width="1.5" fill="#d3e0c6"/>
+<path d="M234 157L345 157L345 227Q283 212 263 211Z" stroke="none" stroke-width="1" fill="#add6eb"/>
+<path d="M311 221L339 138L361 138L394 234Z" stroke="#9a8659" stroke-width="1.7" fill="#bb9060"/>
+<path d="M372 209H510V240Q427 244 388 233Z" stroke="none" stroke-width="0" fill="#add6eb"/>
+<path d="M480 241L497 197L516 197L543 253Z" stroke="#9a8659" stroke-width="1.7" fill="#bb9060"/>
+<path d="M523 225Q578 285 664 289T816 306" stroke="#186599" stroke-width="3" fill="none" marker-end="url(#a186599)"/>
+<rect x="682" y="263" width="15" height="33" rx="0" fill="#a3815b" stroke="none" stroke-width="1"/>
+<rect x="699" y="254" width="24" height="43" rx="0" fill="#a3815b" stroke="none" stroke-width="1"/>
+<rect x="726" y="270" width="18" height="28" rx="0" fill="#a3815b" stroke="none" stroke-width="1"/>
+<text x="273" y="66.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">谷口高坝</text>
+<path d="M283 59H328L350 147" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="350" cy="147" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="462" y="87.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">低坝</text>
+<path d="M472 80H482L504 202" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="504" cy="202" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="652" y="131.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">平原聚落</text>
+<path d="M662 124H689L711 260" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="711" cy="260" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="161" y="318" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">山地</text>
+<text x="436" y="317" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">山前低地</text>
+<text x="716" y="347" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">平原</text>
+<path d="M281 173L310 173" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)"/>
+<path d="M408 220L461 220" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)"/>
+</g>
+</svg>

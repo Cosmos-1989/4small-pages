@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 365" role="img" aria-labelledby="t d"><title id="t">两户居民的车位调换</title><desc id="d">一号楼居民原用六号楼车位，六号楼居民原用一号楼车位，两户协调后互换。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="24" y="37" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">朗芳园两户居民的充电车位调整</text>
+<text x="212" y="86" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">协调前</text>
+<rect x="26" y="114" width="125" height="52" rx="5" fill="#f3f8fa" stroke="#147463" stroke-width="1.5"/>
+<text x="89" y="146" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">1号楼居民</text>
+<rect x="272" y="114" width="125" height="52" rx="5" fill="#f3f8fa" stroke="#527087" stroke-width="1.45"/>
+<text x="335" y="146" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">1号楼车位</text>
+<path d="M154 138L269 242" stroke="#147463" stroke-width="2.6" fill="none" marker-end="url(#a147463)"/>
+<rect x="26" y="218" width="125" height="52" rx="5" fill="#f3f8fa" stroke="#186599" stroke-width="1.5"/>
+<text x="89" y="250" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">6号楼居民</text>
+<rect x="272" y="218" width="125" height="52" rx="5" fill="#f3f8fa" stroke="#527087" stroke-width="1.45"/>
+<text x="335" y="250" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">6号楼车位</text>
+<path d="M154 242L269 138" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)" stroke-dasharray="9 4"/>
+<text x="625" y="86" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">协调后</text>
+<rect x="439" y="114" width="125" height="52" rx="5" fill="#f3f8fa" stroke="#147463" stroke-width="1.5"/>
+<text x="502" y="146" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">1号楼居民</text>
+<rect x="685" y="114" width="125" height="52" rx="5" fill="#f3f8fa" stroke="#527087" stroke-width="1.45"/>
+<text x="748" y="146" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">1号楼车位</text>
+<path d="M567 138L682 138" stroke="#147463" stroke-width="2.6" fill="none" marker-end="url(#a147463)"/>
+<rect x="439" y="218" width="125" height="52" rx="5" fill="#f3f8fa" stroke="#186599" stroke-width="1.5"/>
+<text x="502" y="250" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">6号楼居民</text>
+<rect x="685" y="218" width="125" height="52" rx="5" fill="#f3f8fa" stroke="#527087" stroke-width="1.45"/>
+<text x="748" y="250" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">6号楼车位</text>
+<path d="M567 242L682 242" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)" stroke-dasharray="9 4"/>
+<path d="M421 91L421 285" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="23" y="330" fill="#527087" font-size="18" font-weight="400" text-anchor="start">箭头从住户指向其使用的车位。互换后，两户都改用靠近住所的车位。</text>
+</g>
+</svg>

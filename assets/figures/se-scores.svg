@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 370" role="img" aria-labelledby="t d"><title id="t">组间平均数与组内差异</title><desc id="d">每组各十六人，平均数为七分和八分，五至十分范围内两组均有成员。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="24" y="34" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">相同任务的两组得分</text>
+<text x="99" y="134" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">甲组</text>
+<path d="M157 168L781 168" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M191 168L191 173" stroke="#527087" stroke-width="1.4" fill="none"/>
+<ellipse cx="191" cy="155" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M270 168L270 173" stroke="#527087" stroke-width="1.4" fill="none"/>
+<ellipse cx="270" cy="155" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="270" cy="134" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M349 168L349 173" stroke="#527087" stroke-width="1.4" fill="none"/>
+<ellipse cx="349" cy="155" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="349" cy="134" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="349" cy="113" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M428 168L428 173" stroke="#527087" stroke-width="1.4" fill="none"/>
+<ellipse cx="428" cy="155" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="428" cy="134" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="428" cy="113" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="428" cy="92" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M507 168L507 173" stroke="#527087" stroke-width="1.4" fill="none"/>
+<ellipse cx="507" cy="155" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="507" cy="134" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="507" cy="113" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M586 168L586 173" stroke="#527087" stroke-width="1.4" fill="none"/>
+<ellipse cx="586" cy="155" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="586" cy="134" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M665 168L665 173" stroke="#527087" stroke-width="1.4" fill="none"/>
+<ellipse cx="665" cy="155" rx="8.5" ry="8.5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M744 168L744 173" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M420 80L436 80" stroke="#147463" stroke-width="1.5" fill="none"/>
+<text x="428" y="69" fill="#147463" font-size="17" font-weight="400" text-anchor="middle">均值 7分</text>
+<text x="99" y="263" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">乙组</text>
+<path d="M157 297L781 297" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M191 297L191 302" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="191" y="325" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<path d="M270 297L270 302" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="270" y="325" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<ellipse cx="270" cy="284" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M349 297L349 302" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="349" y="325" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">6</text>
+<ellipse cx="349" cy="284" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="349" cy="263" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M428 297L428 302" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="428" y="325" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">7</text>
+<ellipse cx="428" cy="284" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="428" cy="263" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="428" cy="242" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M507 297L507 302" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="507" y="325" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">8</text>
+<ellipse cx="507" cy="284" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="507" cy="263" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="507" cy="242" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="507" cy="221" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M586 297L586 302" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="586" y="325" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">9</text>
+<ellipse cx="586" cy="284" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="586" cy="263" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="586" cy="242" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M665 297L665 302" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="665" y="325" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">10</text>
+<ellipse cx="665" cy="284" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="665" cy="263" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M744 297L744 302" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="744" y="325" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">11</text>
+<ellipse cx="744" cy="284" rx="8.5" ry="8.5" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M499 209L515 209" stroke="#186599" stroke-width="1.5" fill="none"/>
+<text x="507" y="198" fill="#186599" font-size="17" font-weight="400" text-anchor="middle">均值 8分</text>
+<text x="455" y="358" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">得分（分）</text>
+<text x="807" y="34" fill="#527087" font-size="18" font-weight="400" text-anchor="end">每个圆代表一人</text>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" role="img" aria-labelledby="t d"><title id="t">公共议题中的三类依据</title><desc id="d">科学分析需要资料和可比较方案，公众参与需要不同群体的意见，依法履职需要权限和程序依据。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="20" width="792" height="58" rx="2" fill="#ecf5f8" stroke="none" stroke-width="1"/>
+<text x="120" y="56.48" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">考察角度</text>
+<text x="365" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">需要的材料</text>
+<text x="665" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">需防止的误判</text>
+<path d="M25 78L815 78" stroke="#147463" stroke-width="1.45" fill="none"/>
+<text x="120" y="119.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">规律与条件</text>
+<text x="365" y="119.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">分时段客流和运行成本</text>
+<text x="665" y="119.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">只统计白天的乘客</text>
+<path d="M25 148L815 148" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="189.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">意见与利益</text>
+<text x="365" y="189.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">夜班人员、沿线居民意见</text>
+<text x="665" y="189.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">把少数来信视为全体意见</text>
+<path d="M25 218L815 218" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="259.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">权限与程序</text>
+<text x="365" y="259.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">法规和职权清单</text>
+<text x="665" y="259.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">把倡议直接当作行政决定</text>
+<path d="M215 31L215 288" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M515 31L515 288" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M25 288L815 288" stroke="#527087" stroke-width="1.5" fill="none"/>
+</g>
+</svg>

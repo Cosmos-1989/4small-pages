@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" role="img" aria-labelledby="t d"><title id="t">材料件数与消息来源</title><desc id="d">左图三份报纸转述同一报道，右图两位观察者各有记录，仍须核实他们是否互通消息。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="204" y="43" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">甲　三份文字同出一源</text>
+<text x="204" y="108" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">早期报道</text>
+<path d="M204 126L80 197" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<text x="80" y="232" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">甲报</text>
+<path d="M204 126L204 197" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<text x="204" y="232" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">乙报</text>
+<path d="M204 126L328 197" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<text x="328" y="232" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">丙报</text>
+<text x="204" y="286" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">报纸不同，消息只有一路</text>
+<text x="624" y="43" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">乙　两人分别记录所见</text>
+<text x="624" y="108" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">同一事件</text>
+<path d="M624 126L537 197" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<text x="537" y="232" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">甲日记</text>
+<path d="M624 126L712 197" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<text x="712" y="232" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">乙书信</text>
+<text x="624" y="286" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">仍须核查两人有无相互传抄</text>
+<path d="M415 24L415 288" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+</g>
+</svg>

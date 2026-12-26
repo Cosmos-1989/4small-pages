@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 398" role="img" aria-labelledby="t d"><title id="t">昆虫与蜘蛛的步足着生位置</title><desc id="d">昆虫的三对足长在三个胸节，蜘蛛的四对步足从头胸部伸出。图中不表示翅、口器及全部附肢分节。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="208" y="42" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">蝗虫成虫</text>
+<text x="616" y="42" fill="#735188" font-size="22" font-weight="600" text-anchor="middle">成年蜘蛛</text>
+<path d="M421 55L421 373" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<path d="M185 120L151 121L132 88L97 66" stroke="#147463" stroke-width="8" fill="none"/>
+<ellipse cx="151" cy="121" rx="6.5" ry="6.5" fill="white" stroke="#147463" stroke-width="2"/>
+<ellipse cx="132" cy="88" rx="6.5" ry="6.5" fill="white" stroke="#147463" stroke-width="2"/>
+<path d="M185 155L140 143L89 163L69 151" stroke="#147463" stroke-width="8" fill="none"/>
+<ellipse cx="140" cy="143" rx="6.5" ry="6.5" fill="white" stroke="#147463" stroke-width="2"/>
+<ellipse cx="89" cy="163" rx="6.5" ry="6.5" fill="white" stroke="#147463" stroke-width="2"/>
+<path d="M185 190L128 232L69 303L50 306" stroke="#147463" stroke-width="8" fill="none"/>
+<ellipse cx="128" cy="232" rx="6.5" ry="6.5" fill="white" stroke="#147463" stroke-width="2"/>
+<ellipse cx="69" cy="303" rx="6.5" ry="6.5" fill="white" stroke="#147463" stroke-width="2"/>
+<path d="M203 92Q188 48 137 55" stroke="#147463" stroke-width="2.6" fill="none"/>
+<path d="M590 107L549 102L544 71L493 63" stroke="#735188" stroke-width="8" fill="none"/>
+<ellipse cx="549" cy="102" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<ellipse cx="544" cy="71" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<path d="M590 130L539 127L490 105L465 120" stroke="#735188" stroke-width="8" fill="none"/>
+<ellipse cx="539" cy="127" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<ellipse cx="490" cy="105" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<path d="M590 153L526 164L483 197L467 183" stroke="#735188" stroke-width="8" fill="none"/>
+<ellipse cx="526" cy="164" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<ellipse cx="483" cy="197" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<path d="M590 176L540 216L501 285L465 311" stroke="#735188" stroke-width="8" fill="none"/>
+<ellipse cx="540" cy="216" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<ellipse cx="501" cy="285" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<path d="M231 120L265 121L284 88L319 66" stroke="#147463" stroke-width="8" fill="none"/>
+<ellipse cx="265" cy="121" rx="6.5" ry="6.5" fill="white" stroke="#147463" stroke-width="2"/>
+<ellipse cx="284" cy="88" rx="6.5" ry="6.5" fill="white" stroke="#147463" stroke-width="2"/>
+<path d="M231 155L276 143L327 163L347 151" stroke="#147463" stroke-width="8" fill="none"/>
+<ellipse cx="276" cy="143" rx="6.5" ry="6.5" fill="white" stroke="#147463" stroke-width="2"/>
+<ellipse cx="327" cy="163" rx="6.5" ry="6.5" fill="white" stroke="#147463" stroke-width="2"/>
+<path d="M231 190L288 232L347 303L366 306" stroke="#147463" stroke-width="8" fill="none"/>
+<ellipse cx="288" cy="232" rx="6.5" ry="6.5" fill="white" stroke="#147463" stroke-width="2"/>
+<ellipse cx="347" cy="303" rx="6.5" ry="6.5" fill="white" stroke="#147463" stroke-width="2"/>
+<path d="M213 92Q228 48 279 55" stroke="#147463" stroke-width="2.6" fill="none"/>
+<path d="M642 107L683 102L688 71L739 63" stroke="#735188" stroke-width="8" fill="none"/>
+<ellipse cx="683" cy="102" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<ellipse cx="688" cy="71" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<path d="M642 130L693 127L742 105L767 120" stroke="#735188" stroke-width="8" fill="none"/>
+<ellipse cx="693" cy="127" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<ellipse cx="742" cy="105" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<path d="M642 153L706 164L749 197L765 183" stroke="#735188" stroke-width="8" fill="none"/>
+<ellipse cx="706" cy="164" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<ellipse cx="749" cy="197" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<path d="M642 176L692 216L731 285L767 311" stroke="#735188" stroke-width="8" fill="none"/>
+<ellipse cx="692" cy="216" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<ellipse cx="731" cy="285" rx="6.5" ry="6.5" fill="white" stroke="#735188" stroke-width="2"/>
+<path d="M173 180Q161 262 208 326Q255 262 243 180Z" stroke="#147463" stroke-width="2" fill="#d0eadf"/>
+<path d="M174 218L242 218" stroke="#147463" stroke-width="1.4" fill="none"/>
+<path d="M174 236L242 236" stroke="#147463" stroke-width="1.4" fill="none"/>
+<path d="M174 254L242 254" stroke="#147463" stroke-width="1.4" fill="none"/>
+<path d="M174.52 272L241.48 272" stroke="#147463" stroke-width="1.4" fill="none"/>
+<path d="M185.68 290L230.32 290" stroke="#147463" stroke-width="1.4" fill="none"/>
+<path d="M196.84 308L219.16 308" stroke="#147463" stroke-width="1.4" fill="none"/>
+<rect x="170" y="108" width="76" height="103" rx="24" fill="#acdbc7" stroke="#147463" stroke-width="2"/>
+<path d="M170 140L246 140" stroke="#147463" stroke-width="1.4" fill="none"/>
+<path d="M170 174L246 174" stroke="#147463" stroke-width="1.4" fill="none"/>
+<ellipse cx="208" cy="92" rx="30" ry="23" fill="#d0eadf" stroke="#147463" stroke-width="2"/>
+<ellipse cx="616" cy="247" rx="61" ry="76" fill="#e5ddee" stroke="#735188" stroke-width="2"/>
+<ellipse cx="616" cy="140" rx="52" ry="59" fill="#dbcce4" stroke="#735188" stroke-width="2.3"/>
+<text x="208" y="368" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">胸部有三对足</text>
+<text x="616" y="368" fill="#735188" font-size="21" font-weight="400" text-anchor="middle">头胸部有四对步足</text>
+</g>
+</svg>

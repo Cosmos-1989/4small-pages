@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">全国每万人公共图书馆建筑面积（平方米）与年末</title><desc id="d">据文化和旅游部2022至2025年文化和旅游发展统计公报。四个年度依次为148.61、160.3、166、169.4平方米。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">全国每万人公共图书馆建筑面积（平方米）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">年末</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 308.6L780 308.6" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 308.6L92 308.6" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="315.6" fill="#527087" font-size="18" font-weight="400" text-anchor="end">40</text>
+<path d="M92 253.2L780 253.2" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 253.2L92 253.2" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="260.2" fill="#527087" font-size="18" font-weight="400" text-anchor="end">80</text>
+<path d="M92 197.8L780 197.8" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 197.8L92 197.8" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="204.8" fill="#527087" font-size="18" font-weight="400" text-anchor="end">120</text>
+<path d="M92 142.4L780 142.4" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 142.4L92 142.4" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="149.4" fill="#527087" font-size="18" font-weight="400" text-anchor="end">160</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">200</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M128.86 364L128.86 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="128.86" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2022</text>
+<path d="M333.62 364L333.62 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="333.62" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2023</text>
+<path d="M538.38 364L538.38 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="538.38" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2024</text>
+<path d="M743.14 364L743.14 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="743.14" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2025</text>
+<path d="M128.86 158.18L333.62 141.98L538.38 134.09L743.14 129.38" stroke="#147463" stroke-width="3" fill="none"/>
+<ellipse cx="128.86" cy="158.18" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="128.86" y="144.18" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">148.61</text>
+<ellipse cx="333.62" cy="141.98" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="333.62" y="127.98" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">160.3</text>
+<ellipse cx="538.38" cy="134.09" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="538.38" y="120.09" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">166</text>
+<ellipse cx="743.14" cy="129.38" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="743.14" y="115.38" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">169.4</text>
+</g>
+</svg>

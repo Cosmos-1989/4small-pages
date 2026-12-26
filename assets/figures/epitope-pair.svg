@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 858 420" role="img" aria-labelledby="t d"><title id="t">同一抗原上的不同表位</title><desc id="d">两个抗体识别蛋白表面不同的局部区域，标成甲、乙。抗体分子与蛋白质未按比例绘制。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="protein" x2="1" y2="0"><stop offset="0.0" stop-color="#f0ebf7"/><stop offset="0.5" stop-color="#d7c4e8"/><stop offset="1.0" stop-color="#b7a0d4"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M244 241Q246 209 271 200L293 181Q321 151 345 165Q371 144 402 167Q428 154 454 172Q490 149 507 172Q531 148 553 181L583 204Q645 215 620 259Q646 284 610 310Q602 351 565 334Q541 373 491 342Q460 374 425 350Q377 374 355 351Q321 371 295 339Q249 341 251 307Q221 285 244 241Z" stroke="#735188" stroke-width="2.4" fill="url(#protein)"/>
+<path d="M282 273C320 321 348 225 378 291S448 299 423 244S469 200 505 211Q551 212 538 250T497 285Q455 306 532 314Q564 323 577 256" stroke="#baa1cd" stroke-width="6" fill="none"/>
+<g transform="translate(284 190) rotate(-8)">
+<path d="M-24 7Q-11 -5 -6 4T8 3Q12 -6 23 6" stroke="#147463" stroke-width="11" fill="none"/>
+<path d="M0 -8L-55 -65L-110 -10M-55 -65V-134" stroke="#147463" stroke-width="17" fill="none"/>
+<path d="M-15 -2L-51 -42" stroke="#147463" stroke-width="6" fill="none"/>
+<path d="M-96 -3L-60 -42" stroke="#147463" stroke-width="6" fill="none"/>
+</g>
+<text x="136" y="78" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">抗体甲</text>
+<path d="M170 72L207 72" stroke="#147463" stroke-width="1.55" fill="none"/>
+<text x="157" y="259.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">表位甲</text>
+<path d="M167 252H202L284 194" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="284" cy="194" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<g transform="translate(570 193) rotate(9)">
+<path d="M-24 7Q-11 -5 -6 4T8 3Q12 -6 23 6" stroke="#186599" stroke-width="11" fill="none"/>
+<path d="M0 -8L55 -65L110 -10M55 -65V-134" stroke="#186599" stroke-width="17" fill="none"/>
+<path d="M15 -2L51 -42" stroke="#186599" stroke-width="6" fill="none"/>
+<path d="M96 -3L60 -42" stroke="#186599" stroke-width="6" fill="none"/>
+</g>
+<text x="718" y="78" fill="#186599" font-size="22" font-weight="600" text-anchor="middle">抗体乙</text>
+<path d="M684 72L647 72" stroke="#186599" stroke-width="1.55" fill="none"/>
+<text x="704" y="259.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">表位乙</text>
+<path d="M694 252H662L570 197" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="570" cy="197" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="429" y="399" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">同一蛋白质抗原</text>
+</g>
+</svg>

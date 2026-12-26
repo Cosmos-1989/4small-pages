@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">参加谈判的国家或单独关税区数与各轮谈判开始年份</title><desc id="d">自1947年日内瓦谈判到1986年开始的乌拉圭回合，共八轮谈判。最后一轮参加方123个。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">参加谈判的国家或单独关税区数</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">各轮谈判开始年份</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 317.83L780 317.83" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 317.83L92 317.83" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="324.83" fill="#527087" font-size="18" font-weight="400" text-anchor="end">25</text>
+<path d="M92 271.67L780 271.67" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 271.67L92 271.67" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="278.67" fill="#527087" font-size="18" font-weight="400" text-anchor="end">50</text>
+<path d="M92 225.5L780 225.5" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 225.5L92 225.5" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="232.5" fill="#527087" font-size="18" font-weight="400" text-anchor="end">75</text>
+<path d="M92 179.33L780 179.33" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 179.33L92 179.33" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="186.33" fill="#527087" font-size="18" font-weight="400" text-anchor="end">100</text>
+<path d="M92 133.17L780 133.17" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 133.17L92 133.17" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="140.17" fill="#527087" font-size="18" font-weight="400" text-anchor="end">125</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">150</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M135 364L135 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="135" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1947</text>
+<path d="M221 364L221 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="221" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1949</text>
+<path d="M307 364L307 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="307" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1951</text>
+<path d="M393 364L393 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="393" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1956</text>
+<path d="M479 364L479 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="479" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1960</text>
+<path d="M565 364L565 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="565" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1964</text>
+<path d="M651 364L651 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="651" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1973</text>
+<path d="M737 364L737 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="737" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1986</text>
+<rect x="105.3" y="321.53" width="59.4" height="42.47" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="135" y="307.53" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">23</text>
+<rect x="191.3" y="339.99" width="59.4" height="24.01" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="221" y="325.99" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">13</text>
+<rect x="277.3" y="293.83" width="59.4" height="70.17" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="307" y="279.83" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">38</text>
+<rect x="363.3" y="315.99" width="59.4" height="48.01" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="393" y="301.99" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">26</text>
+<rect x="449.3" y="315.99" width="59.4" height="48.01" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="479" y="301.99" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">26</text>
+<rect x="535.3" y="249.51" width="59.4" height="114.49" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="565" y="235.51" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">62</text>
+<rect x="621.3" y="175.64" width="59.4" height="188.36" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="651" y="161.64" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">102</text>
+<rect x="707.3" y="136.86" width="59.4" height="227.14" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="737" y="122.86" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">123</text>
+</g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 923 348" role="img" aria-labelledby="t d"><title id="t">两种反事实比较下的死亡负担估计</title><desc id="d">若没有相应感染，估计减少471万例死亡。若只消除耐药，估计减少114万例。两项不可相加。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="464" y="34" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2021 年全球细菌耐药相关的死亡负担</text>
+<path d="M188 58L188 244" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="188" y="270" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<path d="M290 58L290 244" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="290" y="270" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">100</text>
+<path d="M392 58L392 244" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="392" y="270" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">200</text>
+<path d="M494 58L494 244" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="494" y="270" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">300</text>
+<path d="M596 58L596 244" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="596" y="270" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">400</text>
+<path d="M698 58L698 244" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="698" y="270" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">500</text>
+<text x="145" y="117" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">与耐药相关</text>
+<path d="M619.46 109L717.38 109" stroke="#186599" stroke-width="3.5" fill="none"/>
+<path d="M619.46 102L619.46 116" stroke="#186599" stroke-width="2" fill="none"/>
+<path d="M717.38 102L717.38 116" stroke="#186599" stroke-width="2" fill="none"/>
+<ellipse cx="668.42" cy="109" rx="7" ry="7" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="812" y="108" fill="#186599" font-size="22" font-weight="400" text-anchor="middle">471</text>
+<text x="812" y="134" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">（423～519）</text>
+<text x="145" y="200" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">归因于耐药</text>
+<path d="M290 192L318.56 192" stroke="#147463" stroke-width="3.5" fill="none"/>
+<path d="M290 185L290 199" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M318.56 185L318.56 199" stroke="#147463" stroke-width="2" fill="none"/>
+<ellipse cx="304.28" cy="192" rx="7" ry="7" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="812" y="191" fill="#147463" font-size="22" font-weight="400" text-anchor="middle">114</text>
+<text x="812" y="217" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">（100～128）</text>
+<path d="M188 58V244H749" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="470" y="321" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">估计死亡人数及 95% 不确定性区间 / 万人</text>
+</g>
+</svg>

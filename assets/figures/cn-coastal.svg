@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 378" role="img" aria-labelledby="t d"><title id="t">领海基线及其两侧的水域</title><desc id="d">假想平直海岸的一段剖分。基线平直段以外向海一侧十二海里为领海宽度示意。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="ocean" x2="1" y2="0"><stop offset="0.0" stop-color="#cde7ed"/><stop offset="1.0" stop-color="#e8f6f9"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="22" y="24" width="796" height="316" rx="0" fill="url(#ocean)" stroke="none" stroke-width="1"/>
+<rect x="433" y="24" width="251" height="316" rx="0" fill="#cee4f3" stroke="none" stroke-width="1"/>
+<path d="M22 24H276L371 89L202 194L258 234L202 274L409 340H22Z" stroke="#147463" stroke-width="2.4" fill="#ede9d2"/>
+<path d="M276 24L371 89L202 194L258 234L202 274L409 340" stroke="#147463" stroke-width="3" fill="none"/>
+<ellipse cx="413" cy="98" rx="20" ry="13" fill="#ede9d2" stroke="#147463" stroke-width="2"/>
+<ellipse cx="404" cy="241" rx="29" ry="16" fill="#ede9d2" stroke="#147463" stroke-width="2"/>
+<path d="M433 24L433 340" stroke="#20354a" stroke-width="2.6" fill="none" stroke-dasharray="9 4"/>
+<path d="M684 24L684 340" stroke="#527087" stroke-width="2" fill="none"/>
+<path d="M438 196L680 196" stroke="#20354a" stroke-width="1.9" fill="none" marker-end="url(#a20354a)" marker-start="url(#a20354a)"/>
+<text x="553" y="179" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">12 海里</text>
+<text x="553" y="251" fill="#186599" font-size="23" font-weight="600" text-anchor="middle">领海</text>
+<text x="330" y="224" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">内水</text>
+<text x="102" y="121" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">陆地</text>
+<text x="509" y="63" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">领海基线</text>
+<path d="M460 71L433 95" stroke="#527087" stroke-width="1.3" fill="none"/>
+<text x="753" y="303" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">领海外部界限</text>
+<path d="M684 269L735 284" stroke="#527087" stroke-width="1.2" fill="none"/>
+<text x="181" y="315" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">海岸线</text>
+<path d="M154 293L201 275" stroke="#527087" stroke-width="1.4" fill="none"/>
+</g>
+</svg>

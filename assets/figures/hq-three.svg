@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 460" role="img" aria-labelledby="t d"><title id="t">战事、称帝和三国政权的终结</title><desc id="d">208年赤壁之战后，各政权先后建立。魏灭蜀、晋代魏、晋灭吴是三件事。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="194" cy="55" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="61.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">208年</text>
+<text x="225" y="62.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">赤壁之战</text>
+<text x="445" y="61.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">孙刘联军击败曹操</text>
+<path d="M194 55L194 125" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="194" cy="125" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="131.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">220至221年</text>
+<text x="225" y="132.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">魏、蜀汉相继建立</text>
+<text x="445" y="131.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">曹丕代汉，次年刘备称帝</text>
+<path d="M222 90L810 90" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M194 125L194 195" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="194" cy="195" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="201.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">229年</text>
+<text x="225" y="202.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">孙权称帝</text>
+<text x="445" y="201.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">魏、蜀汉、吴三个帝号并立</text>
+<path d="M222 160L810 160" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M194 195L194 265" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="194" cy="265" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="271.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">263年</text>
+<text x="225" y="272.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">魏灭蜀汉</text>
+<text x="445" y="271.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">三国并立结束</text>
+<path d="M222 230L810 230" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M194 265L194 335" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="194" cy="335" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="341.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">265年</text>
+<text x="225" y="342.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">西晋代魏</text>
+<text x="445" y="341.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">吴仍然存在</text>
+<path d="M222 300L810 300" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M194 335L194 405" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="194" cy="405" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="411.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">280年</text>
+<text x="225" y="412.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">西晋灭吴</text>
+<text x="445" y="411.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">全国重新统一</text>
+<path d="M222 370L810 370" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+</g>
+</svg>

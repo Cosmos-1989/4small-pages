@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 337" role="img" aria-labelledby="t d"><title id="t">集装箱到港路径</title><desc id="d">同一箱货可从产地直接用公路运到海港，或先经公路送到内河港，再由驳船转运到海港。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="23" y="38" fill="#20354a" font-size="23" font-weight="600" text-anchor="start">集装箱的内陆运输与海运</text>
+<ellipse cx="92" cy="166" rx="10" ry="10" fill="white" stroke="#20354a" stroke-width="3"/>
+<text x="92" y="208" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">产地</text>
+<ellipse cx="328" cy="166" rx="10" ry="10" fill="white" stroke="#20354a" stroke-width="3"/>
+<text x="328" y="208" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">内河港</text>
+<ellipse cx="564" cy="166" rx="10" ry="10" fill="white" stroke="#20354a" stroke-width="3"/>
+<text x="564" y="208" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">海港</text>
+<ellipse cx="776" cy="166" rx="10" ry="10" fill="white" stroke="#20354a" stroke-width="3"/>
+<text x="776" y="208" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">海外港口</text>
+<path d="M104 154 Q328 12 552 154" stroke="#a9611e" stroke-width="3" fill="none" marker-end="url(#aa9611e)"/>
+<text x="328" y="71" fill="#a9611e" font-size="21" font-weight="400" text-anchor="middle">直接经公路进港</text>
+<path d="M105 166L315 166" stroke="#a9611e" stroke-width="3" fill="none" marker-end="url(#aa9611e)"/>
+<text x="210" y="155" fill="#a9611e" font-size="20" font-weight="400" text-anchor="middle">公路</text>
+<path d="M341 166L551 166" stroke="#147463" stroke-width="3" fill="none" marker-end="url(#a147463)"/>
+<text x="446" y="155" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">内河驳运</text>
+<path d="M577 166L763 166" stroke="#186599" stroke-width="3" fill="none" marker-end="url(#a186599)"/>
+<text x="670" y="155" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">远洋航运</text>
+<path d="M328 224L328 253" stroke="#527087" stroke-width="1.6" fill="none" stroke-dasharray="4 6"/>
+<rect x="222" y="253" width="212" height="55" rx="8" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="328" y="286" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">换装、等待</text>
+<path d="M564 224L564 253" stroke="#527087" stroke-width="1.6" fill="none" stroke-dasharray="4 6"/>
+<rect x="458" y="253" width="212" height="55" rx="8" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="564" y="286" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">装卸、衔接班期</text>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 444" role="img" aria-labelledby="t d"><title id="t">辽、宋、西夏和金的并立</title><desc id="d">北宋与辽、西夏、金的重叠年代不同。南宋与金、西夏长期并立。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="478" y="32" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">公元纪年（年）</text>
+<text x="156" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">900</text>
+<path d="M156 83L156 363" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="236.5" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">950</text>
+<path d="M236.5 83L236.5 363" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="317" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1000</text>
+<path d="M317 83L317 363" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="397.5" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1050</text>
+<path d="M397.5 83L397.5 363" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="478" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1100</text>
+<path d="M478 83L478 363" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="558.5" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1150</text>
+<path d="M558.5 83L558.5 363" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="639" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1200</text>
+<path d="M639 83L639 363" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="719.5" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1250</text>
+<path d="M719.5 83L719.5 363" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="800" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1300</text>
+<path d="M800 83L800 363" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="130" y="115" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">辽</text>
+<rect x="181.76" y="97" width="336.49" height="22" rx="1.5" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="350.005" y="114" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">916—1125</text>
+<text x="130" y="171" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">北宋</text>
+<rect x="252.6" y="153" width="268.87" height="22" rx="1.5" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="387.035" y="170" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">960—1127</text>
+<text x="130" y="227" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">西夏</text>
+<rect x="378.18" y="209" width="304.29" height="22" rx="1.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="530.325" y="226" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">1038—1227</text>
+<text x="130" y="283" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">金</text>
+<rect x="502.15" y="265" width="191.59" height="22" rx="1.5" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="597.945" y="282" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">1115—1234</text>
+<text x="130" y="339" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">南宋</text>
+<rect x="521.47" y="321" width="244.72" height="22" rx="1.5" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="643.83" y="338" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">1127—1279</text>
+<text x="420" y="409" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">横带长度按起讫年份之差绘制，年内月份略去。</text>
+</g>
+</svg>

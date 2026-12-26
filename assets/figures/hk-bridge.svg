@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 855 350" role="img" aria-labelledby="t d"><title id="t">港珠澳大桥的桥隧组合</title><desc id="d">车辆从桥梁经人工岛下行到海底隧道，穿过主航道后经人工岛回到桥面。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="sea" x2="0" y2="1"><stop offset="0.0" stop-color="#daf1fa"/><stop offset="1.0" stop-color="#a3c9dc"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="10" y="169" width="835" height="164" rx="0" fill="url(#sea)" stroke="none" stroke-width="1"/>
+<path d="M10 282L86 275 200 264 335 238 382 242 492 257 566 252 638 228 715 234 845 255V336H10Z" stroke="#a9611e" stroke-width="1.3" fill="#eddfc7"/>
+<path d="M10 169L844 169" stroke="#186599" stroke-width="1.5" fill="none"/>
+<path d="M246 154l91 0 31 96h-153Z" stroke="#a9611e" stroke-width="2" fill="#e4d2af"/>
+<path d="M647 154l-91 0 -31 96h153Z" stroke="#a9611e" stroke-width="2" fill="#e4d2af"/>
+<rect x="38" y="135" width="8" height="153" rx="0" fill="#879ba4" stroke="none" stroke-width="1"/>
+<rect x="33" y="132" width="18" height="9" rx="0" fill="#20354a" stroke="none" stroke-width="1"/>
+<rect x="90" y="135" width="8" height="153" rx="0" fill="#879ba4" stroke="none" stroke-width="1"/>
+<rect x="85" y="132" width="18" height="9" rx="0" fill="#20354a" stroke="none" stroke-width="1"/>
+<rect x="149" y="135" width="8" height="153" rx="0" fill="#879ba4" stroke="none" stroke-width="1"/>
+<rect x="144" y="132" width="18" height="9" rx="0" fill="#20354a" stroke="none" stroke-width="1"/>
+<rect x="203" y="135" width="8" height="125" rx="0" fill="#879ba4" stroke="none" stroke-width="1"/>
+<rect x="198" y="132" width="18" height="9" rx="0" fill="#20354a" stroke="none" stroke-width="1"/>
+<rect x="716" y="135" width="8" height="125" rx="0" fill="#879ba4" stroke="none" stroke-width="1"/>
+<rect x="711" y="132" width="18" height="9" rx="0" fill="#20354a" stroke="none" stroke-width="1"/>
+<rect x="771" y="135" width="8" height="125" rx="0" fill="#879ba4" stroke="none" stroke-width="1"/>
+<rect x="766" y="132" width="18" height="9" rx="0" fill="#20354a" stroke="none" stroke-width="1"/>
+<rect x="819" y="135" width="8" height="125" rx="0" fill="#879ba4" stroke="none" stroke-width="1"/>
+<rect x="814" y="132" width="18" height="9" rx="0" fill="#20354a" stroke="none" stroke-width="1"/>
+<path d="M17 131H231 C306 131 304 282 427 282H485C604 282 603 131 679 131H837" stroke="#20354a" stroke-width="15" fill="none"/>
+<path d="M17 131H231 C306 131 304 282 427 282H485C604 282 603 131 679 131H837" stroke="#fff" stroke-width="9" fill="none"/>
+<path d="M17 131H231 C306 131 304 282 427 282H485C604 282 603 131 679 131H837" stroke="#147463" stroke-width="3" fill="none"/>
+<path d="M394 148H542L519 168H403Z" stroke="#20354a" stroke-width="2" fill="#186599"/>
+<rect x="430" y="134" width="17" height="12" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="449" y="134" width="17" height="12" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<rect x="468" y="134" width="17" height="12" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="487" y="134" width="17" height="12" rx="0" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<rect x="506" y="134" width="17" height="12" rx="0" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<rect x="404" y="121" width="21" height="25" rx="0" fill="#fff" stroke="#186599" stroke-width="1"/>
+<rect x="401" y="117" width="27" height="11" rx="0" fill="#20354a" stroke="none" stroke-width="1"/>
+<path d="M414 102L414 116" stroke="#20354a" stroke-width="2" fill="none"/>
+<text x="117" y="85" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">海上桥梁</text>
+<path d="M117 95L117 117" stroke="#527087" stroke-width="1.5" fill="none"/>
+<ellipse cx="117" cy="117" rx="3" ry="3" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="289" y="49" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">西人工岛</text>
+<path d="M289 59L289 147" stroke="#527087" stroke-width="1.5" fill="none"/>
+<ellipse cx="289" cy="148" rx="3" ry="3" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="610" y="49" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">东人工岛</text>
+<path d="M610 59L610 147" stroke="#527087" stroke-width="1.5" fill="none"/>
+<ellipse cx="610" cy="148" rx="3" ry="3" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="773" y="85" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">海上桥梁</text>
+<path d="M773 95L773 117" stroke="#527087" stroke-width="1.5" fill="none"/>
+<ellipse cx="773" cy="117" rx="3" ry="3" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="466" y="78" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">主航道</text>
+<path d="M466 88L466 117" stroke="#527087" stroke-width="1.5" fill="none"/>
+<ellipse cx="466" cy="117" rx="3" ry="3" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="461" y="217" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">海底隧道</text>
+<path d="M461 225L461 267" stroke="#527087" stroke-width="2" fill="none"/>
+<text x="23" y="32" fill="#527087" font-size="22" font-weight="400" text-anchor="start">西</text>
+<text x="832" y="32" fill="#527087" font-size="22" font-weight="400" text-anchor="end">东</text>
+<text x="455" y="326" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">路线纵剖面示意，长度与高程未按比例绘制</text>
+</g>
+</svg>

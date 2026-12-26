@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 525" role="img" aria-labelledby="t d"><title id="t">由植物生产到植食动物生产</title><desc id="d">一千单位植物净生产能量中，两百被摄入，一百被同化，最后二十形成植食动物生产量。各行用同一长度标尺。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="187" y="62" width="16" height="16" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="211" y="78" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">未同化</text>
+<rect x="339" y="62" width="16" height="16" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="363" y="78" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">摄入或同化</text>
+<rect x="554" y="62" width="16" height="16" rx="0" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="578" y="78" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">呼吸消耗</text>
+<rect x="733" y="62" width="16" height="16" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="757" y="78" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">生产</text>
+<text x="185" y="36" fill="#527087" font-size="20" font-weight="400" text-anchor="start">相同面积和时段内的能量（相对单位）</text>
+<text x="150" y="158" fill="#20354a" font-size="21" font-weight="600" text-anchor="end">植物净生产</text>
+<rect x="185" y="129" width="616" height="43" rx="0" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="493" y="158" fill="#ffffff" font-size="20" font-weight="400" text-anchor="middle">净生产量  1000</text>
+<path d="M185 174L185 216" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<path d="M801 174L801 216" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<text x="150" y="247" fill="#20354a" font-size="21" font-weight="600" text-anchor="end">摄食</text>
+<rect x="185" y="218" width="492.8" height="43" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="431.4" y="247" fill="#ffffff" font-size="20" font-weight="400" text-anchor="middle">未摄入  800</text>
+<rect x="677.8" y="218" width="123.2" height="43" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="739.4" y="247" fill="#ffffff" font-size="20" font-weight="400" text-anchor="middle">摄入  200</text>
+<path d="M185 263L185 305" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<path d="M801 263L801 305" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<text x="150" y="336" fill="#20354a" font-size="21" font-weight="600" text-anchor="end">同化</text>
+<rect x="185" y="307" width="492.8" height="43" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="431.4" y="336" fill="#ffffff" font-size="20" font-weight="400" text-anchor="middle">未摄入  800</text>
+<rect x="677.8" y="307" width="61.6" height="43" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="708.6" y="335" fill="white" font-size="18" font-weight="400" text-anchor="middle">100</text>
+<rect x="739.4" y="307" width="61.6" height="43" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="770.2" y="335" fill="white" font-size="18" font-weight="400" text-anchor="middle">100</text>
+<path d="M185 352L185 394" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<path d="M801 352L801 394" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<text x="150" y="425" fill="#20354a" font-size="21" font-weight="600" text-anchor="end">生产</text>
+<rect x="185" y="396" width="492.8" height="43" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="431.4" y="425" fill="#ffffff" font-size="20" font-weight="400" text-anchor="middle">未摄入  800</text>
+<rect x="677.8" y="396" width="61.6" height="43" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="708.6" y="424" fill="white" font-size="18" font-weight="400" text-anchor="middle">100</text>
+<rect x="739.4" y="396" width="49.28" height="43" rx="0" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="764.04" y="424" fill="white" font-size="18" font-weight="400" text-anchor="middle">80</text>
+<rect x="788.68" y="396" width="12.32" height="43" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M794.8399999999999 442v11h-41" stroke="#147463" stroke-width="1.5" fill="none"/>
+<text x="745.84" y="462" fill="#147463" font-size="19" font-weight="400" text-anchor="end">生产  20</text>
+<path d="M185 489L801 489" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M185 489L185 496" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="185" y="520" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<path d="M339 489L339 496" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="339" y="520" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">250</text>
+<path d="M493 489L493 496" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="493" y="520" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">500</text>
+<path d="M647 489L647 496" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="647" y="520" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">750</text>
+<path d="M801 489L801 496" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="801" y="520" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">1000</text>
+</g>
+</svg>

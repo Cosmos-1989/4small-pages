@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 382" role="img" aria-labelledby="t d"><title id="t">两项无酬劳动指标</title><desc id="d">男性活动参与率67.5%，女性83.9%。男性参与者日均112分钟，女性参与者日均209分钟。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="35" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">无酬劳动的参与率与参与时长</text>
+<text x="809" y="35" fill="#527087" font-size="17" font-weight="400" text-anchor="end">第三次全国时间利用调查</text>
+<text x="256" y="88" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">活动参与率（%）</text>
+<path d="M107 111L107 289" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="107" y="316" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M165 111L165 289" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="165" y="316" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">20</text>
+<path d="M223 111L223 289" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="223" y="316" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">40</text>
+<path d="M281 111L281 289" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="281" y="316" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">60</text>
+<path d="M339 111L339 289" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="339" y="316" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">80</text>
+<path d="M397 111L397 289" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="397" y="316" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">100</text>
+<text x="85" y="151" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">合计</text>
+<rect x="107" y="129" width="219.24" height="32" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="335.24" y="151" fill="#527087" font-size="18" font-weight="400" text-anchor="start">75.6</text>
+<text x="85" y="207" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">男性</text>
+<rect x="107" y="185" width="195.75" height="32" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="311.75" y="207" fill="#147463" font-size="18" font-weight="400" text-anchor="start">67.5</text>
+<text x="85" y="263" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">女性</text>
+<rect x="107" y="241" width="243.31" height="32" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="359.31" y="263" fill="#186599" font-size="18" font-weight="400" text-anchor="start">83.9</text>
+<text x="624" y="88" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">参与者每天平均用时（分钟）</text>
+<path d="M475 111L475 289" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="475" y="316" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M533 111L533 289" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="533" y="316" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">50</text>
+<path d="M591 111L591 289" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="591" y="316" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">100</text>
+<path d="M649 111L649 289" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="649" y="316" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">150</text>
+<path d="M707 111L707 289" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="707" y="316" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">200</text>
+<path d="M765 111L765 289" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="765" y="316" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">250</text>
+<rect x="475" y="129" width="191.4" height="32" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="675.4" y="151" fill="#527087" font-size="18" font-weight="400" text-anchor="start">165</text>
+<rect x="475" y="185" width="129.92" height="32" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="613.92" y="207" fill="#147463" font-size="18" font-weight="400" text-anchor="start">112</text>
+<rect x="475" y="241" width="242.44" height="32" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="726.44" y="263" fill="#186599" font-size="18" font-weight="400" text-anchor="start">209</text>
+<text x="22" y="360" fill="#527087" font-size="18" font-weight="400" text-anchor="start">左图分母为该组全体居民。右图只计算该组中参与了无酬劳动的居民。</text>
+</g>
+</svg>

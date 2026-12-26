@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 407" role="img" aria-labelledby="t d"><title id="t">发言机会与公平感评价的时间次序</title><desc id="d">三组分别在目标确定前、确定后或没有机会表达意见。图中另以圆点标记作出评价。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="24" y="39" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">设定任务目标的实验</text>
+<text x="807" y="39" fill="#527087" font-size="19" font-weight="400" text-anchor="end">179名大学生</text>
+<path d="M455 99L455 352" stroke="#527087" stroke-width="1.4" fill="none" stroke-dasharray="4,4"/>
+<text x="455" y="84" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">目标确定</text>
+<text x="264" y="84" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">决定前</text>
+<text x="632" y="84" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">决定后</text>
+<text x="27" y="147" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">事前发言</text>
+<path d="M154 141L757 141" stroke="#527087" stroke-width="1.7" fill="none" marker-end="url(#a527087)"/>
+<ellipse cx="455" cy="141" rx="7" ry="7" fill="#20354a" stroke="none" stroke-width="1"/>
+<rect x="194" y="119" width="140" height="44" rx="6" fill="#f3f8fa" stroke="#147463" stroke-width="1.5"/>
+<text x="264" y="147" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">表达意见</text>
+<ellipse cx="778" cy="141" rx="9" ry="9" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="27" y="232" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">事后发言</text>
+<path d="M154 226L757 226" stroke="#527087" stroke-width="1.7" fill="none" marker-end="url(#a527087)"/>
+<ellipse cx="455" cy="226" rx="7" ry="7" fill="#20354a" stroke="none" stroke-width="1"/>
+<rect x="562" y="204" width="140" height="44" rx="6" fill="#f3f8fa" stroke="#147463" stroke-width="1.5"/>
+<text x="632" y="232" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">表达意见</text>
+<ellipse cx="778" cy="226" rx="9" ry="9" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="27" y="317" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">没有发言</text>
+<path d="M154 311L757 311" stroke="#527087" stroke-width="1.7" fill="none" marker-end="url(#a527087)"/>
+<ellipse cx="455" cy="311" rx="7" ry="7" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="778" cy="311" rx="9" ry="9" fill="#735188" stroke="none" stroke-width="1"/>
+<ellipse cx="168" cy="374" rx="7" ry="7" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="186" y="380" fill="#527087" font-size="18" font-weight="400" text-anchor="start">评价公平程度　　　横向位置表示先后次序，不表示时长</text>
+</g>
+</svg>

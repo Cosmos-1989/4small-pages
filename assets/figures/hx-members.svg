@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">联合国会员国数（个）与年份</title><desc id="d">五个年份的会员国数量，分别为五十一、七十六、九十九、一百二十七和一百九十三。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">联合国会员国数（个）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">年份</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 301.05L780 301.05" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 301.05L92 301.05" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="308.05" fill="#527087" font-size="18" font-weight="400" text-anchor="end">50</text>
+<path d="M92 238.09L780 238.09" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 238.09L92 238.09" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="245.09" fill="#527087" font-size="18" font-weight="400" text-anchor="end">100</text>
+<path d="M92 175.14L780 175.14" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 175.14L92 175.14" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="182.14" fill="#527087" font-size="18" font-weight="400" text-anchor="end">150</text>
+<path d="M92 112.18L780 112.18" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 112.18L92 112.18" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="119.18" fill="#527087" font-size="18" font-weight="400" text-anchor="end">200</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M120.27 364L120.27 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="120.27" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1945</text>
+<path d="M214.52 364L214.52 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="214.52" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1955</text>
+<path d="M261.64 364L261.64 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="261.64" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1960</text>
+<path d="M355.89 364L355.89 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="355.89" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1970</text>
+<path d="M742.3 364L742.3 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="742.3" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2011</text>
+<ellipse cx="120.27" cy="299.79" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="120.27" y="285.79" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">51</text>
+<ellipse cx="214.52" cy="268.31" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="214.52" y="254.31" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">76</text>
+<ellipse cx="261.64" cy="239.35" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="261.64" y="225.35" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">99</text>
+<ellipse cx="355.89" cy="204.1" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="355.89" y="190.1" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">127</text>
+<ellipse cx="742.3" cy="121" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="742.3" y="107" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">193</text>
+</g>
+</svg>

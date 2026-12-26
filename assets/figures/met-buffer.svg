@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">相对摩尔分数与溶液的 pH</title><desc id="d">假设酸的pKa为6，pH等于6时两种形式的比例相等。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">相对摩尔分数</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">溶液的 pH</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 294.75L780 294.75" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 294.75L92 294.75" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="301.75" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.25</text>
+<path d="M92 225.5L780 225.5" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 225.5L92 225.5" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="232.5" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.5</text>
+<path d="M92 156.25L780 156.25" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 156.25L92 156.25" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="163.25" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.75</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">1</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">3</text>
+<path d="M206.67 364L206.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="206.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<path d="M321.33 364L321.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="321.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<path d="M436 364L436 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="436" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">6</text>
+<path d="M550.67 364L550.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="550.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">7</text>
+<path d="M665.33 364L665.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="665.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">8</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">9</text>
+<path d="M436 364L436 87" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<text x="785" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="end">共轭碱</text>
+<path d="M686 32L719 32" stroke="#186599" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<path d="M92.0 363.72L98.88 363.68L105.76 363.64L112.64 363.58L119.52 363.52L126.4 363.45L133.28 363.37L140.16 363.27L147.04 363.17L153.92 363.04L160.8 362.9L167.68 362.74L174.56 362.55L181.44 362.34L188.32 362.1L195.2 361.82L202.08 361.5L208.96 361.13L215.84 360.71L222.72 360.23L229.6 359.68L236.48 359.05L243.36 358.33L250.24 357.51L257.12 356.58L264.0 355.51L270.88 354.3L277.76 352.91L284.64 351.35L291.52 349.57L298.4 347.56L305.28 345.29L312.16 342.73L319.04 339.85L325.92 336.63L332.8 333.03L339.68 329.02L346.56 324.57L353.44 319.67L360.32 314.28L367.2 308.39L374.08 301.99L380.96 295.09L387.84 287.7L394.72 279.83L401.6 271.52L408.48 262.82L415.36 253.8L422.24 244.51L429.12 235.05L436.0 225.5L442.88 215.95L449.76 206.49L456.64 197.2L463.52 188.18L470.4 179.48L477.28 171.17L484.16 163.3L491.04 155.91L497.92 149.01L504.8 142.61L511.68 136.72L518.56 131.33L525.44 126.43L532.32 121.98L539.2 117.97L546.08 114.37L552.96 111.15L559.84 108.27L566.72 105.71L573.6 103.44L580.48 101.43L587.36 99.65L594.24 98.09L601.12 96.7L608.0 95.49L614.88 94.42L621.76 93.49L628.64 92.67L635.52 91.95L642.4 91.32L649.28 90.77L656.16 90.29L663.04 89.87L669.92 89.5L676.8 89.18L683.68 88.9L690.56 88.66L697.44 88.45L704.32 88.26L711.2 88.1L718.08 87.96L724.96 87.83L731.84 87.73L738.72 87.63L745.6 87.55L752.48 87.48L759.36 87.42L766.24 87.36L773.12 87.32L780.0 87.28" stroke="#186599" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<text x="664" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">弱酸</text>
+<path d="M583 32L616 32" stroke="#147463" stroke-width="3" fill="none"/>
+<path d="M92.0 87.28L98.88 87.32L105.76 87.36L112.64 87.42L119.52 87.48L126.4 87.55L133.28 87.63L140.16 87.73L147.04 87.83L153.92 87.96L160.8 88.1L167.68 88.26L174.56 88.45L181.44 88.66L188.32 88.9L195.2 89.18L202.08 89.5L208.96 89.87L215.84 90.29L222.72 90.77L229.6 91.32L236.48 91.95L243.36 92.67L250.24 93.49L257.12 94.42L264.0 95.49L270.88 96.7L277.76 98.09L284.64 99.65L291.52 101.43L298.4 103.44L305.28 105.71L312.16 108.27L319.04 111.15L325.92 114.37L332.8 117.97L339.68 121.98L346.56 126.43L353.44 131.33L360.32 136.72L367.2 142.61L374.08 149.01L380.96 155.91L387.84 163.3L394.72 171.17L401.6 179.48L408.48 188.18L415.36 197.2L422.24 206.49L429.12 215.95L436.0 225.5L442.88 235.05L449.76 244.51L456.64 253.8L463.52 262.82L470.4 271.52L477.28 279.83L484.16 287.7L491.04 295.09L497.92 301.99L504.8 308.39L511.68 314.28L518.56 319.67L525.44 324.57L532.32 329.02L539.2 333.03L546.08 336.63L552.96 339.85L559.84 342.73L566.72 345.29L573.6 347.56L580.48 349.57L587.36 351.35L594.24 352.91L601.12 354.3L608.0 355.51L614.88 356.58L621.76 357.51L628.64 358.33L635.52 359.05L642.4 359.68L649.28 360.23L656.16 360.71L663.04 361.13L669.92 361.5L676.8 361.82L683.68 362.1L690.56 362.34L697.44 362.55L704.32 362.74L711.2 362.9L718.08 363.04L724.96 363.17L731.84 363.27L738.72 363.37L745.6 363.45L752.48 363.52L759.36 363.58L766.24 363.64L773.12 363.68L780.0 363.72" stroke="#147463" stroke-width="3" fill="none"/>
+</g>
+</svg>

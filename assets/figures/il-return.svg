@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 355" role="img" aria-labelledby="t d"><title id="t">并非全还与全没还</title><desc id="d">三本书全还时，两句都假。只还两本时，并非全还为真，全没还为假。一本没还时，两句都真。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="420" y="41" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">三本书的归还情况</text>
+<text x="95" y="99" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">第一本</text>
+<text x="256" y="99" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">第二本</text>
+<text x="417" y="99" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">第三本</text>
+<text x="578" y="99" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">并非全还</text>
+<text x="739" y="99" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">全没还</text>
+<path d="M14 122L826 122" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<rect x="51" y="136" width="88" height="46" rx="4" fill="#e9f5ef" stroke="none" stroke-width="1"/>
+<text x="95" y="166" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">已还</text>
+<rect x="212" y="136" width="88" height="46" rx="4" fill="#e9f5ef" stroke="none" stroke-width="1"/>
+<text x="256" y="166" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">已还</text>
+<rect x="373" y="136" width="88" height="46" rx="4" fill="#e9f5ef" stroke="none" stroke-width="1"/>
+<text x="417" y="166" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">已还</text>
+<text x="578" y="167" fill="#527087" font-size="21" font-weight="600" text-anchor="middle">假</text>
+<text x="739" y="167" fill="#527087" font-size="21" font-weight="600" text-anchor="middle">假</text>
+<rect x="51" y="208" width="88" height="46" rx="4" fill="#e9f5ef" stroke="none" stroke-width="1"/>
+<text x="95" y="238" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">已还</text>
+<rect x="212" y="208" width="88" height="46" rx="4" fill="#e9f5ef" stroke="none" stroke-width="1"/>
+<text x="256" y="238" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">已还</text>
+<rect x="373" y="208" width="88" height="46" rx="4" fill="#fcf1e5" stroke="none" stroke-width="1"/>
+<text x="417" y="238" fill="#a9611e" font-size="20" font-weight="400" text-anchor="middle">未还</text>
+<text x="578" y="239" fill="#147463" font-size="21" font-weight="600" text-anchor="middle">真</text>
+<text x="739" y="239" fill="#527087" font-size="21" font-weight="600" text-anchor="middle">假</text>
+<rect x="51" y="280" width="88" height="46" rx="4" fill="#fcf1e5" stroke="none" stroke-width="1"/>
+<text x="95" y="310" fill="#a9611e" font-size="20" font-weight="400" text-anchor="middle">未还</text>
+<rect x="212" y="280" width="88" height="46" rx="4" fill="#fcf1e5" stroke="none" stroke-width="1"/>
+<text x="256" y="310" fill="#a9611e" font-size="20" font-weight="400" text-anchor="middle">未还</text>
+<rect x="373" y="280" width="88" height="46" rx="4" fill="#fcf1e5" stroke="none" stroke-width="1"/>
+<text x="417" y="310" fill="#a9611e" font-size="20" font-weight="400" text-anchor="middle">未还</text>
+<text x="578" y="311" fill="#147463" font-size="21" font-weight="600" text-anchor="middle">真</text>
+<text x="739" y="311" fill="#147463" font-size="21" font-weight="600" text-anchor="middle">真</text>
+</g>
+</svg>

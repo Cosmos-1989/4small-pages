@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 398" role="img" aria-labelledby="t d"><title id="t">相似形体的表面积与体积</title><desc id="d">边长由一增至三，立方体的表面积增加到九倍，体积增加到二十七倍，相同体积可利用的表面积下降。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="113.6" y="160" width="45" height="45" rx="0" fill="#e1f2f7" stroke="#186599" stroke-width="1.8"/>
+<path d="M113.6 160l19.8 -19.8h45l-19.8 19.8Z" stroke="#186599" stroke-width="1.8" fill="#c1dfed"/>
+<path d="M158.6 160l19.8 -19.8v45l-19.8 19.8Z" stroke="#186599" stroke-width="1.8" fill="#99c6de"/>
+<text x="146" y="248" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">边长  1</text>
+<text x="146" y="288" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">表面积  6     体积  1</text>
+<rect x="45" y="310" width="202" height="3" rx="0" fill="#dce6ec" stroke="none" stroke-width="1"/>
+<text x="146" y="351" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">表面积 ∶ 体积 ＝ 6 ∶ 1</text>
+<rect x="337.2" y="115" width="90" height="90" rx="0" fill="#e1f2f7" stroke="#186599" stroke-width="1.8"/>
+<path d="M337.2 115l39.6 -39.6h90l-39.6 39.6Z" stroke="#186599" stroke-width="1.8" fill="#c1dfed"/>
+<path d="M427.2 115l39.6 -39.6v90l-39.6 39.6Z" stroke="#186599" stroke-width="1.8" fill="#99c6de"/>
+<path d="M337.2 160h90l39.6 -39.6M382.2 205v-90l39.6 -39.6M357.0 95.2h90v90" stroke="#186599" stroke-width="1" fill="none"/>
+<text x="402" y="248" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">边长  2</text>
+<text x="402" y="288" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">表面积  24     体积  8</text>
+<rect x="301" y="310" width="202" height="3" rx="0" fill="#dce6ec" stroke="none" stroke-width="1"/>
+<text x="402" y="351" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">表面积 ∶ 体积 ＝ 3 ∶ 1</text>
+<rect x="584.8" y="70" width="135" height="135" rx="0" fill="#e1f2f7" stroke="#186599" stroke-width="1.8"/>
+<path d="M584.8 70l59.4 -59.4h135l-59.4 59.4Z" stroke="#186599" stroke-width="1.8" fill="#c1dfed"/>
+<path d="M719.8 70l59.4 -59.4v135l-59.4 59.4Z" stroke="#186599" stroke-width="1.8" fill="#99c6de"/>
+<path d="M584.8 115h135l59.4 -59.4M629.8 205v-135l59.4 -59.4M604.5999999999999 50.2h135v135" stroke="#186599" stroke-width="1" fill="none"/>
+<path d="M584.8 160h135l59.4 -59.4M674.8 205v-135l59.4 -59.4M624.4 30.4h135v135" stroke="#186599" stroke-width="1" fill="none"/>
+<text x="682" y="248" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">边长  3</text>
+<text x="682" y="288" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">表面积  54     体积  27</text>
+<rect x="581" y="310" width="202" height="3" rx="0" fill="#dce6ec" stroke="none" stroke-width="1"/>
+<text x="682" y="351" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">表面积 ∶ 体积 ＝ 2 ∶ 1</text>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" role="img" aria-labelledby="t d"><title id="t">南极冰盖边缘的剖面</title><desc id="d">大陆冰盖沿基岩流向海洋，越过接地线后漂浮形成冰架，崩解的部分成为冰山。海水冻结成海冰。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="sea" x2="0" y2="1"><stop offset="0.0" stop-color="#d2eef8"/><stop offset="1.0" stop-color="#a2cbdf"/></linearGradient><linearGradient id="ice" x2="0" y2="1"><stop offset="0.0" stop-color="#f3fbfc"/><stop offset="1.0" stop-color="#c5dcec"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="370" y="210" width="447" height="170" rx="0" fill="url(#sea)" stroke="none" stroke-width="1"/>
+<path d="M23 277Q90 258 165 268T339 297L411 322Q500 350 685 355Q764 363 817 350V392H23Z" stroke="#a9611e" stroke-width="1.7" fill="#edddc7"/>
+<path d="M23 92C158 98 207 123 263 148S366 188 433 191L518 201L516 280C473 285 448 311 411 322L339 297Q247 277 165 268Q90 258 23 277Z" stroke="#186599" stroke-width="2" fill="url(#ice)"/>
+<path d="M23 134C212 135 255 202 413 211L518 214 M23 195C160 186 246 230 304 248S426 269 516 246" stroke="#186599" stroke-width="1.3" fill="none" opacity="0.34"/>
+<path d="M566 206L576 201L633 193L659 207V280L618 308L563 280Z" stroke="#186599" stroke-width="2" fill="url(#ice)"/>
+<path d="M696 209L742 207L738 224L697 224Z M752 209L810 207L805 223L755 225Z" stroke="#186599" stroke-width="2" fill="#eafafa"/>
+<path d="M351 210H817" stroke="#147463" stroke-width="1.8" fill="none" stroke-dasharray="8 5"/>
+<text x="111" y="59" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">大陆冰盖</text>
+<text x="448" y="127" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">冰架</text>
+<path d="M448 141L448 186" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="610" y="102" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">冰山</text>
+<path d="M610 116L610 196" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="754" y="156" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">海冰</text>
+<path d="M755 167L771 207" stroke="#527087" stroke-width="1.45" fill="none"/>
+<path d="M24 210L351 210" stroke="#147463" stroke-width="1.65" fill="none" stroke-dasharray="8 5"/>
+<text x="77" y="234" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">海平面</text>
+<path d="M158 89Q245 101 328 161" stroke="#147463" stroke-width="2.4" fill="none" marker-end="url(#a147463)"/>
+<text x="270" y="91" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">冰流</text>
+<path d="M527 214L552 212" stroke="#a9611e" stroke-width="2" fill="none" marker-end="url(#aa9611e)"/>
+<text x="539" y="164" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">崩解</text>
+<text x="117" y="323" fill="#744f31" font-size="22" font-weight="400" text-anchor="middle">基岩</text>
+<text x="313" y="364.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">接地线</text>
+<path d="M323 357H378L411 322" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="411" cy="322" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="726" y="290" fill="#186599" font-size="22" font-weight="400" text-anchor="middle">海水</text>
+</g>
+</svg>

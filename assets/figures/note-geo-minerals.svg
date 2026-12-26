@@ -1,25 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
-<title id="title">矿物、晶体与岩石的层级关系</title><desc id="desc">左侧表示石英、长石和云母等不同矿物，右侧表示这些矿物作为颗粒共同组成岩石。</desc>
-<defs>
-<marker id="arrow-blue" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="11" markerHeight="11" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6 1 11Z" fill="#4d8cab"/></marker>
-<marker id="arrow-rust" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="11" markerHeight="11" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6 1 11Z" fill="#c46f58"/></marker>
-<marker id="arrow-ink" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="11" markerHeight="11" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6 1 11Z" fill="#4b6570"/></marker>
-<marker id="arrow-green" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="11" markerHeight="11" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6 1 11Z" fill="#6a967c"/></marker>
-<linearGradient id="magma" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f1c386"/><stop offset="1" stop-color="#d8745c"/></linearGradient>
-<linearGradient id="sea" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#e7f3f5"/><stop offset="1" stop-color="#c8e3e9"/></linearGradient>
-<pattern id="granite" width="45" height="45" patternUnits="userSpaceOnUse"><rect width="45" height="45" fill="#dbd1c5"/><path d="M6 13l9-5 6 8-8 8-8-5zm24 11 7-5 5 7-8 7-7-4z" fill="#a5968a"/><path d="M22 35l4-7 6 4-3 7zM2 36l8-4 4 7-9 3z" fill="#6f7881"/><circle cx="36" cy="8" r="3" fill="#eee8df"/></pattern>
-<pattern id="grains" width="52" height="40" patternUnits="userSpaceOnUse"><rect width="52" height="40" fill="#e6d5ba"/><ellipse cx="10" cy="14" rx="7" ry="4" fill="#b98e69"/><ellipse cx="38" cy="26" rx="9" ry="5" fill="#c8a579"/><circle cx="27" cy="9" r="4" fill="#a87e64"/></pattern>
-</defs><rect width="1100" height="620" fill="#fff"/>
-<g font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" fill="#283e47" stroke-linecap="round" stroke-linejoin="round">
-<text x="70" y="65" font-size="26" fill="#668a95">不同矿物</text>
-<g transform="translate(90 145)"><path d="M72 0l65 22 20 100-75 88-75-87L20 22Z" fill="#e8eeee" stroke="#5f7e89" stroke-width="3"/><path d="M72 0L82 210M20 22l62 38 55-38M7 123l75-63 75 62" fill="none" stroke="#9fbac1" stroke-width="2"/><text x="82" y="256" font-size="25" text-anchor="middle">石英</text></g>
-<g transform="translate(280 162)"><path d="M6 52l69-50 102 36-13 123-97 41-61-77Z" fill="#e9c9b3" stroke="#986d61" stroke-width="3"/><path d="M75 2l-8 200M6 52l160 15M6 125l151-21" fill="none" stroke="#cc9e86" stroke-width="2"/><text x="88" y="239" font-size="25" text-anchor="middle">长石</text></g>
-<g transform="translate(466 174)"><path d="M0 46l107-44 71 41-107 48Z" fill="#89939b" stroke="#526773" stroke-width="3"/><path d="M0 72l107-44 71 41-107 48Zm0 26l107-44 71 41-107 48Z" fill="#aab4b5" stroke="#526773" stroke-width="2.5"/><text x="88" y="224" font-size="25" text-anchor="middle">云母</text></g>
-<path d="M626 268c62-12 96-12 133 0" fill="none" stroke="#4b6570" stroke-width="4" marker-end="url(#arrow-ink)"/>
-<path d="M774 164l165-37 113 72-7 188-185 61-110-128Z" fill="url(#granite)" stroke="#65747a" stroke-width="4"/>
-<path d="M805 169l18-3M975 140l21 16M794 390l25 24" fill="none" stroke="#fff" stroke-width="3" opacity=".75"/>
-<text x="910" y="494" font-size="26" text-anchor="middle">花岗岩：多种矿物集合</text>
-<path d="M135 512h487" stroke="#c8d2d1" stroke-width="2"/>
-<text x="87" y="554" font-size="23" fill="#536e77">鉴定线索：硬度 · 解理 · 条痕 · 晶形</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 878 465" role="img" aria-labelledby="t d"><title id="t">矿物与岩石的关系</title><desc id="d">左图以石英、长石和黑云母为例，右图用三种色块表示相互嵌合的矿物颗粒。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="189" y="38" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">矿物的晶体形态</text>
+<text x="635" y="38" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">花岗岩的矿物组合</text>
+<path d="M391 23L391 436" stroke="#dce6ec" stroke-width="1.8" fill="none"/>
+<path d="M48.00 94.00L72.00 67.00L74.00 104.00L48.00 123.00Z" stroke="#527087" stroke-width="1.55" fill="#b1d1dd"/>
+<path d="M72.00 67.00L99.00 94.00L74.00 104.00Z" stroke="#527087" stroke-width="1.55" fill="#e5f2f7"/>
+<path d="M74.00 104.00L99.00 94.00L99.00 154.00L74.00 163.00Z" stroke="#527087" stroke-width="1.55" fill="#a3b9c9"/>
+<path d="M48.00 94.00L74.00 104.00L74.00 163.00L48.00 154.00Z" stroke="#527087" stroke-width="1.55" fill="#dcecf2"/>
+<path d="M31.00 228.00L72.00 209.00L119.00 225.00L76.00 246.00Z" stroke="#895b53" stroke-width="1.55" fill="#fce0bd"/>
+<path d="M31.00 228.00L76.00 246.00L88.00 292.00L44.00 274.00Z" stroke="#895b53" stroke-width="1.55" fill="#e6ab7d"/>
+<path d="M76.00 246.00L119.00 225.00L130.00 270.00L88.00 292.00Z" stroke="#895b53" stroke-width="1.55" fill="#c98364"/>
+<path d="M20.00 391.00L75.00 365.00L129.00 385.00L76.00 409.00L35.00 407.00Z" stroke="#20354a" stroke-width="1.3" fill="#63737b"/>
+<path d="M20.00 383.00L75.00 357.00L129.00 377.00L76.00 401.00L35.00 399.00Z" stroke="#20354a" stroke-width="1.3" fill="#63737b"/>
+<path d="M20.00 375.00L75.00 349.00L129.00 369.00L76.00 393.00L35.00 391.00Z" stroke="#20354a" stroke-width="1.3" fill="#63737b"/>
+<path d="M20.00 367.00L75.00 341.00L129.00 361.00L76.00 385.00L35.00 383.00Z" stroke="#20354a" stroke-width="1.3" fill="#63737b"/>
+<text x="160" y="111" fill="#20354a" font-size="23" font-weight="600" text-anchor="start">石英</text>
+<text x="160" y="144" fill="#527087" font-size="20" font-weight="400" text-anchor="start">晶体常呈六方柱状</text>
+<text x="160" y="244" fill="#20354a" font-size="23" font-weight="600" text-anchor="start">长石</text>
+<text x="160" y="277" fill="#527087" font-size="20" font-weight="400" text-anchor="start">两组解理近于直交</text>
+<text x="160" y="373" fill="#20354a" font-size="23" font-weight="600" text-anchor="start">黑云母</text>
+<text x="160" y="406" fill="#527087" font-size="20" font-weight="400" text-anchor="start">易沿一组面剥离</text>
+<path d="M590.87 237.00L586.76 239.45L502.31 211.56L501.97 210.67L502.03 210.25L566.02 170.83L594.90 193.28L593.08 227.56Z" stroke="#6d777c" stroke-width="1.15" fill="#5e7179"/>
+<path d="M454.49 353.00L446.00 353.00L446.00 323.21L483.57 275.15L484.06 274.94L540.65 314.71Z" stroke="#6d777c" stroke-width="1.15" fill="#e3eef5"/>
+<path d="M544.29 262.71L502.86 214.79L502.31 211.56L586.76 239.45L554.34 265.22Z" stroke="#6d777c" stroke-width="1.15" fill="#5e7179"/>
+<path d="M809.42 174.07L808.06 194.00L796.05 208.70L748.53 199.24L745.42 194.80L795.31 168.48Z" stroke="#6d777c" stroke-width="1.15" fill="#cedee9"/>
+<path d="M823.00 256.20L823.00 289.35L808.56 293.24L796.55 271.06Z" stroke="#6d777c" stroke-width="1.15" fill="#5e7179"/>
+<path d="M663.47 288.67L615.48 263.84L659.10 241.45L681.50 255.80Z" stroke="#6d777c" stroke-width="1.15" fill="#cedee9"/>
+<path d="M621.35 184.61L615.64 182.38L633.51 156.17L643.12 149.73L704.61 152.47L666.67 197.24Z" stroke="#6d777c" stroke-width="1.15" fill="#cedee9"/>
+<path d="M823.00 168.34L823.00 197.56L808.06 194.00L809.42 174.07Z" stroke="#6d777c" stroke-width="1.15" fill="#cedee9"/>
+<path d="M823.00 309.03L823.00 353.00L794.47 353.00L786.84 328.65L787.66 315.80L792.74 311.40L820.85 308.79Z" stroke="#6d777c" stroke-width="1.15" fill="#ecc3a2"/>
+<path d="M446.00 77.00L522.69 77.00L523.38 83.37L480.72 170.88L446.00 170.59Z" stroke="#6d777c" stroke-width="1.15" fill="#5e7179"/>
+<path d="M622.56 314.29L608.54 280.78L612.03 262.59L615.48 263.84L663.47 288.67L673.69 320.09Z" stroke="#6d777c" stroke-width="1.15" fill="#505966"/>
+<path d="M502.86 214.79L544.29 262.71L488.95 270.90Z" stroke="#6d777c" stroke-width="1.15" fill="#5e7179"/>
+<path d="M549.16 313.66L554.34 265.22L586.76 239.45L590.87 237.00L612.03 262.59L608.54 280.78L579.37 335.64L573.45 340.18Z" stroke="#6d777c" stroke-width="1.15" fill="#f7c69c"/>
+<path d="M796.55 271.06L808.56 293.24L806.71 295.67L792.74 311.40L787.66 315.80L778.27 299.82L765.71 269.58L765.93 269.12Z" stroke="#6d777c" stroke-width="1.15" fill="#efd9bd"/>
+<path d="M540.65 314.71L484.06 274.94L488.95 270.90L544.29 262.71L554.34 265.22L549.16 313.66Z" stroke="#6d777c" stroke-width="1.15" fill="#505966"/>
+<path d="M579.37 335.64L608.54 280.78L622.56 314.29L596.72 330.54Z" stroke="#6d777c" stroke-width="1.15" fill="#5e7179"/>
+<path d="M596.72 330.54L622.56 314.29L673.69 320.09L683.62 335.65L681.97 343.55Z" stroke="#6d777c" stroke-width="1.15" fill="#505966"/>
+<path d="M823.00 289.35L823.00 309.03L820.85 308.79L806.71 295.67L808.56 293.24Z" stroke="#6d777c" stroke-width="1.15" fill="#cedee9"/>
+<path d="M730.60 287.64L765.71 269.58L778.27 299.82L731.21 313.96L719.37 312.10Z" stroke="#6d777c" stroke-width="1.15" fill="#cedee9"/>
+<path d="M656.58 77.00L696.16 77.00L713.50 150.14L704.61 152.47L643.12 149.73Z" stroke="#6d777c" stroke-width="1.15" fill="#505966"/>
+<path d="M823.00 197.56L823.00 217.55L801.75 216.16L796.05 208.70L808.06 194.00Z" stroke="#6d777c" stroke-width="1.15" fill="#5e7179"/>
+<path d="M446.00 223.16L446.00 185.93L459.39 200.71Z" stroke="#6d777c" stroke-width="1.15" fill="#cedee9"/>
+<path d="M522.69 77.00L533.31 77.00L614.39 124.01L633.51 156.17L615.64 182.38L594.90 193.28L566.02 170.83L523.38 83.37Z" stroke="#6d777c" stroke-width="1.15" fill="#f7c69c"/>
+<path d="M774.92 77.00L823.00 77.00L823.00 131.66L795.18 131.46L774.97 106.42Z" stroke="#6d777c" stroke-width="1.15" fill="#f7c69c"/>
+<path d="M765.38 252.48L753.13 229.29L748.53 199.24L796.05 208.70L801.75 216.16L801.40 237.99Z" stroke="#6d777c" stroke-width="1.15" fill="#cedee9"/>
+<path d="M566.02 170.83L502.03 210.25L483.78 181.00L480.72 170.88L523.38 83.37Z" stroke="#6d777c" stroke-width="1.15" fill="#e3eef5"/>
+<path d="M533.31 77.00L646.78 77.00L614.39 124.01Z" stroke="#6d777c" stroke-width="1.15" fill="#5e7179"/>
+<path d="M712.16 258.63L753.13 229.29L765.38 252.48L765.93 269.12L765.71 269.58L730.60 287.64Z" stroke="#6d777c" stroke-width="1.15" fill="#5e7179"/>
+<path d="M820.85 308.79L792.74 311.40L806.71 295.67Z" stroke="#6d777c" stroke-width="1.15" fill="#f7c69c"/>
+<path d="M767.73 353.00L681.14 353.00L681.97 343.55L683.62 335.65L709.03 321.76Z" stroke="#6d777c" stroke-width="1.15" fill="#e3eef5"/>
+<path d="M823.00 253.99L823.00 256.20L796.55 271.06L765.93 269.12L765.38 252.48L801.40 237.99Z" stroke="#6d777c" stroke-width="1.15" fill="#cedee9"/>
+<path d="M593.08 227.56L594.90 193.28L615.64 182.38L621.35 184.61L658.42 224.52L653.58 231.81Z" stroke="#6d777c" stroke-width="1.15" fill="#cedee9"/>
+<path d="M794.47 353.00L767.73 353.00L709.03 321.76L719.37 312.10L731.21 313.96L786.84 328.65Z" stroke="#6d777c" stroke-width="1.15" fill="#e3eef5"/>
+<path d="M731.21 313.96L778.27 299.82L787.66 315.80L786.84 328.65Z" stroke="#6d777c" stroke-width="1.15" fill="#5e7179"/>
+<path d="M459.39 200.71L446.00 185.93L446.00 170.59L480.72 170.88L483.78 181.00Z" stroke="#6d777c" stroke-width="1.15" fill="#e3eef5"/>
+<path d="M501.97 210.67L502.31 211.56L502.86 214.79L488.95 270.90L484.06 274.94L483.57 275.15L451.00 230.14Z" stroke="#6d777c" stroke-width="1.15" fill="#f7c69c"/>
+<path d="M681.50 255.80L659.10 241.45L653.58 231.81L658.42 224.52L678.47 214.15L694.24 223.42L691.12 248.05Z" stroke="#6d777c" stroke-width="1.15" fill="#cedee9"/>
+<path d="M774.97 106.42L795.18 131.46L792.00 139.03L732.43 172.54L720.61 154.69Z" stroke="#6d777c" stroke-width="1.15" fill="#e3eef5"/>
+<path d="M745.42 194.80L748.53 199.24L753.13 229.29L712.16 258.63L691.12 248.05L694.24 223.42L739.10 190.13Z" stroke="#6d777c" stroke-width="1.15" fill="#ecc3a2"/>
+<path d="M574.19 353.00L454.49 353.00L540.65 314.71L549.16 313.66L573.45 340.18Z" stroke="#6d777c" stroke-width="1.15" fill="#ecc3a2"/>
+<path d="M502.03 210.25L501.97 210.67L451.00 230.14L446.00 228.67L446.00 223.16L459.39 200.71L483.78 181.00Z" stroke="#6d777c" stroke-width="1.15" fill="#efd9bd"/>
+<path d="M659.10 241.45L615.48 263.84L612.03 262.59L590.87 237.00L593.08 227.56L653.58 231.81Z" stroke="#6d777c" stroke-width="1.15" fill="#cedee9"/>
+<path d="M823.00 217.55L823.00 253.99L801.40 237.99L801.75 216.16Z" stroke="#6d777c" stroke-width="1.15" fill="#505966"/>
+<path d="M795.31 168.48L745.42 194.80L739.10 190.13L732.43 172.54L792.00 139.03Z" stroke="#6d777c" stroke-width="1.15" fill="#efd9bd"/>
+<path d="M646.78 77.00L656.58 77.00L643.12 149.73L633.51 156.17L614.39 124.01Z" stroke="#6d777c" stroke-width="1.15" fill="#505966"/>
+<path d="M739.10 190.13L694.24 223.42L678.47 214.15L666.67 197.24L704.61 152.47L713.50 150.14L720.61 154.69L732.43 172.54Z" stroke="#6d777c" stroke-width="1.15" fill="#cedee9"/>
+<path d="M696.16 77.00L774.92 77.00L774.97 106.42L720.61 154.69L713.50 150.14Z" stroke="#6d777c" stroke-width="1.15" fill="#f7c69c"/>
+<path d="M681.14 353.00L574.19 353.00L573.45 340.18L579.37 335.64L596.72 330.54L681.97 343.55Z" stroke="#6d777c" stroke-width="1.15" fill="#ecc3a2"/>
+<path d="M446.00 323.21L446.00 228.67L451.00 230.14L483.57 275.15Z" stroke="#6d777c" stroke-width="1.15" fill="#cedee9"/>
+<path d="M683.62 335.65L673.69 320.09L663.47 288.67L681.50 255.80L691.12 248.05L712.16 258.63L730.60 287.64L719.37 312.10L709.03 321.76Z" stroke="#6d777c" stroke-width="1.15" fill="#505966"/>
+<path d="M658.42 224.52L621.35 184.61L666.67 197.24L678.47 214.15Z" stroke="#6d777c" stroke-width="1.15" fill="#e3eef5"/>
+<path d="M823.00 131.66L823.00 168.34L809.42 174.07L795.31 168.48L792.00 139.03L795.18 131.46Z" stroke="#6d777c" stroke-width="1.15" fill="#f7c69c"/>
+<rect x="446" y="77" width="377" height="276" rx="0" fill="none" stroke="#20354a" stroke-width="1.5"/>
+<rect x="449" y="390" width="24" height="21" rx="1" fill="#d5e7f1" stroke="#20354a" stroke-width="1.1"/>
+<text x="484" y="408" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">石英</text>
+<rect x="586" y="390" width="24" height="21" rx="1" fill="#efcaab" stroke="#20354a" stroke-width="1.1"/>
+<text x="621" y="408" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">长石</text>
+<rect x="724" y="390" width="24" height="21" rx="1" fill="#5e7179" stroke="#20354a" stroke-width="1.1"/>
+<text x="759" y="408" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">黑云母</text>
 </g>
 </svg>

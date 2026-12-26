@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 856 366" role="img" aria-labelledby="t d"><title id="t">石英晶面与云母解理</title><desc id="d">左图标出石英晶体顶端和侧面的生长表面，右图示意云母沿一组平行面分成薄片。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="217" y="38" fill="#186599" font-size="23" font-weight="600" text-anchor="middle">晶体生长形成的晶面</text>
+<text x="640" y="38" fill="#147463" font-size="23" font-weight="600" text-anchor="middle">破裂后反复出现的解理面</text>
+<path d="M427 25L427 340" stroke="#dce6ec" stroke-width="1.8" fill="none"/>
+<path d="M217.00 70.00L135.00 147.00L176.00 125.35Z" stroke="#186599" stroke-width="1.4" fill="#e5f0f9"/>
+<path d="M217.00 70.00L176.00 125.35L258.00 125.35Z" stroke="#186599" stroke-width="1.4" fill="#e5f0f9"/>
+<path d="M217.00 70.00L258.00 125.35L299.00 147.00Z" stroke="#186599" stroke-width="1.4" fill="#e5f0f9"/>
+<path d="M217.00 70.00L299.00 147.00L258.00 168.65Z" stroke="#186599" stroke-width="1.4" fill="#afd1df"/>
+<path d="M217.00 70.00L258.00 168.65L176.00 168.65Z" stroke="#186599" stroke-width="1.4" fill="#d8ebf5"/>
+<path d="M217.00 70.00L176.00 168.65L135.00 147.00Z" stroke="#186599" stroke-width="1.4" fill="#88b1c6"/>
+<path d="M299.00 147.00L258.00 168.65L258.00 272.65L299.00 251.00Z" stroke="#186599" stroke-width="1.4" fill="#b1cfdf"/>
+<path d="M258.00 168.65L176.00 168.65L176.00 272.65L258.00 272.65Z" stroke="#186599" stroke-width="1.4" fill="#e6f1f6"/>
+<path d="M176.00 168.65L135.00 147.00L135.00 251.00L176.00 272.65Z" stroke="#186599" stroke-width="1.4" fill="#c3ddea"/>
+<text x="95" y="127.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">晶面</text>
+<path d="M105 121H126L180 131" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="180" cy="131" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="332" y="225.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">柱面</text>
+<path d="M322 219H308L251 203" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="251" cy="203" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M507.00 225.00L640.00 161.00L768.00 204.00L635.00 268.00Z" stroke="#147463" stroke-width="1.35" fill="#c8e4d7"/>
+<path d="M507.00 225.00L635.00 268.00L635.00 277.00L507.00 234.00Z" stroke="#147463" stroke-width="1.35" fill="#77b29d"/>
+<path d="M635.00 268.00L768.00 204.00L768.00 213.00L635.00 277.00Z" stroke="#147463" stroke-width="1.35" fill="#589a8b"/>
+<path d="M507.00 215.00L640.00 151.00L768.00 194.00L635.00 258.00Z" stroke="#147463" stroke-width="1.35" fill="#c8e4d7"/>
+<path d="M507.00 215.00L635.00 258.00L635.00 267.00L507.00 224.00Z" stroke="#147463" stroke-width="1.35" fill="#77b29d"/>
+<path d="M635.00 258.00L768.00 194.00L768.00 203.00L635.00 267.00Z" stroke="#147463" stroke-width="1.35" fill="#589a8b"/>
+<path d="M507.00 205.00L640.00 141.00L768.00 184.00L635.00 248.00Z" stroke="#147463" stroke-width="1.35" fill="#c8e4d7"/>
+<path d="M507.00 205.00L635.00 248.00L635.00 257.00L507.00 214.00Z" stroke="#147463" stroke-width="1.35" fill="#77b29d"/>
+<path d="M635.00 248.00L768.00 184.00L768.00 193.00L635.00 257.00Z" stroke="#147463" stroke-width="1.35" fill="#589a8b"/>
+<path d="M507.00 195.00L640.00 131.00L768.00 174.00L635.00 238.00Z" stroke="#147463" stroke-width="1.35" fill="#c8e4d7"/>
+<path d="M507.00 195.00L635.00 238.00L635.00 247.00L507.00 204.00Z" stroke="#147463" stroke-width="1.35" fill="#77b29d"/>
+<path d="M635.00 238.00L768.00 174.00L768.00 183.00L635.00 247.00Z" stroke="#147463" stroke-width="1.35" fill="#589a8b"/>
+<path d="M507.00 185.00L640.00 121.00L768.00 164.00L635.00 228.00Z" stroke="#147463" stroke-width="1.35" fill="#c8e4d7"/>
+<path d="M507.00 185.00L635.00 228.00L635.00 237.00L507.00 194.00Z" stroke="#147463" stroke-width="1.35" fill="#77b29d"/>
+<path d="M635.00 228.00L768.00 164.00L768.00 173.00L635.00 237.00Z" stroke="#147463" stroke-width="1.35" fill="#589a8b"/>
+<path d="M507.00 174.00L640.00 110.00L768.00 153.00L635.00 217.00Z" stroke="#147463" stroke-width="1.35" fill="#ddefe4"/>
+<path d="M507.00 174.00L635.00 217.00L635.00 226.00L507.00 183.00Z" stroke="#147463" stroke-width="1.35" fill="#77b29d"/>
+<path d="M635.00 217.00L768.00 153.00L768.00 162.00L635.00 226.00Z" stroke="#147463" stroke-width="1.35" fill="#589a8b"/>
+<path d="M507 130L640 66L768 109L635 173Z" stroke="#147463" stroke-width="1.6" fill="#d6ece3"/>
+<text x="219" y="330" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">石英 · 常见柱面与锥面</text>
+<text x="640" y="330" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">云母 · 一组完全解理</text>
+</g>
+</svg>

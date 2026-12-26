@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 280" role="img" aria-labelledby="t d"><title id="t">外显率与表现度的统计口径</title><desc id="d">假设100名具有同一基因型的个体中有70名表现性状，其中40名程度较轻，30名较重。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="20" width="792" height="58" rx="2" fill="#ecf5f8" stroke="none" stroke-width="1"/>
+<text x="120" y="56.48" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">观察指标</text>
+<text x="365" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">计数</text>
+<text x="665" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">解释</text>
+<path d="M25 78L815 78" stroke="#147463" stroke-width="1.45" fill="none"/>
+<text x="120" y="129.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">外显率</text>
+<text x="365" y="129.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">100 人中 70 人有表现</text>
+<text x="665" y="129.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">在该样本中为 70%</text>
+<path d="M25 168L815 168" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="219.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">表现程度</text>
+<text x="365" y="206.5" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">有表现者中</text>
+<text x="365" y="233.1" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">40 人较轻，30 人较重</text>
+<text x="665" y="219.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">描述表型强弱的分布</text>
+<path d="M215 31L215 258" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M515 31L515 258" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M25 258L815 258" stroke="#527087" stroke-width="1.5" fill="none"/>
+</g>
+</svg>

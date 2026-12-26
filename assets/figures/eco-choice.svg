@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 368" role="img" aria-labelledby="t d"><title id="t">明暗选择的左右互换</title><desc id="d">首次左明右暗，再次左暗右明。两侧初始动物数均为五。后续观察时允许动物在两侧之间移动。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="219" y="47" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">第一次布置</text>
+<rect x="54" y="84" width="330" height="202" rx="8" fill="#fbf3d4" stroke="#527087" stroke-width="1.5"/>
+<rect x="219" y="84" width="165" height="202" rx="6" fill="#c5d2df" stroke="none" stroke-width="1"/>
+<path d="M219 84L219 286" stroke="#527087" stroke-width="1.5" fill="none" stroke-dasharray="5 5"/>
+<text x="136" y="118" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">明</text>
+<text x="302" y="118" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">暗</text>
+<ellipse cx="118" cy="163" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(0 118 163)"/>
+<ellipse cx="130" cy="163" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="171" cy="181" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(32 171 181)"/>
+<ellipse cx="181.177" cy="187.359" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="118" cy="199" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(64 118 199)"/>
+<ellipse cx="123.26" cy="209.786" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="171" cy="217" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(96 171 217)"/>
+<ellipse cx="169.746" cy="228.934" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="118" cy="235" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(128 118 235)"/>
+<ellipse cx="110.612" cy="244.456" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="274" cy="163" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(0 274 163)"/>
+<ellipse cx="286" cy="163" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="327" cy="181" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(32 327 181)"/>
+<ellipse cx="337.177" cy="187.359" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="274" cy="199" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(64 274 199)"/>
+<ellipse cx="279.26" cy="209.786" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="327" cy="217" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(96 327 217)"/>
+<ellipse cx="325.746" cy="228.934" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="274" cy="235" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(128 274 235)"/>
+<ellipse cx="266.612" cy="244.456" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="622" y="47" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">互换明暗侧</text>
+<rect x="457" y="84" width="330" height="202" rx="8" fill="#fbf3d4" stroke="#527087" stroke-width="1.5"/>
+<rect x="457" y="84" width="165" height="202" rx="6" fill="#c5d2df" stroke="none" stroke-width="1"/>
+<path d="M622 84L622 286" stroke="#527087" stroke-width="1.5" fill="none" stroke-dasharray="5 5"/>
+<text x="539" y="118" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">暗</text>
+<text x="705" y="118" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">明</text>
+<ellipse cx="521" cy="163" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(0 521 163)"/>
+<ellipse cx="533" cy="163" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="574" cy="181" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(32 574 181)"/>
+<ellipse cx="584.177" cy="187.359" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="521" cy="199" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(64 521 199)"/>
+<ellipse cx="526.26" cy="209.786" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="574" cy="217" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(96 574 217)"/>
+<ellipse cx="572.746" cy="228.934" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="521" cy="235" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(128 521 235)"/>
+<ellipse cx="513.612" cy="244.456" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="677" cy="163" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(0 677 163)"/>
+<ellipse cx="689" cy="163" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="730" cy="181" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(32 730 181)"/>
+<ellipse cx="740.177" cy="187.359" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="677" cy="199" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(64 677 199)"/>
+<ellipse cx="682.26" cy="209.786" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="730" cy="217" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(96 730 217)"/>
+<ellipse cx="728.746" cy="228.934" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="677" cy="235" rx="17" ry="11" fill="#688492" stroke="#20354a" stroke-width="1.4" transform="rotate(128 677 235)"/>
+<ellipse cx="669.612" cy="244.456" rx="3.4" ry="3.4" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="417" y="338" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">每图表示观察开始时的分布，随后按同一时间间隔分别计数。</text>
+</g>
+</svg>

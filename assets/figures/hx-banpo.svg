@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 390" role="img" aria-labelledby="t d"><title id="t">半地穴房址剖面与邻近窖穴</title><desc id="d">虚线为地上结构复原，考古依据包括柱洞、灶址和室内地面。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="22" y="192" width="796" height="131" rx="0" fill="#eee3ce" stroke="none" stroke-width="1"/>
+<rect x="22" y="188" width="796" height="12" rx="0" fill="#cab99e" stroke="none" stroke-width="1"/>
+<path d="M178 187V268Q178 291 200 291H460Q490 291 490 268V187" stroke="#9a8659" stroke-width="2" fill="white"/>
+<path d="M198 276H469V295H198Z" stroke="#ad8057" stroke-width="1.2" fill="#ddb789"/>
+<rect x="207" y="200" width="16" height="109" rx="1" fill="#a6774b" stroke="#805329" stroke-width="1.45"/>
+<path d="M215 200L215 163" stroke="#527087" stroke-width="9" fill="none" stroke-dasharray="6 6"/>
+<rect x="446" y="200" width="16" height="109" rx="1" fill="#a6774b" stroke="#805329" stroke-width="1.45"/>
+<path d="M454 200L454 163" stroke="#527087" stroke-width="9" fill="none" stroke-dasharray="6 6"/>
+<path d="M153 197L333 42L514 197 M174 194L333 61L492 194" stroke="#527087" stroke-width="2" fill="none" stroke-dasharray="9 6"/>
+<ellipse cx="336" cy="283" rx="48" ry="15" fill="#b98480" stroke="none" stroke-width="1"/>
+<ellipse cx="336" cy="279" rx="40" ry="9" fill="#b9aba2" stroke="none" stroke-width="1"/>
+<path d="M591 189C597 211 551 265 584 286Q635 308 670 285C699 246 654 212 661 189" stroke="#9a8659" stroke-width="1.7" fill="#d1b494"/>
+<path d="M586 249Q629 253 666 247" stroke="#9a8659" stroke-width="1.5" fill="none"/>
+<path d="M586 263Q629 265 666 261" stroke="#9a8659" stroke-width="1.5" fill="none"/>
+<path d="M586 277Q629 277 666 275" stroke="#9a8659" stroke-width="1.5" fill="none"/>
+<text x="121" y="356.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">柱洞</text>
+<path d="M131 349H195L217 301" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="217" cy="301" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="416" y="363.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">灶址</text>
+<path d="M426 356H315L337 283" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="337" cy="283" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="590" y="137.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">窖穴</text>
+<path d="M580 130H658L636 247" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="636" cy="247" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="175" y="86.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">屋面复原</text>
+<path d="M185 79H257L279 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="279" cy="87" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="334" y="237" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">室内地面低于室外</text>
+<text x="768" y="176" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">室外地表</text>
+</g>
+</svg>

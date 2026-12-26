@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 396" role="img" aria-labelledby="t d"><title id="t">申请机会的随机分配与研究样本</title><desc id="d">抽中组6387人，未抽中组5842人。研究比较两组随访结果，抽中只表示获得申请机会。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="23" y="36" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">俄勒冈州医疗补助抽签研究</text>
+<rect x="270" y="67" width="300" height="52" rx="5" fill="#f3f8fa" stroke="#527087" stroke-width="1.5"/>
+<text x="420" y="101" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">进入抽签名单</text>
+<path d="M420 120V142H220V164" stroke="#147463" stroke-width="1.8" fill="none" marker-end="url(#a147463)"/>
+<rect x="67" y="168" width="306" height="89" rx="6" fill="white" stroke="#147463" stroke-width="1.5"/>
+<text x="220" y="202" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">抽中申请机会</text>
+<text x="220" y="237" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">6 387人</text>
+<path d="M220 258L220 280" stroke="#147463" stroke-width="1.75" fill="none" marker-end="url(#a147463)"/>
+<path d="M420 120V142H622V164" stroke="#186599" stroke-width="1.8" fill="none" marker-end="url(#a186599)"/>
+<rect x="469" y="168" width="306" height="89" rx="6" fill="white" stroke="#186599" stroke-width="1.5"/>
+<text x="622" y="202" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">未抽中</text>
+<text x="622" y="237" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">5 842人</text>
+<path d="M622 258L622 280" stroke="#186599" stroke-width="1.75" fill="none" marker-end="url(#a186599)"/>
+<rect x="66" y="283" width="710" height="56" rx="4" fill="#f3f8fa" stroke="none" stroke-width="1"/>
+<text x="421" y="318" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">比较就医、个人支出和部分健康指标</text>
+<text x="23" y="374" fill="#527087" font-size="17" font-weight="400" text-anchor="start">人数为研究者在抽签约两年后获得资料的样本量，不能据此计算抽中率。</text>
+</g>
+</svg>

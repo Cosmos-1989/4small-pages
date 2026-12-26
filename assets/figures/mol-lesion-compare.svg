@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 464" role="img" aria-labelledby="t d"><title id="t">碱基损伤、错配与双链断裂</title><desc id="d">分别标出一条链上的碱基化学改变、鸟嘌呤与胸腺嘧啶错配、两条糖磷酸骨架都断开的情况。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="33" y="79" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">碱基化学改变</text>
+<text x="33" y="117" fill="#527087" font-size="16" font-weight="400" text-anchor="start">一条链上有受损碱基</text>
+<rect x="291" y="61" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="303" y="79" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M284 60L322 60" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="291" y="90" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="303" y="109" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M284 116L322 116" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="329" y="61" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="341" y="79" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M322 60L360 60" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="329" y="90" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="341" y="109" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M322 116L360 116" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="367" y="61" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="379" y="79" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M360 60L398 60" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="367" y="90" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="379" y="109" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M360 116L398 116" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="405" y="61" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="417" y="79" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M398 60L436 60" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="405" y="90" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="417" y="109" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M398 116L436 116" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="443" y="61" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="455" y="79" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M436 60L474 60" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="443" y="90" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="455" y="109" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M436 116L474 116" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="481" y="61" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="493" y="79" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M474 60L512 60" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="481" y="90" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="493" y="109" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M474 116L512 116" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="519" y="61" width="24" height="25" rx="4" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<text x="531" y="79" fill="white" font-size="21" font-weight="400" text-anchor="middle">×</text>
+<path d="M512 60L550 60" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="519" y="90" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="531" y="109" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M512 116L550 116" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="557" y="61" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="569" y="79" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M550 60L588 60" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="557" y="90" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="569" y="109" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M550 116L588 116" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="595" y="61" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="607" y="79" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M588 60L626 60" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="595" y="90" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="607" y="109" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M588 116L626 116" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="633" y="61" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="645" y="79" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M626 60L664 60" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="633" y="90" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="645" y="109" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M626 116L664 116" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="671" y="61" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="683" y="79" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M664 60L702 60" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="671" y="90" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="683" y="109" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M664 116L702 116" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="709" y="61" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="721" y="79" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M702 60L740 60" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="709" y="90" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="721" y="109" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M702 116L740 116" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="747" y="61" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="759" y="79" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M740 60L778 60" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="747" y="90" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="759" y="109" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M740 116L778 116" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="509" y="45" width="44" height="86" rx="6" fill="none" stroke="#a43f3e" stroke-width="1.7" stroke-dasharray="5,4"/>
+<text x="33" y="213" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">错配</text>
+<text x="33" y="251" fill="#527087" font-size="16" font-weight="400" text-anchor="start">同一位置的两个碱基不互补</text>
+<rect x="291" y="195" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="303" y="213" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M284 194L322 194" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="291" y="224" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="303" y="243" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M284 250L322 250" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="329" y="195" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="341" y="213" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M322 194L360 194" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="329" y="224" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="341" y="243" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M322 250L360 250" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="367" y="195" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="379" y="213" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M360 194L398 194" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="367" y="224" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="379" y="243" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M360 250L398 250" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="405" y="195" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="417" y="213" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M398 194L436 194" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="405" y="224" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="417" y="243" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M398 250L436 250" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="443" y="195" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="455" y="213" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M436 194L474 194" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="443" y="224" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="455" y="243" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M436 250L474 250" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="481" y="195" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="493" y="213" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M474 194L512 194" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="481" y="224" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="493" y="243" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M474 250L512 250" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="519" y="195" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="531" y="213" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M512 194L550 194" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="519" y="224" width="24" height="25" rx="4" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<text x="531" y="243" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M512 250L550 250" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="557" y="195" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="569" y="213" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M550 194L588 194" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="557" y="224" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="569" y="243" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M550 250L588 250" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="595" y="195" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="607" y="213" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M588 194L626 194" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="595" y="224" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="607" y="243" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M588 250L626 250" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="633" y="195" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="645" y="213" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M626 194L664 194" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="633" y="224" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="645" y="243" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M626 250L664 250" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="671" y="195" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="683" y="213" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M664 194L702 194" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="671" y="224" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="683" y="243" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M664 250L702 250" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="709" y="195" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="721" y="213" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M702 194L740 194" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="709" y="224" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="721" y="243" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M702 250L740 250" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="747" y="195" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="759" y="213" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M740 194L778 194" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="747" y="224" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="759" y="243" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M740 250L778 250" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="509" y="179" width="44" height="86" rx="6" fill="none" stroke="#a43f3e" stroke-width="1.7" stroke-dasharray="5,4"/>
+<text x="33" y="347" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">双链断裂</text>
+<text x="33" y="385" fill="#527087" font-size="16" font-weight="400" text-anchor="start">两条骨架均不连续</text>
+<rect x="291" y="329" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="303" y="347" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M284 328L322 328" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="291" y="358" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="303" y="377" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M284 384L322 384" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="329" y="329" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="341" y="347" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M322 328L360 328" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="329" y="358" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="341" y="377" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M322 384L360 384" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="367" y="329" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="379" y="347" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M360 328L398 328" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="367" y="358" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="379" y="377" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M360 384L398 384" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="405" y="329" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="417" y="347" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M398 328L436 328" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="405" y="358" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="417" y="377" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M398 384L436 384" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="443" y="329" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="455" y="347" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M436 328L474 328" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="443" y="358" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="455" y="377" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M436 384L474 384" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="481" y="329" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="493" y="347" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M474 328L512 328" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="481" y="358" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="493" y="377" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M474 384L512 384" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="557" y="329" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="569" y="347" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M550 328L588 328" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="557" y="358" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="569" y="377" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M550 384L588 384" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="595" y="329" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="607" y="347" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M588 328L626 328" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="595" y="358" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="607" y="377" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M588 384L626 384" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="633" y="329" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="645" y="347" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M626 328L664 328" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="633" y="358" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="645" y="377" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M626 384L664 384" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="671" y="329" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="683" y="347" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M664 328L702 328" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="671" y="358" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="683" y="377" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M664 384L702 384" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="709" y="329" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="721" y="347" fill="white" font-size="16" font-weight="400" text-anchor="middle">C</text>
+<path d="M702 328L740 328" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="709" y="358" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="721" y="377" fill="white" font-size="16" font-weight="400" text-anchor="middle">G</text>
+<path d="M702 384L740 384" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="747" y="329" width="24" height="25" rx="4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="759" y="347" fill="white" font-size="16" font-weight="400" text-anchor="middle">A</text>
+<path d="M740 328L778 328" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="747" y="358" width="24" height="25" rx="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="759" y="377" fill="white" font-size="16" font-weight="400" text-anchor="middle">T</text>
+<path d="M740 384L778 384" stroke="#147463" stroke-width="3" fill="none"/>
+<rect x="514" y="313" width="34" height="86" rx="5" fill="none" stroke="#a43f3e" stroke-width="1.7" stroke-dasharray="5,4"/>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 370" role="img" aria-labelledby="t d"><title id="t">合取和相容析取的集合图</title><desc id="d">左图只给共同区域着色，右图给两圆覆盖的全部区域着色。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="210" y="40" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">两项都参加</text>
+<rect x="24" y="66" width="372" height="231" rx="4" fill="#f3f8fa" stroke="#527087" stroke-width="1.2"/>
+<path d="M210 116.63978993949783A94 94 0 0 0 210 261.36021006050214A94 94 0 0 0 210 116.63978993949783Z" stroke="none" stroke-width="0" fill="#8dc6b1"/>
+<ellipse cx="150" cy="189" rx="94" ry="94" fill="none" stroke="#147463" stroke-width="2"/>
+<ellipse cx="270" cy="189" rx="94" ry="94" fill="none" stroke="#147463" stroke-width="2"/>
+<ellipse cx="150" cy="189" rx="94" ry="94" fill="none" stroke="#147463" stroke-width="2"/>
+<ellipse cx="270" cy="189" rx="94" ry="94" fill="none" stroke="#147463" stroke-width="2"/>
+<text x="116" y="195" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">合唱</text>
+<text x="304" y="195" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">器乐</text>
+<text x="210" y="195" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">兼报</text>
+<text x="210" y="341" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">合取　取交集</text>
+<text x="630" y="40" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">至少参加一项</text>
+<rect x="444" y="66" width="372" height="231" rx="4" fill="#f3f8fa" stroke="#527087" stroke-width="1.2"/>
+<ellipse cx="570" cy="189" rx="94" ry="94" fill="#b7e1cf" stroke="#147463" stroke-width="2"/>
+<ellipse cx="690" cy="189" rx="94" ry="94" fill="#b7e1cf" stroke="#147463" stroke-width="2"/>
+<ellipse cx="570" cy="189" rx="94" ry="94" fill="none" stroke="#147463" stroke-width="2"/>
+<ellipse cx="690" cy="189" rx="94" ry="94" fill="none" stroke="#147463" stroke-width="2"/>
+<text x="536" y="195" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">合唱</text>
+<text x="724" y="195" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">器乐</text>
+<text x="630" y="195" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">兼报</text>
+<text x="630" y="341" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">相容析取　取并集</text>
+</g>
+</svg>

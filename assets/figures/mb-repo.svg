@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 406" role="img" aria-labelledby="t d"><title id="t">人民银行逆回购操作的投放、回笼与净额</title><desc id="d">7天期投放35361亿元、回笼34542亿元，净投放819亿元。其他期限投放18000亿元、回笼14000亿元，净投放4000亿元。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="38" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">中国人民银行　2025年12月逆回购操作</text>
+<text x="810" y="38" fill="#527087" font-size="18" font-weight="400" text-anchor="end">单位　亿元</text>
+<path d="M212 78L212 316" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="212" y="340" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M358.667 78L358.667 316" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="358.667" y="340" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">10000</text>
+<path d="M505.333 78L505.333 316" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="505.333" y="340" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">20000</text>
+<path d="M652 78L652 316" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="652" y="340" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">30000</text>
+<text x="195" y="104" fill="#186599" font-size="18" font-weight="400" text-anchor="end">投放</text>
+<rect x="212" y="88" width="518.628" height="20" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="741.628" y="104" fill="#186599" font-size="18" font-weight="400" text-anchor="start">35 361</text>
+<text x="27" y="139" fill="#20354a" font-size="19" font-weight="600" text-anchor="start">7天期</text>
+<text x="195" y="139" fill="#a9611e" font-size="18" font-weight="400" text-anchor="end">回笼</text>
+<rect x="212" y="123" width="506.616" height="20" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="729.616" y="139" fill="#a9611e" font-size="18" font-weight="400" text-anchor="start">34 542</text>
+<text x="195" y="174" fill="#147463" font-size="18" font-weight="400" text-anchor="end">净投放</text>
+<rect x="212" y="158" width="12.012" height="20" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="235.012" y="174" fill="#147463" font-size="18" font-weight="400" text-anchor="start">819</text>
+<text x="195" y="232" fill="#186599" font-size="18" font-weight="400" text-anchor="end">投放</text>
+<rect x="212" y="216" width="264" height="20" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="487" y="232" fill="#186599" font-size="18" font-weight="400" text-anchor="start">18 000</text>
+<text x="27" y="267" fill="#20354a" font-size="19" font-weight="600" text-anchor="start">其他期限</text>
+<text x="195" y="267" fill="#a9611e" font-size="18" font-weight="400" text-anchor="end">回笼</text>
+<rect x="212" y="251" width="205.333" height="20" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="428.333" y="267" fill="#a9611e" font-size="18" font-weight="400" text-anchor="start">14 000</text>
+<text x="195" y="302" fill="#147463" font-size="18" font-weight="400" text-anchor="end">净投放</text>
+<rect x="212" y="286" width="58.6667" height="20" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="281.667" y="302" fill="#147463" font-size="18" font-weight="400" text-anchor="start">4 000</text>
+<path d="M23 197L811 197" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M23 359L811 359" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="26" y="390" fill="#527087" font-size="18" font-weight="400" text-anchor="start">两组的净投放均为当月投放额减去当月回笼额。</text>
+</g>
+</svg>

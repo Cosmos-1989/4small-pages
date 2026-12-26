@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" role="img" aria-labelledby="t d"><title id="t">纳粹大屠杀的史料互证</title><desc id="d">从姓名、运输日期和战前战后人口资料重建受害者经历及遇害人数。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="20" width="792" height="58" rx="2" fill="#ecf5f8" stroke="none" stroke-width="1"/>
+<text x="120" y="56.48" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">史料</text>
+<text x="365" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">可以查明</text>
+<text x="665" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">资料的局限</text>
+<path d="M25 78L815 78" stroke="#147463" stroke-width="1.45" fill="none"/>
+<text x="120" y="119.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">驱逐与运输清单</text>
+<text x="365" y="119.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">人名、出发点和日期</text>
+<text x="665" y="119.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">同一人可能多次被转送</text>
+<path d="M25 148L815 148" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="189.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">幸存者证言与家书</text>
+<text x="365" y="189.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">个人遭遇和家庭联系</text>
+<text x="665" y="189.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">许多家庭无人幸存</text>
+<path d="M25 218L815 218" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="259.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">人口与社群记录</text>
+<text x="365" y="259.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">各地人口损失的总体规模</text>
+<text x="665" y="259.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">须计及逃亡、移民和边界变化</text>
+<path d="M215 31L215 288" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M515 31L515 288" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M25 288L815 288" stroke="#527087" stroke-width="1.5" fill="none"/>
+</g>
+</svg>

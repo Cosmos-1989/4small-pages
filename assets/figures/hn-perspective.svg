@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 500" role="img" aria-labelledby="t d"><title id="t">单点透视中的等距方格</title><desc id="d">沿视线向纵深延展的平行线在视平线上交于同一灭点。实际等距的横线越远越密。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="16" y="87" width="808" height="392" rx="3" fill="#f9fafb" stroke="none" stroke-width="1"/>
+<path d="M16 175L824 175" stroke="#527087" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+<text x="56" y="163" fill="#527087" font-size="18" font-weight="400" text-anchor="start">视平线</text>
+<path d="M39,441 142.286,441 200.446,381.202 120.38,381.202Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M142.286,441 245.571,441 280.513,381.202 200.446,381.202Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M245.571,441 348.857,441 360.579,381.202 280.513,381.202Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M348.857,441 452.143,441 440.646,381.202 360.579,381.202Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M452.143,441 555.429,441 520.712,381.202 440.646,381.202Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M555.429,441 658.714,441 600.779,381.202 520.712,381.202Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M658.714,441 762,441 680.845,381.202 600.779,381.202Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M120.38,381.202 200.446,381.202 237.257,343.354 171.886,343.354Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M200.446,381.202 280.513,381.202 302.627,343.354 237.257,343.354Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M280.513,381.202 360.579,381.202 367.998,343.354 302.627,343.354Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M360.579,381.202 440.646,381.202 433.369,343.354 367.998,343.354Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M440.646,381.202 520.712,381.202 498.74,343.354 433.369,343.354Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M520.712,381.202 600.779,381.202 564.11,343.354 498.74,343.354Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M600.779,381.202 680.845,381.202 629.481,343.354 564.11,343.354Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M171.886,343.354 237.257,343.354 262.65,317.246 207.417,317.246Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M237.257,343.354 302.627,343.354 317.883,317.246 262.65,317.246Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M302.627,343.354 367.998,343.354 373.116,317.246 317.883,317.246Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M367.998,343.354 433.369,343.354 428.349,317.246 373.116,317.246Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M433.369,343.354 498.74,343.354 483.582,317.246 428.349,317.246Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M498.74,343.354 564.11,343.354 538.815,317.246 483.582,317.246Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M564.11,343.354 629.481,343.354 594.048,317.246 538.815,317.246Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M207.417,317.246 262.65,317.246 281.225,298.148 233.407,298.148Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M262.65,317.246 317.883,317.246 329.042,298.148 281.225,298.148Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M317.883,317.246 373.116,317.246 376.86,298.148 329.042,298.148Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M373.116,317.246 428.349,317.246 424.677,298.148 376.86,298.148Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M428.349,317.246 483.582,317.246 472.495,298.148 424.677,298.148Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M483.582,317.246 538.815,317.246 520.312,298.148 472.495,298.148Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M538.815,317.246 594.048,317.246 568.13,298.148 520.312,298.148Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M233.407,298.148 281.225,298.148 295.402,283.571 253.245,283.571Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M281.225,298.148 329.042,298.148 337.56,283.571 295.402,283.571Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M329.042,298.148 376.86,298.148 379.717,283.571 337.56,283.571Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M376.86,298.148 424.677,298.148 421.875,283.571 379.717,283.571Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M424.677,298.148 472.495,298.148 464.032,283.571 421.875,283.571Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M472.495,298.148 520.312,298.148 506.19,283.571 464.032,283.571Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M520.312,298.148 568.13,298.148 548.347,283.571 506.19,283.571Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M253.245,283.571 295.402,283.571 306.579,272.08 268.883,272.08Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M295.402,283.571 337.56,283.571 344.274,272.08 306.579,272.08Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M337.56,283.571 379.717,283.571 381.97,272.08 344.274,272.08Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M379.717,283.571 421.875,283.571 419.665,272.08 381.97,272.08Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M421.875,283.571 464.032,283.571 457.361,272.08 419.665,272.08Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M464.032,283.571 506.19,283.571 495.056,272.08 457.361,272.08Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M506.19,283.571 548.347,283.571 532.752,272.08 495.056,272.08Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M268.883,272.08 306.579,272.08 315.616,262.789 281.528,262.789Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M306.579,272.08 344.274,272.08 349.703,262.789 315.616,262.789Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M344.274,272.08 381.97,272.08 383.791,262.789 349.703,262.789Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M381.97,272.08 419.665,272.08 417.879,262.789 383.791,262.789Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M419.665,272.08 457.361,272.08 451.967,262.789 417.879,262.789Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M457.361,272.08 495.056,272.08 486.054,262.789 451.967,262.789Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M495.056,272.08 532.752,272.08 520.142,262.789 486.054,262.789Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M281.528,262.789 315.616,262.789 323.074,255.12 291.964,255.12Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M315.616,262.789 349.703,262.789 354.184,255.12 323.074,255.12Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M349.703,262.789 383.791,262.789 385.294,255.12 354.184,255.12Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M383.791,262.789 417.879,262.789 416.404,255.12 385.294,255.12Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M417.879,262.789 451.967,262.789 447.515,255.12 416.404,255.12Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M451.967,262.789 486.054,262.789 478.625,255.12 447.515,255.12Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M486.054,262.789 520.142,262.789 509.735,255.12 478.625,255.12Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M291.964,255.12 323.074,255.12 329.334,248.684 300.723,248.684Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M323.074,255.12 354.184,255.12 357.945,248.684 329.334,248.684Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M354.184,255.12 385.294,255.12 386.556,248.684 357.945,248.684Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M385.294,255.12 416.404,255.12 415.167,248.684 386.556,248.684Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M416.404,255.12 447.515,255.12 443.778,248.684 415.167,248.684Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M447.515,255.12 478.625,255.12 472.389,248.684 443.778,248.684Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M478.625,255.12 509.735,255.12 501,248.684 472.389,248.684Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M300.723,248.684 329.334,248.684 334.663,243.205 308.179,243.205Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M329.334,248.684 357.945,248.684 361.147,243.205 334.663,243.205Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M357.945,248.684 386.556,248.684 387.63,243.205 361.147,243.205Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M386.556,248.684 415.167,248.684 414.114,243.205 387.63,243.205Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M415.167,248.684 443.778,248.684 440.597,243.205 414.114,243.205Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M443.778,248.684 472.389,248.684 467.081,243.205 440.597,243.205Z" stroke="#8799a4" stroke-width="1" fill="#fffbf1"/>
+<path d="M472.389,248.684 501,248.684 493.564,243.205 467.081,243.205Z" stroke="#8799a4" stroke-width="1" fill="#e2eef0"/>
+<path d="M308.179 243.205L401 175" stroke="#54868e" stroke-width="1.3" fill="none" stroke-dasharray="4 5"/>
+<path d="M39 441L401 175" stroke="#147463" stroke-width="2.3" fill="none"/>
+<path d="M334.663 243.205L401 175" stroke="#54868e" stroke-width="1.3" fill="none" stroke-dasharray="4 5"/>
+<path d="M361.147 243.205L401 175" stroke="#54868e" stroke-width="1.3" fill="none" stroke-dasharray="4 5"/>
+<path d="M387.63 243.205L401 175" stroke="#54868e" stroke-width="1.3" fill="none" stroke-dasharray="4 5"/>
+<path d="M414.114 243.205L401 175" stroke="#54868e" stroke-width="1.3" fill="none" stroke-dasharray="4 5"/>
+<path d="M440.597 243.205L401 175" stroke="#54868e" stroke-width="1.3" fill="none" stroke-dasharray="4 5"/>
+<path d="M467.081 243.205L401 175" stroke="#54868e" stroke-width="1.3" fill="none" stroke-dasharray="4 5"/>
+<path d="M493.564 243.205L401 175" stroke="#54868e" stroke-width="1.3" fill="none" stroke-dasharray="4 5"/>
+<path d="M762 441L401 175" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="401" cy="175" rx="5" ry="5" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<text x="469" y="130.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">灭点</text>
+<path d="M459 124H436L401 175" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="401" cy="175" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="215" y="260.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">纵向平行线的投影</text>
+<path d="M225 254H234L233.40740740740742 298.14814814814815" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="233.407" cy="298.148" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M39 451L39 466" stroke="#527087" stroke-width="2" fill="none"/>
+<path d="M142.286 451L142.286 466" stroke="#527087" stroke-width="2" fill="none"/>
+<path d="M39 459L142.286 459" stroke="#20354a" stroke-width="1.45" fill="none" marker-end="url(#a20354a)" marker-start="url(#a20354a)"/>
+<text x="90.6429" y="482" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">一格</text>
+<text x="401" y="474" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">近处</text>
+<text x="550" y="233.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">远处</text>
+<path d="M540 227H523L493.56410256410254 243.20512820512823" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="493.564" cy="243.205" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="401" y="41" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">水平铺地的单点透视</text>
+</g>
+</svg>

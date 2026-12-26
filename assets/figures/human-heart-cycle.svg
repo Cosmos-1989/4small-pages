@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 435" role="img" aria-labelledby="t d"><title id="t">左心压力和心脏瓣膜的开闭</title><desc id="d">心室压超过主动脉压后进入射血期，反向压差使主动脉瓣关闭。房室瓣在心室压低于心房压后打开。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="421" y="37" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">左心室与主动脉间的压力差决定主动脉瓣的开闭</text>
+<rect x="211" y="62" width="321" height="292" rx="0" fill="#fff5e8" stroke="none" stroke-width="1"/>
+<rect x="157" y="62" width="54" height="292" rx="0" fill="#ebf4fa" stroke="none" stroke-width="1"/>
+<rect x="532" y="62" width="89" height="292" rx="0" fill="#ebf4fa" stroke="none" stroke-width="1"/>
+<path d="M83 329Q126 330 157 310Q186 269 211 174Q244 57 363 84Q422 84 510 150Q526 162 532 175C565 215 587 280 621 310Q651 354 773 324" stroke="#a43f3e" stroke-width="3.1" fill="none"/>
+<path d="M83 139Q136 156 211 174Q249 75 363 101Q475 120 532 175L544 181L553 167Q649 198 773 203" stroke="#186599" stroke-width="3" fill="none"/>
+<path d="M83 319Q130 290 157 310Q184 320 212 307Q243 302 314 320C412 320 510 293 621 310Q666 344 773 318" stroke="#147463" stroke-width="2.6" fill="none" stroke-dasharray="5 4"/>
+<path d="M157 63L157 353" stroke="#527087" stroke-width="1.1" fill="none" stroke-dasharray="3 5"/>
+<path d="M211 63L211 353" stroke="#527087" stroke-width="1.1" fill="none" stroke-dasharray="3 5"/>
+<path d="M532 63L532 353" stroke="#527087" stroke-width="1.1" fill="none" stroke-dasharray="3 5"/>
+<path d="M621 63L621 353" stroke="#527087" stroke-width="1.1" fill="none" stroke-dasharray="3 5"/>
+<path d="M74 354L787 354" stroke="#527087" stroke-width="1.7" fill="none" marker-end="url(#a527087)"/>
+<path d="M74 354L74 64" stroke="#527087" stroke-width="1.7" fill="none" marker-end="url(#a527087)"/>
+<text x="52" y="94.03" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">压</text>
+<text x="52" y="117.97" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">力</text>
+<text x="787" y="380" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">时间</text>
+<text x="367" y="234" fill="#a43f3e" font-size="22" font-weight="400" text-anchor="middle">射血期</text>
+<text x="667" y="143" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">主动脉压</text>
+<text x="681" y="275" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">左心房压</text>
+<text x="365" y="66" fill="#a43f3e" font-size="20" font-weight="400" text-anchor="middle">左心室压</text>
+<text x="157" y="378" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">房室瓣关</text>
+<text x="211" y="410" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">主动脉瓣开</text>
+<text x="532" y="378" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">主动脉瓣关</text>
+<text x="621" y="410" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">房室瓣开</text>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 312" role="img" aria-labelledby="t d"><title id="t">清代各府粮价相关系数的范围</title><desc id="d">1746至1795年间样本府对的长期粮价相关系数，最小值负0.71，均值0.21，最大值0.96。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="420" y="38" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">两府粮价的相关系数　1746—1795 年</text>
+<path d="M88 204L752 204" stroke="#527087" stroke-width="1.8" fill="none"/>
+<path d="M88 199L88 212" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<text x="88" y="238" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">−1</text>
+<path d="M254 199L254 212" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<text x="254" y="238" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">−0.5</text>
+<path d="M420 199L420 212" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<text x="420" y="238" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<path d="M586 199L586 212" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<text x="586" y="238" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">0.5</text>
+<path d="M752 199L752 212" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<text x="752" y="238" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">1</text>
+<path d="M420 76L420 195" stroke="#527087" stroke-width="1.4" fill="none" stroke-dasharray="4 5"/>
+<path d="M184.28 144L738.72 144" stroke="#186599" stroke-width="3" fill="none"/>
+<ellipse cx="184.28" cy="144" rx="7" ry="7" fill="#186599" stroke="#fff" stroke-width="1.4"/>
+<text x="184.28" y="113" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">最小值  −0.71</text>
+<path d="M184.28 154L184.28 195" stroke="#186599" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/>
+<ellipse cx="489.72" cy="144" rx="7" ry="7" fill="#a9611e" stroke="#fff" stroke-width="1.4"/>
+<text x="489.72" y="113" fill="#a9611e" font-size="19" font-weight="400" text-anchor="middle">均值  0.21</text>
+<path d="M489.72 154L489.72 195" stroke="#a9611e" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/>
+<ellipse cx="738.72" cy="144" rx="7" ry="7" fill="#186599" stroke="#fff" stroke-width="1.4"/>
+<text x="738.72" y="113" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">最大值  0.96</text>
+<path d="M738.72 154L738.72 195" stroke="#186599" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/>
+<text x="88" y="285" fill="#527087" font-size="20" font-weight="400" text-anchor="start">反向变动</text>
+<text x="752" y="285" fill="#527087" font-size="20" font-weight="400" text-anchor="end">同向变动</text>
+</g>
+</svg>

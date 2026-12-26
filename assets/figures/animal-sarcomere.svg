@@ -1,1 +1,171 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" role="img" aria-labelledby="title desc"><title id="title">肌节缩短与肌丝相对滑动</title><desc id="desc">两行保持粗、细肌丝各自长度不变，第二行Z线间距缩短而肌丝重叠增多，A带长度相同。</desc><defs><marker id="a354c59" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#354c59"/></marker><marker id="a587f9e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#587f9e"/></marker><marker id="abd6b68" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd6b68"/></marker><marker id="a528d85" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#528d85"/></marker><marker id="ab9904b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#b9904b"/></marker><marker id="a94749e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#94749e"/></marker></defs><g font-family="Songti SC,STSong,SimSun,serif"><text x="380" y="30" font-size="22" text-anchor="middle" fill="#354c59">细肌丝长度与粗肌丝长度均保持</text><path d="M100 84V207M660 84V207" fill="none" stroke="#354c59" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="100" y="69" font-size="18" text-anchor="middle" fill="#354c59">Z线</text><text x="660" y="69" font-size="18" text-anchor="middle" fill="#354c59">Z线</text><path d="M100 108H290" fill="none" stroke="#b9904b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M470 108H660" fill="none" stroke="#b9904b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M100 184H290" fill="none" stroke="#b9904b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M470 184H660" fill="none" stroke="#b9904b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 146H510" fill="none" stroke="#94749e" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M270 146l-12 -21M270 146l-12 21" fill="none" stroke="#94749e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 146l-12 -21M300 146l-12 21" fill="none" stroke="#94749e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M330 146l-12 -21M330 146l-12 21" fill="none" stroke="#94749e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M430 146l12 -21M430 146l12 21" fill="none" stroke="#94749e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M460 146l12 -21M460 146l12 21" fill="none" stroke="#94749e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 146l12 -21M490 146l12 21" fill="none" stroke="#94749e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M380 96V196" fill="none" stroke="#528d85" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/><text x="380" y="86" font-size="17" text-anchor="middle" fill="#528d85">M线</text><text x="693" y="153" font-size="18" text-anchor="middle" fill="#354c59">较长肌节</text><path d="M250 216H510M250 210V222M510 210V222" fill="none" stroke="#94749e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><text x="380" y="243" font-size="18" text-anchor="middle" fill="#94749e">A带长度不变</text><path d="M180 270V393M580 270V393" fill="none" stroke="#354c59" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="180" y="255" font-size="18" text-anchor="middle" fill="#354c59">Z线</text><text x="580" y="255" font-size="18" text-anchor="middle" fill="#354c59">Z线</text><path d="M180 294H370" fill="none" stroke="#b9904b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M390 294H580" fill="none" stroke="#b9904b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M180 370H370" fill="none" stroke="#b9904b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M390 370H580" fill="none" stroke="#b9904b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 332H510" fill="none" stroke="#94749e" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M270 332l-12 -21M270 332l-12 21" fill="none" stroke="#94749e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M300 332l-12 -21M300 332l-12 21" fill="none" stroke="#94749e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M330 332l-12 -21M330 332l-12 21" fill="none" stroke="#94749e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M430 332l12 -21M430 332l12 21" fill="none" stroke="#94749e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M460 332l12 -21M460 332l12 21" fill="none" stroke="#94749e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M490 332l12 -21M490 332l12 21" fill="none" stroke="#94749e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M380 282V382" fill="none" stroke="#528d85" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/><text x="380" y="272" font-size="17" text-anchor="middle" fill="#528d85">M线</text><text x="693" y="339" font-size="18" text-anchor="middle" fill="#354c59">较短肌节</text><path d="M250 402H510M250 396V408M510 396V408" fill="none" stroke="#94749e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><text x="380" y="429" font-size="18" text-anchor="middle" fill="#94749e">A带长度不变</text><text x="380" y="470" font-size="19" text-anchor="middle" fill="#354c59">金色：细肌丝　　紫色：粗肌丝</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 934 499" role="img" aria-labelledby="t d"><title id="t">肌节缩短和肌丝滑动</title><desc id="d">两条Z线向内移动。细肌丝与粗肌丝的长度均不改变，二者的重叠范围增大，H区变窄，A带保持原来的宽度。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="actin" x2="0" y2="1"><stop offset="0.0" stop-color="#f6c783"/><stop offset="0.5" stop-color="#cd7d2f"/><stop offset="1.0" stop-color="#e7aa62"/></linearGradient><linearGradient id="myosin" x2="0" y2="1"><stop offset="0.0" stop-color="#c7aed0"/><stop offset="0.5" stop-color="#94629f"/><stop offset="1.0" stop-color="#ab87b8"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="371" y="58" width="202" height="118" rx="3" fill="#f2f5f8" stroke="none" stroke-width="1"/>
+<path d="M472 53L472 175" stroke="#527087" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<text x="472" y="35" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">肌节中线</text>
+<text x="28" y="122" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">较长</text>
+<rect x="311" y="110" width="322" height="14" rx="6" fill="url(#myosin)" stroke="#735188" stroke-width="1"/>
+<path d="M156 60L156 174" stroke="#147463" stroke-width="6" fill="none"/>
+<text x="156" y="47" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">Z 线</text>
+<rect x="156" y="75" width="215" height="8" rx="3" fill="url(#actin)" stroke="#a9611e" stroke-width="0.8"/>
+<path d="M449 112l-10 -13l6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="445" cy="88" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M429 112l-10 -13l6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="425" cy="88" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M409 112l-10 -13l6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="405" cy="88" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M389 112l-10 -13l6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="385" cy="88" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M369 112l-10 -13l6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="365" cy="88" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M349 112l-10 -13l6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="345" cy="88" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M329 112l-10 -13l6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="325" cy="88" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M152 79L95 79" stroke="#cf935a" stroke-width="6.3" fill="none"/>
+<rect x="156" y="151" width="215" height="8" rx="3" fill="url(#actin)" stroke="#a9611e" stroke-width="0.8"/>
+<path d="M449 122l-10 13l6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="445" cy="146" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M429 122l-10 13l6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="425" cy="146" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M409 122l-10 13l6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="405" cy="146" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M389 122l-10 13l6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="385" cy="146" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M369 122l-10 13l6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="365" cy="146" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M349 122l-10 13l6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="345" cy="146" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M329 122l-10 13l6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="325" cy="146" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M152 155L95 155" stroke="#cf935a" stroke-width="6.3" fill="none"/>
+<path d="M788 60L788 174" stroke="#147463" stroke-width="6" fill="none"/>
+<text x="788" y="47" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">Z 线</text>
+<rect x="573" y="75" width="215" height="8" rx="3" fill="url(#actin)" stroke="#a9611e" stroke-width="0.8"/>
+<path d="M495 112l10 -13l-6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="499" cy="88" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M515 112l10 -13l-6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="519" cy="88" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M535 112l10 -13l-6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="539" cy="88" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M555 112l10 -13l-6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="559" cy="88" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M575 112l10 -13l-6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="579" cy="88" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M595 112l10 -13l-6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="599" cy="88" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M615 112l10 -13l-6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="619" cy="88" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M792 79L849 79" stroke="#cf935a" stroke-width="6.3" fill="none"/>
+<rect x="573" y="151" width="215" height="8" rx="3" fill="url(#actin)" stroke="#a9611e" stroke-width="0.8"/>
+<path d="M495 122l10 13l-6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="499" cy="146" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M515 122l10 13l-6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="519" cy="146" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M535 122l10 13l-6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="539" cy="146" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M555 122l10 13l-6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="559" cy="146" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M575 122l10 13l-6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="579" cy="146" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M595 122l10 13l-6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="599" cy="146" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M615 122l10 13l-6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="619" cy="146" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M792 155L849 155" stroke="#cf935a" stroke-width="6.3" fill="none"/>
+<path d="M371 175L573 175" stroke="#527087" stroke-width="1.5" fill="none" marker-end="url(#a527087)" marker-start="url(#a527087)"/>
+<text x="472" y="199" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">H 区</text>
+<path d="M311 213L633 213" stroke="#735188" stroke-width="1.8" fill="none"/>
+<path d="M311 208L311 217" stroke="#735188" stroke-width="1.8" fill="none"/>
+<path d="M633 208L633 217" stroke="#735188" stroke-width="1.8" fill="none"/>
+<text x="472" y="237" fill="#735188" font-size="20" font-weight="400" text-anchor="middle">A 带</text>
+<text x="68" y="210.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">细肌丝</text>
+<path d="M78 204H116L198 155" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="198" cy="155" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="766" y="191.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">粗肌丝</text>
+<path d="M756 185H681L625 117" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="625" cy="117" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<rect x="445" y="298" width="54" height="118" rx="3" fill="#f2f5f8" stroke="none" stroke-width="1"/>
+<path d="M472 293L472 415" stroke="#527087" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<text x="472" y="275" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">肌节中线</text>
+<text x="28" y="362" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">较短</text>
+<rect x="311" y="350" width="322" height="14" rx="6" fill="url(#myosin)" stroke="#735188" stroke-width="1"/>
+<path d="M230 300L230 414" stroke="#147463" stroke-width="6" fill="none"/>
+<text x="230" y="287" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">Z 线</text>
+<rect x="230" y="315" width="215" height="8" rx="3" fill="url(#actin)" stroke="#a9611e" stroke-width="0.8"/>
+<path d="M449 352l-10 -13l6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="445" cy="328" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M429 352l-10 -13l6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="425" cy="328" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M409 352l-10 -13l6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="405" cy="328" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M389 352l-10 -13l6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="385" cy="328" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M369 352l-10 -13l6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="365" cy="328" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M349 352l-10 -13l6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="345" cy="328" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M329 352l-10 -13l6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="325" cy="328" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M226 319L169 319" stroke="#cf935a" stroke-width="6.3" fill="none"/>
+<rect x="230" y="391" width="215" height="8" rx="3" fill="url(#actin)" stroke="#a9611e" stroke-width="0.8"/>
+<path d="M449 362l-10 13l6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="445" cy="386" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M429 362l-10 13l6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="425" cy="386" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M409 362l-10 13l6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="405" cy="386" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M389 362l-10 13l6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="385" cy="386" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M369 362l-10 13l6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="365" cy="386" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M349 362l-10 13l6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="345" cy="386" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M329 362l-10 13l6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="325" cy="386" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M226 395L169 395" stroke="#cf935a" stroke-width="6.3" fill="none"/>
+<path d="M119 357L213 357" stroke="#147463" stroke-width="2.4" fill="none" marker-end="url(#a147463)"/>
+<path d="M714 300L714 414" stroke="#147463" stroke-width="6" fill="none"/>
+<text x="714" y="287" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">Z 线</text>
+<rect x="499" y="315" width="215" height="8" rx="3" fill="url(#actin)" stroke="#a9611e" stroke-width="0.8"/>
+<path d="M495 352l10 -13l-6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="499" cy="328" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M515 352l10 -13l-6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="519" cy="328" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M535 352l10 -13l-6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="539" cy="328" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M555 352l10 -13l-6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="559" cy="328" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M575 352l10 -13l-6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="579" cy="328" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M595 352l10 -13l-6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="599" cy="328" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M615 352l10 -13l-6 -11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="619" cy="328" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M718 319L775 319" stroke="#cf935a" stroke-width="6.3" fill="none"/>
+<rect x="499" y="391" width="215" height="8" rx="3" fill="url(#actin)" stroke="#a9611e" stroke-width="0.8"/>
+<path d="M495 362l10 13l-6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="499" cy="386" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M515 362l10 13l-6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="519" cy="386" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M535 362l10 13l-6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="539" cy="386" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M555 362l10 13l-6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="559" cy="386" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M575 362l10 13l-6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="579" cy="386" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M595 362l10 13l-6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="599" cy="386" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M615 362l10 13l-6 11" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="619" cy="386" rx="6" ry="3.5" fill="#9768a5" stroke="#735188" stroke-width="1.2"/>
+<path d="M718 395L775 395" stroke="#cf935a" stroke-width="6.3" fill="none"/>
+<path d="M825 357L731 357" stroke="#147463" stroke-width="2.4" fill="none" marker-end="url(#a147463)"/>
+<path d="M445 415L499 415" stroke="#527087" stroke-width="1.5" fill="none" marker-end="url(#a527087)" marker-start="url(#a527087)"/>
+<text x="472" y="439" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">H 区</text>
+<path d="M311 453L633 453" stroke="#735188" stroke-width="1.8" fill="none"/>
+<path d="M311 448L311 457" stroke="#735188" stroke-width="1.8" fill="none"/>
+<path d="M633 448L633 457" stroke="#735188" stroke-width="1.8" fill="none"/>
+<text x="472" y="477" fill="#735188" font-size="20" font-weight="400" text-anchor="middle">A 带</text>
+<path d="M24 251L910 251" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+</g>
+</svg>

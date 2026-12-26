@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 379" role="img" aria-labelledby="t d"><title id="t">毛虫的能量收支</title><desc id="d">假设毛虫一天摄入一百二十焦耳，四十焦耳未同化，八十焦耳被同化。同化量分为六十焦耳的呼吸消耗和二十焦耳的次级生产。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="185" y="36" fill="#527087" font-size="20" font-weight="400" text-anchor="start">一天的能量收支（焦耳）</text>
+<text x="150" y="101" fill="#20354a" font-size="21" font-weight="600" text-anchor="end">摄食</text>
+<rect x="185" y="72" width="616" height="43" rx="0" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="493" y="101" fill="#ffffff" font-size="20" font-weight="400" text-anchor="middle">摄入  120</text>
+<path d="M185 117L185 159" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<path d="M801 117L801 159" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<text x="150" y="190" fill="#20354a" font-size="21" font-weight="600" text-anchor="end">消化与吸收</text>
+<rect x="185" y="161" width="205.333" height="43" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="287.667" y="190" fill="#ffffff" font-size="20" font-weight="400" text-anchor="middle">未同化  40</text>
+<rect x="390.333" y="161" width="410.667" height="43" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="595.667" y="190" fill="#ffffff" font-size="20" font-weight="400" text-anchor="middle">同化  80</text>
+<path d="M185 206L185 248" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<path d="M801 206L801 248" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<text x="150" y="279" fill="#20354a" font-size="21" font-weight="600" text-anchor="end">能量去向</text>
+<rect x="185" y="250" width="205.333" height="43" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="287.667" y="279" fill="#ffffff" font-size="20" font-weight="400" text-anchor="middle">未同化  40</text>
+<rect x="390.333" y="250" width="308" height="43" rx="0" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="544.333" y="279" fill="#ffffff" font-size="20" font-weight="400" text-anchor="middle">呼吸消耗  60</text>
+<rect x="698.333" y="250" width="102.667" height="43" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="749.667" y="279" fill="#ffffff" font-size="20" font-weight="400" text-anchor="middle">20</text>
+<text x="749.667" y="319" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">生产</text>
+<path d="M185 343L801 343" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M185 343L185 350" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="185" y="374" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<path d="M339 343L339 350" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="339" y="374" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">30</text>
+<path d="M493 343L493 350" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="493" y="374" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">60</text>
+<path d="M647 343L647 350" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="647" y="374" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">90</text>
+<path d="M801 343L801 350" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="801" y="374" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">120</text>
+</g>
+</svg>

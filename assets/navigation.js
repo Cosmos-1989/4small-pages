@@ -204,3 +204,117 @@
   window.addEventListener('storage', e => { if (!e.key || e.key === storageKey) refresh(); });
   window.addEventListener('pageshow', e => { if (e.persisted) refresh(); });
 })();
+
+// Keep native anchors, original-size links and a printable article without JavaScript.
+(() => {
+  'use strict';
+  const article = document.querySelector('.note-article[data-note-kind]');
+  if (!article) return;
+  const nav = article.querySelector('.reading-levels');
+  if (nav) {
+    const sections = [...article.querySelectorAll('.reading-stage')];
+    const anchors = [...nav.querySelectorAll('a')];
+    let pending = false;
+    function update() {
+      const edge = nav.getBoundingClientRect().bottom + 28;
+      let current = sections[0];
+      for (const s of sections) if (s.getBoundingClientRect().top <= edge) current = s;
+      if (innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) current = sections.at(-1);
+      for (const a of anchors) {
+        if (a.hash === '#' + current.id) a.setAttribute('aria-current','location');
+        else a.removeAttribute('aria-current');
+      }
+      pending = false;
+    }
+    function schedule() {
+      if (!pending) { pending = true; requestAnimationFrame(update); }
+    }
+    addEventListener('scroll',schedule,{passive:true});
+    addEventListener('resize',schedule);
+    addEventListener('load',schedule);
+    article.addEventListener('load',schedule,true);
+    schedule();
+  }
+  const figures = article.querySelectorAll('.fig');
+  if (!figures.length || !window.HTMLDialogElement?.prototype.showModal) return;
+  const dialog = document.createElement('dialog');
+  dialog.className = 'plate-dialog';
+  dialog.setAttribute('aria-labelledby','plate-heading');
+  dialog.innerHTML = '<header><h2 id="plate-heading"></h2><button type="button" data-key hidden aria-pressed="true">标注</button><button type="button" data-less aria-label="缩小">−</button>' +
+    '<button type="button" data-fit>适应窗口</button><button type="button" data-more aria-label="放大">＋</button>' +
+    '<button type="button" data-exit autofocus>关闭</button></header>' +
+    '<div class="canvas" role="region" aria-label="图像，可用方向键平移" tabindex="0"><div class="zoom-frame"></div></div>';
+  document.body.append(dialog);
+  const frame = dialog.querySelector('.zoom-frame'), area = dialog.querySelector('.canvas');
+  const key = dialog.querySelector('[data-key]');
+  key.addEventListener('click', () => {
+    const hidden = frame.classList.toggle('hide-key');
+    key.setAttribute('aria-pressed', String(!hidden));
+  });
+  const less = dialog.querySelector('[data-less]'), more = dialog.querySelector('[data-more]');
+  let factor = 1, origin;
+  function zoom(x) {
+    const centerX = (area.scrollLeft + area.clientWidth/2)/factor;
+    const centerY = (area.scrollTop + area.clientHeight/2)/factor;
+    factor = Math.max(1,Math.min(x,5));
+    frame.style.width = frame.style.height = factor*100 + '%';
+    less.disabled = factor === 1;
+    more.disabled = factor === 5;
+    area.scrollLeft = centerX*factor - area.clientWidth/2;
+    area.scrollTop = centerY*factor - area.clientHeight/2;
+    if (factor > 1) area.focus({preventScroll:true});
+  }
+  more.addEventListener('click', () => zoom(factor + .5));
+  less.addEventListener('click', () => zoom(factor - .5));
+  dialog.querySelector('[data-fit]').addEventListener('click',() => zoom(1));
+  dialog.querySelector('[data-exit]').addEventListener('click',() => dialog.close());
+  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+  dialog.addEventListener('close',() => { frame.replaceChildren(); origin?.focus({preventScroll:true}); });
+  for (const figure of figures) {
+    const picture = figure.querySelector('img');
+    const title = figure.querySelector('.fig-caption-title').textContent;
+    const link = figure.querySelector('.fig-open');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'btn ghost small plate-zoom';
+    const comparison = figure.closest('.specimen-series');
+    button.textContent = comparison ? '放大' : '放大查看';
+    if (comparison) {
+      link.textContent = '原图';
+      link.setAttribute('aria-label', '在新标签页查看' + title + '的原图');
+    }
+    button.setAttribute('aria-label','放大查看' + title);
+    button.setAttribute('aria-haspopup','dialog');
+    link.before(button);
+    const field = picture.closest('.specimen-field');
+    if (field) {
+      const toggle = document.createElement('button');
+      toggle.type = 'button';
+      toggle.className = 'btn ghost small plate-key';
+      toggle.textContent = '标注';
+      toggle.setAttribute('aria-pressed','true');
+      toggle.addEventListener('click', () => {
+        const hidden = field.classList.toggle('hide-key');
+        toggle.setAttribute('aria-pressed', String(!hidden));
+      });
+      button.before(toggle);
+    }
+    function open() {
+      origin = button;
+      key.hidden = !field;
+      const hasKey = !field?.classList.contains('hide-key');
+      key.setAttribute('aria-pressed',String(hasKey));
+      frame.classList.toggle('hide-key',!hasKey);
+      const element = (field || picture).cloneNode(true);
+      element.classList.remove('hide-key');
+      const image = field ? element.querySelector('img') : element;
+      image.loading = 'eager';
+      frame.replaceChildren(element);
+      dialog.querySelector('h2').textContent = title;
+      dialog.showModal();
+      zoom(1);
+    }
+    button.addEventListener('click',open);
+    picture.addEventListener('click',open);
+  }
+})();

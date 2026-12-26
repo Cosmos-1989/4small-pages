@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 378" role="img" aria-labelledby="t d"><title id="t">测定色素溶液的透光率</title><desc id="d">同样的入射光强下，分别测参比液和待测溶液的透射光强。出射箭头数量仅示意相对强弱。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="72" y="124" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">参比</text>
+<path d="M108 118L267 118" stroke="#a9611e" stroke-width="4" fill="none" marker-end="url(#aa9611e)"/>
+<rect x="269" y="76" width="95" height="84" rx="2" fill="#dfeddc" stroke="#147463" stroke-width="2"/>
+<path d="M370 106L581 106" stroke="#a9611e" stroke-width="3.1" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M370 118L581 118" stroke="#a9611e" stroke-width="3.1" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M370 130L581 130" stroke="#a9611e" stroke-width="3.1" fill="none" marker-end="url(#aa9611e)"/>
+<rect x="594" y="87" width="36" height="62" rx="4" fill="#e5eff7" stroke="#186599" stroke-width="2.2"/>
+<text x="697" y="124" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">参比光强</text>
+<text x="72" y="248" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">样品</text>
+<path d="M108 242L267 242" stroke="#a9611e" stroke-width="4" fill="none" marker-end="url(#aa9611e)"/>
+<rect x="269" y="200" width="95" height="84" rx="2" fill="#8dc781" stroke="#147463" stroke-width="2"/>
+<path d="M370 242L581 242" stroke="#a9611e" stroke-width="3.1" fill="none" marker-end="url(#aa9611e)"/>
+<rect x="594" y="211" width="36" height="62" rx="4" fill="#e5eff7" stroke="#186599" stroke-width="2.2"/>
+<text x="697" y="248" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">透射光强</text>
+<text x="179" y="40" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">入射光</text>
+<text x="317" y="40" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">比色皿</text>
+<text x="608" y="40" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">探测器</text>
+<path d="M76 311L760 311" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="419" y="350" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">同一波长、同一光程，参比用于扣除溶剂和容器的影响。</text>
+</g>
+</svg>

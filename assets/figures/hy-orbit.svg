@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 486" role="img" aria-labelledby="t d"><title id="t">圆和椭圆轨道的几何差别</title><desc id="d">椭圆轨道上的位置样例，太阳在椭圆的一个焦点。虚线为以同一中心作的半径等于半长轴的圆。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="418" cy="243" rx="224" ry="179.2" fill="none" stroke="#186599" stroke-width="2.4"/>
+<ellipse cx="418" cy="243" rx="224" ry="224" fill="none" stroke="#527087" stroke-width="1.6" stroke-dasharray="5 6"/>
+<path d="M194 243L642 243" stroke="#dce6ec" stroke-width="1.7" fill="none"/>
+<ellipse cx="418" cy="243" rx="4" ry="4" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="418" y="257" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">中心</text>
+<ellipse cx="552.4" cy="243" rx="4" ry="4" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="552.4" y="276" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">另一焦点</text>
+<ellipse cx="283.6" cy="243" rx="11" ry="11" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="283.6" y="281" fill="#a9611e" font-size="19" font-weight="400" text-anchor="middle">太阳所在焦点</text>
+<ellipse cx="642" cy="243" rx="5.6" ry="5.6" fill="#147463" stroke="white" stroke-width="1"/>
+<ellipse cx="584.464" cy="123.092" rx="5.6" ry="5.6" fill="#147463" stroke="white" stroke-width="1"/>
+<ellipse cx="441.414" cy="64.7817" rx="5.6" ry="5.6" fill="#147463" stroke="white" stroke-width="1"/>
+<ellipse cx="268.115" cy="109.828" rx="5.6" ry="5.6" fill="#147463" stroke="white" stroke-width="1"/>
+<ellipse cx="194.852" cy="227.382" rx="5.6" ry="5.6" fill="#147463" stroke="white" stroke-width="1"/>
+<ellipse cx="330.476" cy="407.954" rx="5.6" ry="5.6" fill="#147463" stroke="white" stroke-width="1"/>
+<ellipse cx="251.536" cy="362.908" rx="5.6" ry="5.6" fill="#147463" stroke="white" stroke-width="1"/>
+<text x="180" y="81.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">用作对照的圆</text>
+<path d="M190 75H220L283.6 63.79999999999998" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="283.6" cy="63.8" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="664" y="107.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">椭圆轨道</text>
+<path d="M654 101H633L597.2 135.48000000000002" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="597.2" cy="135.48" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<ellipse cx="668" cy="379" rx="5.5" ry="5.5" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="689" y="385" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">位置示例</text>
+</g>
+</svg>

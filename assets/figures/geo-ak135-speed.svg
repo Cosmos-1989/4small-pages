@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 872 591" role="img" aria-labelledby="t d"><title id="t">地震体波速度随深度的变化</title><desc id="d">ak135模型中，纵波在外核顶面速度突降，仍能沿外核传播。液态外核没有横波的传播段。实线为纵波速度，虚线为横波速度。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="104" y="90" width="510" height="191.98" rx="0" fill="#f8ebd2" stroke="none" stroke-width="1"/>
+<rect x="104" y="281.98" width="510" height="150.185" rx="0" fill="#fbe1ce" stroke="none" stroke-width="1"/>
+<rect x="104" y="432.165" width="510" height="80.8354" rx="0" fill="#fff2cf" stroke="none" stroke-width="1"/>
+<path d="M104 90L104 513" stroke="#20354a" stroke-width="1.05" fill="none"/>
+<path d="M104 513L104 521" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="104" y="546" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">0</text>
+<path d="M206 90L206 513" stroke="#b9bab4" stroke-width="1.05" fill="none"/>
+<path d="M206 513L206 521" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="206" y="546" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">3</text>
+<path d="M308 90L308 513" stroke="#b9bab4" stroke-width="1.05" fill="none"/>
+<path d="M308 513L308 521" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="308" y="546" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">6</text>
+<path d="M410 90L410 513" stroke="#b9bab4" stroke-width="1.05" fill="none"/>
+<path d="M410 513L410 521" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="410" y="546" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">9</text>
+<path d="M512 90L512 513" stroke="#b9bab4" stroke-width="1.05" fill="none"/>
+<path d="M512 513L512 521" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="512" y="546" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">12</text>
+<path d="M614 90L614 513" stroke="#b9bab4" stroke-width="1.05" fill="none"/>
+<path d="M614 513L614 521" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="614" y="546" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">15</text>
+<text x="362" y="578" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">波速（千米／秒）</text>
+<text x="88" y="64" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">深度（千米）</text>
+<path d="M223 36L263 36" stroke="#99431f" stroke-width="4" fill="none"/>
+<text x="277" y="43" fill="#99431f" font-size="21" font-weight="600" text-anchor="start">纵波</text>
+<path d="M405 36L445 36" stroke="#135884" stroke-width="4" fill="none" stroke-dasharray="10 6"/>
+<text x="459" y="43" fill="#135884" font-size="21" font-weight="600" text-anchor="start">横波</text>
+<text x="86" y="97" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">0</text>
+<path d="M95 90L614 90" stroke="#20354a" stroke-width="1.15" fill="none"/>
+<text x="86" y="140.82" fill="#527087" font-size="19" font-weight="400" text-anchor="end">660</text>
+<path d="M95 133.82L614 133.82" stroke="#b7ada0" stroke-width="1.15" fill="none"/>
+<text x="86" y="196.592" fill="#527087" font-size="19" font-weight="400" text-anchor="end">1 500</text>
+<path d="M95 189.592L614 189.592" stroke="#b7ada0" stroke-width="1.15" fill="none"/>
+<text x="86" y="288.98" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">2 891.5</text>
+<path d="M95 281.98L614 281.98" stroke="#b7ada0" stroke-width="1.15" fill="none"/>
+<text x="86" y="362.578" fill="#527087" font-size="19" font-weight="400" text-anchor="end">4 000</text>
+<path d="M95 355.578L614 355.578" stroke="#b7ada0" stroke-width="1.15" fill="none"/>
+<text x="86" y="439.165" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">5 153.5</text>
+<path d="M95 432.165L614 432.165" stroke="#b7ada0" stroke-width="1.15" fill="none"/>
+<text x="86" y="520" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">6 371</text>
+<path d="M95 513L614 513" stroke="#20354a" stroke-width="1.15" fill="none"/>
+<path d="M301.20 90.00L301.20 91.33L325.00 91.33L325.00 92.32L377.36 92.32L377.53 95.15L377.70 97.97L381.95 100.96L386.20 103.94L386.20 103.94L392.40 107.26L398.61 110.58L404.81 113.90L411.02 117.22L422.24 117.22L427.95 120.54L433.66 123.86L439.38 127.18L445.09 130.50L450.80 133.82L470.86 133.82L475.38 137.14L479.90 140.46L482.60 143.75L485.55 147.03L488.43 150.32L491.25 153.61L494.00 156.89L496.68 160.18L499.31 163.47L501.89 166.75L504.40 170.04L506.87 173.33L509.28 176.61L511.64 179.90L513.96 183.18L516.23 186.47L518.50 189.76L520.67 193.04L522.83 196.33L524.98 199.62L527.05 202.90L529.11 206.19L531.15 209.48L533.15 212.76L535.13 216.05L537.10 219.34L539.05 222.62L540.99 225.91L542.93 229.20L544.87 232.48L546.75 235.77L548.66 239.06L550.54 242.34L552.44 245.63L554.38 248.92L556.26 252.20L558.19 255.49L560.13 258.78L562.12 262.06L564.06 265.28L566.06 268.60L568.08 271.92L568.08 271.92L568.20 275.22L568.32 278.52L568.45 281.98L376.00 281.98L377.30 285.16L380.36 288.50L383.52 291.84L386.61 295.18L389.60 298.52L392.53 301.86L395.35 305.21L398.09 308.55L400.76 311.89L403.32 315.23L405.79 318.57L408.17 321.91L410.47 325.26L412.69 328.60L414.85 331.94L416.94 335.28L418.96 338.62L420.90 341.96L422.78 345.31L424.61 348.65L426.37 351.99L428.04 355.33L429.64 358.67L431.19 362.02L432.69 365.36L434.14 368.70L435.54 372.04L436.91 375.38L438.23 378.72L439.52 382.07L440.77 385.41L441.99 388.75L443.19 392.09L444.35 395.43L445.49 398.77L446.61 402.12L448.81 408.80L449.91 412.14L450.97 415.48L451.92 418.82L452.72 422.17L453.33 425.51L453.70 428.85L453.83 432.16L479.45 432.16L479.99 435.56L480.44 438.92L480.89 442.29L481.34 445.66L481.96 449.03L482.47 452.39L482.95 455.76L483.41 459.13L483.83 462.49L484.23 465.86L484.60 469.23L485.26 475.96L485.54 479.33L485.80 482.70L486.04 486.06L486.24 489.43L486.42 492.80L486.57 496.16L486.69 499.53L486.79 502.90L486.86 506.27L486.90 509.63L486.91 513.00" stroke="#99431f" stroke-width="3.8" fill="none"/>
+<path d="M221.64 90.00L221.64 91.33L234.90 91.33L234.90 92.32L256.32 92.32L256.66 95.15L257.00 97.97L257.31 100.96L257.61 103.94L257.78 103.94L260.71 107.26L263.66 110.58L266.62 113.90L269.58 117.22L276.72 117.22L280.32 120.54L283.93 123.86L287.53 127.18L291.14 130.50L294.74 133.82L306.64 133.82L311.05 137.14L315.12 140.46L316.25 143.75L317.51 147.03L318.74 150.32L319.94 153.61L321.10 156.89L322.24 160.18L323.33 163.47L324.42 166.75L325.47 170.04L326.49 173.33L327.47 176.61L328.43 179.90L329.37 183.18L330.29 186.47L331.17 189.76L332.05 193.04L332.91 196.33L333.75 199.62L334.57 202.90L335.38 206.19L336.17 209.48L336.95 212.76L337.72 216.05L338.50 219.34L339.26 222.62L340.02 225.91L340.73 229.20L341.51 232.48L342.21 235.77L342.96 239.06L343.70 242.34L344.45 245.63L345.17 248.92L345.89 252.20L346.65 255.49L347.39 258.78L348.14 262.06L348.91 265.28L349.68 268.60L350.47 271.92L350.47 271.92L350.83 275.22L351.19 278.52L351.56 281.98M223.15 432.16L223.64 435.56L224.07 438.92L224.48 442.29L224.87 445.66L225.25 449.03L225.60 452.39L225.94 455.76L226.25 459.13L226.55 462.49L226.83 465.86L227.09 469.23L227.55 475.96L227.75 479.33L227.93 482.70L228.09 486.06L228.24 489.43L228.36 492.80L228.47 496.16L228.55 499.53L228.62 502.90L228.67 506.27L228.69 509.63L228.71 513.00" stroke="#135884" stroke-width="3.8" fill="none" stroke-dasharray="10 5"/>
+<ellipse cx="568.447" cy="281.98" rx="5.5" ry="5.5" fill="#99431f" stroke="white" stroke-width="1.2"/>
+<ellipse cx="351.557" cy="281.98" rx="5.5" ry="5.5" fill="#135884" stroke="white" stroke-width="1.2"/>
+<ellipse cx="376" cy="281.98" rx="5.5" ry="5.5" fill="#99431f" stroke="white" stroke-width="1.2"/>
+<ellipse cx="453.826" cy="432.165" rx="5.5" ry="5.5" fill="#99431f" stroke="white" stroke-width="1.2"/>
+<ellipse cx="479.452" cy="432.165" rx="5.5" ry="5.5" fill="#99431f" stroke="white" stroke-width="1.2"/>
+<ellipse cx="223.146" cy="432.165" rx="5.5" ry="5.5" fill="#135884" stroke="white" stroke-width="1.2"/>
+<text x="640" y="169" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">地壳与地幔</text>
+<text x="640" y="208" fill="#527087" font-size="19" font-weight="400" text-anchor="start">两类体波均能传播</text>
+<text x="638" y="287.98" fill="#a9611e" font-size="20" font-weight="400" text-anchor="start">核幔边界</text>
+<text x="640" y="348" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">液态外核</text>
+<text x="640" y="382" fill="#135884" font-size="19" font-weight="400" text-anchor="start">横波没有传播段</text>
+<text x="638" y="439.165" fill="#a9611e" font-size="20" font-weight="400" text-anchor="start">内核顶面</text>
+<text x="640" y="485" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">固态内核</text>
+</g>
+</svg>

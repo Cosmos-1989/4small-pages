@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 355" role="img" aria-labelledby="t d"><title id="t">从聚落规模到跨聚落关系</title><desc id="d">三种假设材料。较大聚落不一定具有支配权，要结合公共设施、资源和人员往来。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="65" cy="57" rx="9" ry="9" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<ellipse cx="200" cy="84" rx="10" ry="10" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<ellipse cx="49" cy="216" rx="10" ry="10" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<ellipse cx="230" cy="208" rx="10" ry="10" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<ellipse cx="103" cy="245" rx="10" ry="10" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<ellipse cx="140" cy="146" rx="11" ry="11" fill="#cee1dd" stroke="#147463" stroke-width="1.75"/>
+<text x="140" y="310" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">规模大致接近</text>
+<ellipse cx="345" cy="57" rx="9" ry="9" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<ellipse cx="480" cy="84" rx="10" ry="10" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<ellipse cx="329" cy="216" rx="10" ry="10" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<ellipse cx="510" cy="208" rx="10" ry="10" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<ellipse cx="383" cy="245" rx="10" ry="10" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<ellipse cx="420" cy="146" rx="39" ry="39" fill="#cee1dd" stroke="#147463" stroke-width="1.75"/>
+<path d="M280 35L280 309" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="420" y="310" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">出现显著大聚落</text>
+<path d="M700 146L625 57" stroke="#b2bfc7" stroke-width="1.75" fill="none" stroke-dasharray="7 5"/>
+<ellipse cx="625" cy="57" rx="9" ry="9" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<path d="M700 146L760 84" stroke="#b2bfc7" stroke-width="1.75" fill="none" stroke-dasharray="7 5"/>
+<ellipse cx="760" cy="84" rx="10" ry="10" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<path d="M700 146L609 216" stroke="#b2bfc7" stroke-width="1.75" fill="none" stroke-dasharray="7 5"/>
+<ellipse cx="609" cy="216" rx="10" ry="10" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<path d="M700 146L790 208" stroke="#b2bfc7" stroke-width="1.75" fill="none" stroke-dasharray="7 5"/>
+<ellipse cx="790" cy="208" rx="10" ry="10" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<path d="M700 146L663 245" stroke="#b2bfc7" stroke-width="1.75" fill="none" stroke-dasharray="7 5"/>
+<ellipse cx="663" cy="245" rx="10" ry="10" fill="#cee1dd" stroke="#147463" stroke-width="1.7"/>
+<ellipse cx="700" cy="146" rx="39" ry="39" fill="#cee1dd" stroke="#147463" stroke-width="1.75"/>
+<rect x="681" y="141" width="38" height="14" rx="1" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M676 138l24 -13l24 13Z" stroke="#a9611e" stroke-width="1.5" fill="#cb9964"/>
+<path d="M560 35L560 309" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="700" y="310" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">有跨聚落联系的证据</text>
+</g>
+</svg>

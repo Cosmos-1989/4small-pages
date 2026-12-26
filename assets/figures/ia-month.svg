@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">月借阅量（册）与观察期</title><desc id="d">只列三个选定月份。图书馆本年六月的借阅量高于上年六月，低于本年五月。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">月借阅量（册）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">观察期</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 324.43L780 324.43" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 324.43L92 324.43" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="331.43" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M92 284.86L780 284.86" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 284.86L92 284.86" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="291.86" fill="#527087" font-size="18" font-weight="400" text-anchor="end">40</text>
+<path d="M92 245.29L780 245.29" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 245.29L92 245.29" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="252.29" fill="#527087" font-size="18" font-weight="400" text-anchor="end">60</text>
+<path d="M92 205.71L780 205.71" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 205.71L92 205.71" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="212.71" fill="#527087" font-size="18" font-weight="400" text-anchor="end">80</text>
+<path d="M92 166.14L780 166.14" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 166.14L92 166.14" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="173.14" fill="#527087" font-size="18" font-weight="400" text-anchor="end">100</text>
+<path d="M92 126.57L780 126.57" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 126.57L92 126.57" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="133.57" fill="#527087" font-size="18" font-weight="400" text-anchor="end">120</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">140</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M206.67 364L206.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="206.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">上年六月</text>
+<path d="M436 364L436 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="436" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">本年五月</text>
+<path d="M665.33 364L665.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="665.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">本年六月</text>
+<rect x="127.47" y="166.14" width="158.4" height="197.86" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="206.67" y="152.14" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">100</text>
+<rect x="356.8" y="126.57" width="158.4" height="237.43" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="436" y="112.57" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">120</text>
+<rect x="586.13" y="150.31" width="158.4" height="213.69" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="665.33" y="136.31" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">108</text>
+</g>
+</svg>

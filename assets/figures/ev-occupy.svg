@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 885 366" role="img" aria-labelledby="t d"><title id="t">三次调查能否判断物种在场</title><desc id="d">三次均未检出时仍不能确认缺席，检测到目标物种则能在没有误报时确认在场。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="316" cy="40" rx="9" ry="9" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="340" y="47" fill="#147463" font-size="22" font-weight="400" text-anchor="start">检出</text>
+<ellipse cx="463" cy="40" rx="9" ry="9" fill="white" stroke="#527087" stroke-width="2.5"/>
+<text x="488" y="47" fill="#527087" font-size="22" font-weight="400" text-anchor="start">未检出</text>
+<text x="91" y="102" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">样地</text>
+<text x="225" y="102" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">第一次</text>
+<text x="354" y="102" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">第二次</text>
+<text x="483" y="102" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">第三次</text>
+<text x="710" y="102" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">可以作出的判断</text>
+<path d="M39 121L847 121" stroke="#527087" stroke-width="1.45" fill="none"/>
+<path d="M39 193L847 193" stroke="#dce6ec" stroke-width="1.2" fill="none"/>
+<text x="91" y="164" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">甲</text>
+<ellipse cx="225" cy="157" rx="10" ry="10" fill="#147463" stroke="#147463" stroke-width="2.4"/>
+<ellipse cx="354" cy="157" rx="10" ry="10" fill="white" stroke="#527087" stroke-width="2.4"/>
+<ellipse cx="483" cy="157" rx="10" ry="10" fill="#147463" stroke="#147463" stroke-width="2.4"/>
+<text x="710" y="164" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">确认在场</text>
+<path d="M39 265L847 265" stroke="#dce6ec" stroke-width="1.2" fill="none"/>
+<text x="91" y="236" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">乙</text>
+<ellipse cx="225" cy="229" rx="10" ry="10" fill="white" stroke="#527087" stroke-width="2.4"/>
+<ellipse cx="354" cy="229" rx="10" ry="10" fill="#147463" stroke="#147463" stroke-width="2.4"/>
+<ellipse cx="483" cy="229" rx="10" ry="10" fill="white" stroke="#527087" stroke-width="2.4"/>
+<text x="710" y="236" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">确认在场</text>
+<rect x="39" y="271" width="808" height="60" rx="3" fill="#f7f4ec" stroke="none" stroke-width="1"/>
+<text x="91" y="308" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">丙</text>
+<ellipse cx="225" cy="301" rx="10" ry="10" fill="white" stroke="#527087" stroke-width="2.4"/>
+<ellipse cx="354" cy="301" rx="10" ry="10" fill="white" stroke="#527087" stroke-width="2.4"/>
+<ellipse cx="483" cy="301" rx="10" ry="10" fill="white" stroke="#527087" stroke-width="2.4"/>
+<text x="710" y="308" fill="#a9611e" font-size="21" font-weight="400" text-anchor="middle">缺席或连续漏检</text>
+</g>
+</svg>

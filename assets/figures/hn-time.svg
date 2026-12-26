@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 468" role="img" aria-labelledby="t d"><title id="t">统一标准时间与地方时</title><desc id="d">相差15度经度的甲乙两站，地方平太阳时相差一小时。若采用以西经75度为中央经线的同一标准时间，两站钟表均为十二时。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="420" y="36" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">同一时刻的地方平太阳时与统一报时</text>
+<text x="218" y="79" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">当地按经度计时</text>
+<text x="624" y="79" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">两站采用同一标准</text>
+<path d="M420 72L420 430" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<ellipse cx="218" cy="172" rx="64" ry="64" fill="#f3f8fa" stroke="#527087" stroke-width="1"/>
+<path d="M218 118L218 113" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M245 125.235L247.5 120.905" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M264.765 145L269.095 142.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M272 172L277 172" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M264.765 199L269.095 201.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M245 218.765L247.5 223.095" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M218 226L218 231" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M191 218.765L188.5 223.095" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M171.235 199L166.905 201.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M164 172L159 172" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M171.235 145L166.905 142.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M191 125.235L188.5 120.905" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M218 172L218 137" stroke="#147463" stroke-width="6" fill="none"/>
+<path d="M218 172L218 123" stroke="#20354a" stroke-width="2" fill="none"/>
+<ellipse cx="218" cy="172" rx="3" ry="3" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="137" y="177" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">西经75°</text>
+<text x="299" y="177" fill="#147463" font-size="21" font-weight="600" text-anchor="start">12:00</text>
+<text x="218" y="263" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">甲站</text>
+<ellipse cx="624" cy="172" rx="64" ry="64" fill="#f3f8fa" stroke="#527087" stroke-width="1"/>
+<path d="M624 118L624 113" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M651 125.235L653.5 120.905" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M670.765 145L675.095 142.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M678 172L683 172" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M670.765 199L675.095 201.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M651 218.765L653.5 223.095" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M624 226L624 231" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M597 218.765L594.5 223.095" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M577.235 199L572.905 201.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M570 172L565 172" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M577.235 145L572.905 142.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M597 125.235L594.5 120.905" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M624 172L624 137" stroke="#147463" stroke-width="6" fill="none"/>
+<path d="M624 172L624 123" stroke="#20354a" stroke-width="2" fill="none"/>
+<ellipse cx="624" cy="172" rx="3" ry="3" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="543" y="177" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">西经75°</text>
+<text x="705" y="177" fill="#147463" font-size="21" font-weight="600" text-anchor="start">12:00</text>
+<text x="624" y="263" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">甲站</text>
+<ellipse cx="218" cy="352" rx="64" ry="64" fill="#f3f8fa" stroke="#527087" stroke-width="1"/>
+<path d="M218 298L218 293" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M245 305.235L247.5 300.905" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M264.765 325L269.095 322.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M272 352L277 352" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M264.765 379L269.095 381.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M245 398.765L247.5 403.095" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M218 406L218 411" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M191 398.765L188.5 403.095" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M171.235 379L166.905 381.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M164 352L159 352" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M171.235 325L166.905 322.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M191 305.235L188.5 300.905" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M218 352L200.5 321.689" stroke="#147463" stroke-width="6" fill="none"/>
+<path d="M218 352L218 303" stroke="#20354a" stroke-width="2" fill="none"/>
+<ellipse cx="218" cy="352" rx="3" ry="3" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="137" y="357" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">西经90°</text>
+<text x="299" y="357" fill="#147463" font-size="21" font-weight="600" text-anchor="start">11:00</text>
+<text x="218" y="443" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">乙站</text>
+<ellipse cx="624" cy="352" rx="64" ry="64" fill="#f3f8fa" stroke="#527087" stroke-width="1"/>
+<path d="M624 298L624 293" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M651 305.235L653.5 300.905" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M670.765 325L675.095 322.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M678 352L683 352" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M670.765 379L675.095 381.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M651 398.765L653.5 403.095" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M624 406L624 411" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M597 398.765L594.5 403.095" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M577.235 379L572.905 381.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M570 352L565 352" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M577.235 325L572.905 322.5" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M597 305.235L594.5 300.905" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M624 352L624 317" stroke="#147463" stroke-width="6" fill="none"/>
+<path d="M624 352L624 303" stroke="#20354a" stroke-width="2" fill="none"/>
+<ellipse cx="624" cy="352" rx="3" ry="3" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="543" y="357" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">西经90°</text>
+<text x="705" y="357" fill="#147463" font-size="21" font-weight="600" text-anchor="start">12:00</text>
+<text x="624" y="443" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">乙站</text>
+</g>
+</svg>

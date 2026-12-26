@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 417" role="img" aria-labelledby="t d"><title id="t">同化物的源与库</title><desc id="d">成熟叶形成的同化物可同时流向上部幼叶、中部果实和下部根尖，不同方向的流动可经过不同筛管。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M410 347V75" stroke="#147463" stroke-width="14" fill="none"/>
+<path d="M423 347V75" stroke="#186599" stroke-width="7" fill="none"/>
+<path d="M410 159Q284 6 65 111Q151 239 410 159Z" stroke="#147463" stroke-width="2.4" fill="#b6da9f"/>
+<path d="M69 111Q230 103 410 159" stroke="#147463" stroke-width="3" fill="none"/>
+<path d="M416 103Q445 39 522 57Q478 118 416 103Z" stroke="#147463" stroke-width="2" fill="#cae8b2"/>
+<path d="M415 195Q591 149 626 182" stroke="#147463" stroke-width="4" fill="none"/>
+<path d="M409 338Q245 338 222 399M413 338L373 396M412 343Q575 347 569 396" stroke="#a9611e" stroke-width="7" fill="none"/>
+<ellipse cx="630" cy="236" rx="65" ry="57" fill="#f3be94" stroke="#a9611e" stroke-width="2"/>
+<path d="M630 187Q623 159 632 145" stroke="#147463" stroke-width="4" fill="none"/>
+<path d="M145 148Q285 163 395 163V305Q373 336 281 362M395 162V81M398 223Q518 184 593 225" stroke="#a9611e" stroke-width="4" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M395 158L395 81" stroke="#a9611e" stroke-width="4" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M395 186V305Q373 336 281 362" stroke="#a9611e" stroke-width="4" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M424 335L424 106" stroke="#186599" stroke-width="2.8" fill="none" marker-end="url(#a186599)"/>
+<text x="190" y="49" fill="#147463" font-size="22" font-weight="400" text-anchor="middle">成熟叶（源）</text>
+<text x="616" y="65" fill="#a9611e" font-size="21" font-weight="400" text-anchor="middle">幼叶（库）</text>
+<text x="705" y="334" fill="#a9611e" font-size="21" font-weight="400" text-anchor="middle">果实（库）</text>
+<text x="139" y="329" fill="#a9611e" font-size="21" font-weight="400" text-anchor="middle">根的生长区（库）</text>
+<text x="589" y="391" fill="#527087" font-size="18" font-weight="400" text-anchor="start">棕色箭头表示净流向</text>
+</g>
+</svg>

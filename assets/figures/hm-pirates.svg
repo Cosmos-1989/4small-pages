@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" role="img" aria-labelledby="t d"><title id="t">海上事件中的行为与身份</title><desc id="d">交易许可、实际行动和人员来源要从不同材料核对。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="20" width="792" height="58" rx="2" fill="#ecf5f8" stroke="none" stroke-width="1"/>
+<text x="120" y="56.48" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">问题</text>
+<text x="365" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">材料</text>
+<text x="665" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">识别要点</text>
+<path d="M25 78L815 78" stroke="#147463" stroke-width="1.45" fill="none"/>
+<text x="120" y="119.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">能否合法交易</text>
+<text x="365" y="119.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">船引、口岸规定</text>
+<text x="665" y="119.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">出发地、航向和年份</text>
+<path d="M25 148L815 148" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="189.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">是否发生掠夺</text>
+<text x="365" y="189.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">损失清单、地方记述</text>
+<text x="665" y="189.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">受害人、地点和财物</text>
+<path d="M25 218L815 218" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="259.8" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">谁在船上</text>
+<text x="365" y="259.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">供词、通信和商人名册</text>
+<text x="665" y="259.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">籍贯、职务与别名</text>
+<path d="M215 31L215 288" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M515 31L515 288" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M25 288L815 288" stroke="#527087" stroke-width="1.5" fill="none"/>
+</g>
+</svg>

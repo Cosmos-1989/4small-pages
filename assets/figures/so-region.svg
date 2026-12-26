@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 369" role="img" aria-labelledby="t d"><title id="t">长三角城乡收入比的变化</title><desc id="d">上海从二点零八降至二点零四，江苏从二点零七降至二点零四，浙江从一点八六降至一点八三，安徽从二点二四降至二点二零。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="22" y="36" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">长三角三省一市城乡居民人均收入比</text>
+<ellipse cx="590" cy="30" rx="6" ry="6" fill="white" stroke="#527087" stroke-width="2"/>
+<text x="603" y="36" fill="#527087" font-size="16" font-weight="400" text-anchor="start">2023年</text>
+<ellipse cx="711" cy="30" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="724" y="36" fill="#147463" font-size="16" font-weight="400" text-anchor="start">2024年</text>
+<path d="M134 69L134 270" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="134" y="297" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1.8</text>
+<path d="M251.5 69L251.5 270" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="251.5" y="297" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1.9</text>
+<path d="M369 69L369 270" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="369" y="297" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2.0</text>
+<path d="M486.5 69L486.5 270" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="486.5" y="297" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2.1</text>
+<path d="M604 69L604 270" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="604" y="297" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2.2</text>
+<path d="M721.5 69L721.5 270" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="721.5" y="297" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2.3</text>
+<text x="66" y="102" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">上海</text>
+<path d="M463 95L416 95" stroke="#527087" stroke-width="2.5" fill="none"/>
+<ellipse cx="463" cy="95" rx="6" ry="6" fill="white" stroke="#527087" stroke-width="2"/>
+<ellipse cx="416" cy="95" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="476" y="101" fill="#527087" font-size="17" font-weight="400" text-anchor="start">2.08</text>
+<text x="403" y="101" fill="#147463" font-size="17" font-weight="400" text-anchor="end">2.04</text>
+<text x="66" y="153" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">江苏</text>
+<path d="M451.25 146L416 146" stroke="#527087" stroke-width="2.5" fill="none"/>
+<ellipse cx="451.25" cy="146" rx="6" ry="6" fill="white" stroke="#527087" stroke-width="2"/>
+<ellipse cx="416" cy="146" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="464.25" y="152" fill="#527087" font-size="17" font-weight="400" text-anchor="start">2.07</text>
+<text x="403" y="152" fill="#147463" font-size="17" font-weight="400" text-anchor="end">2.04</text>
+<text x="66" y="204" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">浙江</text>
+<path d="M204.5 197L169.25 197" stroke="#527087" stroke-width="2.5" fill="none"/>
+<ellipse cx="204.5" cy="197" rx="6" ry="6" fill="white" stroke="#527087" stroke-width="2"/>
+<ellipse cx="169.25" cy="197" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="217.5" y="203" fill="#527087" font-size="17" font-weight="400" text-anchor="start">1.86</text>
+<text x="156.25" y="203" fill="#147463" font-size="17" font-weight="400" text-anchor="end">1.83</text>
+<text x="66" y="255" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">安徽</text>
+<path d="M651 248L604 248" stroke="#527087" stroke-width="2.5" fill="none"/>
+<ellipse cx="651" cy="248" rx="6" ry="6" fill="white" stroke="#527087" stroke-width="2"/>
+<ellipse cx="604" cy="248" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="664" y="254" fill="#527087" font-size="17" font-weight="400" text-anchor="start">2.24</text>
+<text x="591" y="254" fill="#147463" font-size="17" font-weight="400" text-anchor="end">2.20</text>
+<text x="23" y="345" fill="#527087" font-size="17" font-weight="400" text-anchor="start">比值为城镇居民人均可支配收入除以农村居民人均可支配收入。各地均有所下降。</text>
+</g>
+</svg>

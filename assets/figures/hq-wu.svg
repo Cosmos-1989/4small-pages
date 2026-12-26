@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 354" role="img" aria-labelledby="t d"><title id="t">资料库首批木简的纪年分组</title><desc id="d">香港中文大学历史系资料库列嘉禾四年782枚，五年1269枚，未标年份90枚。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="420" y="39" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">《嘉禾吏民田家莂》所收木简及残片</text>
+<rect x="48" y="112" width="271.746" height="61" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="183.873" cy="143" rx="4" ry="4" fill="white" stroke="none" stroke-width="1"/>
+<path d="M183.87295656235403 173V209H183V228" stroke="#147463" stroke-width="1.5" fill="none"/>
+<text x="183" y="259" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">嘉禾四年</text>
+<text x="183" y="295" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">782 枚</text>
+<rect x="319.746" y="112" width="440.979" height="61" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="540.235" cy="143" rx="4" ry="4" fill="white" stroke="none" stroke-width="1"/>
+<path d="M540.2354040168145 173V209H493V228" stroke="#186599" stroke-width="1.5" fill="none"/>
+<text x="493" y="259" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">嘉禾五年</text>
+<text x="493" y="295" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">1269 枚</text>
+<rect x="760.725" y="112" width="31.2751" height="61" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="776.362" cy="143" rx="4" ry="4" fill="white" stroke="none" stroke-width="1"/>
+<path d="M776.3624474544605 173V209H703V228" stroke="#a9611e" stroke-width="1.5" fill="none"/>
+<text x="703" y="259" fill="#a9611e" font-size="20" font-weight="400" text-anchor="middle">未标年份</text>
+<text x="703" y="295" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">90 枚</text>
+<text x="420" y="340" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">合计 2141 枚</text>
+</g>
+</svg>

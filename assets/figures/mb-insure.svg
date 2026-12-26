@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 419" role="img" aria-labelledby="t d"><title id="t">不同账户的被保险存款合并计算</title><desc id="d">甲银行两个账户合计57万元，超过50万元限额7万元。另一家乙银行有18万元，按另一家投保机构计算。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="37" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">同一存款人在两家投保机构的存款</text>
+<text x="813" y="37" fill="#527087" font-size="18" font-weight="400" text-anchor="end">被保险存款本息　万元</text>
+<path d="M143 96L143 288" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="143" y="313" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M248.5 96L248.5 288" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="248.5" y="313" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<path d="M354 96L354 288" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="354" y="313" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">20</text>
+<path d="M459.5 96L459.5 288" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="459.5" y="313" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">30</text>
+<path d="M565 96L565 288" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="565" y="313" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">40</text>
+<path d="M670.5 96L670.5 288" stroke="#a9611e" stroke-width="1.5" fill="none" stroke-dasharray="6 4"/>
+<text x="670.5" y="313" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">50</text>
+<path d="M776 96L776 288" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="776" y="313" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">60</text>
+<text x="670.5" y="81" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">最高偿付限额</text>
+<text x="122" y="159" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">甲银行</text>
+<rect x="143" y="128" width="527.5" height="48" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="406.75" y="158" fill="white" font-size="18" font-weight="400" text-anchor="middle">合并后限额内为50</text>
+<rect x="670.5" y="128" width="73.85" height="48" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="707.425" y="158" fill="white" font-size="18" font-weight="400" text-anchor="middle">7</text>
+<text x="752.35" y="158" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">57</text>
+<text x="122" y="257" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">乙银行</text>
+<rect x="143" y="226" width="189.9" height="48" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="237.95" y="256" fill="#fff" font-size="18" font-weight="400" text-anchor="middle">账户三　18</text>
+<path d="M23 336L810 336" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<rect x="24" y="352" width="16" height="16" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="50" y="367" fill="#527087" font-size="18" font-weight="400" text-anchor="start">限额内合计数</text>
+<rect x="245" y="352" width="16" height="16" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="269" y="367" fill="#527087" font-size="18" font-weight="400" text-anchor="start">超过限额部分，依法从投保机构清算财产中受偿</text>
+<text x="24" y="400" fill="#527087" font-size="17" font-weight="400" text-anchor="start">甲银行两个账户的本息分别为32万元和25万元，按同一投保机构合并计算。</text>
+</g>
+</svg>

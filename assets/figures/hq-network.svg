@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 398" role="img" aria-labelledby="t d"><title id="t">多条通道连接不同节点</title><desc id="d">山口、水源、牧场和绿洲能够连接多段往来，商队未必全程通行。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="28" y="22" width="780" height="340" rx="7" fill="#f5f8f3" stroke="none" stroke-width="1"/>
+<path d="M35 82L117 33L220 103L300 37L356 127L457 46L524 122L611 50L801 154V23H35Z" stroke="none" stroke-width="0" fill="#dddcd3"/>
+<path d="M29 250L145 326L211 280L307 320L407 247L503 335L624 282L714 331L808 234V362H29Z" stroke="none" stroke-width="0" fill="#dddcd3"/>
+<text x="391" y="187" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">沙漠或高寒地带</text>
+<path d="M87 185Q119 101 215 121T388 86T514 112T648 143L741 178" stroke="#a9611e" stroke-width="2.1" fill="none" stroke-dasharray="7 6"/>
+<path d="M87 185Q158 258 247 241T408 247L550 275L648 143" stroke="#a9611e" stroke-width="2.1" fill="none" stroke-dasharray="7 6"/>
+<path d="M247 241L215 121" stroke="#a9611e" stroke-width="2.1" fill="none" stroke-dasharray="7 6"/>
+<path d="M514 112L550 275" stroke="#a9611e" stroke-width="2.1" fill="none" stroke-dasharray="7 6"/>
+<ellipse cx="87" cy="185" rx="8" ry="8" fill="#147463" stroke="#fff" stroke-width="2"/>
+<text x="77" y="239" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">西端城镇</text>
+<ellipse cx="215" cy="121" rx="8" ry="8" fill="#147463" stroke="#fff" stroke-width="2"/>
+<text x="215" y="98" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">绿洲</text>
+<ellipse cx="388" cy="86" rx="8" ry="8" fill="#147463" stroke="#fff" stroke-width="2"/>
+<text x="388" y="63" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">山口</text>
+<ellipse cx="514" cy="112" rx="8" ry="8" fill="#147463" stroke="#fff" stroke-width="2"/>
+<text x="514" y="89" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">水源</text>
+<ellipse cx="648" cy="143" rx="8" ry="8" fill="#147463" stroke="#fff" stroke-width="2"/>
+<text x="648" y="120" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">集市</text>
+<ellipse cx="741" cy="178" rx="8" ry="8" fill="#147463" stroke="#fff" stroke-width="2"/>
+<text x="741" y="213" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">东端城镇</text>
+<ellipse cx="247" cy="241" rx="8" ry="8" fill="#147463" stroke="#fff" stroke-width="2"/>
+<text x="247" y="276" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">驿置</text>
+<ellipse cx="408" cy="247" rx="8" ry="8" fill="#147463" stroke="#fff" stroke-width="2"/>
+<text x="408" y="282" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">河谷</text>
+<ellipse cx="550" cy="275" rx="8" ry="8" fill="#147463" stroke="#fff" stroke-width="2"/>
+<text x="550" y="310" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">牧场</text>
+<text x="416" y="392" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">虚线为可能的往来路径，节点不对应特定历史城址</text>
+</g>
+</svg>

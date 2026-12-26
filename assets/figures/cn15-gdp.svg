@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 560" role="img" aria-labelledby="t d"><title id="t">2015年国内生产总值（亿美元）</title><desc id="d">美国179470亿美元、中国108664亿美元、日本41233亿美元、德国33558亿美元、英国28488亿美元、法国24217亿美元、印度20735亿美元、意大利18148亿美元、巴西17747亿美元、加拿大15505亿美元。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="130" y="35" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">2015年国内生产总值（亿美元）</text>
+<path d="M130 64L130 497" stroke="#20354a" stroke-width="1.15" fill="none"/>
+<text x="130" y="532" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M291.5 64L291.5 497" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<text x="291.5" y="532" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">50000</text>
+<path d="M453 64L453 497" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<text x="453" y="532" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">100000</text>
+<path d="M614.5 64L614.5 497" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<text x="614.5" y="532" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">150000</text>
+<path d="M776 64L776 497" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<text x="776" y="532" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">200000</text>
+<text x="114" y="102" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">美国</text>
+<rect x="130" y="85" width="579.688" height="22" rx="1.1" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="721.688" y="102" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">179470</text>
+<text x="114" y="144" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">中国</text>
+<rect x="130" y="127" width="350.985" height="22" rx="1.1" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="492.985" y="144" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">108664</text>
+<text x="114" y="186" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">日本</text>
+<rect x="130" y="169" width="133.183" height="22" rx="1.1" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="275.183" y="186" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">41233</text>
+<text x="114" y="228" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">德国</text>
+<rect x="130" y="211" width="108.392" height="22" rx="1.1" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="250.392" y="228" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">33558</text>
+<text x="114" y="270" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">英国</text>
+<rect x="130" y="253" width="92.0162" height="22" rx="1.1" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="234.016" y="270" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">28488</text>
+<text x="114" y="312" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">法国</text>
+<rect x="130" y="295" width="78.2209" height="22" rx="1.1" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="220.221" y="312" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">24217</text>
+<text x="114" y="354" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">印度</text>
+<rect x="130" y="337" width="66.9741" height="22" rx="1.1" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="208.974" y="354" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">20735</text>
+<text x="114" y="396" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">意大利</text>
+<rect x="130" y="379" width="58.618" height="22" rx="1.1" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="200.618" y="396" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">18148</text>
+<text x="114" y="438" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">巴西</text>
+<rect x="130" y="421" width="57.3228" height="22" rx="1.1" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="199.323" y="438" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">17747</text>
+<text x="114" y="480" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">加拿大</text>
+<rect x="130" y="463" width="50.0812" height="22" rx="1.1" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="192.081" y="480" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">15505</text>
+<path d="M130 497L776 497" stroke="#20354a" stroke-width="1.5" fill="none"/>
+</g>
+</svg>

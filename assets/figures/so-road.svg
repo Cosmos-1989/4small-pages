@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 385" role="img" aria-labelledby="t d"><title id="t">道路改善与最短用时路径</title><desc id="d">甲到市场用时从七十分钟降为二十分钟，可使甲经市场到乙的总用时从一百二十分钟降为七十分钟。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="36" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">两地到中心市场的通行时间</text>
+<text x="214" y="83" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">改造前</text>
+<path d="M81 223L214 134" stroke="#527087" stroke-width="2.1" fill="none"/>
+<text x="115.5" y="163.5" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">70</text>
+<path d="M214 134L336 223" stroke="#527087" stroke-width="2.1" fill="none"/>
+<text x="312" y="163.5" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">50</text>
+<path d="M81 223L336 223" stroke="#527087" stroke-width="2.1" fill="none"/>
+<text x="208.5" y="254" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">80</text>
+<ellipse cx="81" cy="223" rx="20" ry="20" fill="white" stroke="#186599" stroke-width="1.8"/>
+<text x="81" y="229" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">甲</text>
+<ellipse cx="336" cy="223" rx="20" ry="20" fill="white" stroke="#186599" stroke-width="1.8"/>
+<text x="336" y="229" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">乙</text>
+<ellipse cx="214" cy="134" rx="20" ry="20" fill="white" stroke="#186599" stroke-width="1.8"/>
+<text x="214" y="140" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">市</text>
+<text x="214" y="298" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">甲到乙直达80分钟</text>
+<text x="625" y="83" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">改造后</text>
+<path d="M492 223L625 134" stroke="#147463" stroke-width="3.8" fill="none"/>
+<text x="526.5" y="163.5" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">20</text>
+<path d="M625 134L747 223" stroke="#527087" stroke-width="2.1" fill="none"/>
+<text x="723" y="163.5" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">50</text>
+<path d="M492 223L747 223" stroke="#527087" stroke-width="2.1" fill="none"/>
+<text x="619.5" y="254" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">80</text>
+<ellipse cx="492" cy="223" rx="20" ry="20" fill="white" stroke="#186599" stroke-width="1.8"/>
+<text x="492" y="229" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">甲</text>
+<ellipse cx="747" cy="223" rx="20" ry="20" fill="white" stroke="#186599" stroke-width="1.8"/>
+<text x="747" y="229" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">乙</text>
+<ellipse cx="625" cy="134" rx="20" ry="20" fill="white" stroke="#186599" stroke-width="1.8"/>
+<text x="625" y="140" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">市</text>
+<text x="625" y="298" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">甲经市场到乙70分钟</text>
+<path d="M421 75L421 311" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="24" y="358" fill="#527087" font-size="17" font-weight="400" text-anchor="start">圆为地点，“市”表示中心市场。连线数字为分钟。各段双向耗时相同，不计换乘。</text>
+</g>
+</svg>

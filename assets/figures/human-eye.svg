@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 478" role="img" aria-labelledby="t d"><title id="t">眼球的屈光结构及感光层</title><desc id="d">光线经过角膜、房水和瞳孔进入晶状体，再经玻璃体到达眼球后壁的视网膜。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><linearGradient id="cor" x2="1" y2="0"><stop offset="0.0" stop-color="#e4eef9"/><stop offset="0.5" stop-color="#fefefe"/><stop offset="1.0" stop-color="#acd0e0"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M527 243Q616 298 744 281L757 321Q614 336 513 277Z" stroke="#a9611e" stroke-width="2" fill="#ffdfac"/>
+<path d="M520 258Q612 315 749 297" stroke="#a9611e" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<ellipse cx="413" cy="236" rx="192" ry="192" fill="#deedf2" stroke="#527087" stroke-width="2"/>
+<ellipse cx="413" cy="236" rx="179" ry="179" fill="#87524e" stroke="#a43f3e" stroke-width="2"/>
+<ellipse cx="413" cy="236" rx="168" ry="168" fill="#ffe29a" stroke="#a9611e" stroke-width="1.3"/>
+<ellipse cx="413" cy="236" rx="157" ry="157" fill="#eaf7f8" stroke="none" stroke-width="1"/>
+<path d="M286 95Q134 234 286 377L308 349L308 125Z" stroke="#d4e7ef" stroke-width="1.3" fill="#eaf7f8"/>
+<path d="M282 96C185 153 184 323 282 375" stroke="#186599" stroke-width="8" fill="none"/>
+<path d="M282 96C185 153 184 323 282 375" stroke="#c5e6f4" stroke-width="4.5" fill="none"/>
+<g transform="translate(0,236) scale(1,-1)">
+<path d="M280 146L297 128L288 36L267 43L265 114Z" stroke="#147463" stroke-width="1.9" fill="#6fada0"/>
+<path d="M278 141L290 130L343 127Q326 92 301 94Z" stroke="#a43f3e" stroke-width="1.8" fill="#c88576"/>
+<path d="M300 100L292 82" stroke="#a9611e" stroke-width="1.55" fill="none"/>
+<path d="M306 100L298 82" stroke="#a9611e" stroke-width="1.55" fill="none"/>
+<path d="M312 100L304 82" stroke="#a9611e" stroke-width="1.55" fill="none"/>
+<path d="M318 100L310 82" stroke="#a9611e" stroke-width="1.55" fill="none"/>
+</g>
+<g transform="translate(0,236) scale(1,1)">
+<path d="M280 146L297 128L288 36L267 43L265 114Z" stroke="#147463" stroke-width="1.9" fill="#6fada0"/>
+<path d="M278 141L290 130L343 127Q326 92 301 94Z" stroke="#a43f3e" stroke-width="1.8" fill="#c88576"/>
+<path d="M300 100L292 82" stroke="#a9611e" stroke-width="1.55" fill="none"/>
+<path d="M306 100L298 82" stroke="#a9611e" stroke-width="1.55" fill="none"/>
+<path d="M312 100L304 82" stroke="#a9611e" stroke-width="1.55" fill="none"/>
+<path d="M318 100L310 82" stroke="#a9611e" stroke-width="1.55" fill="none"/>
+</g>
+<path d="M299 155Q248 236 299 317C350 301 351 176 299 155Z" stroke="#186599" stroke-width="2.25" fill="url(#cor)"/>
+<path d="M77 236L572 236" stroke="#527087" stroke-width="1.3" fill="none" stroke-dasharray="6 6"/>
+<text x="140" y="107.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">角膜</text>
+<path d="M150 100H175L223 184" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="223" cy="184" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="140" y="167.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">房水</text>
+<path d="M150 160H175L242 213" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="242" cy="213" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="140" y="220.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">瞳孔</text>
+<path d="M150 213H175L268 235" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="268" cy="235" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="140" y="312.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">虹膜</text>
+<path d="M150 305H175L276 288" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="276" cy="288" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="140" y="375.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">睫状体</text>
+<path d="M150 368H229L315 346" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="315" cy="346" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="140" y="431.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">悬韧带</text>
+<path d="M150 424H333L308 328" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="308" cy="328" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="678" y="58.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">巩膜</text>
+<path d="M668 51H625L526 86" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="526" cy="86" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="678" y="107.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">脉络膜</text>
+<path d="M668 100H625L555 138" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="555" cy="138" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="678" y="157.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">视网膜</text>
+<path d="M668 150H625L563 176" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="563" cy="176" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="678" y="218.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">玻璃体</text>
+<path d="M668 211H625L468 229" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="468" cy="229" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="678" y="391.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">视神经</text>
+<path d="M668 384H625L699 305" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="699" cy="305" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="423" y="367.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">晶状体</text>
+<path d="M413 360H380L318 259" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="318" cy="259" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="94" y="274" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">入射光</text>
+<path d="M63 249L125 249" stroke="#186599" stroke-width="2.3" fill="none" marker-end="url(#a186599)"/>
+</g>
+</svg>

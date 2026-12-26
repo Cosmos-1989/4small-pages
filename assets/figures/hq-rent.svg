@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 366" role="img" aria-labelledby="t d"><title id="t">汉初不同田租率的算例</title><desc id="d">同样的计租基数300份，十五税一为20份，三十税一为10份。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="419" y="40" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">同一户在两种田租税率下的负担（设例）</text>
+<rect x="164" y="100" width="600" height="50" rx="2" fill="#d1e8ed" stroke="none" stroke-width="1"/>
+<rect x="164" y="100" width="40" height="50" rx="2" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="128" y="132" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">十五税一</text>
+<text x="220" y="132" fill="#a9611e" font-size="20" font-weight="400" text-anchor="start">20 份田租</text>
+<text x="732" y="132" fill="#186599" font-size="20" font-weight="400" text-anchor="end">余 280 份</text>
+<rect x="164" y="192" width="600" height="50" rx="2" fill="#d1e8ed" stroke="none" stroke-width="1"/>
+<rect x="164" y="192" width="20" height="50" rx="2" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="128" y="224" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">三十税一</text>
+<text x="200" y="224" fill="#a9611e" font-size="20" font-weight="400" text-anchor="start">10 份田租</text>
+<text x="732" y="224" fill="#186599" font-size="20" font-weight="400" text-anchor="end">余 290 份</text>
+<path d="M165 76L763 76" stroke="#527087" stroke-width="1.7" fill="none" marker-end="url(#a527087)" marker-start="url(#a527087)"/>
+<text x="460" y="311" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">相同计租基数 300 份</text>
+</g>
+</svg>

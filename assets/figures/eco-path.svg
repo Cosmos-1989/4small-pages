@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 376" role="img" aria-labelledby="t d"><title id="t">陆地、水体与大气之间的联系</title><desc id="d">物质可随水沿地表进入河湖，也可经过大气输送和沉降到达较远的水域。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M63 272Q143 193 227 272V295H63Z" stroke="#a9611e" stroke-width="1.8" fill="#e2dbab"/>
+<path d="M111 260L111 195" stroke="#a9611e" stroke-width="7" fill="none"/>
+<ellipse cx="111" cy="177" rx="25" ry="45" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M158 260L158 175.5" stroke="#a9611e" stroke-width="7" fill="none"/>
+<ellipse cx="158" cy="157.5" rx="25" ry="64.5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M189 260L189 208" stroke="#a9611e" stroke-width="7" fill="none"/>
+<ellipse cx="189" cy="190" rx="25" ry="32" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="144" y="54" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">陆地</text>
+<rect x="338" y="184" width="190" height="113" rx="7" fill="#cce8f1" stroke="none" stroke-width="1"/>
+<path d="M338 182q24 -15 48 0t46 0t48 0t48 0" stroke="#186599" stroke-width="2" fill="none"/>
+<text x="433" y="263" fill="#186599" font-size="22" font-weight="400" text-anchor="middle">河流</text>
+<rect x="579" y="184" width="190" height="113" rx="7" fill="#cce8f1" stroke="none" stroke-width="1"/>
+<path d="M579 182q24 -15 48 0t46 0t48 0t48 0" stroke="#186599" stroke-width="2" fill="none"/>
+<text x="674" y="263" fill="#186599" font-size="22" font-weight="400" text-anchor="middle">湖泊或海洋</text>
+<path d="M220 249Q291 209 339 239" stroke="#186599" stroke-width="2.5" fill="none" marker-end="url(#a186599)"/>
+<path d="M530 226L572 226" stroke="#186599" stroke-width="2.5" fill="none" marker-end="url(#a186599)"/>
+<text x="293" y="199" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">径流</text>
+<path d="M178 103Q383 1 655 117" stroke="#527087" stroke-width="2.5" fill="none" marker-end="url(#a527087)" stroke-dasharray="8 6"/>
+<text x="424" y="40" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">大气输送</text>
+<path d="M677 168Q683 136 686 110" stroke="#147463" stroke-width="2.5" fill="none" marker-start="url(#a147463)"/>
+<text x="718" y="122" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">沉降</text>
+<text x="419" y="345" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">物质可以跨出局部系统，成为另一个系统的输入。</text>
+</g>
+</svg>

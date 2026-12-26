@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 417" role="img" aria-labelledby="t d"><title id="t">木活字的反字与印文</title><desc id="d">单个字模的字面左右反写。字模排好后经印刷左右颠倒，纸上得到山川、水田两列文字。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="150" y="49" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">单字字面</text>
+<text x="416" y="49" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">排成版面</text>
+<text x="683" y="49" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">纸上印文</text>
+<path d="M64 112h72l14 15h-72Z" stroke="#a9611e" stroke-width="1" fill="#f1ddbf"/>
+<path d="M64 112v72l14 15v-72Z" stroke="#a9611e" stroke-width="1" fill="#d4b380"/>
+<rect x="78" y="127" width="72" height="72" rx="2" fill="#f4e4c9" stroke="#a9611e" stroke-width="1.3"/>
+<text x="-114" y="181" fill="#20354a" font-size="52" font-weight="400" text-anchor="middle" transform="scale(-1,1)">山</text>
+<path d="M164 112h72l14 15h-72Z" stroke="#a9611e" stroke-width="1" fill="#f1ddbf"/>
+<path d="M164 112v72l14 15v-72Z" stroke="#a9611e" stroke-width="1" fill="#d4b380"/>
+<rect x="178" y="127" width="72" height="72" rx="2" fill="#f4e4c9" stroke="#a9611e" stroke-width="1.3"/>
+<text x="-214" y="181" fill="#20354a" font-size="52" font-weight="400" text-anchor="middle" transform="scale(-1,1)">水</text>
+<path d="M64 251h72l14 15h-72Z" stroke="#a9611e" stroke-width="1" fill="#f1ddbf"/>
+<path d="M64 251v72l14 15v-72Z" stroke="#a9611e" stroke-width="1" fill="#d4b380"/>
+<rect x="78" y="266" width="72" height="72" rx="2" fill="#f4e4c9" stroke="#a9611e" stroke-width="1.3"/>
+<text x="-114" y="320" fill="#20354a" font-size="52" font-weight="400" text-anchor="middle" transform="scale(-1,1)">田</text>
+<path d="M164 251h72l14 15h-72Z" stroke="#a9611e" stroke-width="1" fill="#f1ddbf"/>
+<path d="M164 251v72l14 15v-72Z" stroke="#a9611e" stroke-width="1" fill="#d4b380"/>
+<rect x="178" y="266" width="72" height="72" rx="2" fill="#f4e4c9" stroke="#a9611e" stroke-width="1.3"/>
+<text x="-214" y="320" fill="#20354a" font-size="52" font-weight="400" text-anchor="middle" transform="scale(-1,1)">川</text>
+<rect x="326" y="98" width="180" height="222" rx="2" fill="#d4b380" stroke="#a9611e" stroke-width="1.6"/>
+<rect x="586" y="82" width="194" height="260" rx="2" fill="#fffdfa" stroke="#bccbd4" stroke-width="1.6"/>
+<rect x="342" y="133" width="72" height="76" rx="0" fill="#f4e4c9" stroke="#a9611e" stroke-width="1.1"/>
+<text x="-378" y="187" fill="#20354a" font-size="54" font-weight="400" text-anchor="middle" transform="scale(-1,1)">山</text>
+<text x="721" y="187" fill="#20354a" font-size="54" font-weight="400" text-anchor="middle">山</text>
+<rect x="342" y="213" width="72" height="76" rx="0" fill="#f4e4c9" stroke="#a9611e" stroke-width="1.1"/>
+<text x="-378" y="267" fill="#20354a" font-size="54" font-weight="400" text-anchor="middle" transform="scale(-1,1)">川</text>
+<text x="721" y="267" fill="#20354a" font-size="54" font-weight="400" text-anchor="middle">川</text>
+<rect x="418" y="133" width="72" height="76" rx="0" fill="#f4e4c9" stroke="#a9611e" stroke-width="1.1"/>
+<text x="-454" y="187" fill="#20354a" font-size="54" font-weight="400" text-anchor="middle" transform="scale(-1,1)">水</text>
+<text x="645" y="187" fill="#20354a" font-size="54" font-weight="400" text-anchor="middle">水</text>
+<rect x="418" y="213" width="72" height="76" rx="0" fill="#f4e4c9" stroke="#a9611e" stroke-width="1.1"/>
+<text x="-454" y="267" fill="#20354a" font-size="54" font-weight="400" text-anchor="middle" transform="scale(-1,1)">田</text>
+<text x="645" y="267" fill="#20354a" font-size="54" font-weight="400" text-anchor="middle">田</text>
+<path d="M258 210L310 210" stroke="#527087" stroke-width="1.85" fill="none" marker-end="url(#a527087)"/>
+<path d="M519 210L570 210" stroke="#527087" stroke-width="1.85" fill="none" marker-end="url(#a527087)"/>
+<text x="153" y="389" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">木活字分刻</text>
+<text x="416" y="389" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">字面左右反写</text>
+<text x="683" y="389" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">自右向左读两列</text>
+</g>
+</svg>

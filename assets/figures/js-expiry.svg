@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 432" role="img" aria-labelledby="t d"><title id="t">诉讼时效中止与中断</title><desc id="d">三个独立例子。正常为三十六个月，中止事由消除后再经六个月，本例合计四十四个月。满二十四个月时中断，重新计算三年，本例合计六十个月。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="38" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">普通诉讼时效的中止与中断</text>
+<text x="810" y="38" fill="#527087" font-size="18" font-weight="400" text-anchor="end">距起算时点的月数</text>
+<path d="M134 82L134 335" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="134" y="75" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M266 82L266 335" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="266" y="75" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">12</text>
+<path d="M398 82L398 335" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="398" y="75" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">24</text>
+<path d="M464 82L464 335" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="464" y="75" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">30</text>
+<path d="M530 82L530 335" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="530" y="75" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">36</text>
+<path d="M618 82L618 335" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="618" y="75" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">44</text>
+<path d="M662 82L662 335" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="662" y="75" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">48</text>
+<path d="M794 82L794 335" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="794" y="75" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">60</text>
+<text x="118" y="128" fill="#20354a" font-size="19" font-weight="600" text-anchor="end">无变动</text>
+<rect x="134" y="113" width="396" height="18" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M530 107L530 137" stroke="#20354a" stroke-width="1.8" fill="none"/>
+<text x="542" y="129" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">满36个月</text>
+<text x="118" y="219" fill="#20354a" font-size="19" font-weight="600" text-anchor="end">中止</text>
+<rect x="134" y="204" width="352" height="18" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="486" y="204" width="66" height="18" rx="0" fill="#f2d7b4" stroke="none" stroke-width="1"/>
+<rect x="552" y="204" width="66" height="18" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M618 198L618 228" stroke="#20354a" stroke-width="1.8" fill="none"/>
+<text x="519" y="183" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">法定障碍持续</text>
+<text x="630" y="219" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">满44个月</text>
+<text x="560" y="248" fill="#a9611e" font-size="17" font-weight="400" text-anchor="start">消除后满6个月</text>
+<text x="118" y="308" fill="#20354a" font-size="19" font-weight="600" text-anchor="end">中断</text>
+<rect x="134" y="293" width="264" height="18" rx="0" fill="#a9c5d5" stroke="none" stroke-width="1"/>
+<rect x="398" y="293" width="396" height="18" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M794 287L794 317" stroke="#20354a" stroke-width="1.8" fill="none"/>
+<path d="M398 284L398 321" stroke="#20354a" stroke-width="1.8" fill="none"/>
+<text x="398" y="276" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">义务人同意履行</text>
+<text x="794" y="339" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">满60个月</text>
+<path d="M22 360L816 360" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="25" y="393" fill="#527087" font-size="18" font-weight="400" text-anchor="start">假设中止事由从满32个月持续到满38个月，中断事由发生在满24个月时。</text>
+</g>
+</svg>

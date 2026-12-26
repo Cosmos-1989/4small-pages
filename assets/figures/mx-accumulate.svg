@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 368" role="img" aria-labelledby="t d"><title id="t">一百单位剩余价值的去向</title><desc id="d">消费六十，积累四十。积累中三十二用于追加生产资料，八用于追加劳动力。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="23" y="37" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">剩余价值的分配与积累</text>
+<text x="810" y="37" fill="#527087" font-size="18" font-weight="400" text-anchor="end">以价值单位计</text>
+<text x="418" y="87" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">本期实现的剩余价值　100</text>
+<rect x="63" y="110" width="426" height="54" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="276" y="144" fill="white" font-size="20" font-weight="400" text-anchor="middle">资本所有者消费　60</text>
+<rect x="489" y="110" width="284" height="54" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="631" y="144" fill="white" font-size="20" font-weight="400" text-anchor="middle">积累　40</text>
+<path d="M489 164L489 241" stroke="#147463" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<path d="M773 164L773 241" stroke="#147463" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<text x="631" y="210" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">其中</text>
+<rect x="489" y="238" width="227.2" height="50" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="716.2" y="238" width="56.8" height="50" rx="0" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="602.6" y="270" fill="white" font-size="20" font-weight="400" text-anchor="middle">32</text>
+<text x="744.6" y="270" fill="white" font-size="20" font-weight="400" text-anchor="middle">8</text>
+<text x="356" y="265.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">追加不变资本</text>
+<path d="M366 259H416L492 259" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="492" cy="259" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M744.6 288L744.6 313" stroke="#735188" stroke-width="1.5" fill="none"/>
+<text x="744.6" y="339" fill="#735188" font-size="19" font-weight="400" text-anchor="middle">追加可变资本</text>
+<text x="60" y="339" fill="#527087" font-size="17" font-weight="400" text-anchor="start">各段长度按相同尺度绘制。</text>
+</g>
+</svg>

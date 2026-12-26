@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 397" role="img" aria-labelledby="t d"><title id="t">用性状检索五种植物</title><desc id="d">有种子的三种植物再按果实区分，无种子的两种植物再按维管组织区分。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M161 190H193V95H227" stroke="#527087" stroke-width="2.3" fill="none"/>
+<text x="239" y="102" fill="#147463" font-size="22" font-weight="600" text-anchor="start">有种子</text>
+<path d="M318 95H349V51H383" stroke="#527087" stroke-width="2.15" fill="none"/>
+<text x="397" y="58" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">种子包在果实中</text>
+<path d="M589 51L628 51" stroke="#186599" stroke-width="2.15" fill="none" marker-end="url(#a186599)"/>
+<text x="651" y="58" fill="#186599" font-size="21" font-weight="600" text-anchor="start">向日葵、玉米</text>
+<path d="M318 95H349V139H383" stroke="#527087" stroke-width="2.15" fill="none"/>
+<text x="397" y="146" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">种子裸露</text>
+<path d="M589 139L628 139" stroke="#186599" stroke-width="2.15" fill="none" marker-end="url(#a186599)"/>
+<text x="651" y="146" fill="#186599" font-size="21" font-weight="600" text-anchor="start">油松</text>
+<path d="M161 190H193V281H227" stroke="#527087" stroke-width="2.3" fill="none"/>
+<text x="239" y="288" fill="#147463" font-size="22" font-weight="600" text-anchor="start">无种子</text>
+<path d="M318 281H349V237H383" stroke="#527087" stroke-width="2.15" fill="none"/>
+<text x="397" y="244" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">有发达的输导组织</text>
+<path d="M589 237L628 237" stroke="#186599" stroke-width="2.15" fill="none" marker-end="url(#a186599)"/>
+<text x="651" y="244" fill="#186599" font-size="21" font-weight="600" text-anchor="start">肾蕨</text>
+<path d="M318 281H349V325H383" stroke="#527087" stroke-width="2.15" fill="none"/>
+<text x="397" y="332" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">无真正维管组织</text>
+<path d="M589 325L628 325" stroke="#186599" stroke-width="2.15" fill="none" marker-end="url(#a186599)"/>
+<text x="651" y="332" fill="#186599" font-size="21" font-weight="600" text-anchor="start">葫芦藓</text>
+<text x="38" y="198" fill="#147463" font-size="23" font-weight="600" text-anchor="start">五种植物</text>
+</g>
+</svg>

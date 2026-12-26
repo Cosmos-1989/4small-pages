@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" role="img" aria-labelledby="t d"><title id="t">贝宁的人类发展指数</title><desc id="d">健康、教育、收入分项依次约为0.628、0.396、0.550，综合为0.515。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="37" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">贝宁的人类发展指数</text>
+<text x="812" y="36" fill="#527087" font-size="17" font-weight="400" text-anchor="end">2023年　分项标准化指数</text>
+<path d="M170 74L170 292" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="170" y="320" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M280.2 74L280.2 292" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="280.2" y="320" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0.2</text>
+<path d="M390.4 74L390.4 292" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="390.4" y="320" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0.4</text>
+<path d="M500.6 74L500.6 292" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="500.6" y="320" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0.6</text>
+<path d="M610.8 74L610.8 292" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="610.8" y="320" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0.8</text>
+<path d="M721 74L721 292" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="721" y="320" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<text x="150" y="117" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">健康</text>
+<rect x="170" y="91" width="346.028" height="40" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="529.028" y="118" fill="#147463" font-size="19" font-weight="400" text-anchor="start">0.628</text>
+<text x="150" y="182" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">教育</text>
+<rect x="170" y="156" width="218.196" height="40" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="401.196" y="183" fill="#186599" font-size="19" font-weight="400" text-anchor="start">0.396</text>
+<text x="150" y="247" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">收入</text>
+<rect x="170" y="221" width="303.05" height="40" rx="0" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="486.05" y="248" fill="#735188" font-size="19" font-weight="400" text-anchor="start">0.550</text>
+<path d="M453.765 67L453.765 295" stroke="#20354a" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+<text x="466.765" y="71" fill="#20354a" font-size="17" font-weight="400" text-anchor="start">综合指数 0.515</text>
+<text x="27" y="372" fill="#527087" font-size="17" font-weight="400" text-anchor="start">虚线为三个分项的几何平均值。各数值均据联合国开发计划署技术说明，保留三位小数。</text>
+</g>
+</svg>

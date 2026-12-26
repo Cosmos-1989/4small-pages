@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" role="img" aria-labelledby="t d"><title id="t">发生率和强度的区别</title><desc id="d">两组均有三成人达到识别线，达到线的三人平均剥夺程度分别为百分之五十和百分之七十。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="23" y="35" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">贫困发生率相同的两种情形</text>
+<text x="46" y="139" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">甲</text>
+<rect x="82" y="101" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="82" y="140.6" width="43" height="26.4" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="103" y="92" fill="#147463" font-size="16" font-weight="400" text-anchor="middle">40%</text>
+<rect x="140" y="101" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="140" y="134" width="43" height="33" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="161" y="92" fill="#147463" font-size="16" font-weight="400" text-anchor="middle">50%</text>
+<rect x="198" y="101" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="198" y="127.4" width="43" height="39.6" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="219" y="92" fill="#147463" font-size="16" font-weight="400" text-anchor="middle">60%</text>
+<rect x="256" y="101" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="256" y="160.4" width="43" height="6.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<rect x="314" y="101" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="314" y="160.4" width="43" height="6.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<rect x="372" y="101" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="372" y="160.4" width="43" height="6.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<rect x="430" y="101" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="430" y="160.4" width="43" height="6.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<rect x="488" y="101" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="488" y="160.4" width="43" height="6.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<rect x="546" y="101" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="546" y="160.4" width="43" height="6.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<rect x="604" y="101" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="604" y="160.4" width="43" height="6.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<path d="M78 145L655 145" stroke="#20354a" stroke-width="1.3" fill="none" stroke-dasharray="6 4"/>
+<text x="734" y="117" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">平均强度</text>
+<text x="734" y="150" fill="#147463" font-size="22" font-weight="400" text-anchor="middle">50%</text>
+<text x="46" y="249" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">乙</text>
+<rect x="82" y="211" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="82" y="237.4" width="43" height="39.6" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="103" y="202" fill="#147463" font-size="16" font-weight="400" text-anchor="middle">60%</text>
+<rect x="140" y="211" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="140" y="230.8" width="43" height="46.2" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="161" y="202" fill="#147463" font-size="16" font-weight="400" text-anchor="middle">70%</text>
+<rect x="198" y="211" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="198" y="224.2" width="43" height="52.8" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="219" y="202" fill="#147463" font-size="16" font-weight="400" text-anchor="middle">80%</text>
+<rect x="256" y="211" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="256" y="270.4" width="43" height="6.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<rect x="314" y="211" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="314" y="270.4" width="43" height="6.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<rect x="372" y="211" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="372" y="270.4" width="43" height="6.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<rect x="430" y="211" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="430" y="270.4" width="43" height="6.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<rect x="488" y="211" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="488" y="270.4" width="43" height="6.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<rect x="546" y="211" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="546" y="270.4" width="43" height="6.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<rect x="604" y="211" width="43" height="66" rx="2" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.2"/>
+<rect x="604" y="270.4" width="43" height="6.6" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<path d="M78 255L655 255" stroke="#20354a" stroke-width="1.3" fill="none" stroke-dasharray="6 4"/>
+<text x="734" y="227" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">平均强度</text>
+<text x="734" y="260" fill="#147463" font-size="22" font-weight="400" text-anchor="middle">70%</text>
+<text x="23" y="316" fill="#527087" font-size="17" font-weight="400" text-anchor="start">每列表示一人，填色高度为加权剥夺得分。虚线为三分之一的识别线。</text>
+<text x="23" y="362" fill="#527087" font-size="17" font-weight="400" text-anchor="start">两组各有3人达到识别线。平均强度只在这3人中计算。</text>
+</g>
+</svg>

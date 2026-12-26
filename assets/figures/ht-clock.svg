@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" role="img" aria-labelledby="t d"><title id="t">水运仪象台枢轮的定斗复原原理</title><desc id="d">向右侧受水壶注水，绕枢轴的顺时针转矩增加。格叉让开后枢轮转动，由天锁等机构使枢轮再次停下。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="212" y="41" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">甲　水的重力产生转矩</text>
+<text x="625" y="41" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">乙　转动时机的控制</text>
+<path d="M427 60L427 398" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<ellipse cx="161" cy="226" rx="127" ry="127" fill="#fbf7ee" stroke="#916d46" stroke-width="6"/>
+<ellipse cx="161" cy="226" rx="116" ry="116" fill="white" stroke="#c29a71" stroke-width="2"/>
+<path d="M161 226L277 226" stroke="#ae8a61" stroke-width="4" fill="none"/>
+<path d="M161 226L261.459 284" stroke="#ae8a61" stroke-width="4" fill="none"/>
+<path d="M161 226L219 326.459" stroke="#ae8a61" stroke-width="4" fill="none"/>
+<path d="M161 226L161 342" stroke="#ae8a61" stroke-width="4" fill="none"/>
+<path d="M161 226L103 326.459" stroke="#ae8a61" stroke-width="4" fill="none"/>
+<path d="M161 226L60.5411 284" stroke="#ae8a61" stroke-width="4" fill="none"/>
+<path d="M161 226L45 226" stroke="#ae8a61" stroke-width="4" fill="none"/>
+<path d="M161 226L60.5411 168" stroke="#ae8a61" stroke-width="4" fill="none"/>
+<path d="M161 226L103 125.541" stroke="#ae8a61" stroke-width="4" fill="none"/>
+<path d="M161 226L161 110" stroke="#ae8a61" stroke-width="4" fill="none"/>
+<path d="M161 226L219 125.541" stroke="#ae8a61" stroke-width="4" fill="none"/>
+<path d="M161 226L261.459 168" stroke="#ae8a61" stroke-width="4" fill="none"/>
+<ellipse cx="161" cy="226" rx="11" ry="11" fill="#bf9572" stroke="#20354a" stroke-width="2"/>
+<text x="43" y="88.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">枢轴</text>
+<path d="M53 82H78L161 226" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="161" cy="226" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M112 161A82 82 0 0 1 236 201" stroke="#a9611e" stroke-width="2.6" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M380 93H309V162" stroke="#527087" stroke-width="12" fill="none"/>
+<path d="M309 162L309 230" stroke="#3e9fd3" stroke-width="4" fill="none"/>
+<path d="M309 177L309 193" stroke="#186599" stroke-width="1.8" fill="none" marker-end="url(#a186599)"/>
+<rect x="287" y="227" width="50" height="19" rx="0" fill="#a9dcee" stroke="none" stroke-width="1"/>
+<path d="M287 208v39h50v-39" stroke="#20354a" stroke-width="2.8" fill="none"/>
+<path d="M316 241L316 318" stroke="#186599" stroke-width="2.8" fill="none" marker-end="url(#a186599)"/>
+<text x="340" y="348" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">水的重力</text>
+<text x="364" y="139" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">注水</text>
+<text x="357" y="198.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">受水壶</text>
+<path d="M347 192H345L335 216" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="335" cy="216" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M288 249h81l-17 7h-60Z" stroke="#a9611e" stroke-width="2" fill="#e7c190"/>
+<ellipse cx="365" cy="252" rx="5" ry="5" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="376" y="302.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">格叉</text>
+<path d="M366 296H367L355 253" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="355" cy="253" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="211" y="397" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">图中只画出正在注水的受水壶</text>
+<ellipse cx="487" cy="91" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M487 104L487 186" stroke="#527087" stroke-width="1.6" fill="none" marker-end="url(#a527087)"/>
+<text x="520" y="98" fill="#147463" font-size="21" font-weight="600" text-anchor="start">停驻</text>
+<text x="520" y="132" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">格叉挡住枢轮，水继续流入</text>
+<ellipse cx="487" cy="204" rx="6" ry="6" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M487 217L487 299" stroke="#527087" stroke-width="1.6" fill="none" marker-end="url(#a527087)"/>
+<text x="520" y="211" fill="#186599" font-size="21" font-weight="600" text-anchor="start">放行</text>
+<text x="520" y="245" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">受力增至阈值，格叉让开</text>
+<ellipse cx="487" cy="317" rx="6" ry="6" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="520" y="324" fill="#a9611e" font-size="21" font-weight="600" text-anchor="start">复止</text>
+<text x="520" y="358" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">天锁等配合，使枢轮再次停下</text>
+</g>
+</svg>

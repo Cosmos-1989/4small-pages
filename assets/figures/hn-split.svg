@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 433" role="img" aria-labelledby="t d"><title id="t">1927年国民党清党与分共</title><desc id="d">上海与武汉在不同时间发生清党与分共，南京国民政府成立在四一二事件之后。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="145" y="40" fill="#147463" font-size="21" font-weight="600" text-anchor="middle">上海与南京</text>
+<text x="685" y="40" fill="#186599" font-size="21" font-weight="600" text-anchor="middle">武汉</text>
+<path d="M60 85L60 300" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M505 85L505 300" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<ellipse cx="60" cy="97" rx="5.5" ry="5.5" fill="#147463" stroke="white" stroke-width="1.3"/>
+<text x="78" y="90" fill="#147463" font-size="21" font-weight="600" text-anchor="start">3月21日</text>
+<text x="78" y="119" fill="#527087" font-size="18" font-weight="400" text-anchor="start">工人第三次武装起义</text>
+<ellipse cx="60" cy="196" rx="5.5" ry="5.5" fill="#147463" stroke="white" stroke-width="1.3"/>
+<text x="78" y="189" fill="#147463" font-size="21" font-weight="600" text-anchor="start">4月12日</text>
+<text x="78" y="218" fill="#527087" font-size="18" font-weight="400" text-anchor="start">蒋介石在上海发动清党</text>
+<ellipse cx="60" cy="286" rx="5.5" ry="5.5" fill="#147463" stroke="white" stroke-width="1.3"/>
+<text x="78" y="279" fill="#147463" font-size="21" font-weight="600" text-anchor="start">4月18日</text>
+<text x="78" y="308" fill="#527087" font-size="18" font-weight="400" text-anchor="start">南京国民政府成立</text>
+<ellipse cx="505" cy="97" rx="5.5" ry="5.5" fill="#186599" stroke="white" stroke-width="1.3"/>
+<text x="523" y="90" fill="#186599" font-size="21" font-weight="600" text-anchor="start">1927年春</text>
+<text x="523" y="119" fill="#527087" font-size="18" font-weight="400" text-anchor="start">武汉方面仍维持国共合作</text>
+<ellipse cx="505" cy="286" rx="5.5" ry="5.5" fill="#186599" stroke="white" stroke-width="1.3"/>
+<text x="523" y="279" fill="#186599" font-size="21" font-weight="600" text-anchor="start">7月15日</text>
+<text x="523" y="308" fill="#527087" font-size="18" font-weight="400" text-anchor="start">武汉方面决定分共</text>
+<path d="M200 325V356H645V326M420 356V384" stroke="#527087" stroke-width="1.85" fill="none" marker-end="url(#a527087)"/>
+<text x="420" y="411" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">第一次国共合作破裂</text>
+</g>
+</svg>

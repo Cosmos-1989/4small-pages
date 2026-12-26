@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 858 480" role="img" aria-labelledby="t d"><title id="t">潜水含水层和承压含水层</title><desc id="d">浅井测得潜水位，深井穿过弱透水层，测得承压含水层的水头。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="rock" x2="0" y2="1"><stop offset="0.0" stop-color="#d6cec6"/><stop offset="1.0" stop-color="#9f9692"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop offset="0.0" stop-color="#d5eef5"/><stop offset="1.0" stop-color="#81bdd3"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M39 406V101Q113 90 226 156T498 194T822 217V406Z" stroke="none" stroke-width="1" fill="#eee5d5"/>
+<path d="M39 168Q120 151 232 191T506 224T822 256V406H39Z" stroke="none" stroke-width="1" fill="url(#water)"/>
+<path d="M39 243Q225 242 425 275T822 311V341Q660 346 420 301T39 273Z" stroke="#b98e5d" stroke-width="1.5" fill="#dabe8e"/>
+<path d="M39 343Q189 326 407 365Q622 405 822 380V406H39Z" stroke="none" stroke-width="1" fill="url(#rock)"/>
+<path d="M39 101Q113 90 226 156T498 194T822 217" stroke="#147463" stroke-width="3.4" fill="none"/>
+<path d="M39 168Q120 151 232 191T506 224T822 256" stroke="#186599" stroke-width="2.5" fill="none" stroke-dasharray="8 5"/>
+<path d="M470 161L823 187" stroke="#735188" stroke-width="2" fill="none" stroke-dasharray="10 6"/>
+<rect x="272" y="55" width="24" height="190" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<rect x="274" y="207" width="20" height="38" rx="0" fill="#65b1cf" stroke="none" stroke-width="1"/>
+<path d="M272 55L272 222" stroke="#20354a" stroke-width="2.1" fill="none"/>
+<path d="M272 222L272 245" stroke="#20354a" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+<path d="M296 55L296 222" stroke="#20354a" stroke-width="2.1" fill="none"/>
+<path d="M296 222L296 245" stroke="#20354a" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+<path d="M274 207L294 207" stroke="#186599" stroke-width="2" fill="none"/>
+<path d="M272 245L296 245" stroke="#20354a" stroke-width="2" fill="none"/>
+<rect x="648" y="55" width="24" height="318" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<rect x="650" y="175" width="20" height="198" rx="0" fill="#65b1cf" stroke="none" stroke-width="1"/>
+<path d="M648 55L648 350" stroke="#20354a" stroke-width="2.1" fill="none"/>
+<path d="M648 350L648 373" stroke="#20354a" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+<path d="M672 55L672 350" stroke="#20354a" stroke-width="2.1" fill="none"/>
+<path d="M672 350L672 373" stroke="#20354a" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+<path d="M650 175L670 175" stroke="#186599" stroke-width="2" fill="none"/>
+<path d="M648 373L672 373" stroke="#20354a" stroke-width="2" fill="none"/>
+<path d="M100 38L88 78" stroke="#186599" stroke-width="2.7" fill="none" marker-end="url(#a186599)"/>
+<path d="M140 38L128 78" stroke="#186599" stroke-width="2.7" fill="none" marker-end="url(#a186599)"/>
+<path d="M180 38L168 78" stroke="#186599" stroke-width="2.7" fill="none" marker-end="url(#a186599)"/>
+<text x="282" y="34" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">浅井</text>
+<text x="663" y="34" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">深井</text>
+<text x="412" y="144" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">非饱和带</text>
+<text x="113" y="221" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">潜水含水层</text>
+<text x="419" y="294" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">弱透水层</text>
+<text x="205" y="317" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">承压含水层</text>
+<text x="143" y="386" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">低渗透基底</text>
+<text x="743" y="90.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">测压水位</text>
+<path d="M733 84H713L700 178" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="700" cy="178" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="544" y="97.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">潜水面</text>
+<path d="M554 91H564L529 226" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="529" cy="226" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M339 232l85 9" stroke="#186599" stroke-width="2.2" fill="none" marker-end="url(#a186599)"/>
+<path d="M416 333l125 19" stroke="#186599" stroke-width="2.2" fill="none" marker-end="url(#a186599)"/>
+<text x="424" y="451" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">深井只在下部含水层进水，井中水位可高于该层顶面</text>
+</g>
+</svg>

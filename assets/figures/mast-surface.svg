@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 426" role="img" aria-labelledby="t d"><title id="t">速发型过敏反应中的肥大细胞</title><desc id="d">再次接触时，多价变应原同时结合多个附着在受体上的特异性抗体，使受体聚集并触发肥大细胞释放介质。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(0,0)">
+<text x="214" y="35" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">致敏后</text>
+<path d="M23 336V248 Q215 183 411 248V336Z" stroke="none" stroke-width="0" fill="#f1ecf6"/>
+<path d="M23 248 Q215 183 411 248" stroke="#735188" stroke-width="4" fill="none"/>
+<path d="M23 255 Q215 190 411 255" stroke="#735188" stroke-width="1.6" fill="none"/>
+<rect x="94.5" y="206" width="7" height="46" rx="3" fill="#a692bd" stroke="#735188" stroke-width="1.5"/>
+<rect x="106.5" y="206" width="7" height="46" rx="3" fill="#a692bd" stroke="#735188" stroke-width="1.5"/>
+<path d="M88 189L104 210L120 189" stroke="#735188" stroke-width="7" fill="none"/>
+<path d="M104 192V152M68 112L104 152L140 112" stroke="#186599" stroke-width="10" fill="none"/>
+<path d="M58 122L87 153M150 122L121 153" stroke="#147463" stroke-width="7.5" fill="none"/>
+<rect x="236.5" y="206" width="7" height="46" rx="3" fill="#a692bd" stroke="#735188" stroke-width="1.5"/>
+<rect x="248.5" y="206" width="7" height="46" rx="3" fill="#a692bd" stroke="#735188" stroke-width="1.5"/>
+<path d="M230 189L246 210L262 189" stroke="#735188" stroke-width="7" fill="none"/>
+<path d="M246 192V152M210 112L246 152L282 112" stroke="#186599" stroke-width="10" fill="none"/>
+<path d="M200 122L229 153M292 122L263 153" stroke="#147463" stroke-width="7.5" fill="none"/>
+<text x="316" y="104.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">抗体</text>
+<path d="M306 97H298L265 131" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="265" cy="131" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="316" y="199.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">受体</text>
+<path d="M306 192H303L256 200" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="256" cy="200" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<ellipse cx="69" cy="286" rx="24" ry="24" fill="#fff9ee" stroke="#a9611e" stroke-width="1.7"/>
+<ellipse cx="58" cy="289" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="81" cy="287" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="72" cy="274" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="66" cy="297" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="69" cy="286" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="171" cy="297" rx="24" ry="24" fill="#fff9ee" stroke="#a9611e" stroke-width="1.7"/>
+<ellipse cx="160" cy="300" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="183" cy="298" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="174" cy="285" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="168" cy="308" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="171" cy="297" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="274" cy="282" rx="24" ry="24" fill="#fff9ee" stroke="#a9611e" stroke-width="1.7"/>
+<ellipse cx="263" cy="285" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="286" cy="283" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="277" cy="270" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="271" cy="293" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="274" cy="282" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="350" cy="292" rx="24" ry="24" fill="#fff9ee" stroke="#a9611e" stroke-width="1.7"/>
+<ellipse cx="339" cy="295" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="362" cy="293" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="353" cy="280" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="347" cy="303" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="350" cy="292" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="220" y="374" fill="#527087" font-size="21" font-weight="400" text-anchor="middle">肥大细胞内储有组胺等物质</text>
+</g>
+<g transform="translate(437,0)">
+<text x="214" y="35" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">再次接触相应变应原</text>
+<path d="M23 336V248 Q215 183 411 248V336Z" stroke="none" stroke-width="0" fill="#f1ecf6"/>
+<path d="M23 248 Q215 183 411 248" stroke="#735188" stroke-width="4" fill="none"/>
+<path d="M23 255 Q215 190 411 255" stroke="#735188" stroke-width="1.6" fill="none"/>
+<rect x="114.5" y="206" width="7" height="46" rx="3" fill="#a692bd" stroke="#735188" stroke-width="1.5"/>
+<rect x="126.5" y="206" width="7" height="46" rx="3" fill="#a692bd" stroke="#735188" stroke-width="1.5"/>
+<path d="M108 189L124 210L140 189" stroke="#735188" stroke-width="7" fill="none"/>
+<path d="M124 192V152M88 112L124 152L160 112" stroke="#186599" stroke-width="10" fill="none"/>
+<path d="M78 122L107 153M170 122L141 153" stroke="#147463" stroke-width="7.5" fill="none"/>
+<rect x="204.5" y="206" width="7" height="46" rx="3" fill="#a692bd" stroke="#735188" stroke-width="1.5"/>
+<rect x="216.5" y="206" width="7" height="46" rx="3" fill="#a692bd" stroke="#735188" stroke-width="1.5"/>
+<path d="M198 189L214 210L230 189" stroke="#735188" stroke-width="7" fill="none"/>
+<path d="M214 192V152M178 112L214 152L250 112" stroke="#186599" stroke-width="10" fill="none"/>
+<path d="M168 122L197 153M260 122L231 153" stroke="#147463" stroke-width="7.5" fill="none"/>
+<path d="M153 107Q140 97 151 87Q149 79 165 80Q180 70 186 83Q202 88 191 105L182 112L170 102L160 113Z" stroke="#a9611e" stroke-width="2.5" fill="#f6ce99"/>
+<text x="267" y="98.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">变应原</text>
+<path d="M257 91H257L183 90" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="183" cy="90" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M170 239L170 268" stroke="#a9611e" stroke-width="2.5" fill="none" marker-end="url(#aa9611e)"/>
+<ellipse cx="69" cy="286" rx="24" ry="24" fill="#fff9ee" stroke="#a9611e" stroke-width="1.7"/>
+<ellipse cx="58" cy="289" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="81" cy="287" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="72" cy="274" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="66" cy="297" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="69" cy="286" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="171" cy="297" rx="24" ry="24" fill="#fff9ee" stroke="#a9611e" stroke-width="1.7"/>
+<ellipse cx="160" cy="300" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="183" cy="298" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="174" cy="285" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="168" cy="308" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="171" cy="297" rx="3.7" ry="3.7" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M289 221 L338 227 L319 268L292 257Z" stroke="none" stroke-width="0" fill="white"/>
+<path d="M288 221Q295 219 294 236C287 273 338 270 327 241Q323 225 338 227" stroke="#735188" stroke-width="3" fill="white"/>
+<path d="M213 302Q246 308 285 259" stroke="#a9611e" stroke-width="2.5" fill="none" marker-end="url(#aa9611e)"/>
+<ellipse cx="313" cy="229" rx="4" ry="4" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="303" cy="245" rx="4" ry="4" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="321" cy="215" rx="4" ry="4" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="304" cy="206" rx="4" ry="4" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="326" cy="193" rx="4" ry="4" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="295" cy="189" rx="4" ry="4" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="311" cy="165" rx="4" ry="4" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="346" cy="176" rx="4" ry="4" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="330" cy="148" rx="4" ry="4" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="220" y="374" fill="#527087" font-size="21" font-weight="400" text-anchor="middle">细胞活化，释放部分颗粒内容物</text>
+</g>
+<path d="M435 62L435 360" stroke="#dce6ec" stroke-width="1.7" fill="none"/>
+</g>
+</svg>

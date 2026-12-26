@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 367" role="img" aria-labelledby="t d"><title id="t">年度政府信息公开申请的来源和处理去向</title><desc id="d">新收568件加上年结转25件等于593件。办理558件加下年继续办理35件也是593件。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="37" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">教育部政府信息公开申请　2025年</text>
+<text x="812" y="37" fill="#527087" font-size="18" font-weight="400" text-anchor="end">单位　件</text>
+<text x="125" y="126" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">本年待办</text>
+<rect x="149" y="92" width="568" height="54" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="717" y="92" width="25" height="54" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="399" y="126" fill="white" font-size="19" font-weight="400" text-anchor="middle">新收568</text>
+<text x="801" y="126" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">593</text>
+<path d="M729.5 119V65H692.5" stroke="#a9611e" stroke-width="1.6" fill="none"/>
+<text x="685.5" y="72" fill="#a9611e" font-size="18" font-weight="400" text-anchor="end">上年结转25</text>
+<text x="125" y="231" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">处理去向</text>
+<rect x="149" y="197" width="558" height="54" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="707" y="197" width="35" height="54" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="399" y="231" fill="white" font-size="19" font-weight="400" text-anchor="middle">年内办理558</text>
+<text x="801" y="231" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">593</text>
+<path d="M724.5 224V276H687.5" stroke="#a9611e" stroke-width="1.6" fill="none"/>
+<text x="680.5" y="283" fill="#a9611e" font-size="18" font-weight="400" text-anchor="end">转入下年35</text>
+<path d="M25 301L815 301" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="25" y="341" fill="#527087" font-size="17" font-weight="400" text-anchor="start">图中两行对应同一批申请。年内办理含予以公开、部分公开及其他处理结果。</text>
+</g>
+</svg>

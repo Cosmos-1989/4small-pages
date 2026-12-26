@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 419" role="img" aria-labelledby="t d"><title id="t">全国居民人均可支配收入的来源</title><desc id="d">工资、经营、财产、转移四项收入依次为24555、7252、3490和8080元。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="24" y="35" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">全国居民人均可支配收入的来源</text>
+<text x="811" y="35" fill="#527087" font-size="17" font-weight="400" text-anchor="end">2025年　元／人</text>
+<path d="M176 64L176 318" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="176" y="343" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<path d="M286.8 64L286.8 318" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="286.8" y="343" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">5000</text>
+<path d="M397.6 64L397.6 318" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="397.6" y="343" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">10000</text>
+<path d="M508.4 64L508.4 318" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="508.4" y="343" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">15000</text>
+<path d="M619.2 64L619.2 318" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="619.2" y="343" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">20000</text>
+<path d="M730 64L730 318" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="730" y="343" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">25000</text>
+<text x="154" y="105" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">工资性收入</text>
+<rect x="176" y="81" width="544.139" height="34" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="730.139" y="105" fill="#147463" font-size="17" font-weight="400" text-anchor="start">24 555</text>
+<text x="154" y="163" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">经营净收入</text>
+<rect x="176" y="139" width="160.704" height="34" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="346.704" y="163" fill="#186599" font-size="17" font-weight="400" text-anchor="start">7 252</text>
+<text x="154" y="221" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">财产净收入</text>
+<rect x="176" y="197" width="77.3384" height="34" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="263.338" y="221" fill="#147463" font-size="17" font-weight="400" text-anchor="start">3 490</text>
+<text x="154" y="279" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">转移净收入</text>
+<rect x="176" y="255" width="179.053" height="34" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="365.053" y="279" fill="#186599" font-size="17" font-weight="400" text-anchor="start">8 080</text>
+<text x="24" y="393" fill="#527087" font-size="17" font-weight="400" text-anchor="start">四项合计43 377元。经营净收入已扣除经营费用、生产性固定资产折旧和生产税。</text>
+</g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 874 362" role="img" aria-labelledby="t d"><title id="t">黑河流域上中下游的水分联系</title><desc id="d">黑河水由祁连山区流向中游灌区，下游河岸林与尾闾湖泊依赖径流和地下水。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="relief" x2="0" y2="1"><stop offset="0.0" stop-color="#d8e0de"/><stop offset="0.5" stop-color="#ede0be"/><stop offset="1.0" stop-color="#d7b381"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M10 164L54 92 80 119 119 49 151 96 193 68 246 151 278 170 304 210Q367 233 490 233T703 247L863 247V317H10Z" stroke="#997954" stroke-width="1.8" fill="url(#relief)"/>
+<path d="M87 109L119 49 152 97 143 93 132 98 115 78 110 95 103 92Z" stroke="none" stroke-width="0" fill="white"/>
+<path d="M54 92L80 119M86 106L119 49 151 96 193 68 244 150" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M120 83Q151 140 182 150T221 178Q303 255 400 265C515 300 640 277 759 285" stroke="#186599" stroke-width="5" fill="none"/>
+<path d="M310 239Q377 251 445 244T560 259" stroke="#147463" stroke-width="3" fill="none" marker-end="url(#a147463)"/>
+<path d="M763 268C710 269 697 290 746 294S836 276 797 275Q779 273 763 268Z" stroke="#186599" stroke-width="1.4" fill="#addbec"/>
+<rect x="402" y="211" width="30" height="23" rx="1" fill="#ccdcb2" stroke="#147463" stroke-width="1.1"/>
+<path d="M407 231L419 220" stroke="#147463" stroke-width="1" fill="none"/>
+<rect x="437" y="212.4" width="30" height="23" rx="1" fill="#ccdcb2" stroke="#147463" stroke-width="1.1"/>
+<path d="M442 232.4L454 221.4" stroke="#147463" stroke-width="1" fill="none"/>
+<rect x="472" y="213.8" width="30" height="23" rx="1" fill="#ccdcb2" stroke="#147463" stroke-width="1.1"/>
+<path d="M477 233.8L489 222.8" stroke="#147463" stroke-width="1" fill="none"/>
+<rect x="507" y="215.2" width="30" height="23" rx="1" fill="#ccdcb2" stroke="#147463" stroke-width="1.1"/>
+<path d="M512 235.2L524 224.2" stroke="#147463" stroke-width="1" fill="none"/>
+<path d="M653 267L653 245" stroke="#a9611e" stroke-width="3" fill="none"/>
+<ellipse cx="653" cy="239" rx="9" ry="15" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M670 267L670 245" stroke="#a9611e" stroke-width="3" fill="none"/>
+<ellipse cx="670" cy="239" rx="9" ry="15" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M684 267L684 245" stroke="#a9611e" stroke-width="3" fill="none"/>
+<ellipse cx="684" cy="239" rx="9" ry="15" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M248 199L280 219" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M421 270L454 276" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M585 282L637 282" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M705 283L734 283" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)"/>
+<text x="113" y="164.37" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">冰雪融水</text>
+<text x="113" y="193.63" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">与降水</text>
+<text x="311" y="119" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">出山口</text>
+<text x="467" y="81" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">灌溉绿洲</text>
+<text x="664" y="146" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">河岸林</text>
+<text x="780" y="216" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">尾闾湖泊</text>
+<path d="M311 126L290 211" stroke="#527087" stroke-width="1.4" fill="none"/>
+<ellipse cx="290" cy="211" rx="2" ry="2" fill="#527087" stroke="none" stroke-width="1"/>
+<path d="M664 160L664 212" stroke="#527087" stroke-width="1.4" fill="none"/>
+<ellipse cx="664" cy="212" rx="2" ry="2" fill="#527087" stroke="none" stroke-width="1"/>
+<path d="M777 223L777 257" stroke="#527087" stroke-width="1.4" fill="none"/>
+<ellipse cx="777" cy="257" rx="2" ry="2" fill="#527087" stroke="none" stroke-width="1"/>
+<path d="M422 193L422 152" stroke="#147463" stroke-width="1.9" fill="none" marker-end="url(#a147463)"/>
+<path d="M515 193L515 152" stroke="#147463" stroke-width="1.9" fill="none" marker-end="url(#a147463)"/>
+<text x="467" y="139" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">蒸散</text>
+<text x="186" y="350" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">上游产流区</text>
+<text x="463" y="350" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">中游用水区</text>
+<text x="732" y="350" fill="#a9611e" font-size="21" font-weight="400" text-anchor="middle">下游受水区</text>
+</g>
+</svg>

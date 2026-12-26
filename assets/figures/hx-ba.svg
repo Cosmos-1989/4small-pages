@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 250" role="img" aria-labelledby="t d"><title id="t">齐、晋、楚争夺盟主地位的几个节点</title><desc id="d">从齐桓公葵丘会盟到晋文公城濮获胜、楚庄王邲之战获胜，优势在变化。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="194" cy="55" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="61.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">前651年</text>
+<text x="225" y="62.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">葵丘会盟</text>
+<text x="445" y="61.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">齐桓公召集诸侯，周王派员参加</text>
+<path d="M194 55L194 125" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="194" cy="125" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="131.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">前632年</text>
+<text x="225" y="132.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">城濮之战与践土之盟</text>
+<text x="445" y="131.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">晋胜楚，晋文公巩固盟主地位</text>
+<path d="M222 90L810 90" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M194 125L194 195" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="194" cy="195" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="201.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">前597年</text>
+<text x="225" y="202.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">邲之战</text>
+<text x="445" y="201.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">楚胜晋，中原力量对比再变</text>
+<path d="M222 160L810 160" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+</g>
+</svg>

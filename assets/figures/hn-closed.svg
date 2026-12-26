@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 280" role="img" aria-labelledby="t d"><title id="t">十七世纪欧洲的海洋权利之争</title><desc id="d">格劳秀斯为通航和贸易自由辩护，塞尔登为国家管辖部分海域提出论证。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="20" width="792" height="58" rx="2" fill="#ecf5f8" stroke="none" stroke-width="1"/>
+<text x="120" y="56.48" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">著作</text>
+<text x="365" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">争议焦点</text>
+<text x="665" y="56.48" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">主要论点</text>
+<path d="M25 78L815 78" stroke="#147463" stroke-width="1.45" fill="none"/>
+<text x="120" y="116.5" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">《海洋自由论》</text>
+<text x="120" y="143.1" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">1609年</text>
+<text x="365" y="116.5" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">葡萄牙能否垄断</text>
+<text x="365" y="143.1" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">通往亚洲的贸易</text>
+<text x="665" y="116.5" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">海洋供共同使用，</text>
+<text x="665" y="143.1" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">通航不应为一国独占</text>
+<path d="M25 168L815 168" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="120" y="206.5" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">《闭海论》</text>
+<text x="120" y="233.1" fill="#147463" font-size="20" font-weight="600" text-anchor="middle">1635年</text>
+<text x="365" y="206.5" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">国家可否管辖</text>
+<text x="365" y="233.1" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">邻近海域与渔业</text>
+<text x="665" y="206.5" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">海域能够成为</text>
+<text x="665" y="233.1" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">国家管辖的对象</text>
+<path d="M215 31L215 258" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M515 31L515 258" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M25 258L815 258" stroke="#527087" stroke-width="1.5" fill="none"/>
+</g>
+</svg>

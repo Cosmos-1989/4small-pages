@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 439" role="img" aria-labelledby="t d"><title id="t">重复序列与组装间隔</title><desc id="d">中间的观测只含两份重复，无法定出位置。跨越区段的长读段能区分三次重复。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="159" y="64" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">待确定的间隔</text>
+<rect x="190" y="38" width="152" height="36" rx="4" fill="#186599" stroke="#186599" stroke-width="1"/>
+<text x="266" y="63" fill="white" font-size="20" font-weight="400" text-anchor="middle">左侧序列</text>
+<rect x="350" y="38" width="289" height="36" rx="5" fill="white" stroke="#527087" stroke-width="1.65" stroke-dasharray="6 5"/>
+<text x="494.5" y="63" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">？</text>
+<rect x="645" y="38" width="156" height="36" rx="4" fill="#147463" stroke="#147463" stroke-width="1"/>
+<text x="723" y="63" fill="white" font-size="20" font-weight="400" text-anchor="middle">右侧序列</text>
+<text x="159" y="165" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">可能位置一</text>
+<rect x="349" y="139" width="91" height="36" rx="4" fill="#a9611e" stroke="#a9611e" stroke-width="1"/>
+<text x="394.5" y="164" fill="white" font-size="20" font-weight="400" text-anchor="middle">重复</text>
+<rect x="448" y="139" width="91" height="36" rx="4" fill="#a9611e" stroke="#a9611e" stroke-width="1"/>
+<text x="493.5" y="164" fill="white" font-size="20" font-weight="400" text-anchor="middle">重复</text>
+<text x="159" y="257" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">可能位置二</text>
+<rect x="448" y="231" width="91" height="36" rx="4" fill="#a9611e" stroke="#a9611e" stroke-width="1"/>
+<text x="493.5" y="256" fill="white" font-size="20" font-weight="400" text-anchor="middle">重复</text>
+<rect x="547" y="231" width="91" height="36" rx="4" fill="#a9611e" stroke="#a9611e" stroke-width="1"/>
+<text x="592.5" y="256" fill="white" font-size="20" font-weight="400" text-anchor="middle">重复</text>
+<path d="M344 85L344 383" stroke="#527087" stroke-width="1.2" fill="none" stroke-dasharray="3 6"/>
+<path d="M642 85L642 383" stroke="#527087" stroke-width="1.2" fill="none" stroke-dasharray="3 6"/>
+<path d="M370 203L613 203" stroke="#527087" stroke-width="1.7" fill="none" marker-end="url(#a527087)" marker-start="url(#a527087)"/>
+<text x="198" y="211" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">同一读段</text>
+<text x="159" y="368" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">跨区段的读段</text>
+<rect x="190" y="342" width="152" height="36" rx="4" fill="#186599" stroke="#186599" stroke-width="1"/>
+<text x="266" y="367" fill="white" font-size="20" font-weight="400" text-anchor="middle">左侧序列</text>
+<rect x="347" y="342" width="94" height="36" rx="4" fill="#a9611e" stroke="#a9611e" stroke-width="1"/>
+<text x="394" y="367" fill="white" font-size="20" font-weight="400" text-anchor="middle">重复</text>
+<rect x="446" y="342" width="94" height="36" rx="4" fill="#a9611e" stroke="#a9611e" stroke-width="1"/>
+<text x="493" y="367" fill="white" font-size="20" font-weight="400" text-anchor="middle">重复</text>
+<rect x="545" y="342" width="94" height="36" rx="4" fill="#a9611e" stroke="#a9611e" stroke-width="1"/>
+<text x="592" y="367" fill="white" font-size="20" font-weight="400" text-anchor="middle">重复</text>
+<rect x="645" y="342" width="156" height="36" rx="4" fill="#147463" stroke="#147463" stroke-width="1"/>
+<text x="723" y="367" fill="white" font-size="20" font-weight="400" text-anchor="middle">右侧序列</text>
+<path d="M345 392L642 392" stroke="#527087" stroke-width="2" fill="none" marker-end="url(#a527087)" marker-start="url(#a527087)"/>
+<text x="493" y="423" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">3 个相同的重复单位</text>
+</g>
+</svg>

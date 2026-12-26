@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">讲授组不及格率（%）与主动学习组不及格率（%）</title><desc id="d">假设讲授组相对主动学习组不及格的优势比为一点九五。主动学习组有百分之二十不及格时，讲授组约为百分之三十二点八。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">讲授组不及格率（%）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">主动学习组不及格率（%）</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 308.6L780 308.6" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 308.6L92 308.6" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="315.6" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M92 253.2L780 253.2" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 253.2L92 253.2" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="260.2" fill="#527087" font-size="18" font-weight="400" text-anchor="end">40</text>
+<path d="M92 197.8L780 197.8" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 197.8L92 197.8" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="204.8" fill="#527087" font-size="18" font-weight="400" text-anchor="end">60</text>
+<path d="M92 142.4L780 142.4" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 142.4L92 142.4" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="149.4" fill="#527087" font-size="18" font-weight="400" text-anchor="end">80</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">100</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M229.6 364L229.6 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="229.6" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">20</text>
+<path d="M367.2 364L367.2 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="367.2" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">40</text>
+<path d="M504.8 364L504.8 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="504.8" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">60</text>
+<path d="M642.4 364L642.4 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="642.4" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">80</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">100</text>
+<path d="M229.6 364L229.6 273.22" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<path d="M229.6 273.22L92 273.22" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<text x="785" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="end">两组相同</text>
+<path d="M668 32L701 32" stroke="#186599" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<path d="M92.0 364.0L780.0 87.0" stroke="#186599" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<text x="646" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">优势比1.95</text>
+<path d="M507.4 32L540.4 32" stroke="#147463" stroke-width="3" fill="none"/>
+<path d="M92.0 364.0L98.88 358.65L105.76 353.4L112.64 348.24L119.52 343.18L126.4 338.22L133.28 333.34L140.16 328.55L147.04 323.84L153.92 319.22L160.8 314.67L167.68 310.21L174.56 305.82L181.44 301.5L188.32 297.26L195.2 293.08L202.08 288.98L208.96 284.94L215.84 280.97L222.72 277.06L229.6 273.22L236.48 269.43L243.36 265.71L250.24 262.04L257.12 258.43L264.0 254.88L270.88 251.38L277.76 247.93L284.64 244.54L291.52 241.19L298.4 237.89L305.28 234.65L312.16 231.45L319.04 228.29L325.92 225.19L332.8 222.12L339.68 219.1L346.56 216.12L353.44 213.19L360.32 210.29L367.2 207.43L374.08 204.62L380.96 201.84L387.84 199.1L394.72 196.39L401.6 193.73L408.48 191.09L415.36 188.49L422.24 185.93L429.12 183.4L436.0 180.9L442.88 178.43L449.76 176.0L456.64 173.59L463.52 171.22L470.4 168.87L477.28 166.56L484.16 164.27L491.04 162.01L497.92 159.78L504.8 157.57L511.68 155.4L518.56 153.24L525.44 151.12L532.32 149.01L539.2 146.94L546.08 144.89L552.96 142.86L559.84 140.85L566.72 138.87L573.6 136.91L580.48 134.97L587.36 133.06L594.24 131.16L601.12 129.29L608.0 127.44L614.88 125.61L621.76 123.79L628.64 122.0L635.52 120.23L642.4 118.48L649.28 116.74L656.16 115.03L663.04 113.33L669.92 111.65L676.8 109.99L683.68 108.34L690.56 106.72L697.44 105.1L704.32 103.51L711.2 101.93L718.08 100.37L724.96 98.82L731.84 97.29L738.72 95.78L745.6 94.28L752.48 92.79L759.36 91.32L766.24 89.87L773.12 88.43L780.0 87.0" stroke="#147463" stroke-width="3" fill="none"/>
+<text x="236.48" y="240.74" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">约32.8%</text>
+</g>
+</svg>

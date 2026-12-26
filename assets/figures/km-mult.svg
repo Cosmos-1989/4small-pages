@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">累计产出增量（货币单位）与累计支出轮数</title><desc id="d">政府购买增加100单位，每轮有八成收入形成下一轮支出。前两轮分别累计100、180，长期极限500。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">累计产出增量（货币单位）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">累计支出轮数</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 317.83L780 317.83" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 317.83L92 317.83" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="324.83" fill="#527087" font-size="18" font-weight="400" text-anchor="end">100</text>
+<path d="M92 271.67L780 271.67" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 271.67L92 271.67" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="278.67" fill="#527087" font-size="18" font-weight="400" text-anchor="end">200</text>
+<path d="M92 225.5L780 225.5" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 225.5L92 225.5" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="232.5" fill="#527087" font-size="18" font-weight="400" text-anchor="end">300</text>
+<path d="M92 179.33L780 179.33" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 179.33L92 179.33" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="186.33" fill="#527087" font-size="18" font-weight="400" text-anchor="end">400</text>
+<path d="M92 133.17L780 133.17" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 133.17L92 133.17" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="140.17" fill="#527087" font-size="18" font-weight="400" text-anchor="end">500</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">600</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M149.33 364L149.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="149.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<path d="M206.67 364L206.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="206.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M264 364L264 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="264" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">3</text>
+<path d="M321.33 364L321.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="321.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<path d="M378.67 364L378.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="378.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<path d="M436 364L436 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="436" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">6</text>
+<path d="M493.33 364L493.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="493.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">7</text>
+<path d="M550.67 364L550.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="550.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">8</text>
+<path d="M608 364L608 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="608" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">9</text>
+<path d="M665.33 364L665.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="665.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">10</text>
+<path d="M722.67 364L722.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="722.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">11</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">12</text>
+<path d="M92 133.17L780 133.17" stroke="#a9611e" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<text x="785" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">累积值</text>
+<ellipse cx="705" cy="32" rx="5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M92.0 364.0L149.33 317.83L206.67 280.9L264.0 251.35L321.33 227.72L378.67 208.81L436.0 193.68L493.33 181.58L550.67 171.89L608.0 164.15L665.33 157.95L722.67 153.0L780.0 149.03" stroke="#147463" stroke-width="3" fill="none"/>
+<ellipse cx="92" cy="364" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="149.33" cy="317.83" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="206.67" cy="280.9" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="264" cy="251.35" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="321.33" cy="227.72" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="378.67" cy="208.81" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="436" cy="193.68" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="493.33" cy="181.58" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="550.67" cy="171.89" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="608" cy="164.15" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="665.33" cy="157.95" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="722.67" cy="153" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="780" cy="149.03" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="229.6" y="121.16" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">模型极限 500</text>
+<text x="179.72" y="332.14" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">100</text>
+<text x="245.08" y="296.13" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">180</text>
+<text x="304.13" y="268.9" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">244</text>
+</g>
+</svg>

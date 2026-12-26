@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">相对4岁的累积标准化差值与年龄（岁）</title><desc id="d">四岁为参照，十一岁零点三四，三十岁一点零五，六十岁一点三，九十岁一点一五，九十四岁零点七六。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">相对4岁的累积标准化差值</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">年龄（岁）</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 317.83L780 317.83" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 317.83L92 317.83" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="324.83" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.25</text>
+<path d="M92 271.67L780 271.67" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 271.67L92 271.67" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="278.67" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.5</text>
+<path d="M92 225.5L780 225.5" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 225.5L92 225.5" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="232.5" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.75</text>
+<path d="M92 179.33L780 179.33" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 179.33L92 179.33" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="186.33" fill="#527087" font-size="18" font-weight="400" text-anchor="end">1</text>
+<path d="M92 133.17L780 133.17" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 133.17L92 133.17" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="140.17" fill="#527087" font-size="18" font-weight="400" text-anchor="end">1.25</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">1.5</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<path d="M145.51 364L145.51 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="145.51" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">11</text>
+<path d="M214.31 364L214.31 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="214.31" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">20</text>
+<path d="M290.76 364L290.76 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="290.76" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">30</text>
+<path d="M367.2 364L367.2 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="367.2" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">40</text>
+<path d="M443.64 364L443.64 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="443.64" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">50</text>
+<path d="M520.09 364L520.09 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="520.09" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">60</text>
+<path d="M596.53 364L596.53 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="596.53" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">70</text>
+<path d="M672.98 364L672.98 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="672.98" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">80</text>
+<path d="M749.42 364L749.42 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="749.42" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">90</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">94</text>
+<text x="785" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">论文报告值</text>
+<ellipse cx="669" cy="32" rx="5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="92" cy="364" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="145.51" cy="301.21" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="290.76" cy="170.1" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="520.09" cy="123.93" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="749.42" cy="151.63" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="780" cy="223.65" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="107.29" y="349.23" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<text x="145.51" y="280.9" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">0.34</text>
+<text x="290.76" y="151.63" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">1.05</text>
+<text x="520.09" y="105.47" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">1.30</text>
+<text x="749.42" y="131.32" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">1.15</text>
+<text x="764.71" y="249.51" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">0.76</text>
+</g>
+</svg>

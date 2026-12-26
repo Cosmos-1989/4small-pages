@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" role="img" aria-labelledby="t d"><title id="t">地幔和地核的相对大小</title><desc id="d">核幔边界和内核顶面的半径分别约为3480和1221千米。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="sil" x2="0" y2="1"><stop offset="0.0" stop-color="#fbdfb4"/><stop offset="1.0" stop-color="#efaf7c"/></linearGradient><linearGradient id="liquid" x2="0" y2="1"><stop offset="0.0" stop-color="#e98056"/><stop offset="1.0" stop-color="#da654a"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="218" cy="226" rx="190" ry="190" fill="url(#sil)" stroke="#20354a" stroke-width="3"/>
+<ellipse cx="218" cy="226" rx="103.783" ry="103.783" fill="url(#liquid)" stroke="#963c29" stroke-width="1.7"/>
+<ellipse cx="218" cy="226" rx="36.4134" ry="36.4134" fill="#ffe59a" stroke="#9a5b22" stroke-width="1.5"/>
+<path d="M218 226L218 38" stroke="#20354a" stroke-width="1.45" fill="none" stroke-dasharray="5 4"/>
+<ellipse cx="218" cy="226" rx="3" ry="3" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="492" y="58.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">地表</text>
+<path d="M482 51H450L270 43" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="270" cy="43" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="492" y="117.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">地幔</text>
+<path d="M482 110H450L292 96" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="292" cy="96" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="492" y="175.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">核幔边界</text>
+<path d="M482 168H450L307 173" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="307" cy="173" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="492" y="231.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">液态外核</text>
+<path d="M482 224H450L280 203" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="280" cy="203" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="492" y="291.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">固态内核</text>
+<path d="M482 284H450L232 239" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="232" cy="239" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="637" y="58" fill="#527087" font-size="21" font-weight="400" text-anchor="start">深度约 0 千米</text>
+<text x="637" y="117" fill="#527087" font-size="21" font-weight="400" text-anchor="start">硅酸盐岩石为主</text>
+<text x="637" y="175" fill="#527087" font-size="21" font-weight="400" text-anchor="start">约 2 890 千米</text>
+<text x="637" y="231" fill="#527087" font-size="21" font-weight="400" text-anchor="start">铁合金为主</text>
+<text x="637" y="291" fill="#527087" font-size="21" font-weight="400" text-anchor="start">顶面约 5 150 千米</text>
+<path d="M468 319L869 319" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="480" y="360" fill="#20354a" font-size="22" font-weight="400" text-anchor="start">地球平均半径约 6 371 千米。</text>
+<text x="480" y="399" fill="#527087" font-size="21" font-weight="400" text-anchor="start">地壳很薄，在图上难以分辨。</text>
+<text x="218" y="449" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">按半径比例绘制</text>
+</g>
+</svg>

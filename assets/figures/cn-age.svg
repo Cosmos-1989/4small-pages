@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">占总人口比重（%）与年龄组（周岁）</title><desc id="d">中国第六次、第七次人口普查，按相同年龄界线比较人口比重。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">占总人口比重（%）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">年龄组（周岁）</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 294.75L780 294.75" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 294.75L92 294.75" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="301.75" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M92 225.5L780 225.5" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 225.5L92 225.5" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="232.5" fill="#527087" font-size="18" font-weight="400" text-anchor="end">40</text>
+<path d="M92 156.25L780 156.25" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 156.25L92 156.25" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="163.25" fill="#527087" font-size="18" font-weight="400" text-anchor="end">60</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">80</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M206.67 364L206.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="206.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0—14</text>
+<path d="M436 364L436 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="436" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">15—59</text>
+<path d="M665.33 364L665.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="665.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">60 及以上</text>
+<text x="785" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="end">2020 年</text>
+<rect x="678.5" y="23" width="27" height="15" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="208.35" y="301.85" width="79.2" height="62.15" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="247.95" y="287.85" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">17.95</text>
+<rect x="437.68" y="144.65" width="79.2" height="219.35" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="477.28" y="130.65" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">63.35</text>
+<rect x="667.01" y="299.25" width="79.2" height="64.75" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="706.61" y="285.25" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">18.70</text>
+<text x="650.5" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">2010 年</text>
+<rect x="544" y="23" width="27" height="15" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="125.79" y="306.52" width="79.2" height="57.48" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="165.39" y="292.52" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">16.60</text>
+<rect x="355.12" y="121.14" width="79.2" height="242.86" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="394.72" y="107.14" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">70.14</text>
+<rect x="584.45" y="318.09" width="79.2" height="45.91" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="624.05" y="304.09" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">13.26</text>
+</g>
+</svg>

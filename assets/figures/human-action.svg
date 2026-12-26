@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">膜电位（毫伏）与时间（毫秒）</title><desc id="d">一次动作电位依次经历快速去极化、复极化及短暂的超极化。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">膜电位（毫伏）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">时间（毫秒）</text>
+<path d="M92 364L780 364" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">−90</text>
+<path d="M92 302.44L780 302.44" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 302.44L92 302.44" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="309.44" fill="#527087" font-size="18" font-weight="400" text-anchor="end">−60</text>
+<path d="M92 240.89L780 240.89" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 240.89L92 240.89" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="247.89" fill="#527087" font-size="18" font-weight="400" text-anchor="end">−30</text>
+<path d="M92 179.33L780 179.33" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 179.33L92 179.33" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="186.33" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 117.78L780 117.78" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 117.78L92 117.78" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="124.78" fill="#527087" font-size="18" font-weight="400" text-anchor="end">30</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M229.6 364L229.6 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="229.6" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<path d="M367.2 364L367.2 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="367.2" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M504.8 364L504.8 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="504.8" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">3</text>
+<path d="M642.4 364L642.4 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="642.4" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<path d="M92 322.96L780 322.96" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<path d="M92.0 322.96L160.8 322.96L195.2 312.7L226.85 288.08L235.1 259.36L244.74 199.85L257.12 148.56L270.88 115.73L281.89 107.52L294.27 121.88L325.92 171.13L364.45 259.36L400.22 318.86L429.12 339.38L463.52 343.48L532.32 335.27L642.4 325.01L711.2 322.96L780.0 322.96" stroke="#147463" stroke-width="3" fill="none"/>
+<text x="158.05" y="154.71" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">去极化</text>
+<text x="422.24" y="164.97" fill="#a43f3e" font-size="18" font-weight="400" text-anchor="middle">复极化</text>
+<text x="559.84" y="283.98" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">后超极化</text>
+<text x="697.44" y="304.5" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">静息值</text>
+</g>
+</svg>

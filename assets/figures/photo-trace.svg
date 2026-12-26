@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 377" role="img" aria-labelledby="t d"><title id="t">同位素标记碳的不同去向</title><desc id="d">同一批进入光合碳代谢的标记碳可在叶绿体内被用于合成淀粉，也可经磷酸丙糖输出进入蔗糖。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="410" y="41" fill="#186599" font-size="22" font-weight="400" text-anchor="middle">带有碳同位素标记的二氧化碳</text>
+<path d="M420 57L420 116" stroke="#186599" stroke-width="2.4" fill="none" marker-end="url(#a186599)"/>
+<ellipse cx="413" cy="182" rx="111" ry="57" fill="#f3f9ef" stroke="#147463" stroke-width="2.5"/>
+<text x="415" y="191" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">卡尔文循环</text>
+<path d="M302 181H195V267" stroke="#a9611e" stroke-width="2.4" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M526 181H649V267" stroke="#a9611e" stroke-width="2.4" fill="none" marker-end="url(#aa9611e)"/>
+<text x="187" y="152" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">叶绿体内</text>
+<text x="665" y="152" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">输出到细胞质</text>
+<text x="187" y="300" fill="#a9611e" font-size="21" font-weight="400" text-anchor="middle">淀粉中的标记</text>
+<text x="654" y="300" fill="#a9611e" font-size="21" font-weight="400" text-anchor="middle">蔗糖中的标记</text>
+<text x="414" y="355" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">比较标记出现的先后与比例变化，还要考虑代谢物原有的储量。</text>
+</g>
+</svg>

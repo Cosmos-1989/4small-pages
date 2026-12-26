@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 444" role="img" aria-labelledby="t d"><title id="t">三类免疫器官的分工</title><desc id="d">骨髓是主要造血场所，胸腺是T细胞发育场所。淋巴结为免疫细胞相遇提供组织环境。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="165" y="38" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">骨髓</text>
+<text x="165" y="306" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">造血干细胞</text>
+<path d="M165 322L165 352" stroke="#a43f3e" stroke-width="2.3" fill="none" marker-end="url(#aa43f3e)"/>
+<text x="165" y="384" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">血细胞的不同谱系</text>
+<path d="M291 37L291 400" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="419" y="38" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">胸腺</text>
+<text x="419" y="306" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">未成熟的 T 细胞</text>
+<path d="M419 322L419 352" stroke="#186599" stroke-width="2.3" fill="none" marker-end="url(#a186599)"/>
+<text x="419" y="384" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">经过选择的 T 细胞</text>
+<path d="M545 37L545 400" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="674" y="38" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">淋巴结</text>
+<text x="674" y="306" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">成熟的初始淋巴细胞</text>
+<path d="M674 322L674 352" stroke="#147463" stroke-width="2.3" fill="none" marker-end="url(#a147463)"/>
+<text x="674" y="384" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">部分细胞活化、增殖</text>
+<path d="M126 64Q167 83 198 64C252 67 259 112 219 140Q211 170 216 240H108Q112 178 105 139C66 111 80 62 126 64Z" stroke="#99703a" stroke-width="2" fill="#f8e8c9"/>
+<path d="M108 84Q160 98 201 82C236 81 233 116 203 124L197 240H126L122 124C91 111 86 86 108 84Z" stroke="#a43f3e" stroke-width="2" fill="#eaa29b"/>
+<path d="M122 92l7 20l-12 20l16 22" stroke="#fde6bd" stroke-width="3" fill="none"/>
+<path d="M139 92l7 20l-12 20l16 22" stroke="#fde6bd" stroke-width="3" fill="none"/>
+<path d="M156 92l7 20l-12 20l16 22" stroke="#fde6bd" stroke-width="3" fill="none"/>
+<path d="M173 92l7 20l-12 20l16 22" stroke="#fde6bd" stroke-width="3" fill="none"/>
+<path d="M190 92l7 20l-12 20l16 22" stroke="#fde6bd" stroke-width="3" fill="none"/>
+<ellipse cx="151" cy="188" rx="6" ry="6" fill="#735188" stroke="#f3f8fa" stroke-width="1"/>
+<ellipse cx="173" cy="209" rx="6" ry="6" fill="#735188" stroke="#f3f8fa" stroke-width="1"/>
+<ellipse cx="185" cy="183" rx="6" ry="6" fill="#735188" stroke="#f3f8fa" stroke-width="1"/>
+<ellipse cx="145" cy="222" rx="6" ry="6" fill="#735188" stroke="#f3f8fa" stroke-width="1"/>
+<ellipse cx="174" cy="159" rx="6" ry="6" fill="#735188" stroke="#f3f8fa" stroke-width="1"/>
+<g transform="translate(420 160) scale(1 1)">
+<path d="M3 -53C21 -157 66 -71 47 -49C85 -44 60 -14 71 -5C106 12 91 41 88 45C122 90 55 107 27 73Q-2 72 2 16Z" stroke="#735188" stroke-width="2" fill="#c7a7cd"/>
+<ellipse cx="28" cy="-43" rx="15" ry="19" fill="#f1daee" stroke="#735188" stroke-width="1.4"/>
+<ellipse cx="28" cy="-8" rx="17" ry="21" fill="#f1daee" stroke="#735188" stroke-width="1.4"/>
+<ellipse cx="31" cy="27" rx="16" ry="20" fill="#f1daee" stroke="#735188" stroke-width="1.4"/>
+<ellipse cx="66" cy="30" rx="16" ry="20" fill="#f1daee" stroke="#735188" stroke-width="1.4"/>
+<ellipse cx="58" cy="64" rx="19" ry="23" fill="#f1daee" stroke="#735188" stroke-width="1.4"/>
+</g>
+<g transform="translate(420 160) scale(-1 1)">
+<path d="M3 -53C21 -157 66 -71 47 -49C85 -44 60 -14 71 -5C106 12 91 41 88 45C122 90 55 107 27 73Q-2 72 2 16Z" stroke="#735188" stroke-width="2" fill="#c7a7cd"/>
+<ellipse cx="28" cy="-43" rx="15" ry="19" fill="#f1daee" stroke="#735188" stroke-width="1.4"/>
+<ellipse cx="28" cy="-8" rx="17" ry="21" fill="#f1daee" stroke="#735188" stroke-width="1.4"/>
+<ellipse cx="31" cy="27" rx="16" ry="20" fill="#f1daee" stroke="#735188" stroke-width="1.4"/>
+<ellipse cx="66" cy="30" rx="16" ry="20" fill="#f1daee" stroke="#735188" stroke-width="1.4"/>
+<ellipse cx="58" cy="64" rx="19" ry="23" fill="#f1daee" stroke="#735188" stroke-width="1.4"/>
+</g>
+<path d="M733 140L785 75M750 170L794 222M615 107L580 76M606 190L554 216" stroke="#147463" stroke-width="6" fill="none"/>
+<path d="M590 142C603 92 712 33 749 94C776 141 723 197 683 183Q643 179 640 219C598 259 565 199 590 142Z" stroke="#147463" stroke-width="3" fill="#98c9c5"/>
+<path d="M605 193C643 167 662 121 727 121L743 160Q686 185 647 174L633 221" stroke="#147463" stroke-width="1.5" fill="#d4ebe6"/>
+<ellipse cx="619" cy="140" rx="14" ry="14" fill="#e3f2ef" stroke="#147463" stroke-width="1.9"/>
+<ellipse cx="648" cy="116" rx="14" ry="14" fill="#e3f2ef" stroke="#147463" stroke-width="1.9"/>
+<ellipse cx="687" cy="99" rx="14" ry="14" fill="#e3f2ef" stroke="#147463" stroke-width="1.9"/>
+<ellipse cx="721" cy="94" rx="14" ry="14" fill="#e3f2ef" stroke="#147463" stroke-width="1.9"/>
+<ellipse cx="608" cy="178" rx="14" ry="14" fill="#e3f2ef" stroke="#147463" stroke-width="1.9"/>
+<path d="M673 178L717 236" stroke="#147463" stroke-width="5" fill="none"/>
+</g>
+</svg>

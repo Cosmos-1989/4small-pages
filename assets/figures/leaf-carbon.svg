@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">叶片二氧化碳交换速率（相对值）与光照强度（相对值）</title><desc id="d">在固定呼吸释放量的模型中，净吸收由负变正，随光照增加趋于上限。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">叶片二氧化碳交换速率（相对值）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">光照强度（相对值）</text>
+<path d="M92 364L780 364" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">-2</text>
+<path d="M92 308.6L780 308.6" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 308.6L92 308.6" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="315.6" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 253.2L780 253.2" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 253.2L92 253.2" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="260.2" fill="#527087" font-size="18" font-weight="400" text-anchor="end">2</text>
+<path d="M92 197.8L780 197.8" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 197.8L92 197.8" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="204.8" fill="#527087" font-size="18" font-weight="400" text-anchor="end">4</text>
+<path d="M92 142.4L780 142.4" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 142.4L92 142.4" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="149.4" fill="#527087" font-size="18" font-weight="400" text-anchor="end">6</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">8</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M206.67 364L206.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="206.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<path d="M321.33 364L321.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="321.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M436 364L436 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="436" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">3</text>
+<path d="M550.67 364L550.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="550.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<path d="M665.33 364L665.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="665.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">6</text>
+<path d="M136.58 364L136.58 308.6" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<text x="785" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="end">呼吸释放量</text>
+<path d="M650 32L683 32" stroke="#186599" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<path d="M92.0 253.2L780.0 253.2" stroke="#186599" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<text x="628" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">净吸收</text>
+<path d="M529 32L562 32" stroke="#147463" stroke-width="3" fill="none"/>
+<path d="M92.0 364.0L98.88 354.38L105.76 345.17L112.64 336.36L119.52 327.94L126.4 319.88L133.28 312.17L140.16 304.8L147.04 297.75L153.92 291.0L160.8 284.55L167.68 278.38L174.56 272.47L181.44 266.82L188.32 261.42L195.2 256.25L202.08 251.3L208.96 246.58L215.84 242.05L222.72 237.72L229.6 233.58L236.48 229.62L243.36 225.84L250.24 222.21L257.12 218.75L264.0 215.43L270.88 212.26L277.76 209.22L284.64 206.32L291.52 203.55L298.4 200.89L305.28 198.35L312.16 195.92L319.04 193.6L325.92 191.37L332.8 189.25L339.68 187.21L346.56 185.27L353.44 183.4L360.32 181.62L367.2 179.92L374.08 178.29L380.96 176.73L387.84 175.24L394.72 173.81L401.6 172.45L408.48 171.15L415.36 169.9L422.24 168.7L429.12 167.56L436.0 166.47L442.88 165.42L449.76 164.42L456.64 163.47L463.52 162.55L470.4 161.68L477.28 160.84L484.16 160.04L491.04 159.27L497.92 158.54L504.8 157.84L511.68 157.17L518.56 156.53L525.44 155.91L532.32 155.33L539.2 154.77L546.08 154.23L552.96 153.71L559.84 153.22L566.72 152.75L573.6 152.3L580.48 151.87L587.36 151.46L594.24 151.07L601.12 150.69L608.0 150.33L614.88 149.99L621.76 149.66L628.64 149.34L635.52 149.04L642.4 148.75L649.28 148.48L656.16 148.21L663.04 147.96L669.92 147.72L676.8 147.49L683.68 147.27L690.56 147.06L697.44 146.85L704.32 146.66L711.2 146.48L718.08 146.3L724.96 146.13L731.84 145.97L738.72 145.81L745.6 145.66L752.48 145.52L759.36 145.39L766.24 145.26L773.12 145.13L780.0 145.01" stroke="#147463" stroke-width="3" fill="none"/>
+<text x="227.31" y="343.78" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">净交换为零</text>
+<text x="642.4" y="124.4" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">接近光饱和</text>
+</g>
+</svg>

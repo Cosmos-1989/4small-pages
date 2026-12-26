@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">事后实际回报率（%）与同期物价涨幅（%）</title><desc id="d">假定名义回报率为百分之三。物价涨幅为2%、3%、5%时，实际回报约为0.98%、0和负1.90%。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">事后实际回报率（%）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">同期物价涨幅（%）</text>
+<path d="M92 364L780 364" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">-4</text>
+<path d="M92 308.6L780 308.6" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 308.6L92 308.6" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="315.6" fill="#527087" font-size="18" font-weight="400" text-anchor="end">-2</text>
+<path d="M92 253.2L780 253.2" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 253.2L92 253.2" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="260.2" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 197.8L780 197.8" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 197.8L92 197.8" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="204.8" fill="#527087" font-size="18" font-weight="400" text-anchor="end">2</text>
+<path d="M92 142.4L780 142.4" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 142.4L92 142.4" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="149.4" fill="#527087" font-size="18" font-weight="400" text-anchor="end">4</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">6</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">-2</text>
+<path d="M178 364L178 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="178" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">-1</text>
+<path d="M264 364L264 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="264" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M350 364L350 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="350" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<path d="M436 364L436 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="436" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M522 364L522 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="522" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">3</text>
+<path d="M608 364L608 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="608" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<path d="M694 364L694 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="694" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">6</text>
+<path d="M436 253.2L436 226.04" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<path d="M694 253.2L694 305.96" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<ellipse cx="436" cy="226.04" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="522" cy="253.2" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="694" cy="305.96" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<text x="785" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">名义回报率固定为3%</text>
+<path d="M576.2 32L609.2 32" stroke="#147463" stroke-width="3" fill="none"/>
+<path d="M92.0 111.87L98.88 114.25L105.76 116.62L112.64 118.99L119.52 121.35L126.4 123.71L133.28 126.06L140.16 128.42L147.04 130.76L153.92 133.11L160.8 135.45L167.68 137.78L174.56 140.12L181.44 142.44L188.32 144.77L195.2 147.09L202.08 149.41L208.96 151.72L215.84 154.03L222.72 156.34L229.6 158.64L236.48 160.94L243.36 163.24L250.24 165.53L257.12 167.82L264.0 170.1L270.88 172.38L277.76 174.66L284.64 176.93L291.52 179.2L298.4 181.47L305.28 183.73L312.16 185.99L319.04 188.24L325.92 190.5L332.8 192.74L339.68 194.99L346.56 197.23L353.44 199.47L360.32 201.7L367.2 203.93L374.08 206.16L380.96 208.38L387.84 210.6L394.72 212.82L401.6 215.03L408.48 217.24L415.36 219.45L422.24 221.65L429.12 223.85L436.0 226.04L442.88 228.24L449.76 230.42L456.64 232.61L463.52 234.79L470.4 236.97L477.28 239.14L484.16 241.32L491.04 243.48L497.92 245.65L504.8 247.81L511.68 249.97L518.56 252.12L525.44 254.28L532.32 256.42L539.2 258.57L546.08 260.71L552.96 262.85L559.84 264.98L566.72 267.11L573.6 269.24L580.48 271.37L587.36 273.49L594.24 275.61L601.12 277.72L608.0 279.83L614.88 281.94L621.76 284.05L628.64 286.15L635.52 288.25L642.4 290.35L649.28 292.44L656.16 294.53L663.04 296.61L669.92 298.7L676.8 300.78L683.68 302.85L690.56 304.93L697.44 307.0L704.32 309.06L711.2 311.13L718.08 313.19L724.96 315.25L731.84 317.3L738.72 319.35L745.6 321.4L752.48 323.45L759.36 325.49L766.24 327.53L773.12 329.56L780.0 331.6" stroke="#147463" stroke-width="3" fill="none"/>
+<text x="485.88" y="208.05" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">0.98</text>
+<text x="552.1" y="242.12" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<text x="738.72" y="293.09" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">−1.90</text>
+</g>
+</svg>

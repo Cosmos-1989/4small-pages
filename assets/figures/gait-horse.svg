@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 916 422" role="img" aria-labelledby="t d"><title id="t">疾驰速度与着地时间</title><desc id="d">以各蹄着地时刻为零点，前后肢分别比较两种速度下的着地和摆动时间。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="43" y="36" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">肢位</text>
+<text x="110" y="36" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">米／秒</text>
+<rect x="258" y="19" width="25" height="18" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="292" y="36" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">着地</text>
+<rect x="460" y="19" width="25" height="18" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="494" y="36" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">离地摆动</text>
+<text x="847" y="36" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">着地占比</text>
+<path d="M159 61L159 346" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="159" y="372" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<path d="M287 61L287 346" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="287" y="372" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">100</text>
+<path d="M415 61L415 346" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="415" y="372" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">200</text>
+<path d="M543 61L543 346" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="543" y="372" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">300</text>
+<path d="M671 61L671 346" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="671" y="372" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">400</text>
+<path d="M799 61L799 346" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="799" y="372" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">500</text>
+<text x="43" y="104" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">前肢</text>
+<text x="110" y="104" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">9</text>
+<rect x="159" y="77" width="167.68" height="40" rx="0" fill="#147463" stroke="#fff" stroke-width="1.3"/>
+<text x="242.84" y="104" fill="#fff" font-size="20" font-weight="400" text-anchor="middle">131</text>
+<rect x="326.68" y="77" width="465.92" height="40" rx="0" fill="#186599" stroke="#fff" stroke-width="1.3"/>
+<text x="559.64" y="104" fill="#fff" font-size="20" font-weight="400" text-anchor="middle">364</text>
+<text x="847" y="104" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">26.5%</text>
+<text x="43" y="168" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">前肢</text>
+<text x="110" y="168" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">17</text>
+<rect x="159" y="141" width="98.56" height="40" rx="0" fill="#147463" stroke="#fff" stroke-width="1.3"/>
+<text x="208.28" y="168" fill="#fff" font-size="20" font-weight="400" text-anchor="middle">77</text>
+<rect x="257.56" y="141" width="437.76" height="40" rx="0" fill="#186599" stroke="#fff" stroke-width="1.3"/>
+<text x="476.44" y="168" fill="#fff" font-size="20" font-weight="400" text-anchor="middle">342</text>
+<text x="847" y="168" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">18.4%</text>
+<text x="43" y="252" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">后肢</text>
+<text x="110" y="252" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">9</text>
+<rect x="159" y="225" width="183.04" height="40" rx="0" fill="#147463" stroke="#fff" stroke-width="1.3"/>
+<text x="250.52" y="252" fill="#fff" font-size="20" font-weight="400" text-anchor="middle">143</text>
+<rect x="342.04" y="225" width="454.4" height="40" rx="0" fill="#186599" stroke="#fff" stroke-width="1.3"/>
+<text x="569.24" y="252" fill="#fff" font-size="20" font-weight="400" text-anchor="middle">355</text>
+<text x="847" y="252" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">28.7%</text>
+<text x="43" y="316" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">后肢</text>
+<text x="110" y="316" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">17</text>
+<rect x="159" y="289" width="120.32" height="40" rx="0" fill="#147463" stroke="#fff" stroke-width="1.3"/>
+<text x="219.16" y="316" fill="#fff" font-size="20" font-weight="400" text-anchor="middle">94</text>
+<rect x="279.32" y="289" width="417.28" height="40" rx="0" fill="#186599" stroke="#fff" stroke-width="1.3"/>
+<text x="487.96" y="316" fill="#fff" font-size="20" font-weight="400" text-anchor="middle">326</text>
+<text x="847" y="316" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">22.4%</text>
+<path d="M18 203L897 203" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<path d="M159 346L799 346" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="478" y="409" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">从该蹄触地起的时间 / 毫秒</text>
+</g>
+</svg>

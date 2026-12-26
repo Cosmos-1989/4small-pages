@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 344" role="img" aria-labelledby="t d"><title id="t">可支配收入与税收转移制度的缓冲</title><desc id="d">模拟市场收入按相同比例下降。收入每减少100，欧盟样本的可支配收入约减少62，美国约减少68。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="23" y="38" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">税收和转移支付对收入冲击的缓冲</text>
+<text x="813" y="38" fill="#527087" font-size="18" font-weight="400" text-anchor="end">以冲击为100</text>
+<path d="M138 79L138 253" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="138" y="279" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M266.6 79L266.6 253" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="266.6" y="279" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">20</text>
+<path d="M395.2 79L395.2 253" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="395.2" y="279" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">40</text>
+<path d="M523.8 79L523.8 253" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="523.8" y="279" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">60</text>
+<path d="M652.4 79L652.4 253" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="652.4" y="279" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">80</text>
+<path d="M781 79L781 253" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="781" y="279" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">100</text>
+<text x="116" y="131" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">欧盟</text>
+<rect x="138" y="99" width="244.34" height="52" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="382.34" y="99" width="398.66" height="52" rx="0" fill="#dbe6ef" stroke="none" stroke-width="1"/>
+<text x="260.17" y="131" fill="#fff" font-size="19" font-weight="400" text-anchor="middle">缓冲 38</text>
+<text x="581.67" y="131" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">可支配收入下降 62</text>
+<text x="116" y="215" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">美国</text>
+<rect x="138" y="183" width="205.76" height="52" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="343.76" y="183" width="437.24" height="52" rx="0" fill="#dbe6ef" stroke="none" stroke-width="1"/>
+<text x="240.88" y="215" fill="#fff" font-size="19" font-weight="400" text-anchor="middle">缓冲 32</text>
+<text x="562.38" y="215" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">可支配收入下降 68</text>
+<text x="25" y="321" fill="#527087" font-size="18" font-weight="400" text-anchor="start">收入缓冲的微观模拟　各家庭市场收入按相同比例下降</text>
+</g>
+</svg>

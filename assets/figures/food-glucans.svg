@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 451" role="img" aria-labelledby="t d"><title id="t">淀粉与糖原中的直链段和分支点</title><desc id="d">圆点代表葡萄糖残基，橙色短线表示分支键。直链淀粉以直链段为主，支链淀粉的分支相对成簇，糖原的分支通常较密。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="23" y="43" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">直链淀粉</text>
+<text x="23" y="72" fill="#527087" font-size="19" font-weight="400" text-anchor="start">以长链为主</text>
+<path d="M221 52L255 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M255 52L289 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M289 52L323 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M323 52L357 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M357 52L391 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M391 52L425 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M425 52L459 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M459 52L493 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M493 52L527 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M527 52L561 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M561 52L595 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M595 52L629 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M629 52L663 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M663 52L697 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M697 52L731 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M731 52L765 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M765 52L799 52" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="221" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="255" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="289" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="323" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="357" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="391" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="425" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="459" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="493" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="527" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="561" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="595" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="629" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="663" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="697" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="731" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="765" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="799" cy="52" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<text x="23" y="190" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">支链淀粉</text>
+<text x="23" y="219" fill="#527087" font-size="19" font-weight="400" text-anchor="start">分支成簇</text>
+<path d="M221 212L255 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M255 212L289 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M289 212L323 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M323 212L357 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M357 212L391 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M391 212L425 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M425 212L459 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M459 212L493 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M493 212L527 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M527 212L561 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M561 212L595 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M595 212L629 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M629 212L663 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M663 212L697 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M697 212L731 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M731 212L765 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M765 212L799 212" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="221" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="255" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="289" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="323" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="357" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="391" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="425" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="459" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="493" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="527" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="561" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="595" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="629" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="663" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="697" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="731" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="765" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="799" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<path d="M255 212L287 169" stroke="#a9611e" stroke-width="5" fill="none"/>
+<path d="M287 169L319 126" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="255" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="255" cy="212" rx="5.5" ry="5.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="287" cy="169" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="319" cy="126" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<path d="M357 212L389 169" stroke="#a9611e" stroke-width="5" fill="none"/>
+<path d="M389 169L421 126" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="357" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="357" cy="212" rx="5.5" ry="5.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="389" cy="169" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="421" cy="126" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<path d="M561 212L593 169" stroke="#a9611e" stroke-width="5" fill="none"/>
+<path d="M593 169L625 126" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="561" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="561" cy="212" rx="5.5" ry="5.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="593" cy="169" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="625" cy="126" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<path d="M663 212L695 169" stroke="#a9611e" stroke-width="5" fill="none"/>
+<path d="M695 169L727 126" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="663" cy="212" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="663" cy="212" rx="5.5" ry="5.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="695" cy="169" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="727" cy="126" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<path d="M20 102L838 102" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<path d="M20 252L838 252" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<path d="M20 388L838 388" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="23" y="315" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">糖原</text>
+<text x="23" y="344" fill="#527087" font-size="19" font-weight="400" text-anchor="start">分支较密</text>
+<path d="M221 319L255 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M255 319L289 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M289 319L323 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M323 319L357 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M357 319L391 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M391 319L425 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M425 319L459 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M459 319L493 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M493 319L527 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M527 319L561 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M561 319L595 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M595 319L629 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M629 319L663 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M663 319L697 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M697 319L731 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M731 319L765 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M765 319L799 319" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="221" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="255" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="289" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="323" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="357" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="391" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="425" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="459" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="493" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="527" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="561" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="595" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="629" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="663" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="697" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="731" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="765" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="799" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<path d="M255 319L276 275" stroke="#a9611e" stroke-width="5" fill="none"/>
+<path d="M276 275L310 275" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M310 275L344 275" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="255" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="255" cy="319" rx="5.5" ry="5.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="276" cy="275" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="310" cy="275" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="344" cy="275" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<path d="M323 319L344 363" stroke="#a9611e" stroke-width="5" fill="none"/>
+<path d="M344 363L378 363" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M378 363L412 363" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="323" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="323" cy="319" rx="5.5" ry="5.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="344" cy="363" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="378" cy="363" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="412" cy="363" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<path d="M391 319L412 275" stroke="#a9611e" stroke-width="5" fill="none"/>
+<path d="M412 275L446 275" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M446 275L480 275" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="391" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="391" cy="319" rx="5.5" ry="5.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="412" cy="275" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="446" cy="275" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="480" cy="275" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<path d="M459 319L480 363" stroke="#a9611e" stroke-width="5" fill="none"/>
+<path d="M480 363L514 363" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M514 363L548 363" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="459" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="459" cy="319" rx="5.5" ry="5.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="480" cy="363" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="514" cy="363" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="548" cy="363" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<path d="M527 319L548 275" stroke="#a9611e" stroke-width="5" fill="none"/>
+<path d="M548 275L582 275" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M582 275L616 275" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="527" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="527" cy="319" rx="5.5" ry="5.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="548" cy="275" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="582" cy="275" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="616" cy="275" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<path d="M595 319L616 363" stroke="#a9611e" stroke-width="5" fill="none"/>
+<path d="M616 363L650 363" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M650 363L684 363" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="595" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="595" cy="319" rx="5.5" ry="5.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="616" cy="363" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="650" cy="363" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="684" cy="363" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<path d="M663 319L684 275" stroke="#a9611e" stroke-width="5" fill="none"/>
+<path d="M684 275L718 275" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M718 275L752 275" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="663" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="663" cy="319" rx="5.5" ry="5.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="684" cy="275" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="718" cy="275" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="752" cy="275" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<path d="M731 319L752 363" stroke="#a9611e" stroke-width="5" fill="none"/>
+<path d="M752 363L786 363" stroke="#186599" stroke-width="3.4" fill="none"/>
+<path d="M786 363L820 363" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="731" cy="319" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="731" cy="319" rx="5.5" ry="5.5" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="752" cy="363" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="786" cy="363" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="820" cy="363" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<ellipse cx="52" cy="420" rx="9.4" ry="9.4" fill="#f0f7fc" stroke="#186599" stroke-width="2.3"/>
+<text x="74" y="427" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">葡萄糖残基</text>
+<path d="M252 420L300 420" stroke="#186599" stroke-width="3.4" fill="none"/>
+<text x="311" y="427" fill="#186599" font-size="20" font-weight="400" text-anchor="start">α（1→4）糖苷键</text>
+<path d="M555 420L603 420" stroke="#a9611e" stroke-width="5" fill="none"/>
+<text x="615" y="427" fill="#a9611e" font-size="20" font-weight="400" text-anchor="start">α（1→6）糖苷键</text>
+</g>
+</svg>

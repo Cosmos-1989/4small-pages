@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">居住地绿地暴露的基尼系数与研究采用的城市分组</title><desc id="d">依据2020年人口和绿地数据，研究报告的全球北方城市和全球南方城市绿地暴露基尼系数分别为0.27与0.47。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">居住地绿地暴露的基尼系数</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">研究采用的城市分组</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 317.83L780 317.83" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 317.83L92 317.83" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="324.83" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.1</text>
+<path d="M92 271.67L780 271.67" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 271.67L92 271.67" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="278.67" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.2</text>
+<path d="M92 225.5L780 225.5" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 225.5L92 225.5" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="232.5" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.3</text>
+<path d="M92 179.33L780 179.33" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 179.33L92 179.33" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="186.33" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.4</text>
+<path d="M92 133.17L780 133.17" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 133.17L92 133.17" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="140.17" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.5</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.6</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M264 364L264 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="264" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">全球北方城市</text>
+<path d="M608 364L608 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="608" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">全球南方城市</text>
+<rect x="145.2" y="239.35" width="237.6" height="124.65" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="264" y="225.35" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">0.27</text>
+<rect x="489.2" y="147.02" width="237.6" height="216.98" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="608" y="133.02" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">0.47</text>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 362" role="img" aria-labelledby="t d"><title id="t">播种面积、单产与粮食产量</title><desc id="d">从十公顷每公顷四吨开始，播种面积或单产增加五分之一，都能使总产量从四十吨增至四十八吨。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="27" y="35" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">粮食总产量的两种变化</text>
+<text x="810" y="35" fill="#527087" font-size="17" font-weight="400" text-anchor="end">假定当年只收获一季</text>
+<rect x="63" y="128" width="150" height="104" rx="0" fill="#deeff4" stroke="#186599" stroke-width="2"/>
+<text x="138" y="76" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">原来</text>
+<text x="138" y="188" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">40吨</text>
+<text x="138" y="265" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">10公顷</text>
+<text x="138" y="299" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">单产4吨／公顷</text>
+<rect x="321" y="128" width="180" height="104" rx="0" fill="#e0f0e9" stroke="#147463" stroke-width="2"/>
+<rect x="321" y="128" width="150" height="104" rx="0" fill="none" stroke="#527087" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="411" y="76" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">情形一</text>
+<text x="411" y="188" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">48吨</text>
+<text x="411" y="265" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">12公顷</text>
+<text x="411" y="299" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">单产4吨／公顷</text>
+<rect x="609" y="107.2" width="150" height="124.8" rx="0" fill="#e0f0e9" stroke="#147463" stroke-width="2"/>
+<rect x="609" y="128" width="150" height="104" rx="0" fill="none" stroke="#527087" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="684" y="76" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">情形二</text>
+<text x="684" y="188" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">48吨</text>
+<text x="684" y="265" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">10公顷</text>
+<text x="684" y="299" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">单产4.8吨／公顷</text>
+<text x="27" y="343" fill="#527087" font-size="17" font-weight="400" text-anchor="start">宽表示播种面积，高表示单产。虚线框为原来的面积与单产，均为假设数据。</text>
+</g>
+</svg>

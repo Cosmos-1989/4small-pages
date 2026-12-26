@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 321" role="img" aria-labelledby="t d"><title id="t">南欧与中欧的树木降温差异</title><desc id="d">南欧夏季连续建成区与树木覆盖区平均地表温差约0至4开尔文，中欧约8至12开尔文。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="35" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">夏季地表温差　连续建成区减树木覆盖区</text>
+<text x="812" y="35" fill="#527087" font-size="18" font-weight="400" text-anchor="end">温差单位　K</text>
+<path d="M178 72L178 234" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="178" y="261" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M272 72L272 234" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="272" y="261" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<path d="M366 72L366 234" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="366" y="261" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">4</text>
+<path d="M460 72L460 234" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="460" y="261" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">6</text>
+<path d="M554 72L554 234" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="554" y="261" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">8</text>
+<path d="M648 72L648 234" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="648" y="261" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<path d="M742 72L742 234" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="742" y="261" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">12</text>
+<text x="130" y="120" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">南欧</text>
+<path d="M178 113L366 113" stroke="#147463" stroke-width="6" fill="none"/>
+<path d="M178 100L178 126" stroke="#147463" stroke-width="2" fill="none"/>
+<text x="178" y="90" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M366 100L366 126" stroke="#147463" stroke-width="2" fill="none"/>
+<text x="366" y="90" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">4</text>
+<text x="130" y="203" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">中欧</text>
+<path d="M554 196L742 196" stroke="#147463" stroke-width="6" fill="none"/>
+<path d="M554 183L554 209" stroke="#147463" stroke-width="2" fill="none"/>
+<text x="554" y="173" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">8</text>
+<path d="M742 183L742 209" stroke="#147463" stroke-width="2" fill="none"/>
+<text x="742" y="173" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">12</text>
+<text x="24" y="302" fill="#527087" font-size="17" font-weight="400" text-anchor="start">横线为研究报告的区域平均温差范围。地表温度由卫星遥感资料估计。</text>
+</g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 410" role="img" aria-labelledby="t d"><title id="t">五组家庭的人均可支配收入</title><desc id="d">按人均收入从低到高把调查户分成五组，对应组均值为10150、22702、35536、55586和103778元。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="24" y="36" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">2025年全国居民五等份收入分组</text>
+<text x="812" y="36" fill="#527087" font-size="18" font-weight="400" text-anchor="end">人均可支配收入（元）</text>
+<path d="M182 75L182 327" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="182" y="353" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<path d="M291 75L291 327" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="291" y="353" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">20 000</text>
+<path d="M400 75L400 327" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="400" y="353" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">40 000</text>
+<path d="M509 75L509 327" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="509" y="353" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">60 000</text>
+<path d="M618 75L618 327" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="618" y="353" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">80 000</text>
+<path d="M727 75L727 327" stroke="#dce6ec" stroke-width="1.45" fill="none"/>
+<text x="727" y="353" fill="#527087" font-size="16" font-weight="400" text-anchor="middle">100 000</text>
+<text x="159" y="110" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">低收入组</text>
+<rect x="182" y="87" width="55.3175" height="32" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="247.317" y="109" fill="#186599" font-size="17" font-weight="400" text-anchor="start">10 150</text>
+<text x="159" y="159" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">中间偏下组</text>
+<rect x="182" y="136" width="123.726" height="32" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="315.726" y="158" fill="#186599" font-size="17" font-weight="400" text-anchor="start">22 702</text>
+<text x="159" y="208" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">中间收入组</text>
+<rect x="182" y="185" width="193.671" height="32" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="385.671" y="207" fill="#147463" font-size="17" font-weight="400" text-anchor="start">35 536</text>
+<text x="159" y="257" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">中间偏上组</text>
+<rect x="182" y="234" width="302.944" height="32" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="494.944" y="256" fill="#186599" font-size="17" font-weight="400" text-anchor="start">55 586</text>
+<text x="159" y="306" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">高收入组</text>
+<rect x="182" y="283" width="565.59" height="32" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="757.59" y="305" fill="#186599" font-size="17" font-weight="400" text-anchor="start">103 778</text>
+<text x="22" y="391" fill="#527087" font-size="17" font-weight="400" text-anchor="start">每组占调查户数的五分之一。中间组的人均收入不等于全国收入中位数。</text>
+</g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 494" role="img" aria-labelledby="t d"><title id="t">两口井中水位的高程与埋深</title><desc id="d">甲井地面高程110米，水面在地面以下12米。乙井地面高程102米，水面埋深6米。两口井属于同一潜水含水层，水位高程从98米降到96米。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="sky" x2="0" y2="1"><stop offset="0.0" stop-color="#f4f9fc"/><stop offset="1.0" stop-color="#fff"/></linearGradient><linearGradient id="hill" x2="0" y2="1"><stop offset="0.0" stop-color="#f3e9cc"/><stop offset="1.0" stop-color="#d2bc90"/></linearGradient><linearGradient id="aqua" x2="0" y2="1"><stop offset="0.0" stop-color="#c9e6eb"/><stop offset="1.0" stop-color="#8cc4d5"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="95" y="70" width="744" height="324" rx="0" fill="url(#sky)" stroke="none" stroke-width="1"/>
+<path d="M95 91L209 106Q400 122 548 180L711 202Q765 210 839 217V394H95Z" stroke="#a89779" stroke-width="2" fill="url(#hill)"/>
+<path d="M95 245L209 250L711 274L839 280V394H95Z" stroke="none" stroke-width="0" fill="url(#aqua)"/>
+<path d="M95 245L209 250L711 274L839 280" stroke="#186599" stroke-width="2.3" fill="none" stroke-dasharray="8 4"/>
+<path d="M88 394L95 394" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="77" y="401" fill="#527087" font-size="18" font-weight="400" text-anchor="end">86</text>
+<path d="M95 394L839 394" stroke="#527087" stroke-width="0.85" fill="none" stroke-dasharray="5 7" opacity="0.42"/>
+<path d="M88 370L95 370" stroke="#527087" stroke-width="1.6" fill="none"/>
+<path d="M88 346L95 346" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="77" y="353" fill="#527087" font-size="18" font-weight="400" text-anchor="end">90</text>
+<path d="M95 346L839 346" stroke="#527087" stroke-width="0.85" fill="none" stroke-dasharray="5 7" opacity="0.42"/>
+<path d="M88 322L95 322" stroke="#527087" stroke-width="1.6" fill="none"/>
+<path d="M88 298L95 298" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="77" y="305" fill="#527087" font-size="18" font-weight="400" text-anchor="end">94</text>
+<path d="M95 298L839 298" stroke="#527087" stroke-width="0.85" fill="none" stroke-dasharray="5 7" opacity="0.42"/>
+<path d="M88 274L95 274" stroke="#527087" stroke-width="1.6" fill="none"/>
+<path d="M88 250L95 250" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="77" y="257" fill="#527087" font-size="18" font-weight="400" text-anchor="end">98</text>
+<path d="M95 250L839 250" stroke="#527087" stroke-width="0.85" fill="none" stroke-dasharray="5 7" opacity="0.42"/>
+<path d="M88 226L95 226" stroke="#527087" stroke-width="1.6" fill="none"/>
+<path d="M88 202L95 202" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="77" y="209" fill="#527087" font-size="18" font-weight="400" text-anchor="end">102</text>
+<path d="M95 202L839 202" stroke="#527087" stroke-width="0.85" fill="none" stroke-dasharray="5 7" opacity="0.42"/>
+<path d="M88 178L95 178" stroke="#527087" stroke-width="1.6" fill="none"/>
+<path d="M88 154L95 154" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="77" y="161" fill="#527087" font-size="18" font-weight="400" text-anchor="end">106</text>
+<path d="M95 154L839 154" stroke="#527087" stroke-width="0.85" fill="none" stroke-dasharray="5 7" opacity="0.42"/>
+<path d="M88 130L95 130" stroke="#527087" stroke-width="1.6" fill="none"/>
+<path d="M88 106L95 106" stroke="#527087" stroke-width="1.6" fill="none"/>
+<text x="77" y="113" fill="#527087" font-size="18" font-weight="400" text-anchor="end">110</text>
+<path d="M95 106L839 106" stroke="#527087" stroke-width="0.85" fill="none" stroke-dasharray="5 7" opacity="0.42"/>
+<path d="M88 82L95 82" stroke="#527087" stroke-width="1.6" fill="none"/>
+<path d="M95 70L95 394" stroke="#527087" stroke-width="2" fill="none"/>
+<text x="27" y="233" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle" transform="rotate(-90 27 233)">高程（米）</text>
+<rect x="196" y="97" width="26" height="245" rx="0" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="198" y="250" width="22" height="92" rx="0" fill="#77bddb" stroke="none" stroke-width="1"/>
+<path d="M196 97L196 303" stroke="#20354a" stroke-width="2.4" fill="none"/>
+<path d="M196 303L196 342" stroke="#20354a" stroke-width="2.3" fill="none" stroke-dasharray="4 5"/>
+<path d="M222 97L222 303" stroke="#20354a" stroke-width="2.4" fill="none"/>
+<path d="M222 303L222 342" stroke="#20354a" stroke-width="2.3" fill="none" stroke-dasharray="4 5"/>
+<path d="M196 342L222 342" stroke="#20354a" stroke-width="2" fill="none"/>
+<path d="M197 250L221 250" stroke="#186599" stroke-width="2.9" fill="none"/>
+<text x="209" y="72" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">甲井</text>
+<text x="182" y="89" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">110 米</text>
+<text x="185" y="275" fill="#186599" font-size="20" font-weight="400" text-anchor="end">98 米</text>
+<path d="M251 106L251 250" stroke="#20354a" stroke-width="1.6" fill="none" marker-end="url(#a20354a)" marker-start="url(#a20354a)"/>
+<path d="M226 106L265 106" stroke="#20354a" stroke-width="1.2" fill="none"/>
+<path d="M226 250L265 250" stroke="#20354a" stroke-width="1.2" fill="none"/>
+<text x="266" y="185" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">12 米</text>
+<path d="M209 397L209 442" stroke="#527087" stroke-width="1.2" fill="none"/>
+<rect x="698" y="193" width="26" height="149" rx="0" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="700" y="274" width="22" height="68" rx="0" fill="#77bddb" stroke="none" stroke-width="1"/>
+<path d="M698 193L698 303" stroke="#20354a" stroke-width="2.4" fill="none"/>
+<path d="M698 303L698 342" stroke="#20354a" stroke-width="2.3" fill="none" stroke-dasharray="4 5"/>
+<path d="M724 193L724 303" stroke="#20354a" stroke-width="2.4" fill="none"/>
+<path d="M724 303L724 342" stroke="#20354a" stroke-width="2.3" fill="none" stroke-dasharray="4 5"/>
+<path d="M698 342L724 342" stroke="#20354a" stroke-width="2" fill="none"/>
+<path d="M699 274L723 274" stroke="#186599" stroke-width="2.9" fill="none"/>
+<text x="711" y="168" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">乙井</text>
+<text x="684" y="185" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">102 米</text>
+<text x="687" y="299" fill="#186599" font-size="20" font-weight="400" text-anchor="end">96 米</text>
+<path d="M753 202L753 274" stroke="#20354a" stroke-width="1.6" fill="none" marker-end="url(#a20354a)" marker-start="url(#a20354a)"/>
+<path d="M728 202L767 202" stroke="#20354a" stroke-width="1.2" fill="none"/>
+<path d="M728 274L767 274" stroke="#20354a" stroke-width="1.2" fill="none"/>
+<text x="768" y="245" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">6 米</text>
+<path d="M711 397L711 442" stroke="#527087" stroke-width="1.2" fill="none"/>
+<text x="479" y="234" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">潜水面</text>
+<path d="M333 317L578 328" stroke="#147463" stroke-width="3.2" fill="none" marker-end="url(#a147463)"/>
+<text x="455" y="359" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">水头沿剖面向右降低</text>
+<path d="M209 426L711 426" stroke="#20354a" stroke-width="1.9" fill="none" marker-end="url(#a20354a)" marker-start="url(#a20354a)"/>
+<text x="460" y="463" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">水平距离 1000 米</text>
+</g>
+</svg>

@@ -1,11 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 680" role="img" aria-labelledby="title desc"><title id="title">热带太平洋的海气耦合</title><desc id="desc">中性条件与厄尔尼诺阶段的信风、暖水分布和温跃层倾斜示意。</desc><defs>
-          <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1L9 5L1 9Z" fill="#387d9d"/></marker>
-          <marker id="arr-deep" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1L9 5L1 9Z" fill="#2c5877"/></marker>
-          <marker id="arr-warm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1L9 5L1 9Z" fill="#d67c65"/></marker>
-          <marker id="arr-sun" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1L9 5L1 9Z" fill="#e7af58"/></marker>
-          <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1L9 5L1 9Z" fill="#698f77"/></marker>
-          <marker id="arr-earth" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1L9 5L1 9Z" fill="#ab977b"/></marker>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f6fbfc"/><stop offset="1" stop-color="#e9f4f5"/></linearGradient>
-          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d9f0f1"/><stop offset="1" stop-color="#9fced4"/></linearGradient>
-          <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8ddc8"/><stop offset="1" stop-color="#c8b08f"/></linearGradient>
-          </defs><rect x="0" y="0" width="1100" height="680" rx="0" fill="#fcfdfb"/><text x="50" y="58" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="28" fill="#243b45" text-anchor="start" font-weight="700">热带太平洋的海气耦合</text><path d="M50 76L1050 76" fill="none" stroke="#d8e3e0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="77" y="101" width="947" height="220" rx="15" fill="#f6fafb"/><rect x="77" y="342" width="947" height="220" rx="15" fill="#f6fafb"/><rect x="118" y="204" width="855" height="117" rx="0" fill="#d8edf2"/><path d="M118 212 Q342 201 555 211 T973 211" fill="none" stroke="#387d9d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M118 211 L652 211 C738 211 770 226 840 228 L973 230 L973 242 C699 225 479 293 118 293 Z" fill="#f4d6bc"/><path d="M118 292 C338 284 552 274 752 239 S902 232 973 236" fill="none" stroke="#2c5877" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M921 301 C917 270 916 256 921 241" fill="none" stroke="#387d9d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-blue)"/><path d="M862 169 C708 152 545 154 422 164" fill="none" stroke="#387d9d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-blue)"/><ellipse cx="278" cy="153" rx="47" ry="17" fill="#ffffff" stroke="#b4cad0" stroke-width="2"/><ellipse cx="249" cy="151" rx="25" ry="20" fill="#ffffff" stroke="#b4cad0" stroke-width="2"/><text x="335" y="167" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="21" fill="#387d9d" text-anchor="start" font-weight="400">较强信风</text><text x="945" y="194" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="18" fill="#2c5877" text-anchor="end" font-weight="400">东部上涌较易发生</text><text x="122" y="139" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="24" fill="#243b45" text-anchor="start" font-weight="700">中性条件</text><text x="143" y="241" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="19" fill="#d67c65" text-anchor="start" font-weight="400">暖水层</text><text x="128" y="313" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="18" fill="#61757b" text-anchor="start" font-weight="400">西太平洋</text><text x="956" y="311" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="18" fill="#61757b" text-anchor="end" font-weight="400">东太平洋</text><rect x="118" y="445" width="855" height="117" rx="0" fill="#d8edf2"/><path d="M118 453 Q342 442 555 452 T973 452" fill="none" stroke="#387d9d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M118 452 L973 452 L973 518 C685 526 387 535 118 536 Z" fill="#f4d6bc"/><path d="M118 535 C425 530 697 521 973 520" fill="none" stroke="#2c5877" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M865 411 C710 402 594 403 518 408" fill="none" stroke="#387d9d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-blue)" stroke-dasharray="10 9"/><ellipse cx="586" cy="396" rx="47" ry="17" fill="#ffffff" stroke="#b4cad0" stroke-width="2"/><ellipse cx="560" cy="396" rx="25" ry="20" fill="#ffffff" stroke="#b4cad0" stroke-width="2"/><text x="383" y="409" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="21" fill="#387d9d" text-anchor="start" font-weight="400">信风减弱</text><text x="945" y="435" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="18" fill="#2c5877" text-anchor="end" font-weight="400">东部温跃层加深</text><text x="122" y="380" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="24" fill="#243b45" text-anchor="start" font-weight="700">厄尔尼诺阶段</text><text x="143" y="482" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="19" fill="#d67c65" text-anchor="start" font-weight="400">暖水层</text><text x="128" y="554" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="18" fill="#61757b" text-anchor="start" font-weight="400">西太平洋</text><text x="956" y="552" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="18" fill="#61757b" text-anchor="end" font-weight="400">东太平洋</text><path d="M50 607L1050 607" fill="none" stroke="#d8e3e0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="52" y="647" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="19" fill="#61757b" text-anchor="start" font-weight="400">温跃层线仅示相对深浅；两状态的海温、风与降水异常均存在事件差异。</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 578" role="img" aria-labelledby="t d"><title id="t">厄尔尼诺时赤道太平洋的表层暖水与温跃层</title><desc id="d">中性时信风将暖水推向西部，东部温跃层较浅。厄尔尼诺时暖水东扩，深对流区偏东，东部温跃层下移。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="deep0" x2="0" y2="1"><stop offset="0.0" stop-color="#acdaed"/><stop offset="1.0" stop-color="#68add6"/></linearGradient><linearGradient id="warm0" x2="1" y2="0"><stop offset="0.0" stop-color="#f09e7c"/><stop offset="1.0" stop-color="#fadca8"/></linearGradient><linearGradient id="fog20687" x2="0" y2="1"><stop offset="0.0" stop-color="#fbfdff"/><stop offset="0.5" stop-color="#d9e7ef"/><stop offset="1.0" stop-color="#afcbdc"/></linearGradient><linearGradient id="deep1" x2="0" y2="1"><stop offset="0.0" stop-color="#acdaed"/><stop offset="1.0" stop-color="#68add6"/></linearGradient><linearGradient id="warm1" x2="1" y2="0"><stop offset="0.0" stop-color="#f09e7c"/><stop offset="1.0" stop-color="#f5b28e"/></linearGradient><linearGradient id="fog513368" x2="0" y2="1"><stop offset="0.0" stop-color="#fbfdff"/><stop offset="0.5" stop-color="#d9e7ef"/><stop offset="1.0" stop-color="#afcbdc"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="34" y="40" fill="#20354a" font-size="23" font-weight="600" text-anchor="start">中性状态</text>
+<rect x="38" y="163" width="804" height="82" rx="0" fill="url(#deep0)" stroke="none" stroke-width="1"/>
+<path d="M38 238C344 234 490 198 842 177V163H38Z" stroke="none" stroke-width="0" fill="url(#warm0)"/>
+<path d="M38 238C344 234 490 198 842 177" stroke="#186599" stroke-width="2.6" fill="none"/>
+<path d="M38 163L842 163" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M-115 30 Q-148 26 -129 0 Q-121 -17 -92 -13 Q-96 -39 -57 -41 Q-51 -71 -14 -69 Q19 -66 26 -45 Q57 -57 76 -26 Q106 -27 111 -6 Q142 9 118 28 Q16 34 -115 30Z" stroke="#6c8ca3" stroke-width="1.4" fill="url(#fog20687)" transform="translate(206 87) scale(0.67)"/>
+<path d="M155.08 119.83L150.39 129.88" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M159.77 139.93L155.08 149.98" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M167.81 128.54L163.12 138.59" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M172.5 148.64L167.81 158.69" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M180.54 119.83L175.85 129.88" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M185.23 139.93L180.54 149.98" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M193.27 128.54L188.58 138.59" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M197.96 148.64L193.27 158.69" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M206 119.83L201.31 129.88" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M210.69 139.93L206 149.98" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M218.73 128.54L214.04 138.59" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M223.42 148.64L218.73 158.69" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M231.46 119.83L226.77 129.88" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M236.15 139.93L231.46 149.98" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M244.19 128.54L239.5 138.59" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M248.88 148.64L244.19 158.69" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M256.92 119.83L252.23 129.88" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M261.61 139.93L256.92 149.98" stroke="#186599" stroke-width="1.8" fill="none"/>
+<text x="206" y="31" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">对流较强</text>
+<path d="M314 149Q341 111 306 76" stroke="#a43f3e" stroke-width="3" fill="none" marker-end="url(#aa43f3e)"/>
+<text x="559" y="83" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">偏东信风</text>
+<path d="M778 119Q566 102 346 122" stroke="#147463" stroke-width="4" fill="none" marker-end="url(#a147463)"/>
+<text x="379" y="257" fill="#186599" font-size="19" font-weight="400" text-anchor="end">温跃层</text>
+<path d="M384 251L439 214" stroke="#186599" stroke-width="1.5" fill="none"/>
+<path d="M710 238Q800 234 802 184" stroke="#186599" stroke-width="3.2" fill="none" marker-end="url(#a186599)"/>
+<text x="644" y="233" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">冷水上涌</text>
+<text x="172" y="193" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">表层暖水</text>
+<text x="35" y="278" fill="#527087" font-size="19" font-weight="400" text-anchor="start">西太平洋</text>
+<text x="844" y="278" fill="#527087" font-size="19" font-weight="400" text-anchor="end">东太平洋</text>
+<text x="34" y="321" fill="#20354a" font-size="23" font-weight="600" text-anchor="start">厄尔尼诺期间</text>
+<rect x="38" y="444" width="804" height="82" rx="0" fill="url(#deep1)" stroke="none" stroke-width="1"/>
+<path d="M38 496C327 500 595 487 842 484V444H38Z" stroke="none" stroke-width="0" fill="url(#warm1)"/>
+<path d="M38 496C327 500 595 487 842 484" stroke="#186599" stroke-width="2.6" fill="none"/>
+<path d="M38 444L842 444" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M-115 30 Q-148 26 -129 0 Q-121 -17 -92 -13 Q-96 -39 -57 -41 Q-51 -71 -14 -69 Q19 -66 26 -45 Q57 -57 76 -26 Q106 -27 111 -6 Q142 9 118 28 Q16 34 -115 30Z" stroke="#6c8ca3" stroke-width="1.4" fill="url(#fog513368)" transform="translate(513 368) scale(0.67)"/>
+<path d="M462.08 400.83L457.39 410.88" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M466.77 420.93L462.08 430.98" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M474.81 409.54L470.12 419.59" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M479.5 429.64L474.81 439.69" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M487.54 400.83L482.85 410.88" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M492.23 420.93L487.54 430.98" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M500.27 409.54L495.58 419.59" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M504.96 429.64L500.27 439.69" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M513 400.83L508.31 410.88" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M517.69 420.93L513 430.98" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M525.73 409.54L521.04 419.59" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M530.42 429.64L525.73 439.69" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M538.46 400.83L533.77 410.88" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M543.15 420.93L538.46 430.98" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M551.19 409.54L546.5 419.59" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M555.88 429.64L551.19 439.69" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M563.92 400.83L559.23 410.88" stroke="#186599" stroke-width="1.8" fill="none"/>
+<path d="M568.61 420.93L563.92 430.98" stroke="#186599" stroke-width="1.8" fill="none"/>
+<text x="513" y="312" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">对流较强</text>
+<path d="M621 430Q648 392 613 357" stroke="#a43f3e" stroke-width="3" fill="none" marker-end="url(#aa43f3e)"/>
+<text x="263" y="369" fill="#a43f3e" font-size="20" font-weight="400" text-anchor="middle">暖水向东扩展</text>
+<path d="M123 406L394 406" stroke="#a43f3e" stroke-width="3.1" fill="none" marker-end="url(#aa43f3e)"/>
+<text x="733" y="359" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">信风减弱</text>
+<path d="M799 398L676 398" stroke="#147463" stroke-width="2.4" fill="none" marker-end="url(#a147463)" stroke-dasharray="7 6"/>
+<text x="592" y="518" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">东部温跃层加深</text>
+<path d="M688 512L754 486" stroke="#20354a" stroke-width="1.35" fill="none"/>
+<text x="172" y="474" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">表层暖水</text>
+<text x="35" y="559" fill="#527087" font-size="19" font-weight="400" text-anchor="start">西太平洋</text>
+<text x="844" y="559" fill="#527087" font-size="19" font-weight="400" text-anchor="end">东太平洋</text>
+</g>
+</svg>

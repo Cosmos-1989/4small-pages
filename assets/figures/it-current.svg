@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 461" role="img" aria-labelledby="t d"><title id="t">中国经常账户差额的构成</title><desc id="d">国家外汇管理局2026年3月27日发布的2025年第四季度正式数。四项相加等于2438亿美元。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="26" y="35" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">中国国际收支　2025年第四季度</text>
+<text x="802" y="35" fill="#527087" font-size="18" font-weight="400" text-anchor="end">单位　亿美元</text>
+<path d="M213.906 71L213.906 405" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="213.906" y="436" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">−500</text>
+<path d="M285 71L285 405" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="285" y="436" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M427.188 71L427.188 405" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="427.188" y="436" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1000</text>
+<path d="M569.375 71L569.375 405" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="569.375" y="436" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2000</text>
+<path d="M711.562 71L711.562 405" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="711.562" y="436" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">3000</text>
+<text x="28" y="103" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">货物</text>
+<rect x="285" y="83" width="441.208" height="28" rx="1" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="735.208" y="104" fill="#147463" font-size="20" font-weight="400" text-anchor="start">3103</text>
+<text x="28" y="171" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">服务</text>
+<rect x="216.039" y="151" width="68.9609" height="28" rx="1" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="207.039" y="172" fill="#a9611e" font-size="20" font-weight="400" text-anchor="end">−485</text>
+<text x="28" y="239" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">初次收入</text>
+<rect x="249.595" y="219" width="35.4047" height="28" rx="1" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="240.595" y="240" fill="#a9611e" font-size="20" font-weight="400" text-anchor="end">−249</text>
+<text x="28" y="307" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">二次收入</text>
+<rect x="285" y="287" width="9.81094" height="28" rx="1" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="303.811" y="308" fill="#147463" font-size="20" font-weight="400" text-anchor="start">69</text>
+<path d="M24 333L815 333" stroke="#527087" stroke-width="1.3" fill="none"/>
+<text x="28" y="375" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">经常账户差额</text>
+<rect x="285" y="355" width="346.653" height="28" rx="1" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="640.653" y="376" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">2438</text>
+</g>
+</svg>

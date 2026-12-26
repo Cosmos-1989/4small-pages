@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 352" role="img" aria-labelledby="t d"><title id="t">黑腹果蝇的双名与命名信息</title><desc id="d">属名和种加词通常用斜体，命名人与年份另列。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<g font-size="40" font-style="italic" font-family="Georgia, Songti SC, serif" text-anchor="middle" fill="#20354a"><text x="245" y="123">Drosophila</text><text x="483" y="123">melanogaster</text></g>
+<text x="711" y="122" fill="#527087" font-size="24" font-weight="400" text-anchor="middle">Meigen, 1830</text>
+<path d="M129 69V58H615V69" stroke="#147463" stroke-width="2.2" fill="none"/>
+<text x="372" y="40" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">物种的双名</text>
+<path d="M143 150V163H345V150M244.0 163V198" stroke="#527087" stroke-width="2.1" fill="none"/>
+<text x="244" y="227" fill="#186599" font-size="21" font-weight="600" text-anchor="middle">属名</text>
+<text x="244" y="264" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">首字母大写</text>
+<path d="M363 150V163H603V150M483.0 163V198" stroke="#527087" stroke-width="2.1" fill="none"/>
+<text x="483" y="227" fill="#186599" font-size="21" font-weight="600" text-anchor="middle">种加词</text>
+<text x="483" y="264" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">小写</text>
+<path d="M629 150V163H794V150M711.5 163V198" stroke="#527087" stroke-width="2.1" fill="none"/>
+<text x="711.5" y="227" fill="#186599" font-size="21" font-weight="600" text-anchor="middle">命名人和年份</text>
+<text x="711.5" y="264" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">不属于双名</text>
+<text x="421" y="326" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">黑腹果蝇的学名与命名信息</text>
+</g>
+</svg>

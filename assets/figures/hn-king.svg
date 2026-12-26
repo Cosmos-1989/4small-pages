@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 390" role="img" aria-labelledby="t d"><title id="t">十七世纪英格兰的王权与议会</title><desc id="d">从权利请愿书、内战、共和与复辟，直到1688至1689年的王位和制度调整。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="194" cy="55" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="61.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">1628年</text>
+<text x="225" y="62.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">《权利请愿书》</text>
+<text x="445" y="61.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">征税、拘禁等问题引起争执</text>
+<path d="M194 55L194 125" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="194" cy="125" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="131.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">1642年</text>
+<text x="225" y="132.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">英格兰内战爆发</text>
+<text x="445" y="131.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">国王与议会的冲突转为战争</text>
+<path d="M222 90L810 90" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M194 125L194 195" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="194" cy="195" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="201.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">1649年</text>
+<text x="225" y="202.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">查理一世被处决</text>
+<text x="445" y="201.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">废除君主制，建立共和国</text>
+<path d="M222 160L810 160" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M194 195L194 265" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="194" cy="265" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="271.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">1660年</text>
+<text x="225" y="272.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">斯图亚特王朝复辟</text>
+<text x="445" y="271.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">查理二世即位</text>
+<path d="M222 230L810 230" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M194 265L194 335" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="194" cy="335" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="341.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">1688至1689年</text>
+<text x="225" y="342.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">王位更替</text>
+<text x="445" y="341.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">《权利法案》确认若干限制</text>
+<path d="M222 300L810 300" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+</g>
+</svg>

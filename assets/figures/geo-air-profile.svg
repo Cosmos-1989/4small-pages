@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 462" role="img" aria-labelledby="t d"><title id="t">近地面到平流层顶的理想气温廓线</title><desc id="d">自地面至约11千米气温下降，自20至47千米升高。平流层包含臭氧较集中的约15至35千米高度带。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="79" y="315" width="721" height="66" rx="0" fill="#f8ecdf" stroke="none" stroke-width="1"/>
+<rect x="79" y="81" width="721" height="234" rx="0" fill="#e7f3f7" stroke="none" stroke-width="1"/>
+<rect x="79" y="171" width="721" height="120" rx="0" fill="#c9e6eb" stroke="none" stroke-width="1"/>
+<text x="82" y="39" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">高度（千米）</text>
+<text x="810" y="444" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">气温（℃）</text>
+<path d="M72 381L800 381" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<text x="62" y="388" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M72 321L800 321" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<text x="62" y="328" fill="#527087" font-size="18" font-weight="400" text-anchor="end">10</text>
+<path d="M72 261L800 261" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<text x="62" y="268" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M72 201L800 201" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<text x="62" y="208" fill="#527087" font-size="18" font-weight="400" text-anchor="end">30</text>
+<path d="M72 141L800 141" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<text x="62" y="148" fill="#527087" font-size="18" font-weight="400" text-anchor="end">40</text>
+<path d="M72 81L800 81" stroke="#527087" stroke-width="1" fill="none" stroke-dasharray="4 5"/>
+<text x="62" y="88" fill="#527087" font-size="18" font-weight="400" text-anchor="end">50</text>
+<path d="M79 381L79 387" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="79" y="409" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">−80</text>
+<path d="M208 381L208 387" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="208" y="409" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">−60</text>
+<path d="M337 381L337 387" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="337" y="409" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">−40</text>
+<path d="M466 381L466 387" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="466" y="409" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">−20</text>
+<path d="M595 381L595 387" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="595" y="409" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M724 381L724 387" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="724" y="409" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">20</text>
+<path d="M79 66V381H809" stroke="#20354a" stroke-width="2" fill="none"/>
+<path d="M691.75 381L230.575 315L230.575 261L307.975 189L578.875 99L578.875 81" stroke="#186599" stroke-width="3.7" fill="none"/>
+<ellipse cx="230.575" cy="315" rx="5.2" ry="5.2" fill="#186599" stroke="white" stroke-width="1"/>
+<path d="M249 315L795 315" stroke="#a9611e" stroke-width="1.7" fill="none" stroke-dasharray="6 5"/>
+<text x="432" y="306" fill="#a9611e" font-size="17" font-weight="400" text-anchor="middle">对流层顶</text>
+<text x="709" y="355" fill="#a9611e" font-size="21" font-weight="400" text-anchor="middle">对流层</text>
+<text x="695" y="117" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">平流层</text>
+<text x="664" y="239" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">臭氧较集中的高度带</text>
+<path d="M248 33L303 33" stroke="#186599" stroke-width="3.5" fill="none"/>
+<text x="317" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="start">标准大气的气温</text>
+</g>
+</svg>

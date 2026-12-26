@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">年收入（德国马克）与年份</title><desc id="d">按当时价格计，四口单收入受雇家庭的收入和住房资助收入上限在不同时期有不同差距。1980年两值重合。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">年收入（德国马克）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">年份</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 308.6L780 308.6" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 308.6L92 308.6" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="315.6" fill="#527087" font-size="18" font-weight="400" text-anchor="end">10000</text>
+<path d="M92 253.2L780 253.2" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 253.2L92 253.2" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="260.2" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20000</text>
+<path d="M92 197.8L780 197.8" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 197.8L92 197.8" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="204.8" fill="#527087" font-size="18" font-weight="400" text-anchor="end">30000</text>
+<path d="M92 142.4L780 142.4" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 142.4L92 142.4" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="149.4" fill="#527087" font-size="18" font-weight="400" text-anchor="end">40000</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">50000</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M113.5 364L113.5 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="113.5" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1950</text>
+<path d="M178 364L178 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="178" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1953</text>
+<path d="M242.5 364L242.5 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="242.5" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1956</text>
+<path d="M350 364L350 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="350" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1961</text>
+<path d="M436 364L436 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="436" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1965</text>
+<path d="M565 364L565 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="565" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1971</text>
+<path d="M629.5 364L629.5 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="629.5" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1974</text>
+<path d="M758.5 364L758.5 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="758.5" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1980</text>
+<text x="785" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="end">平均税前收入</text>
+<ellipse cx="651" cy="32" rx="5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="113.5" cy="341.21" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="178" cy="332.26" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="242.5" cy="324.15" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="264" cy="321.54" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="350" cy="309.62" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="436" cy="290.39" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="479" cy="285.64" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="565" cy="248.85" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="629.5" cy="202.27" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="758.5" cy="118.02" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<text x="610" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">收入上限</text>
+<ellipse cx="512" cy="32" rx="5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="113.5" cy="324.11" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="178" cy="300.18" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="242.5" cy="300.18" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="264" cy="294.2" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="350" cy="284.22" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="436" cy="274.25" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="479" cy="274.25" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="565" cy="247.66" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="629.5" cy="167.88" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="758.5" cy="118.02" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="651" y="118.02" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">两项重合　→</text>
+</g>
+</svg>

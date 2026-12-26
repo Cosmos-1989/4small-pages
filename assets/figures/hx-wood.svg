@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 434" role="img" aria-labelledby="t d"><title id="t">湿地木构建筑的支承关系</title><desc id="d">木桩支承横梁和木板，抬高活动面。屋顶画为虚线，表示推测。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="18" y="326" width="804" height="93" rx="0" fill="#ebe2ce" stroke="none" stroke-width="1"/>
+<rect x="18" y="316" width="804" height="10" rx="0" fill="#bfd7d0" stroke="none" stroke-width="1"/>
+<rect x="199" y="138" width="24" height="218" rx="1" fill="#c28f52" stroke="#805329" stroke-width="1.5"/>
+<path d="M206 220L206 353" stroke="#805329" stroke-width="1.1" fill="none"/>
+<path d="M217 250L217 362" stroke="#805329" stroke-width="0.8" fill="none"/>
+<rect x="343" y="138" width="24" height="218" rx="1" fill="#c28f52" stroke="#805329" stroke-width="1.5"/>
+<path d="M350 220L350 353" stroke="#805329" stroke-width="1.1" fill="none"/>
+<path d="M361 250L361 362" stroke="#805329" stroke-width="0.8" fill="none"/>
+<rect x="500" y="138" width="24" height="218" rx="1" fill="#c28f52" stroke="#805329" stroke-width="1.5"/>
+<path d="M507 220L507 353" stroke="#805329" stroke-width="1.1" fill="none"/>
+<path d="M518 250L518 362" stroke="#805329" stroke-width="0.8" fill="none"/>
+<rect x="638" y="138" width="24" height="218" rx="1" fill="#c28f52" stroke="#805329" stroke-width="1.5"/>
+<path d="M645 220L645 353" stroke="#805329" stroke-width="1.1" fill="none"/>
+<path d="M656 250L656 362" stroke="#805329" stroke-width="0.8" fill="none"/>
+<rect x="173" y="170" width="517" height="32" rx="1" fill="#e6be88" stroke="#805329" stroke-width="1.7"/>
+<rect x="153" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="184" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="215" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="246" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="277" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="308" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="339" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="370" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="401" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="432" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="463" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="494" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="525" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="556" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="587" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="618" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="649" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="680" y="156" width="30" height="14" rx="1" fill="#f8d29e" stroke="#805329" stroke-width="1.5"/>
+<rect x="203.5" y="173" width="15" height="25" rx="1" fill="#d29a59" stroke="#805329" stroke-width="1.1"/>
+<rect x="347.5" y="173" width="15" height="25" rx="1" fill="#d29a59" stroke="#805329" stroke-width="1.1"/>
+<rect x="504.5" y="173" width="15" height="25" rx="1" fill="#d29a59" stroke="#805329" stroke-width="1.1"/>
+<rect x="642.5" y="173" width="15" height="25" rx="1" fill="#d29a59" stroke="#805329" stroke-width="1.1"/>
+<path d="M211 155L211 107L428 23L650 107L650 155" stroke="#527087" stroke-width="1.7" fill="none" stroke-dasharray="8 6"/>
+<path d="M225 130L426 52L635 130" stroke="#527087" stroke-width="1.7" fill="none" stroke-dasharray="8 6"/>
+<text x="425" y="105" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">上部构造推测</text>
+<text x="134" y="114.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">木板</text>
+<path d="M144 107H163L185 164" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="185" cy="164" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="735" y="133.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">横梁</text>
+<path d="M725 126H694L672 185" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="672" cy="185" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="144" y="271.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">木桩</text>
+<path d="M154 264H190L212 232" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="212" cy="232" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="708" y="299.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">湿润地面</text>
+<path d="M698 292H697L675 321" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="675" cy="321" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="430" y="268" fill="#147463" font-size="23" font-weight="400" text-anchor="middle">架空层</text>
+<text x="427" y="395" fill="#805329" font-size="18" font-weight="400" text-anchor="middle">地层中可保存木桩下段、卯孔等遗迹</text>
+</g>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 425" role="img" aria-labelledby="t d"><title id="t">三类植物细胞的壁厚</title><desc id="d">横切面比较薄壁、厚角和厚壁细胞。厚角细胞角隅壁厚不均，厚壁细胞腔小。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="141" y="45" fill="#147463" font-size="22" font-weight="400" text-anchor="middle">薄壁细胞</text>
+<rect x="30" y="85" width="74" height="74" rx="7" fill="#cee8c1" stroke="#147463" stroke-width="1.5"/>
+<rect x="34" y="89" width="66" height="66" rx="9" fill="#f6fbfa" stroke="#147463" stroke-width="1.4"/>
+<ellipse cx="48" cy="136" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="30" y="159" width="74" height="74" rx="7" fill="#cee8c1" stroke="#147463" stroke-width="1.5"/>
+<rect x="34" y="163" width="66" height="66" rx="9" fill="#f6fbfa" stroke="#147463" stroke-width="1.4"/>
+<ellipse cx="48" cy="210" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="30" y="233" width="74" height="74" rx="7" fill="#cee8c1" stroke="#147463" stroke-width="1.5"/>
+<rect x="34" y="237" width="66" height="66" rx="9" fill="#f6fbfa" stroke="#147463" stroke-width="1.4"/>
+<ellipse cx="48" cy="284" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="104" y="85" width="74" height="74" rx="7" fill="#cee8c1" stroke="#147463" stroke-width="1.5"/>
+<rect x="108" y="89" width="66" height="66" rx="9" fill="#f6fbfa" stroke="#147463" stroke-width="1.4"/>
+<ellipse cx="122" cy="136" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="104" y="159" width="74" height="74" rx="7" fill="#cee8c1" stroke="#147463" stroke-width="1.5"/>
+<rect x="108" y="163" width="66" height="66" rx="9" fill="#f6fbfa" stroke="#147463" stroke-width="1.4"/>
+<ellipse cx="122" cy="210" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="104" y="233" width="74" height="74" rx="7" fill="#cee8c1" stroke="#147463" stroke-width="1.5"/>
+<rect x="108" y="237" width="66" height="66" rx="9" fill="#f6fbfa" stroke="#147463" stroke-width="1.4"/>
+<ellipse cx="122" cy="284" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="178" y="85" width="74" height="74" rx="7" fill="#cee8c1" stroke="#147463" stroke-width="1.5"/>
+<rect x="182" y="89" width="66" height="66" rx="9" fill="#f6fbfa" stroke="#147463" stroke-width="1.4"/>
+<ellipse cx="196" cy="136" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="178" y="159" width="74" height="74" rx="7" fill="#cee8c1" stroke="#147463" stroke-width="1.5"/>
+<rect x="182" y="163" width="66" height="66" rx="9" fill="#f6fbfa" stroke="#147463" stroke-width="1.4"/>
+<ellipse cx="196" cy="210" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="178" y="233" width="74" height="74" rx="7" fill="#cee8c1" stroke="#147463" stroke-width="1.5"/>
+<rect x="182" y="237" width="66" height="66" rx="9" fill="#f6fbfa" stroke="#147463" stroke-width="1.4"/>
+<ellipse cx="196" cy="284" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="141" y="354" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">壁较薄，常见大液泡</text>
+<text x="420" y="45" fill="#186599" font-size="22" font-weight="400" text-anchor="middle">厚角细胞</text>
+<rect x="309" y="85" width="74" height="74" rx="7" fill="#b4d6e8" stroke="#186599" stroke-width="1.5"/>
+<rect x="318" y="94" width="56" height="56" rx="27" fill="#f6fbfa" stroke="#186599" stroke-width="1.4"/>
+<ellipse cx="334" cy="136" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="309" y="159" width="74" height="74" rx="7" fill="#b4d6e8" stroke="#186599" stroke-width="1.5"/>
+<rect x="318" y="168" width="56" height="56" rx="27" fill="#f6fbfa" stroke="#186599" stroke-width="1.4"/>
+<ellipse cx="334" cy="210" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="309" y="233" width="74" height="74" rx="7" fill="#b4d6e8" stroke="#186599" stroke-width="1.5"/>
+<rect x="318" y="242" width="56" height="56" rx="27" fill="#f6fbfa" stroke="#186599" stroke-width="1.4"/>
+<ellipse cx="334" cy="284" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="383" y="85" width="74" height="74" rx="7" fill="#b4d6e8" stroke="#186599" stroke-width="1.5"/>
+<rect x="392" y="94" width="56" height="56" rx="27" fill="#f6fbfa" stroke="#186599" stroke-width="1.4"/>
+<ellipse cx="408" cy="136" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="383" y="159" width="74" height="74" rx="7" fill="#b4d6e8" stroke="#186599" stroke-width="1.5"/>
+<rect x="392" y="168" width="56" height="56" rx="27" fill="#f6fbfa" stroke="#186599" stroke-width="1.4"/>
+<ellipse cx="408" cy="210" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="383" y="233" width="74" height="74" rx="7" fill="#b4d6e8" stroke="#186599" stroke-width="1.5"/>
+<rect x="392" y="242" width="56" height="56" rx="27" fill="#f6fbfa" stroke="#186599" stroke-width="1.4"/>
+<ellipse cx="408" cy="284" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="457" y="85" width="74" height="74" rx="7" fill="#b4d6e8" stroke="#186599" stroke-width="1.5"/>
+<rect x="466" y="94" width="56" height="56" rx="27" fill="#f6fbfa" stroke="#186599" stroke-width="1.4"/>
+<ellipse cx="482" cy="136" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="457" y="159" width="74" height="74" rx="7" fill="#b4d6e8" stroke="#186599" stroke-width="1.5"/>
+<rect x="466" y="168" width="56" height="56" rx="27" fill="#f6fbfa" stroke="#186599" stroke-width="1.4"/>
+<ellipse cx="482" cy="210" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="457" y="233" width="74" height="74" rx="7" fill="#b4d6e8" stroke="#186599" stroke-width="1.5"/>
+<rect x="466" y="242" width="56" height="56" rx="27" fill="#f6fbfa" stroke="#186599" stroke-width="1.4"/>
+<ellipse cx="482" cy="284" rx="7" ry="5" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="420" y="354" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">角隅处初生壁加厚</text>
+<text x="699" y="45" fill="#a9611e" font-size="22" font-weight="400" text-anchor="middle">厚壁细胞</text>
+<rect x="588" y="85" width="74" height="74" rx="7" fill="#eac48b" stroke="#a9611e" stroke-width="1.5"/>
+<rect x="611" y="108" width="28" height="28" rx="11" fill="#f6fbfa" stroke="#a9611e" stroke-width="1.4"/>
+<rect x="601" y="98" width="48" height="48" rx="13" fill="none" stroke="#a9611e" stroke-width="1.3"/>
+<rect x="588" y="159" width="74" height="74" rx="7" fill="#eac48b" stroke="#a9611e" stroke-width="1.5"/>
+<rect x="611" y="182" width="28" height="28" rx="11" fill="#f6fbfa" stroke="#a9611e" stroke-width="1.4"/>
+<rect x="601" y="172" width="48" height="48" rx="13" fill="none" stroke="#a9611e" stroke-width="1.3"/>
+<rect x="588" y="233" width="74" height="74" rx="7" fill="#eac48b" stroke="#a9611e" stroke-width="1.5"/>
+<rect x="611" y="256" width="28" height="28" rx="11" fill="#f6fbfa" stroke="#a9611e" stroke-width="1.4"/>
+<rect x="601" y="246" width="48" height="48" rx="13" fill="none" stroke="#a9611e" stroke-width="1.3"/>
+<rect x="662" y="85" width="74" height="74" rx="7" fill="#eac48b" stroke="#a9611e" stroke-width="1.5"/>
+<rect x="685" y="108" width="28" height="28" rx="11" fill="#f6fbfa" stroke="#a9611e" stroke-width="1.4"/>
+<rect x="675" y="98" width="48" height="48" rx="13" fill="none" stroke="#a9611e" stroke-width="1.3"/>
+<rect x="662" y="159" width="74" height="74" rx="7" fill="#eac48b" stroke="#a9611e" stroke-width="1.5"/>
+<rect x="685" y="182" width="28" height="28" rx="11" fill="#f6fbfa" stroke="#a9611e" stroke-width="1.4"/>
+<rect x="675" y="172" width="48" height="48" rx="13" fill="none" stroke="#a9611e" stroke-width="1.3"/>
+<rect x="662" y="233" width="74" height="74" rx="7" fill="#eac48b" stroke="#a9611e" stroke-width="1.5"/>
+<rect x="685" y="256" width="28" height="28" rx="11" fill="#f6fbfa" stroke="#a9611e" stroke-width="1.4"/>
+<rect x="675" y="246" width="48" height="48" rx="13" fill="none" stroke="#a9611e" stroke-width="1.3"/>
+<rect x="736" y="85" width="74" height="74" rx="7" fill="#eac48b" stroke="#a9611e" stroke-width="1.5"/>
+<rect x="759" y="108" width="28" height="28" rx="11" fill="#f6fbfa" stroke="#a9611e" stroke-width="1.4"/>
+<rect x="749" y="98" width="48" height="48" rx="13" fill="none" stroke="#a9611e" stroke-width="1.3"/>
+<rect x="736" y="159" width="74" height="74" rx="7" fill="#eac48b" stroke="#a9611e" stroke-width="1.5"/>
+<rect x="759" y="182" width="28" height="28" rx="11" fill="#f6fbfa" stroke="#a9611e" stroke-width="1.4"/>
+<rect x="749" y="172" width="48" height="48" rx="13" fill="none" stroke="#a9611e" stroke-width="1.3"/>
+<rect x="736" y="233" width="74" height="74" rx="7" fill="#eac48b" stroke="#a9611e" stroke-width="1.5"/>
+<rect x="759" y="256" width="28" height="28" rx="11" fill="#f6fbfa" stroke="#a9611e" stroke-width="1.4"/>
+<rect x="749" y="246" width="48" height="48" rx="13" fill="none" stroke="#a9611e" stroke-width="1.3"/>
+<text x="699" y="354" fill="#a9611e" font-size="19" font-weight="400" text-anchor="middle">次生壁明显加厚</text>
+<text x="420" y="403" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">横切面示意，着色部分表示壁的相对厚度。</text>
+</g>
+</svg>

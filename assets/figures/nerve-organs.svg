@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 352" role="img" aria-labelledby="t d"><title id="t">中枢与周围神经系统</title><desc id="d">脑和脊髓组成中枢神经系统，周围神经系统连接感受器、中枢和效应器。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="115" y="183.48" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">神经系统</text>
+<path d="M219 176L253 176" stroke="#147463" stroke-width="2.1" fill="none"/>
+<path d="M253 57.5L253 294.5" stroke="#147463" stroke-width="2.1" fill="none"/>
+<path d="M253 57.5L285 57.5" stroke="#147463" stroke-width="2.1" fill="none"/>
+<ellipse cx="285" cy="57.5" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="309" y="64.3" fill="#186599" font-size="20" font-weight="600" text-anchor="start">脑</text>
+<text x="478" y="63.96" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">整合感觉信息并调节活动</text>
+<path d="M253 136.5L285 136.5" stroke="#147463" stroke-width="2.1" fill="none"/>
+<ellipse cx="285" cy="136.5" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="309" y="143.3" fill="#186599" font-size="20" font-weight="600" text-anchor="start">脊髓</text>
+<text x="478" y="142.96" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">传导信息及整合部分反射</text>
+<path d="M306 97L814 97" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M253 215.5L285 215.5" stroke="#147463" stroke-width="2.1" fill="none"/>
+<ellipse cx="285" cy="215.5" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="309" y="222.3" fill="#186599" font-size="20" font-weight="600" text-anchor="start">周围传入纤维</text>
+<text x="478" y="221.96" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">把感觉信息传向中枢</text>
+<path d="M306 176L814 176" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+<path d="M253 294.5L285 294.5" stroke="#147463" stroke-width="2.1" fill="none"/>
+<ellipse cx="285" cy="294.5" rx="4" ry="4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="309" y="301.3" fill="#186599" font-size="20" font-weight="600" text-anchor="start">周围传出纤维</text>
+<text x="478" y="300.96" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">把指令传往肌肉、腺体等</text>
+<path d="M306 255L814 255" stroke="#dce6ec" stroke-width="1.1" fill="none"/>
+</g>
+</svg>

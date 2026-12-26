@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 416" role="img" aria-labelledby="t d"><title id="t">西周末至东周初的王室变动</title><desc id="d">西周晚期王位冲突、幽王败亡与平王东迁构成一段过程。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="194" cy="67" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="73.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">西周晚期</text>
+<text x="225" y="74.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">关中与西部边地</text>
+<text x="445" y="73.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">王室继承冲突交织于地区对抗</text>
+<path d="M194 67L194 161" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="194" cy="161" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="167.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">前771年前后</text>
+<text x="225" y="168.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">周幽王败亡</text>
+<text x="445" y="167.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">王室在关中的统治受重创</text>
+<path d="M222 114L810 114" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M194 161L194 255" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="194" cy="255" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="248.5" fill="#147463" font-size="20" font-weight="600" text-anchor="end">前770年</text>
+<text x="164" y="275.1" fill="#147463" font-size="20" font-weight="600" text-anchor="end">传统纪年</text>
+<text x="225" y="262.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">平王东迁洛邑</text>
+<text x="445" y="261.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">以此作为东周开始的标志</text>
+<path d="M222 208L810 208" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M194 255L194 349" stroke="#147463" stroke-width="2.3" fill="none"/>
+<ellipse cx="194" cy="349" rx="7" ry="7" fill="#147463" stroke="#fff" stroke-width="1.8"/>
+<text x="164" y="355.8" fill="#147463" font-size="20" font-weight="600" text-anchor="end">东周初期</text>
+<text x="225" y="356.14" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">王室与诸侯</text>
+<text x="445" y="355.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">王廷更依赖地方军事和资源支持</text>
+<path d="M222 302L810 302" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+</g>
+</svg>

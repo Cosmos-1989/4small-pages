@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 421" role="img" aria-labelledby="t d"><title id="t">两种名单都满足入选的必要条件</title><desc id="d">甲乙均符合条件，丙不符合条件。第一种无人入选，第二种只有乙入选，均符合所有入选者都合格的要求。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="22" y="35" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">全称条件与实例</text>
+<rect x="24" y="82" width="375" height="242" rx="9" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.4"/>
+<text x="207" y="114" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">全部候选者</text>
+<ellipse cx="197" cy="218" rx="131" ry="80" fill="#dbeeed" stroke="#147463" stroke-width="2"/>
+<text x="193" y="171" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">符合条件</text>
+<text x="130" y="208" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">甲</text>
+<text x="221" y="236" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">乙</text>
+<text x="355" y="237" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">丙</text>
+<text x="209" y="364" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">无人入选</text>
+<rect x="440" y="82" width="375" height="242" rx="9" fill="#f3f8fa" stroke="#dce6ec" stroke-width="1.4"/>
+<text x="623" y="114" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">全部候选者</text>
+<ellipse cx="613" cy="218" rx="131" ry="80" fill="#dbeeed" stroke="#147463" stroke-width="2"/>
+<text x="609" y="171" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">符合条件</text>
+<text x="546" y="208" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">甲</text>
+<ellipse cx="637" cy="229" rx="37" ry="31" fill="white" stroke="#a9611e" stroke-width="2"/>
+<text x="637" y="236" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">乙</text>
+<text x="771" y="237" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">丙</text>
+<text x="625" y="364" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">乙入选，甲仍未入选</text>
+<rect x="269" y="391" width="15" height="15" rx="2" fill="white" stroke="#a9611e" stroke-width="2"/>
+<text x="297" y="406" fill="#527087" font-size="17" font-weight="400" text-anchor="start">橙色线圈标出入选者。</text>
+</g>
+</svg>

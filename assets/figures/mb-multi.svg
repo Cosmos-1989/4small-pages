@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">存款余额与准备金余额之比（倍）与假定准备金率（%）</title><desc id="d">在无现金漏出和无超额准备金的模型中，假定的准备金率为5%、10%、20%时，存款与准备金之比分别为20、10、5。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">存款余额与准备金余额之比（倍）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">假定准备金率（%）</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 308.6L780 308.6" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 308.6L92 308.6" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="315.6" fill="#527087" font-size="18" font-weight="400" text-anchor="end">5</text>
+<path d="M92 253.2L780 253.2" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 253.2L92 253.2" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="260.2" fill="#527087" font-size="18" font-weight="400" text-anchor="end">10</text>
+<path d="M92 197.8L780 197.8" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 197.8L92 197.8" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="204.8" fill="#527087" font-size="18" font-weight="400" text-anchor="end">15</text>
+<path d="M92 142.4L780 142.4" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 142.4L92 142.4" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="149.4" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">25</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<path d="M229.6 364L229.6 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="229.6" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">10</text>
+<path d="M367.2 364L367.2 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="367.2" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">15</text>
+<path d="M504.8 364L504.8 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="504.8" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">20</text>
+<path d="M642.4 364L642.4 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="642.4" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">25</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">30</text>
+<path d="M229.6 364L229.6 253.2" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<path d="M92 253.2L229.6 253.2" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<path d="M504.8 364L504.8 308.6" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<ellipse cx="92" cy="142.4" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="229.6" cy="253.2" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="504.8" cy="308.6" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<text x="785" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">静态模型</text>
+<path d="M668 32L701 32" stroke="#147463" stroke-width="3" fill="none"/>
+<path d="M92.0 142.4L98.88 152.95L105.76 162.55L112.64 171.3L119.52 179.33L126.4 186.72L133.28 193.54L140.16 199.85L147.04 205.71L153.92 211.17L160.8 216.27L167.68 221.03L174.56 225.5L181.44 229.7L188.32 233.65L195.2 237.37L202.08 240.89L208.96 244.22L215.84 247.37L222.72 250.36L229.6 253.2L236.48 255.9L243.36 258.48L250.24 260.93L257.12 263.27L264.0 265.51L270.88 267.65L277.76 269.7L284.64 271.67L291.52 273.55L298.4 275.36L305.28 277.1L312.16 278.77L319.04 280.38L325.92 281.93L332.8 283.42L339.68 284.86L346.56 286.25L353.44 287.59L360.32 288.88L367.2 290.13L374.08 291.34L380.96 292.52L387.84 293.65L394.72 294.75L401.6 295.82L408.48 296.85L415.36 297.85L422.24 298.82L429.12 299.77L436.0 300.69L442.88 301.58L449.76 302.44L456.64 303.29L463.52 304.11L470.4 304.91L477.28 305.68L484.16 306.44L491.04 307.18L497.92 307.9L504.8 308.6L511.68 309.28L518.56 309.95L525.44 310.6L532.32 311.24L539.2 311.86L546.08 312.47L552.96 313.06L559.84 313.64L566.72 314.2L573.6 314.76L580.48 315.3L587.36 315.83L594.24 316.34L601.12 316.85L608.0 317.35L614.88 317.83L621.76 318.31L628.64 318.78L635.52 319.23L642.4 319.68L649.28 320.12L656.16 320.55L663.04 320.97L669.92 321.38L676.8 321.79L683.68 322.19L690.56 322.58L697.44 322.96L704.32 323.34L711.2 323.71L718.08 324.07L724.96 324.43L731.84 324.78L738.72 325.12L745.6 325.46L752.48 325.79L759.36 326.12L766.24 326.44L773.12 326.76L780.0 327.07" stroke="#147463" stroke-width="3" fill="none"/>
+<text x="130.53" y="130.21" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">20</text>
+<text x="268.13" y="241.01" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<text x="537.82" y="289.76" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">5</text>
+</g>
+</svg>

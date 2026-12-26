@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 438" role="img" aria-labelledby="t d"><title id="t">跨过大陆边缘的岩石圈剖面</title><desc id="d">两侧岩石圈内均包含地壳和岩石圈地幔。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="a" x2="0" y2="1"><stop offset="0.0" stop-color="#f8ddbd"/><stop offset="1.0" stop-color="#f4b876"/></linearGradient><linearGradient id="c" x2="1" y2="0"><stop offset="0.0" stop-color="#d3e4e0"/><stop offset="0.5" stop-color="#cfe5db"/><stop offset="1.0" stop-color="#eed2a8"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="31" y="91" width="825" height="293" rx="0" fill="url(#a)" stroke="none" stroke-width="1"/>
+<path d="M31 104H317Q445 112 522 84L856 69V273C671 280 542 229 445 215Q236 184 31 171Z" stroke="#a9611e" stroke-width="1.5" fill="#c5ae88"/>
+<path d="M31 104H317L423 101L506 59L553 61L580 48L605 66L671 57L699 35L758 63L856 54V143L750 155L681 167L550 141L413 120L31 118Z" stroke="#20354a" stroke-width="1.5" fill="url(#c)"/>
+<path d="M31 76H473L423 101L317 104H31Z" stroke="#186599" stroke-width="1.2" fill="#c3e4f0"/>
+<path d="M31 118L413 120L550 141L681 167L750 155L856 143" stroke="#a43f3e" stroke-width="2.3" fill="none"/>
+<path d="M31 171Q236 184 445 215C542 229 671 280 856 273" stroke="#a9611e" stroke-width="2.7" fill="none" stroke-dasharray="8 6"/>
+<text x="147" y="35" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">大洋地壳</text>
+<path d="M147 43L147 110" stroke="#20354a" stroke-width="1.6" fill="none" marker-end="url(#a20354a)"/>
+<text x="686" y="105" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">大陆地壳</text>
+<text x="680" y="215" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">岩石圈地幔</text>
+<text x="118" y="263" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">莫霍面</text>
+<path d="M173 256H200L277 118" stroke="#a43f3e" stroke-width="1.8" fill="none" marker-end="url(#aa43f3e)"/>
+<text x="425" y="337" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">软流圈（上地幔的一部分）</text>
+<path d="M60 105H50V172H60" stroke="#20354a" stroke-width="2" fill="none"/>
+<path d="M817 57H828V271H817" stroke="#20354a" stroke-width="2" fill="none"/>
+<text x="444" y="419" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">括线表示岩石圈厚度　　虚线表示岩石圈底界</text>
+</g>
+</svg>

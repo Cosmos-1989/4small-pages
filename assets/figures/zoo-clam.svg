@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 475" role="img" aria-labelledby="t d"><title id="t">双壳类软体动物的外套膜、足、鳃和水流</title><desc id="d">入水流流经鳃，出水流从后端离开。外套膜在壳的内侧，肌肉质的足伸向腹侧。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><linearGradient id="shell" x2="0" y2="1"><stop offset="0.0" stop-color="#e5ebdf"/><stop offset="0.5" stop-color="#f7f7eb"/><stop offset="1.0" stop-color="#dae8ea"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M233 124C329 95 499 80 630 138C700 177 663 320 578 346Q291 423 166 300C111 245 144 157 233 124Z" stroke="#527087" stroke-width="3" fill="url(#shell)"/>
+<path d="M235 136C331 107 500 92 623 148C695 185 645 312 569 332Q291 406 175 291C121 244 154 171 235 136Z" stroke="#147463" stroke-width="2" fill="#f7e1bb"/>
+<path d="M397 283Q399 350 258 400Q190 428 194 387Q212 352 270 323L286 218Q340 200 397 283Z" stroke="#a9611e" stroke-width="1.8" fill="#dfae72"/>
+<path d="M219 197Q263 141 346 144C429 154 434 194 464 243L324 276Z" stroke="#a43f3e" stroke-width="1.6" fill="#e99e86"/>
+<ellipse cx="209" cy="198" rx="31" ry="39" fill="#ca946e" stroke="#a9611e" stroke-width="1.9"/>
+<ellipse cx="563" cy="189" rx="30" ry="39" fill="#ca946e" stroke="#a9611e" stroke-width="1.9"/>
+<path d="M240 231Q388 262 585 226L551 311Q386 351 267 290Z" stroke="#147463" stroke-width="1.8" fill="#c0e3d5"/>
+<path d="M261 234.0L271 296.0" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M278 236.02124469598226L288 300.9612369810474" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M295 237.9736583280587L305 305.75352498705314" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M312 239.7907537916509L322 310.2136683976886" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M329 241.41065208011213L339 314.18978237845704" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M346 242.77818950008265L356 317.54646513656644" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M363 243.84679620490567L373 320.1694088665867" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M380 244.58008207490101L390 321.9692923656661" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M397 244.95307593924537L407 322.8848227599659" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M414 244.95307593924537L424 322.8848227599659" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M431 244.58008207490101L441 321.9692923656661" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M448 243.84679620490567L458 320.1694088665867" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M465 242.77818950008265L475 317.54646513656644" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M482 241.41065208011213L492 314.18978237845704" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M499 239.79075379165093L509 310.2136683976886" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M516 237.9736583280587L526 305.75352498705314" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M533 236.02124469598226L543 300.9612369810474" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M550 234.0L560 296.0" stroke="#147463" stroke-width="1.5" fill="none"/>
+<path d="M595 252Q632 255 691 248V293Q627 284 595 290" stroke="#a9611e" stroke-width="1.5" fill="#fcf4da"/>
+<text x="778" y="278" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">入水</text>
+<path d="M595 185Q632 188 691 181V226Q627 217 595 223" stroke="#a9611e" stroke-width="1.5" fill="#fcf4da"/>
+<text x="778" y="211" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">出水</text>
+<path d="M730 271H607Q569 280 548 303" stroke="#186599" stroke-width="2.8" fill="none" marker-end="url(#a186599)"/>
+<path d="M481 311L475 234Q490 223 566 225Q593 224 605 204H728" stroke="#147463" stroke-width="2.8" fill="none" marker-end="url(#a147463)"/>
+<text x="213" y="75.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">贝壳</text>
+<path d="M223 68H251L273 115" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="273" cy="115" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="551" y="79.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">外套膜</text>
+<path d="M541 72H549L531 139" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="531" cy="139" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="121" y="181.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">闭壳肌</text>
+<path d="M131 174H183L205 203" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="205" cy="203" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="132" y="425.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">足</text>
+<path d="M142 418H233L255 381" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="255" cy="381" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="478" y="413.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">鳃</text>
+<path d="M468 406H464L437 279" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="437" cy="279" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="413" y="455" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">腹侧向下，后端在右</text>
+</g>
+</svg>

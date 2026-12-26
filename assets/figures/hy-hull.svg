@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 471" role="img" aria-labelledby="t d"><title id="t">整体提取沉船遗存的意义</title><desc id="d">围护箱体围住船体、船中器物和周围泥沙，器物的相对位置与沉积层都可供分析。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="water" x2="0" y2="1"><stop offset="0.0" stop-color="#f1f8fb"/><stop offset="1.0" stop-color="#b2dbe6"/></linearGradient><linearGradient id="silt" x2="0" y2="1"><stop offset="0.0" stop-color="#ede1c0"/><stop offset="1.0" stop-color="#d6bf96"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="29" y="126" width="782" height="288" rx="0" fill="url(#water)" stroke="none" stroke-width="1"/>
+<path d="M29 126H811" stroke="#186599" stroke-width="1.6" fill="none"/>
+<path d="M29 194C184 214 244 175 325 202S478 236 550 201S715 181 811 188V414H29Z" stroke="none" stroke-width="0" fill="url(#silt)"/>
+<path d="M29 255 Q128 232 250 254T470 271T810 239V414H29Z" stroke="#c6ae87" stroke-width="1" fill="#e7d3ab"/>
+<path d="M29 322 Q129 350 213 305T404 325T605 357T810 331V414H29Z" stroke="#c6ae87" stroke-width="1" fill="#d9c093"/>
+<rect x="140" y="105" width="13" height="309" rx="0" fill="#527087" stroke="#20354a" stroke-width="1"/>
+<rect x="700" y="105" width="13" height="309" rx="0" fill="#527087" stroke="#20354a" stroke-width="1"/>
+<rect x="140" y="403" width="573" height="12" rx="0" fill="#527087" stroke="#20354a" stroke-width="1"/>
+<path d="M209 214C240 361 328 370 435 370S620 336 644 196" stroke="#71452f" stroke-width="18" fill="none"/>
+<path d="M209 214C240 361 328 370 435 370S620 336 644 196" stroke="#b8804d" stroke-width="12" fill="none"/>
+<path d="M291 271h34l-4 13c20 13 5 45 0 54h-26c-5 -9 -20 -41 0 -54Z" stroke="#147463" stroke-width="1.6" fill="#e5f4ed"/>
+<path d="M294 282L322 282" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M289 295L327 295" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M343 286h34l-4 13c20 13 5 45 0 54h-26c-5 -9 -20 -41 0 -54Z" stroke="#147463" stroke-width="1.6" fill="#e5f4ed"/>
+<path d="M346 297L374 297" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M341 310L379 310" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M396 288h34l-4 13c20 13 5 45 0 54h-26c-5 -9 -20 -41 0 -54Z" stroke="#147463" stroke-width="1.6" fill="#e5f4ed"/>
+<path d="M399 299L427 299" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M394 312L432 312" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M448 288h34l-4 13c20 13 5 45 0 54h-26c-5 -9 -20 -41 0 -54Z" stroke="#147463" stroke-width="1.6" fill="#e5f4ed"/>
+<path d="M451 299L479 299" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M446 312L484 312" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M500 276h34l-4 13c20 13 5 45 0 54h-26c-5 -9 -20 -41 0 -54Z" stroke="#147463" stroke-width="1.6" fill="#e5f4ed"/>
+<path d="M503 287L531 287" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M498 300L536 300" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M551 253h34l-4 13c20 13 5 45 0 54h-26c-5 -9 -20 -41 0 -54Z" stroke="#147463" stroke-width="1.6" fill="#e5f4ed"/>
+<path d="M554 264L582 264" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M549 277L587 277" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M495 268q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M495 263q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M495 258q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M495 253q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M495 248q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M524 254q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M524 249q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M524 244q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M524 239q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M524 234q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M282 265q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M282 260q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M282 255q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M282 250q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M282 245q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M261 243q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M261 238q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M261 233q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M261 228q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<path d="M261 223q20 20 40 0" stroke="#186599" stroke-width="2.2" fill="#dcecf3"/>
+<text x="115" y="60.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">围护箱体</text>
+<path d="M125 53H146L146 121" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="146" cy="121" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="319" y="90.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">沉积层</text>
+<path d="M329 83H342L317 224" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="317" cy="224" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="490" y="55.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">成组陶瓷器</text>
+<path d="M480 48H475L513 257" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="513" cy="257" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="730" y="82.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">船体残部</text>
+<path d="M720 75H655L632 247" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="632" cy="247" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="418" y="450" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">连同船周沉积物保留的相对位置（原理示意）</text>
+</g>
+</svg>

@@ -1,9 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc"><title id="title">图甲：潮汐河口的沙坎与航道</title><desc id="desc">河流供沙与涨落潮的反复侵蚀、再沉积可形成沙坎和冲刷槽；沙坎与潮位变化影响可通航水深。</desc><defs>
-<marker id="ab" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto"><path d="M1 1L9 5L1 9Z" fill="#3384a2"/></marker>
-<marker id="ad" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto"><path d="M1 1L9 5L1 9Z" fill="#23627d"/></marker>
-<marker id="ag" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto"><path d="M1 1L9 5L1 9Z" fill="#668a76"/></marker>
-<marker id="ar" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto"><path d="M1 1L9 5L1 9Z" fill="#bb7057"/></marker>
-<marker id="am" viewBox="0 0 10 10" markerWidth="9" markerHeight="9" refX="8" refY="5" orient="auto"><path d="M1 1L9 5L1 9Z" fill="#526872"/></marker>
-<linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#cce9ed"/><stop offset="1" stop-color="#e7f4f3"/></linearGradient>
-<linearGradient id="rock" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8dcc7"/><stop offset="1" stop-color="#c8ab88"/></linearGradient>
-</defs><rect width="1100" height="560" fill="#fbfcfa"/><text x="45" y="57" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="25" fill="#243842" font-weight="700" text-anchor="start" >潮汐河口 · 沙坎与冲刷槽</text><line x1="45" y1="73" x2="1055" y2="73" stroke="#d6e2df" stroke-width="2" stroke-linecap="round" /><path d="M78 218 C261 212 400 221 548 215 C705 209 866 216 1023 211 L1023 451 L78 451Z" fill="url(#water)" stroke="#628ca0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M78 350 C212 347 301 342 390 326 C461 315 501 329 552 354 C640 393 728 398 817 370 C886 348 939 354 1023 359 L1023 453 H78Z" fill="#d9c5a5" stroke="#9a7859" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M79 350 C211 347 301 342 390 326 C462 315 501 329 552 354 C639 393 728 398 817 370 C886 348 939 354 1023 359" fill="none" stroke="#9d7b60" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M396 325 C469 308 523 330 554 353" fill="none" stroke="#c4a077" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" /><path d="M140 255 C285 251 382 264 477 288" fill="none" stroke="#3384a2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ab)"/><path d="M925 280 C784 279 662 268 580 260" fill="none" stroke="#23627d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ad)"/><text x="142" y="180" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="21" fill="#3384a2" font-weight="700" text-anchor="start" >河流来沙</text><text x="867" y="178" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="21" fill="#23627d" font-weight="700" text-anchor="start" >涨、落潮往复</text><line x1="448" y1="323" x2="407" y2="155" stroke="#78909a" stroke-width="2" stroke-linecap="round" /><circle cx="448" cy="323" r="3" fill="#78909a" stroke="none" stroke-width="2"/><text x="209" y="159" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="21" fill="#243842" font-weight="400" text-anchor="start" >沙坎：局地水深较浅</text><line x1="699" y1="391" x2="748" y2="152" stroke="#78909a" stroke-width="2" stroke-linecap="round" /><circle cx="699" cy="391" r="3" fill="#78909a" stroke="none" stroke-width="2"/><text x="756" y="156" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="21" fill="#243842" font-weight="400" text-anchor="start" >冲刷槽：局地较深</text><text x="535" y="245" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="18" fill="#526872" font-weight="400" text-anchor="start" >通航水深受潮位和河床共同影响</text><line x1="45" y1="489" x2="1055" y2="489" stroke="#d6e2df" stroke-width="2" stroke-linecap="round" /><text x="48" y="524" font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif" font-size="18" fill="#526872" font-weight="400" text-anchor="start" >剖面无实测刻度；不能据此估算吃水深度或沙坎迁移速率。</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 904 464" role="img" aria-labelledby="t d"><title id="t">潮汐河口的沙坎和冲刷槽</title><desc id="d">落潮流向外海，涨潮流向上游。局部河床抬高形成沙坎，受冲刷处下凹成槽。潮位变化时，同一处河床上方的水深随之改变。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="bottom" x2="0" y2="1"><stop offset="0.0" stop-color="#dfbd83"/><stop offset="1.0" stop-color="#f9e9d2"/></linearGradient><linearGradient id="estuary" x2="0" y2="1"><stop offset="0.0" stop-color="#eaf6fa"/><stop offset="1.0" stop-color="#add4e5"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="41" y="83" width="822" height="329" rx="0" fill="url(#estuary)" stroke="none" stroke-width="1"/>
+<text x="46" y="41" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">上游</text>
+<text x="857" y="41" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">外海</text>
+<path d="M41 83L863 83" stroke="#186599" stroke-width="2" fill="none"/>
+<path d="M41 163L863 163" stroke="#527087" stroke-width="1.7" fill="none" stroke-dasharray="7 6"/>
+<text x="856" y="68" fill="#186599" font-size="19" font-weight="400" text-anchor="end">高潮位</text>
+<text x="856" y="151" fill="#527087" font-size="19" font-weight="400" text-anchor="end">低潮位</text>
+<path d="M41 268C160 263 180 279 258 265S406 179 484 236C614 331 602 402 776 328C814 312 840 320 863 323V412H41Z" stroke="#a6743d" stroke-width="2.4" fill="url(#bottom)"/>
+<path d="M290 276Q394 238 477 263M359 235Q415 220 458 238M338 280Q422 255 483 285M592 358Q663 414 773 354M650 394Q700 403 774 376" stroke="#be8549" stroke-width="1.8" fill="none"/>
+<path d="M86 198Q193 227 280 205" stroke="#a9611e" stroke-width="2.9" fill="none" marker-end="url(#aa9611e)"/>
+<ellipse cx="61" cy="226" rx="2.5" ry="2.5" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="75" cy="233.951" rx="2.95" ry="2.95" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="89" cy="227.758" rx="3.4" ry="3.4" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="103" cy="218.438" rx="2.5" ry="2.5" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="117" cy="222.569" rx="2.95" ry="2.95" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="131" cy="232.803" rx="3.4" ry="3.4" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="145" cy="230.935" rx="2.5" ry="2.5" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="159" cy="220.288" rx="2.95" ry="2.95" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="173" cy="219.802" rx="3.4" ry="3.4" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="187" cy="230.341" rx="2.5" ry="2.5" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="201" cy="233.158" rx="2.95" ry="2.95" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="215" cy="223.242" rx="3.4" ry="3.4" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="229" cy="218.232" rx="2.5" ry="2.5" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="243" cy="227.041" rx="2.95" ry="2.95" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="257" cy="233.998" rx="3.4" ry="3.4" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="271" cy="226.728" rx="2.5" ry="2.5" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="285" cy="218.163" rx="2.95" ry="2.95" fill="#ae7845" stroke="none" stroke-width="1"/>
+<ellipse cx="299" cy="223.539" rx="3.4" ry="3.4" fill="#ae7845" stroke="none" stroke-width="1"/>
+<text x="158" y="190" fill="#a9611e" font-size="20" font-weight="400" text-anchor="middle">河流输沙</text>
+<path d="M244 55L542 55" stroke="#186599" stroke-width="3.1" fill="none" marker-end="url(#a186599)"/>
+<text x="389" y="39" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">落潮流</text>
+<path d="M715 120L413 120" stroke="#147463" stroke-width="3.1" fill="none" marker-end="url(#a147463)"/>
+<text x="568" y="111" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">涨潮流</text>
+<path d="M326 89L326 238" stroke="#20354a" stroke-width="1.65" fill="none" marker-end="url(#a20354a)" marker-start="url(#a20354a)"/>
+<path d="M336 168L336 234" stroke="#20354a" stroke-width="1.65" fill="none" marker-end="url(#a20354a)" marker-start="url(#a20354a)"/>
+<text x="162" y="126" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">同一处的水深随潮位改变</text>
+<path d="M268 120L319 120" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<text x="426" y="318" fill="#a9611e" font-size="22" font-weight="400" text-anchor="middle">沙坎</text>
+<path d="M425 293L423 217" stroke="#20354a" stroke-width="1.45" fill="none"/>
+<ellipse cx="423" cy="217" rx="3.7" ry="3.7" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="713" y="265" fill="#186599" font-size="22" font-weight="400" text-anchor="middle">冲刷槽</text>
+<path d="M706 280L674 355" stroke="#20354a" stroke-width="1.45" fill="none"/>
+<ellipse cx="674" cy="355" rx="3.7" ry="3.7" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="448" y="448" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">河口纵剖面</text>
+</g>
+</svg>

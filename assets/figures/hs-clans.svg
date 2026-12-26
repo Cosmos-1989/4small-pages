@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 399" role="img" aria-labelledby="t d"><title id="t">家支、家庭与宗族活动</title><desc id="d">三户因共同祖先而相互认同，虽已分居，仍可共同参加修谱、祭祖等活动。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="420" y="44" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">共同祖先</text>
+<path d="M420 60V85H175V129M420 85V129M420 85H665V129" stroke="#527087" stroke-width="1.8" fill="none"/>
+<rect x="67" y="130" width="216" height="118" rx="8" fill="#f8fafb" stroke="#147463" stroke-width="1.4"/>
+<text x="175" y="161" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">甲支家庭</text>
+<text x="175" y="225" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">留在原村</text>
+<ellipse cx="143" cy="190" rx="8" ry="8" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="175" cy="190" rx="8" ry="8" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="207" cy="190" rx="8" ry="8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M175 248L175 306" stroke="#147463" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<rect x="312" y="130" width="216" height="118" rx="8" fill="#f8fafb" stroke="#a9611e" stroke-width="1.4"/>
+<text x="420" y="161" fill="#a9611e" font-size="21" font-weight="400" text-anchor="middle">乙支家庭</text>
+<text x="420" y="225" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">迁往集镇</text>
+<ellipse cx="372" cy="190" rx="8" ry="8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="404" cy="190" rx="8" ry="8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="436" cy="190" rx="8" ry="8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="468" cy="190" rx="8" ry="8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M420 248L420 306" stroke="#a9611e" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<rect x="557" y="130" width="216" height="118" rx="8" fill="#f8fafb" stroke="#186599" stroke-width="1.4"/>
+<text x="665" y="161" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">丙支家庭</text>
+<text x="665" y="225" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">迁往外县</text>
+<ellipse cx="601" cy="190" rx="8" ry="8" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="633" cy="190" rx="8" ry="8" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="665" cy="190" rx="8" ry="8" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="697" cy="190" rx="8" ry="8" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="729" cy="190" rx="8" ry="8" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M665 248L665 306" stroke="#186599" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<rect x="67" y="303" width="706" height="60" rx="7" fill="#f5f1e9" stroke="none" stroke-width="1"/>
+<text x="420" y="341" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">合修族谱、祭祖或经营族产等跨家庭活动</text>
+</g>
+</svg>

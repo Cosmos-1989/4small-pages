@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 375" role="img" aria-labelledby="t d"><title id="t">细胞伸长的酸生长模型</title><desc id="d">细胞壁区域酸化调节壁的伸展性，在可供水和适当膨压下细胞得以伸长。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="162" y="43" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">生长前</text>
+<rect x="99" y="154" width="126" height="142" rx="16" fill="#e1f1dc" stroke="#9b6b28" stroke-width="7"/>
+<rect x="107" y="162" width="110" height="126" rx="12" fill="none" stroke="#147463" stroke-width="2.5"/>
+<rect x="122" y="180" width="80" height="84" rx="13" fill="#bde6f3" stroke="#186599" stroke-width="1.5"/>
+<ellipse cx="162" cy="277" rx="13" ry="7" fill="#735188" stroke="none" stroke-width="1"/>
+<path d="M260 108L320 108" stroke="#527087" stroke-width="2" fill="none" marker-end="url(#a527087)"/>
+<text x="418" y="43" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">细胞壁可伸展</text>
+<rect x="355" y="154" width="126" height="142" rx="16" fill="#e1f1dc" stroke="#c9974d" stroke-width="7"/>
+<rect x="363" y="162" width="110" height="126" rx="12" fill="none" stroke="#147463" stroke-width="2.5"/>
+<rect x="378" y="180" width="80" height="84" rx="13" fill="#bde6f3" stroke="#186599" stroke-width="1.5"/>
+<ellipse cx="418" cy="277" rx="13" ry="7" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="499" y="185" fill="#a9611e" font-size="16" font-weight="400" text-anchor="start">氢离子</text>
+<text x="499" y="219" fill="#a9611e" font-size="16" font-weight="400" text-anchor="start">＋</text>
+<text x="499" y="253" fill="#a9611e" font-size="16" font-weight="400" text-anchor="start">＋</text>
+<text x="499" y="287" fill="#a9611e" font-size="16" font-weight="400" text-anchor="start">＋</text>
+<path d="M516 108L576 108" stroke="#527087" stroke-width="2" fill="none" marker-end="url(#a527087)"/>
+<text x="675" y="43" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">吸水与伸长</text>
+<rect x="612" y="78" width="126" height="218" rx="16" fill="#e1f1dc" stroke="#c9974d" stroke-width="7"/>
+<rect x="620" y="86" width="110" height="202" rx="12" fill="none" stroke="#147463" stroke-width="2.5"/>
+<rect x="635" y="104" width="80" height="160" rx="13" fill="#bde6f3" stroke="#186599" stroke-width="1.5"/>
+<ellipse cx="675" cy="277" rx="13" ry="7" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="756" y="185" fill="#a9611e" font-size="16" font-weight="400" text-anchor="start">＋</text>
+<text x="756" y="219" fill="#a9611e" font-size="16" font-weight="400" text-anchor="start">＋</text>
+<text x="756" y="253" fill="#a9611e" font-size="16" font-weight="400" text-anchor="start">＋</text>
+<text x="756" y="287" fill="#a9611e" font-size="16" font-weight="400" text-anchor="start">＋</text>
+<path d="M559 197L651 197" stroke="#186599" stroke-width="2.8" fill="none" marker-end="url(#a186599)"/>
+<text x="584" y="173" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">水</text>
+<path d="M583 136L583 79" stroke="#147463" stroke-width="2.6" fill="none" marker-end="url(#a147463)"/>
+<text x="420" y="350" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">细胞壁性质改变后，膨压可推动细胞沿长轴生长。</text>
+</g>
+</svg>

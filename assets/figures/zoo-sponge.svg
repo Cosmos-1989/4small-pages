@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 432" role="img" aria-labelledby="t d"><title id="t">海绵水流和领细胞</title><desc id="d">海绵体壁上的小孔进水，领细胞鞭毛摆动产生水流，水经出水孔排出。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><linearGradient id="cell" x2="1" y2="0"><stop offset="0.0" stop-color="#eaf7ef"/><stop offset="0.5" stop-color="#b1dcd0"/><stop offset="1.0" stop-color="#e7f5ee"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="219" y="45" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">简单型海绵的水流</text>
+<text x="620" y="45" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">领细胞的结构</text>
+<path d="M425 66L425 406" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<path d="M136 114C63 257 50 348 128 387L318 387C390 312 342 214 295 114L254 114C307 241 321 314 257 333L183 333C119 314 136 212 176 114Z" stroke="#a9611e" stroke-width="2" fill="#f8e3bc"/>
+<path d="M95 170L169 170" stroke="white" stroke-width="13" fill="none"/>
+<path d="M67 170L183 170" stroke="#186599" stroke-width="2.25" fill="none" marker-end="url(#a186599)"/>
+<ellipse cx="165" cy="180" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M165 180q12 -2 14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<ellipse cx="165" cy="192" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M165 192q12 -2 14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M81.565 203L154.858 203" stroke="white" stroke-width="13" fill="none"/>
+<path d="M53.565 203L168.858 203" stroke="#186599" stroke-width="2.25" fill="none" marker-end="url(#a186599)"/>
+<ellipse cx="150.858" cy="213" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M150 213q12 -2 14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<ellipse cx="150.858" cy="225" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M150 225q12 -2 14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M76 236L149 236" stroke="white" stroke-width="13" fill="none"/>
+<path d="M48 236L163 236" stroke="#186599" stroke-width="2.25" fill="none" marker-end="url(#a186599)"/>
+<ellipse cx="145" cy="246" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M145 246q12 -2 14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<ellipse cx="145" cy="258" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M145 258q12 -2 14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M81.565 269L154.858 269" stroke="white" stroke-width="13" fill="none"/>
+<path d="M53.565 269L168.858 269" stroke="#186599" stroke-width="2.25" fill="none" marker-end="url(#a186599)"/>
+<ellipse cx="150.858" cy="279" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M150 279q12 -2 14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<ellipse cx="150.858" cy="291" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M150 291q12 -2 14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M95 302L169 302" stroke="white" stroke-width="13" fill="none"/>
+<path d="M67 302L183 302" stroke="#186599" stroke-width="2.25" fill="none" marker-end="url(#a186599)"/>
+<ellipse cx="165" cy="312" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M165 312q12 -2 14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<ellipse cx="165" cy="324" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M165 324q12 -2 14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M335 170L261 170" stroke="white" stroke-width="13" fill="none"/>
+<path d="M363 170L247 170" stroke="#186599" stroke-width="2.25" fill="none" marker-end="url(#a186599)"/>
+<ellipse cx="265" cy="180" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M265 180q-12 -2 -14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<ellipse cx="265" cy="192" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M265 192q-12 -2 -14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M348.435 203L275.142 203" stroke="white" stroke-width="13" fill="none"/>
+<path d="M376.435 203L261.142 203" stroke="#186599" stroke-width="2.25" fill="none" marker-end="url(#a186599)"/>
+<ellipse cx="279.142" cy="213" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M279 213q-12 -2 -14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<ellipse cx="279.142" cy="225" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M279 225q-12 -2 -14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M354 236L281 236" stroke="white" stroke-width="13" fill="none"/>
+<path d="M382 236L267 236" stroke="#186599" stroke-width="2.25" fill="none" marker-end="url(#a186599)"/>
+<ellipse cx="285" cy="246" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M285 246q-12 -2 -14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<ellipse cx="285" cy="258" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M285 258q-12 -2 -14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M348.435 269L275.142 269" stroke="white" stroke-width="13" fill="none"/>
+<path d="M376.435 269L261.142 269" stroke="#186599" stroke-width="2.25" fill="none" marker-end="url(#a186599)"/>
+<ellipse cx="279.142" cy="279" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M279 279q-12 -2 -14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<ellipse cx="279.142" cy="291" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M279 291q-12 -2 -14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M335 302L261 302" stroke="white" stroke-width="13" fill="none"/>
+<path d="M363 302L247 302" stroke="#186599" stroke-width="2.25" fill="none" marker-end="url(#a186599)"/>
+<ellipse cx="265" cy="312" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M265 312q-12 -2 -14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<ellipse cx="265" cy="324" rx="6" ry="6" fill="#d9ece7" stroke="#147463" stroke-width="1.3"/>
+<path d="M265 324q-12 -2 -14 -14" stroke="#147463" stroke-width="1.25" fill="none"/>
+<path d="M216 314L216 84" stroke="#186599" stroke-width="3" fill="none" marker-end="url(#a186599)"/>
+<text x="216" y="74" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">出水孔</text>
+<text x="88" y="154.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">入水孔</text>
+<path d="M98 148H96L118 170" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="118" cy="170" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="213" y="371" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">附着面</text>
+<rect x="473" y="345" width="223" height="33" rx="3" fill="#f7e1bb" stroke="#a9611e" stroke-width="1.4"/>
+<path d="M546 341C500 311 492 262 537 216Q565 206 608 216C647 266 644 318 607 341Z" stroke="#147463" stroke-width="2.1" fill="url(#cell)"/>
+<ellipse cx="574" cy="282" rx="25" ry="31" fill="#6da69a" stroke="#147463" stroke-width="1.5"/>
+<path d="M535 220L517.36 141" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M541 220L526.3 141" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M547 220L535.24 141" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M553 220L544.18 141" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M559 220L553.12 141" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M565 220L562.06 141" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M571 220L571 141" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M577 220L579.94 141" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M583 220L588.88 141" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M589 220L597.82 141" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M595 220L606.76 141" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M601 220L615.7 141" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M607 220L624.64 141" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M573 215C565 186 623 136 562 119Q519 111 572 69" stroke="#186599" stroke-width="3.4" fill="none"/>
+<ellipse cx="500" cy="161" rx="4.3" ry="4.3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="516" cy="188" rx="4.3" ry="4.3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="553" cy="177" rx="4.3" ry="4.3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="644" cy="191" rx="4.3" ry="4.3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="673" cy="134" rx="4.3" ry="4.3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="492" cy="106" rx="4.3" ry="4.3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="692" y="100.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">鞭毛</text>
+<path d="M682 94H646L556 116" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="556" cy="116" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="692" y="170.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">领</text>
+<path d="M682 164H663L614 171" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="614" cy="171" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="692" y="286.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">细胞核</text>
+<path d="M682 280H665L583 282" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="583" cy="282" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="581" y="408" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">微绒毛围成的领截留食物颗粒</text>
+</g>
+</svg>

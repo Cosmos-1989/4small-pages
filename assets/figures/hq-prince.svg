@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 398" role="img" aria-labelledby="t d"><title id="t">析分封地与行政隶属</title><desc id="d">王国的一部分析封为侯国，侯国归入汉郡。示意图的面积不表示制度比例。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="178" y="46" fill="#20354a" font-size="24" font-weight="600" text-anchor="middle">推恩前</text>
+<text x="593" y="46" fill="#20354a" font-size="24" font-weight="600" text-anchor="middle">推恩后的一种情形</text>
+<rect x="40" y="88" width="280" height="192" rx="3" fill="#d3e9e4" stroke="#147463" stroke-width="2"/>
+<rect x="457" y="88" width="280" height="192" rx="3" fill="#d3e9e4" stroke="#147463" stroke-width="2"/>
+<text x="180" y="192" fill="#147463" font-size="23" font-weight="400" text-anchor="middle">王国</text>
+<rect x="630" y="88" width="107" height="192" rx="2" fill="#d5e6f2" stroke="#186599" stroke-width="2"/>
+<path d="M630 184L737 184" stroke="#186599" stroke-width="2" fill="none"/>
+<text x="542" y="191" fill="#147463" font-size="23" font-weight="400" text-anchor="middle">王国</text>
+<text x="683" y="143" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">侯国甲</text>
+<text x="683" y="239" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">侯国乙</text>
+<path d="M343 184L432 184" stroke="#527087" stroke-width="2.3" fill="none" marker-end="url(#a527087)"/>
+<text x="387" y="161" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">析封</text>
+<path d="M740 134H783V329H661 M740 235H783" stroke="#186599" stroke-width="1.9" fill="none"/>
+<text x="646" y="336" fill="#186599" font-size="22" font-weight="400" text-anchor="end">隶属汉郡</text>
+<text x="193" y="336" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">王国辖地</text>
+</g>
+</svg>

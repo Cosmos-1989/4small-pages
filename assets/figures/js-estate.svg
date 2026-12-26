@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">析产与遗产分配</title><desc id="d">120万元夫妻共同财产中，配偶先分得60万元。遗产60万元由配偶和两名子女各继承20万元。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="38" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">析产与法定继承</text>
+<text x="812" y="38" fill="#527087" font-size="18" font-weight="400" text-anchor="end">假定净财产为120万元</text>
+<path d="M142 72L142 346" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="142" y="370" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M252 72L252 346" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="252" y="370" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">20</text>
+<path d="M362 72L362 346" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="362" y="370" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">40</text>
+<path d="M472 72L472 346" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="472" y="370" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">60</text>
+<path d="M582 72L582 346" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="582" y="370" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">80</text>
+<path d="M692 72L692 346" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="692" y="370" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">100</text>
+<path d="M802 72L802 346" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="802" y="370" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">120</text>
+<text x="121" y="131" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">共同财产</text>
+<text x="121" y="222" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">先行析产</text>
+<text x="121" y="313" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">分配遗产</text>
+<rect x="142.5" y="98" width="659" height="54" rx="2" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="472" y="131" fill="white" font-size="18" font-weight="400" text-anchor="middle">夫妻共同财产　120</text>
+<rect x="142.5" y="189" width="329" height="54" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="307" y="222" fill="white" font-size="18" font-weight="400" text-anchor="middle">配偶原有份额　60</text>
+<rect x="472.5" y="189" width="329" height="54" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="637" y="222" fill="white" font-size="18" font-weight="400" text-anchor="middle">死者的遗产　60</text>
+<rect x="142.5" y="280" width="329" height="54" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="307" y="313" fill="white" font-size="18" font-weight="400" text-anchor="middle">配偶原有份额　60</text>
+<rect x="472.5" y="280" width="109" height="54" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="527" y="313" fill="white" font-size="18" font-weight="400" text-anchor="middle">配偶 20</text>
+<rect x="582.5" y="280" width="109" height="54" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="637" y="313" fill="white" font-size="18" font-weight="400" text-anchor="middle">子女甲 20</text>
+<rect x="692.5" y="280" width="109" height="54" rx="2" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="747" y="313" fill="white" font-size="18" font-weight="400" text-anchor="middle">子女乙 20</text>
+<path d="M28 392L810 392" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="26" y="427" fill="#527087" font-size="18" font-weight="400" text-anchor="start">仅有配偶与两名子女参加继承，本例按均等份额分配。</text>
+</g>
+</svg>

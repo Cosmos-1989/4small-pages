@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 415" role="img" aria-labelledby="t d"><title id="t">硫和氮的酸沉降路径</title><desc id="d">含硫和含氮气体在空气中经历转化后，可随降水或经干沉降进入地表。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="142" y="45" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">含硫、含氮气体排放</text>
+<text x="422" y="45" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">大气中的化学转化</text>
+<text x="701" y="45" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">湿沉降与干沉降</text>
+<path d="M52 333H794" stroke="#147463" stroke-width="2" fill="none"/>
+<rect x="99" y="221" width="23" height="110" rx="0" fill="#a6bac7" stroke="none" stroke-width="1"/>
+<path d="M111 213q-21 -23 2 -48t7 -47" stroke="#527087" stroke-width="2.1" fill="none" marker-end="url(#a527087)"/>
+<rect x="144" y="221" width="23" height="110" rx="0" fill="#a6bac7" stroke="none" stroke-width="1"/>
+<path d="M156 213q-21 -23 2 -48t7 -47" stroke="#527087" stroke-width="2.1" fill="none" marker-end="url(#a527087)"/>
+<text x="152" y="97" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">二氧化硫、氮氧化物</text>
+<path d="M268 123H326" stroke="#527087" stroke-width="2" fill="none" marker-end="url(#a527087)"/>
+<ellipse cx="430" cy="122" rx="91" ry="39" fill="#e6eff6" stroke="#186599" stroke-width="1.4"/>
+<text x="425" y="129" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">氧化反应</text>
+<text x="440" y="193" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">硫酸、硝酸等</text>
+<path d="M528 121L626 121" stroke="#186599" stroke-width="2.1" fill="none" marker-end="url(#a186599)"/>
+<path d="M609 168L575 304" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)" stroke-dasharray="9 4"/>
+<path d="M659 168L625 304" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)" stroke-dasharray="9 4"/>
+<path d="M709 168L675 304" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)" stroke-dasharray="9 4"/>
+<path d="M761 173L761 303" stroke="#a9611e" stroke-width="2" fill="none" marker-end="url(#aa9611e)"/>
+<ellipse cx="585" cy="334" rx="124" ry="19" fill="#b0d6ea" stroke="#186599" stroke-width="1.4"/>
+<text x="421" y="385" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">水体和土壤的缓冲能力影响酸化程度。</text>
+</g>
+</svg>

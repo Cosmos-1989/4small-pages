@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 348" role="img" aria-labelledby="t d"><title id="t">X 连锁隐性遗传示例</title><desc id="d">父方只向女儿传递X染色体。母方的两种等位基因分别随两类卵细胞传递。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="420" y="39" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">X 连锁隐性遗传示例</text>
+<text x="208.5" y="85" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">配子</text>
+<text x="211.5" y="160" fill="#147463" font-size="24" font-weight="600" text-anchor="middle">Xᴬ</text>
+<text x="381.5" y="93" fill="#186599" font-size="24" font-weight="600" text-anchor="middle">Xᴬ</text>
+<rect x="287.5" y="110" width="188" height="86" rx="2" fill="#e6f2ee" stroke="none" stroke-width="1"/>
+<text x="381.5" y="160" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">XᴬXᴬ</text>
+<text x="573.5" y="93" fill="#186599" font-size="24" font-weight="600" text-anchor="middle">Y</text>
+<rect x="479.5" y="110" width="188" height="86" rx="2" fill="#e8f0fa" stroke="none" stroke-width="1"/>
+<text x="573.5" y="160" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">XᴬY</text>
+<text x="211.5" y="250" fill="#147463" font-size="24" font-weight="600" text-anchor="middle">Xᵃ</text>
+<rect x="287.5" y="200" width="188" height="86" rx="2" fill="#e6f2ee" stroke="none" stroke-width="1"/>
+<text x="381.5" y="250" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">XᵃXᴬ</text>
+<rect x="479.5" y="200" width="188" height="86" rx="2" fill="#e8f0fa" stroke="none" stroke-width="1"/>
+<text x="573.5" y="250" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">XᵃY</text>
+</g>
+</svg>

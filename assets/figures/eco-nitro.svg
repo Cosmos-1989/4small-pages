@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 388" role="img" aria-labelledby="t d"><title id="t">氮的几条主要转化途径</title><desc id="d">生物固氮将氮气转成固定氮，硝化将铵态氮经亚硝态氮转成硝态氮。反硝化可让氮重新进入大气。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="416" cy="59" rx="98" ry="33" fill="#f2f6f9" stroke="#527087" stroke-width="2"/>
+<text x="416" y="66" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">大气中的氮气</text>
+<ellipse cx="144" cy="210" rx="77" ry="33" fill="#f2f6f9" stroke="#147463" stroke-width="2"/>
+<text x="144" y="217" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">铵态氮</text>
+<ellipse cx="418" cy="210" rx="77" ry="33" fill="#f2f6f9" stroke="#186599" stroke-width="2"/>
+<text x="418" y="217" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">亚硝态氮</text>
+<ellipse cx="696" cy="210" rx="77" ry="33" fill="#f2f6f9" stroke="#186599" stroke-width="2"/>
+<text x="696" y="217" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">硝态氮</text>
+<ellipse cx="418" cy="333" rx="77" ry="33" fill="#f2f6f9" stroke="#a9611e" stroke-width="2"/>
+<text x="418" y="340" fill="#a9611e" font-size="20" font-weight="400" text-anchor="middle">有机氮</text>
+<path d="M313 57Q148 58 144 168" stroke="#147463" stroke-width="2.1" fill="none" marker-end="url(#a147463)"/>
+<path d="M230 209H333" stroke="#186599" stroke-width="2.1" fill="none" marker-end="url(#a186599)"/>
+<path d="M503 209H607" stroke="#186599" stroke-width="2.1" fill="none" marker-end="url(#a186599)"/>
+<path d="M696 170Q691 53 521 56" stroke="#527087" stroke-width="2.1" fill="none" marker-end="url(#a527087)"/>
+<path d="M696 253Q663 330 507 331" stroke="#a9611e" stroke-width="2.1" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M330 340Q168 354 128 250" stroke="#147463" stroke-width="2.1" fill="none" marker-end="url(#a147463)"/>
+<path d="M183 247Q258 301 336 314" stroke="#a9611e" stroke-width="2.1" fill="none" marker-end="url(#aa9611e)"/>
+<text x="128" y="94" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">固氮</text>
+<text x="283" y="188" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">氨氧化</text>
+<text x="555" y="188" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">亚硝酸盐氧化</text>
+<text x="711" y="100" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">反硝化</text>
+<text x="653" y="354" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">同化</text>
+<text x="140" y="355" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">氨化</text>
+<text x="269" y="266" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">同化</text>
+</g>
+</svg>

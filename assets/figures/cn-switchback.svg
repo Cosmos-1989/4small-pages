@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 836 380" role="img" aria-labelledby="t d"><title id="t">折返线与纵坡</title><desc id="d">俯视图。两条线路克服相同的高度差，折返线在两段间换向，沿山坡斜行以降低坡度。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="16" y="12" width="385" height="336" rx="9" fill="#f7f9f8" stroke="none" stroke-width="1"/>
+<text x="208" y="49" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">沿山坡直接上升</text>
+<path d="M38 95L316 95" stroke="#b8ccbd" stroke-width="1.65" fill="none"/>
+<text x="349" y="101" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">100米</text>
+<path d="M38 144L316 144" stroke="#b8ccbd" stroke-width="1.65" fill="none"/>
+<text x="349" y="150" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">75米</text>
+<path d="M38 193L316 193" stroke="#b8ccbd" stroke-width="1.65" fill="none"/>
+<text x="349" y="199" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">50米</text>
+<path d="M38 242L316 242" stroke="#b8ccbd" stroke-width="1.65" fill="none"/>
+<text x="349" y="248" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">25米</text>
+<path d="M38 291L316 291" stroke="#b8ccbd" stroke-width="1.65" fill="none"/>
+<text x="349" y="297" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0米</text>
+<path d="M72 291L72 95" stroke="#20354a" stroke-width="6" fill="none"/>
+<path d="M96 267L96 118" stroke="#186599" stroke-width="2.8" fill="none" marker-end="url(#a186599)"/>
+<text x="202" y="178" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">同一高差</text>
+<text x="202" y="220" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">线路较短</text>
+<ellipse cx="72" cy="291" rx="7" ry="7" fill="#186599" stroke="white" stroke-width="1"/>
+<ellipse cx="72" cy="95" rx="7" ry="7" fill="#147463" stroke="white" stroke-width="1"/>
+<text x="208" y="333" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">坡度较大</text>
+<rect x="434" y="12" width="385" height="336" rx="9" fill="#f7f9f8" stroke="none" stroke-width="1"/>
+<text x="626" y="49" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">借折返线延长线路</text>
+<path d="M456 95L734 95" stroke="#b8ccbd" stroke-width="1.65" fill="none"/>
+<text x="767" y="101" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">100米</text>
+<path d="M456 144L734 144" stroke="#b8ccbd" stroke-width="1.65" fill="none"/>
+<text x="767" y="150" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">75米</text>
+<path d="M456 193L734 193" stroke="#b8ccbd" stroke-width="1.65" fill="none"/>
+<text x="767" y="199" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">50米</text>
+<path d="M456 242L734 242" stroke="#b8ccbd" stroke-width="1.65" fill="none"/>
+<text x="767" y="248" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">25米</text>
+<path d="M456 291L734 291" stroke="#b8ccbd" stroke-width="1.65" fill="none"/>
+<text x="767" y="297" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0米</text>
+<path d="M490 291 L666 193 L490 95" stroke="#20354a" stroke-width="6" fill="none"/>
+<path d="M666 193L724 193" stroke="#20354a" stroke-width="6" fill="none"/>
+<path d="M515 294L653 217" stroke="#186599" stroke-width="2.8" fill="none" marker-end="url(#a186599)"/>
+<path d="M653 170L515 94" stroke="#147463" stroke-width="2.8" fill="none" marker-end="url(#a147463)"/>
+<path d="M666 178L720 178" stroke="#186599" stroke-width="2.8" fill="none" marker-end="url(#a186599)"/>
+<path d="M720 208L666 208" stroke="#147463" stroke-width="2.8" fill="none" marker-end="url(#a147463)"/>
+<text x="574" y="201" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">折返</text>
+<ellipse cx="490" cy="291" rx="7" ry="7" fill="#186599" stroke="white" stroke-width="1"/>
+<ellipse cx="490" cy="95" rx="7" ry="7" fill="#147463" stroke="white" stroke-width="1"/>
+<text x="626" y="333" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">坡度减小，需换向</text>
+</g>
+</svg>

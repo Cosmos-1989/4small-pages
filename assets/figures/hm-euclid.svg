@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 485" role="img" aria-labelledby="t d"><title id="t">以给定线段作等边三角形</title><desc id="d">以甲和乙为圆心，甲乙长为半径画两圆，取一交点丙，连接甲丙和乙丙。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="310" cy="250" rx="220" ry="220" fill="none" stroke="#186599" stroke-width="1.7"/>
+<ellipse cx="530" cy="250" rx="220" ry="220" fill="none" stroke="#147463" stroke-width="1.7"/>
+<path d="M310 250L420 59.4744L530 250Z" stroke="#20354a" stroke-width="2.5" fill="#f1e7d4"/>
+<ellipse cx="310" cy="250" rx="5" ry="5" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="284" y="274" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">甲</text>
+<ellipse cx="530" cy="250" rx="5" ry="5" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="555" y="274" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">乙</text>
+<ellipse cx="420" cy="59.4744" rx="5" ry="5" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="420" y="37" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">丙</text>
+<text x="186" y="133" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">圆心甲</text>
+<text x="652" y="133" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">圆心乙</text>
+<text x="420" y="292" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">甲乙为已知线段</text>
+<text x="420" y="337" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">甲丙 ＝ 甲乙</text>
+<text x="420" y="379" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">乙丙 ＝ 乙甲</text>
+</g>
+</svg>

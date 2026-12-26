@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 390" role="img" aria-labelledby="t d"><title id="t">累计缴费年限与失业保险金领取期限上限</title><desc id="d">满一年不足五年最长十二个月，满五年不足十年最长十八个月，满十年最长二十四个月。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="36" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">失业保险金的法定最长领取期限</text>
+<text x="24" y="78" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">月</text>
+<path d="M80 292L790 292" stroke="#527087" stroke-width="1.35" fill="none"/>
+<text x="62" y="298" fill="#527087" font-size="17" font-weight="400" text-anchor="end">0</text>
+<path d="M80 244L790 244" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="62" y="250" fill="#527087" font-size="17" font-weight="400" text-anchor="end">6</text>
+<path d="M80 196L790 196" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="62" y="202" fill="#527087" font-size="17" font-weight="400" text-anchor="end">12</text>
+<path d="M80 148L790 148" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="62" y="154" fill="#527087" font-size="17" font-weight="400" text-anchor="end">18</text>
+<path d="M80 100L790 100" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="62" y="106" fill="#527087" font-size="17" font-weight="400" text-anchor="end">24</text>
+<path d="M88 292L88 84" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M88 292L88 298" stroke="#20354a" stroke-width="1.45" fill="none"/>
+<text x="88" y="323" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M140 292L140 298" stroke="#20354a" stroke-width="1.45" fill="none"/>
+<text x="140" y="323" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<path d="M348 292L348 298" stroke="#20354a" stroke-width="1.45" fill="none"/>
+<text x="348" y="323" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<path d="M608 292L608 298" stroke="#20354a" stroke-width="1.45" fill="none"/>
+<text x="608" y="323" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">10</text>
+<path d="M140 196L348 196" stroke="#147463" stroke-width="3.2" fill="none"/>
+<path d="M140 202L140 291" stroke="#527087" stroke-width="1.2" fill="none" stroke-dasharray="5 4"/>
+<ellipse cx="140" cy="196" rx="5.3" ry="5.3" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="348" cy="196" rx="5.3" ry="5.3" fill="white" stroke="#147463" stroke-width="1.8"/>
+<text x="244" y="178" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">12个月</text>
+<path d="M348 148L608 148" stroke="#186599" stroke-width="3.2" fill="none"/>
+<path d="M348 154L348 291" stroke="#527087" stroke-width="1.2" fill="none" stroke-dasharray="5 4"/>
+<ellipse cx="348" cy="148" rx="5.3" ry="5.3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="608" cy="148" rx="5.3" ry="5.3" fill="white" stroke="#186599" stroke-width="1.8"/>
+<text x="478" y="130" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">18个月</text>
+<path d="M608 100L764 100" stroke="#735188" stroke-width="3.2" fill="none" marker-end="url(#a735188)"/>
+<path d="M608 106L608 291" stroke="#527087" stroke-width="1.2" fill="none" stroke-dasharray="5 4"/>
+<ellipse cx="608" cy="100" rx="5.3" ry="5.3" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="686" y="82" fill="#735188" font-size="18" font-weight="400" text-anchor="middle">24个月</text>
+<text x="445" y="321" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">累计缴费年数</text>
+<text x="23" y="368" fill="#527087" font-size="17" font-weight="400" text-anchor="start">实心点包含该年限，空心点不包含。未满一年不满足通常的缴费条件。</text>
+</g>
+</svg>

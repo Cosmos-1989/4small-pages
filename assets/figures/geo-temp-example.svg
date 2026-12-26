@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">多年平均气温（℃）与月份</title><desc id="d">每月平均气温，一月最低为零下20.1摄氏度，七月最高为23.3摄氏度。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">多年平均气温（℃）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">月份</text>
+<path d="M92 364L780 364" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">-25</text>
+<path d="M92 336.3L780 336.3" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 336.3L92 336.3" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="343.3" fill="#527087" font-size="18" font-weight="400" text-anchor="end">-20</text>
+<path d="M92 308.6L780 308.6" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 308.6L92 308.6" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="315.6" fill="#527087" font-size="18" font-weight="400" text-anchor="end">-15</text>
+<path d="M92 280.9L780 280.9" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 280.9L92 280.9" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="287.9" fill="#527087" font-size="18" font-weight="400" text-anchor="end">-10</text>
+<path d="M92 253.2L780 253.2" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 253.2L92 253.2" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="260.2" fill="#527087" font-size="18" font-weight="400" text-anchor="end">-5</text>
+<path d="M92 225.5L780 225.5" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 225.5L92 225.5" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="232.5" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 197.8L780 197.8" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 197.8L92 197.8" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="204.8" fill="#527087" font-size="18" font-weight="400" text-anchor="end">5</text>
+<path d="M92 170.1L780 170.1" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 170.1L92 170.1" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="177.1" fill="#527087" font-size="18" font-weight="400" text-anchor="end">10</text>
+<path d="M92 142.4L780 142.4" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 142.4L92 142.4" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="149.4" fill="#527087" font-size="18" font-weight="400" text-anchor="end">15</text>
+<path d="M92 114.7L780 114.7" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 114.7L92 114.7" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="121.7" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">25</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M120.67 364L120.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="120.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<path d="M178 364L178 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="178" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M235.33 364L235.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="235.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">3</text>
+<path d="M292.67 364L292.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="292.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<path d="M350 364L350 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="350" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<path d="M407.33 364L407.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="407.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">6</text>
+<path d="M464.67 364L464.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="464.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">7</text>
+<path d="M522 364L522 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="522" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">8</text>
+<path d="M579.33 364L579.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="579.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">9</text>
+<path d="M636.67 364L636.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="636.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">10</text>
+<path d="M694 364L694 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="694" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">11</text>
+<path d="M751.33 364L751.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="751.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">12</text>
+<path d="M120.67 336.85L178.0 313.03L235.33 258.74L292.67 193.37L350.0 148.49L407.33 116.36L464.67 96.42L522.0 105.84L579.33 146.28L636.67 194.48L694.0 262.62L751.33 318.57" stroke="#147463" stroke-width="3" fill="none"/>
+<ellipse cx="120.67" cy="336.85" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="178" cy="313.03" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="235.33" cy="258.74" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="292.67" cy="193.37" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="350" cy="148.49" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="407.33" cy="116.36" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="464.67" cy="96.42" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="522" cy="105.84" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="579.33" cy="146.28" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="636.67" cy="194.48" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="694" cy="262.62" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="751.33" cy="318.57" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="166.53" y="341.84" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">−20.1</text>
+<text x="464.67" y="80.35" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">23.3</text>
+</g>
+</svg>

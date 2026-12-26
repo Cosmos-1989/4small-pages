@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 500" role="img" aria-labelledby="t d"><title id="t">根尖的分区与生长</title><desc id="d">根冠最靠近根尖，向上顺次为分生区、伸长区和成熟区。图中根毛为成熟区表皮细胞的管状突起。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="545" y="30" width="4" height="118" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M437 30L543 30" stroke="#527087" stroke-width="1.35" fill="none" stroke-dasharray="4 5"/>
+<text x="577" y="83" fill="#147463" font-size="23" font-weight="400" text-anchor="start">成熟区</text>
+<text x="577" y="115" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">部分表皮细胞形成根毛</text>
+<rect x="204.5" y="30" width="21" height="39.3333" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="211.5" cy="51.6333" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M204 43.0q-31 -3 -60 -20q-10 0 -3 8q31 22 63 22" stroke="#147463" stroke-width="1.2" fill="#c7e9d9"/>
+<rect x="204.5" y="69.3333" width="21" height="39.3333" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="215.5" cy="90.9667" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M204 82.33333333333334q-31 -3 -60 -20q-10 0 -3 8q31 22 63 22" stroke="#147463" stroke-width="1.2" fill="#c7e9d9"/>
+<rect x="204.5" y="108.667" width="21" height="39.3333" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="211.5" cy="130.3" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M204 121.66666666666667q-31 -3 -60 -20q-10 0 -3 8q31 22 63 22" stroke="#147463" stroke-width="1.2" fill="#c7e9d9"/>
+<rect x="225.5" y="30" width="21" height="39.3333" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="232.5" cy="51.6333" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="225.5" y="69.3333" width="21" height="39.3333" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="236.5" cy="90.9667" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="225.5" y="108.667" width="21" height="39.3333" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="232.5" cy="130.3" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="246.5" y="30" width="21" height="59" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="253.5" cy="62.45" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="246.5" y="89" width="21" height="59" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="257.5" cy="121.45" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="267.5" y="30" width="21" height="59" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="274.5" cy="62.45" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="267.5" y="89" width="21" height="59" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="278.5" cy="121.45" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="288.5" y="30" width="21" height="59" rx="3" fill="#a1cfc3" stroke="#147463" stroke-width="1"/>
+<rect x="288.5" y="89" width="21" height="59" rx="3" fill="#a1cfc3" stroke="#147463" stroke-width="1"/>
+<rect x="309.5" y="30" width="21" height="59" rx="3" fill="#a1cfc3" stroke="#147463" stroke-width="1"/>
+<rect x="309.5" y="89" width="21" height="59" rx="3" fill="#a1cfc3" stroke="#147463" stroke-width="1"/>
+<rect x="330.5" y="30" width="21" height="59" rx="3" fill="#a1cfc3" stroke="#147463" stroke-width="1"/>
+<rect x="330.5" y="89" width="21" height="59" rx="3" fill="#a1cfc3" stroke="#147463" stroke-width="1"/>
+<rect x="351.5" y="30" width="21" height="59" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="358.5" cy="62.45" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="351.5" y="89" width="21" height="59" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="362.5" cy="121.45" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="372.5" y="30" width="21" height="59" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="379.5" cy="62.45" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="372.5" y="89" width="21" height="59" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="383.5" cy="121.45" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="393.5" y="30" width="21" height="39.3333" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="400.5" cy="51.6333" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="393.5" y="69.3333" width="21" height="39.3333" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="404.5" cy="90.9667" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="393.5" y="108.667" width="21" height="39.3333" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="400.5" cy="130.3" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="414.5" y="30" width="21" height="39.3333" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="421.5" cy="51.6333" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M436 43.0q31 -3 60 -20q10 0 3 8q-31 22 -63 22" stroke="#147463" stroke-width="1.2" fill="#c7e9d9"/>
+<rect x="414.5" y="69.3333" width="21" height="39.3333" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="425.5" cy="90.9667" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M436 82.33333333333334q31 -3 60 -20q10 0 3 8q-31 22 -63 22" stroke="#147463" stroke-width="1.2" fill="#c7e9d9"/>
+<rect x="414.5" y="108.667" width="21" height="39.3333" rx="3" fill="#c7e9d9" stroke="#147463" stroke-width="1"/>
+<ellipse cx="421.5" cy="130.3" rx="3.5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M436 121.66666666666667q31 -3 60 -20q10 0 3 8q-31 22 -63 22" stroke="#147463" stroke-width="1.2" fill="#c7e9d9"/>
+<rect x="545" y="148" width="4" height="121" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M437 148L543 148" stroke="#527087" stroke-width="1.35" fill="none" stroke-dasharray="4 5"/>
+<text x="577" y="202.5" fill="#186599" font-size="23" font-weight="400" text-anchor="start">伸长区</text>
+<text x="577" y="234.5" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">细胞主要沿根轴伸长</text>
+<rect x="204.5" y="148" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="211.5" cy="181.275" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="204.5" y="208.5" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="215.5" cy="241.775" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="225.5" y="148" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="232.5" cy="181.275" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="225.5" y="208.5" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="236.5" cy="241.775" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="246.5" y="148" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="253.5" cy="181.275" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="246.5" y="208.5" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="257.5" cy="241.775" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="267.5" y="148" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="274.5" cy="181.275" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="267.5" y="208.5" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="278.5" cy="241.775" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="288.5" y="148" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<rect x="288.5" y="208.5" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<rect x="309.5" y="148" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<rect x="309.5" y="208.5" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<rect x="330.5" y="148" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<rect x="330.5" y="208.5" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<rect x="351.5" y="148" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="358.5" cy="181.275" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="351.5" y="208.5" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="362.5" cy="241.775" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="372.5" y="148" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="379.5" cy="181.275" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="372.5" y="208.5" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="383.5" cy="241.775" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="393.5" y="148" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="400.5" cy="181.275" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="393.5" y="208.5" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="404.5" cy="241.775" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="414.5" y="148" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="421.5" cy="181.275" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="414.5" y="208.5" width="21" height="60.5" rx="3" fill="#d9ebf9" stroke="#186599" stroke-width="1"/>
+<ellipse cx="425.5" cy="241.775" rx="3.5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="545" y="269" width="4" height="113" rx="2" fill="#735188" stroke="none" stroke-width="1"/>
+<path d="M437 269L543 269" stroke="#527087" stroke-width="1.35" fill="none" stroke-dasharray="4 5"/>
+<text x="577" y="319.5" fill="#735188" font-size="23" font-weight="400" text-anchor="start">分生区</text>
+<text x="577" y="351.5" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">小细胞密集，分裂活跃</text>
+<rect x="204.5" y="269" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="211.5" cy="277.879" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="204.5" y="285.143" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="215.5" cy="294.021" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="204.5" y="301.286" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="211.5" cy="310.164" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="204.5" y="317.429" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="215.5" cy="326.307" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="204.5" y="333.571" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="211.5" cy="342.45" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="204.5" y="349.714" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="215.5" cy="358.593" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="204.5" y="365.857" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="211.5" cy="374.736" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="225.5" y="269" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="232.5" cy="277.879" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="225.5" y="285.143" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="236.5" cy="294.021" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="225.5" y="301.286" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="232.5" cy="310.164" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="225.5" y="317.429" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="236.5" cy="326.307" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="225.5" y="333.571" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="232.5" cy="342.45" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="225.5" y="349.714" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="236.5" cy="358.593" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="225.5" y="365.857" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="232.5" cy="374.736" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="246.5" y="269" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="253.5" cy="277.879" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="246.5" y="285.143" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="257.5" cy="294.021" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="246.5" y="301.286" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="253.5" cy="310.164" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="246.5" y="317.429" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="257.5" cy="326.307" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="246.5" y="333.571" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="253.5" cy="342.45" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="246.5" y="349.714" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="257.5" cy="358.593" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="246.5" y="365.857" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="253.5" cy="374.736" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="267.5" y="269" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="274.5" cy="277.879" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="267.5" y="285.143" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="278.5" cy="294.021" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="267.5" y="301.286" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="274.5" cy="310.164" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="267.5" y="317.429" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="278.5" cy="326.307" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="267.5" y="333.571" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="274.5" cy="342.45" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="267.5" y="349.714" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="278.5" cy="358.593" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="267.5" y="365.857" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="274.5" cy="374.736" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="288.5" y="269" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="295.5" cy="277.879" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="288.5" y="285.143" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="299.5" cy="294.021" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="288.5" y="301.286" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="295.5" cy="310.164" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="288.5" y="317.429" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="299.5" cy="326.307" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="288.5" y="333.571" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="295.5" cy="342.45" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="288.5" y="349.714" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="299.5" cy="358.593" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="288.5" y="365.857" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="295.5" cy="374.736" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="309.5" y="269" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="316.5" cy="277.879" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="309.5" y="285.143" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="320.5" cy="294.021" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="309.5" y="301.286" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="316.5" cy="310.164" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="309.5" y="317.429" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="320.5" cy="326.307" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="309.5" y="333.571" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="316.5" cy="342.45" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="309.5" y="349.714" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="320.5" cy="358.593" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="309.5" y="365.857" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="316.5" cy="374.736" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="330.5" y="269" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="337.5" cy="277.879" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="330.5" y="285.143" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="341.5" cy="294.021" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="330.5" y="301.286" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="337.5" cy="310.164" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="330.5" y="317.429" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="341.5" cy="326.307" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="330.5" y="333.571" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="337.5" cy="342.45" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="330.5" y="349.714" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="341.5" cy="358.593" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="330.5" y="365.857" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="337.5" cy="374.736" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="351.5" y="269" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="358.5" cy="277.879" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="351.5" y="285.143" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="362.5" cy="294.021" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="351.5" y="301.286" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="358.5" cy="310.164" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="351.5" y="317.429" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="362.5" cy="326.307" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="351.5" y="333.571" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="358.5" cy="342.45" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="351.5" y="349.714" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="362.5" cy="358.593" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="351.5" y="365.857" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="358.5" cy="374.736" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="372.5" y="269" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="379.5" cy="277.879" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="372.5" y="285.143" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="383.5" cy="294.021" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="372.5" y="301.286" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="379.5" cy="310.164" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="372.5" y="317.429" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="383.5" cy="326.307" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="372.5" y="333.571" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="379.5" cy="342.45" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="372.5" y="349.714" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="383.5" cy="358.593" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="372.5" y="365.857" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="379.5" cy="374.736" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="393.5" y="269" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="400.5" cy="277.879" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="393.5" y="285.143" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="404.5" cy="294.021" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="393.5" y="301.286" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="400.5" cy="310.164" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="393.5" y="317.429" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="404.5" cy="326.307" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="393.5" y="333.571" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="400.5" cy="342.45" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="393.5" y="349.714" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="404.5" cy="358.593" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="393.5" y="365.857" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="400.5" cy="374.736" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="414.5" y="269" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="421.5" cy="277.879" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="414.5" y="285.143" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="425.5" cy="294.021" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="414.5" y="301.286" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="421.5" cy="310.164" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="414.5" y="317.429" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="425.5" cy="326.307" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="414.5" y="333.571" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="421.5" cy="342.45" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="414.5" y="349.714" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="425.5" cy="358.593" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="414.5" y="365.857" width="21" height="16.1429" rx="3" fill="#e4dbeb" stroke="#735188" stroke-width="1"/>
+<ellipse cx="421.5" cy="374.736" rx="3.5" ry="3.6" fill="#735188" stroke="none" stroke-width="1"/>
+<rect x="545" y="382" width="4" height="87" rx="2" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M437 382L543 382" stroke="#527087" stroke-width="1.35" fill="none" stroke-dasharray="4 5"/>
+<text x="577" y="419.5" fill="#a9611e" font-size="23" font-weight="400" text-anchor="start">根冠</text>
+<text x="577" y="451.5" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">保护根的前端</text>
+<path d="M205 366Q225 397 320 383Q419 394 435 366Q409 449 320 470Q229 451 205 366Z" stroke="#a9611e" stroke-width="1.6" fill="#fbebce"/>
+<path d="M216 385Q320 440 424 385" stroke="#a9611e" stroke-width="1.1" fill="none"/>
+<path d="M236 401Q320 457 404 401" stroke="#a9611e" stroke-width="1.1" fill="none"/>
+<path d="M256 417Q320 474 384 417" stroke="#a9611e" stroke-width="1.1" fill="none"/>
+<path d="M236 390l36 33" stroke="#a9611e" stroke-width="0.9" fill="none"/>
+<path d="M257 390l27 42" stroke="#a9611e" stroke-width="0.9" fill="none"/>
+<path d="M278 390l18 51" stroke="#a9611e" stroke-width="0.9" fill="none"/>
+<path d="M299 390l9 60" stroke="#a9611e" stroke-width="0.9" fill="none"/>
+<path d="M320 390l0 69" stroke="#a9611e" stroke-width="0.9" fill="none"/>
+<path d="M341 390l-9 60" stroke="#a9611e" stroke-width="0.9" fill="none"/>
+<path d="M362 390l-18 51" stroke="#a9611e" stroke-width="0.9" fill="none"/>
+<path d="M383 390l-27 42" stroke="#a9611e" stroke-width="0.9" fill="none"/>
+<path d="M404 390l-36 33" stroke="#a9611e" stroke-width="0.9" fill="none"/>
+<text x="128" y="56.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">根毛</text>
+<path d="M138 49H144L169 31" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="169" cy="31" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="133" y="226.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">伸长的细胞</text>
+<path d="M143 219H180L249 183" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="249" cy="183" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="137" y="320.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">分生区细胞</text>
+<path d="M147 313H186L318 312" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="318" cy="312" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M80 385L80 448" stroke="#527087" stroke-width="2.5" fill="none" marker-end="url(#a527087)"/>
+<text x="108" y="423" fill="#527087" font-size="19" font-weight="400" text-anchor="start">根尖方向</text>
+</g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">生产力（以起点为100）与扰动前后的时间（相对单位）</title><desc id="d">甲偏离基线较小，乙偏离更大但恢复更快。扰动发生在横轴二与三之间。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">生产力（以起点为100）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">扰动前后的时间（相对单位）</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 313.17L780 313.17" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 313.17L92 313.17" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="320.17" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M92 262.35L780 262.35" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 262.35L92 262.35" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="269.35" fill="#527087" font-size="18" font-weight="400" text-anchor="end">40</text>
+<path d="M92 211.52L780 211.52" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 211.52L92 211.52" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="218.52" fill="#527087" font-size="18" font-weight="400" text-anchor="end">60</text>
+<path d="M92 160.7L780 160.7" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 160.7L92 160.7" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="167.7" fill="#527087" font-size="18" font-weight="400" text-anchor="end">80</text>
+<path d="M92 109.87L780 109.87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 109.87L92 109.87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="116.87" fill="#527087" font-size="18" font-weight="400" text-anchor="end">100</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M190.29 364L190.29 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="190.29" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<path d="M288.57 364L288.57 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="288.57" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M386.86 364L386.86 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="386.86" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">3</text>
+<path d="M485.14 364L485.14 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="485.14" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<path d="M583.43 364L583.43 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="583.43" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<path d="M681.71 364L681.71 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="681.71" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">6</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">7</text>
+<path d="M337.71 364L337.71 97.17" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<text x="785" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="end">群落乙</text>
+<ellipse cx="705" cy="32" rx="5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M92.0 109.87L190.29 109.87L288.57 109.87L386.86 259.81L485.14 173.4L583.43 125.12L681.71 109.87L780.0 109.87" stroke="#186599" stroke-width="3" fill="none"/>
+<ellipse cx="92" cy="109.87" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="190.29" cy="109.87" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="288.57" cy="109.87" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="386.86" cy="259.81" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="485.14" cy="173.4" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="583.43" cy="125.12" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="681.71" cy="109.87" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="780" cy="109.87" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<text x="664" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">群落甲</text>
+<ellipse cx="584" cy="32" rx="5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M92.0 109.87L190.29 109.87L288.57 109.87L386.86 150.53L485.14 142.91L583.43 130.2L681.71 125.12L780.0 120.04" stroke="#147463" stroke-width="3" fill="none"/>
+<ellipse cx="92" cy="109.87" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="190.29" cy="109.87" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="288.57" cy="109.87" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="386.86" cy="150.53" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="485.14" cy="142.91" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="583.43" cy="130.2" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="681.71" cy="125.12" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="780" cy="120.04" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+</g>
+</svg>

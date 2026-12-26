@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 575" role="img" aria-labelledby="t d"><title id="t">普通透射光显微镜的构造</title><desc id="d">以镜座和镜臂支承镜筒，反光镜和遮光器位于载物台下方。竖直物镜对准通光孔，另一物镜随转换器偏离光轴。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><linearGradient id="alloy" x2="1" y2="0"><stop offset="0.0" stop-color="#597586"/><stop offset="0.5" stop-color="#dce7ea"/><stop offset="1.0" stop-color="#647e91"/></linearGradient><linearGradient id="steel" x2="1" y2="0"><stop offset="0.0" stop-color="#273f4d"/><stop offset="0.5" stop-color="#677b8a"/><stop offset="1.0" stop-color="#1e3340"/></linearGradient><linearGradient id="case" x2="1" y2="0"><stop offset="0.0" stop-color="#acd5d4"/><stop offset="0.5" stop-color="#f2f7ee"/><stop offset="1.0" stop-color="#88bdbf"/></linearGradient><linearGradient id="glass" x2="0" y2="1"><stop offset="0.0" stop-color="#edfafa"/><stop offset="0.5" stop-color="#4aadc3"/><stop offset="1.0" stop-color="#b3f4e4"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="403" cy="533" rx="176" ry="17" fill="#e8eff1" stroke="none" stroke-width="1"/>
+<path d="M282 401C195 275 278 125 388 121L429 124L426 188H389C295 189 265 287 332 374Z" stroke="#20354a" stroke-width="2" fill="url(#case)"/>
+<path d="M273 339Q221 183 380 143" stroke="white" stroke-width="4" fill="none" opacity=".85"/>
+<path d="M225 499Q242 485 279 405L279 377L335 371L335 472L447 475Q560 471 573 506L565 521H239Z" stroke="#20354a" stroke-width="2" fill="url(#case)"/>
+<path d="M230 508Q394 528 569 511L568 529Q393 547 225 526Z" stroke="#20354a" stroke-width="1.9" fill="url(#steel)"/>
+<ellipse cx="309" cy="390" rx="26" ry="26" fill="url(#alloy)" stroke="#20354a" stroke-width="2"/>
+<ellipse cx="309" cy="390" rx="11" ry="11" fill="url(#steel)" stroke="#20354a" stroke-width="1"/>
+<rect x="338" y="143" width="44" height="175" rx="4" fill="url(#steel)" stroke="#20354a" stroke-width="2"/>
+<rect x="349" y="321" width="12" height="23" rx="4" fill="url(#alloy)" stroke="#20354a" stroke-width="1"/>
+<rect x="382" y="77" width="95" height="158" rx="7" fill="url(#case)" stroke="#20354a" stroke-width="2"/>
+<ellipse cx="429.5" cy="78" rx="47.5" ry="7" fill="#deeae3" stroke="#20354a" stroke-width="1.8"/>
+<rect x="396" y="35" width="67" height="41" rx="3" fill="url(#steel)" stroke="#20354a" stroke-width="1"/>
+<rect x="393" y="70" width="73" height="10" rx="2" fill="url(#alloy)" stroke="#20354a" stroke-width="1"/>
+<rect x="390" y="23" width="79" height="19" rx="4" fill="url(#steel)" stroke="#20354a" stroke-width="1"/>
+<ellipse cx="429.5" cy="24" rx="39.5" ry="7" fill="#476170" stroke="#20354a" stroke-width="1.5"/>
+<ellipse cx="429.5" cy="24" rx="23" ry="4" fill="url(#glass)" stroke="none" stroke-width="1"/>
+<rect x="360" y="146" width="15" height="70" rx="2" fill="url(#alloy)" stroke="#20354a" stroke-width="1"/>
+<ellipse cx="363" cy="152" rx="34" ry="34" fill="url(#steel)" stroke="#20354a" stroke-width="2"/>
+<ellipse cx="363" cy="152" rx="26" ry="26" fill="#4d6374" stroke="#20354a" stroke-width="2"/>
+<ellipse cx="363" cy="152" rx="12" ry="12" fill="url(#alloy)" stroke="#20354a" stroke-width="1"/>
+<ellipse cx="334" cy="221" rx="19" ry="19" fill="url(#steel)" stroke="#20354a" stroke-width="1.7"/>
+<ellipse cx="334" cy="221" rx="8" ry="8" fill="url(#alloy)" stroke="#20354a" stroke-width="1"/>
+<rect x="389" y="229" width="78" height="14" rx="2" fill="url(#steel)" stroke="#20354a" stroke-width="1"/>
+<path d="M381 239L488 228L504 243L391 264L375 256Z" stroke="#20354a" stroke-width="1.8" fill="url(#alloy)"/>
+<path d="M392 263L504 243L509 255L396 276Z" stroke="#20354a" stroke-width="2" fill="url(#steel)"/>
+<g transform="translate(479 254) rotate(-33)">
+<rect x="-18" y="0" width="36" height="51" rx="3" fill="url(#alloy)" stroke="#20354a" stroke-width="1.4"/>
+<rect x="-18" y="6" width="36" height="7" rx="1" fill="url(#steel)" stroke="#20354a" stroke-width="1"/>
+<rect x="-18" y="38" width="36" height="6" rx="1" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="-13" y="51" width="26" height="9" rx="2" fill="url(#steel)" stroke="#20354a" stroke-width="1"/>
+<ellipse cx="0" cy="59" rx="11" ry="2" fill="url(#glass)" stroke="#20354a" stroke-width="1.2"/>
+</g>
+<g transform="translate(431 266) rotate(0)">
+<rect x="-18" y="0" width="36" height="39" rx="3" fill="url(#alloy)" stroke="#20354a" stroke-width="1.4"/>
+<rect x="-18" y="6" width="36" height="7" rx="1" fill="url(#steel)" stroke="#20354a" stroke-width="1"/>
+<rect x="-18" y="26" width="36" height="6" rx="1" fill="#c99c3d" stroke="none" stroke-width="1"/>
+<rect x="-13" y="39" width="26" height="9" rx="2" fill="url(#steel)" stroke="#20354a" stroke-width="1"/>
+<ellipse cx="0" cy="47" rx="11" ry="2" fill="url(#glass)" stroke="#20354a" stroke-width="1.2"/>
+</g>
+<path d="M325 323H536L565 350H309Z" stroke="#20354a" stroke-width="2" fill="#5b7280"/>
+<rect x="309" y="350" width="256" height="14" rx="2" fill="url(#steel)" stroke="#20354a" stroke-width="1"/>
+<ellipse cx="431" cy="337" rx="22" ry="5" fill="white" stroke="#20354a" stroke-width="2"/>
+<path d="M391 330H470L478 343H388Z" stroke="#147463" stroke-width="1" fill="#cdf5eb" opacity=".5"/>
+<path d="M358 322L397 329L397 332L352 331L349 316H358Z" stroke="#20354a" stroke-width="1.4" fill="url(#alloy)"/>
+<path d="M504 322L469 329L470 332H513L514 316H504Z" stroke="#20354a" stroke-width="1.4" fill="url(#alloy)"/>
+<ellipse cx="431" cy="367" rx="67" ry="9" fill="url(#alloy)" stroke="#20354a" stroke-width="1.7"/>
+<ellipse cx="431" cy="372" rx="65" ry="7" fill="url(#steel)" stroke="#20354a" stroke-width="1"/>
+<rect x="461" y="370" width="44" height="7" rx="2" fill="#20354a" stroke="none" stroke-width="1"/>
+<rect x="375" y="432" width="9" height="46" rx="3" fill="url(#steel)" stroke="#20354a" stroke-width="1"/>
+<path d="M380 436L463 436" stroke="#20354a" stroke-width="6" fill="none"/>
+<ellipse cx="431" cy="432" rx="44" ry="38" fill="url(#alloy)" stroke="#20354a" stroke-width="3"/>
+<ellipse cx="431" cy="432" rx="37" ry="31" fill="url(#glass)" stroke="#20354a" stroke-width="1.5"/>
+<path d="M406 424Q423 401 452 417Q425 413 406 434Z" stroke="white" stroke-width="1" fill="#fff" opacity=".8"/>
+<path d="M430 393L430 382" stroke="#147463" stroke-width="2" fill="none" marker-end="url(#a147463)"/>
+<path d="M430 321L430 316" stroke="#147463" stroke-width="1.5" fill="none"/>
+<text x="180" y="85.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">镜筒</text>
+<path d="M190 78H371L393 100" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="393" cy="100" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="180" y="159.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">粗准焦螺旋</text>
+<path d="M190 152H325L347 152" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="347" cy="152" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="180" y="228.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">细准焦螺旋</text>
+<path d="M190 221H307L329 221" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="329" cy="221" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="180" y="293.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">镜臂</text>
+<path d="M190 286H243L265 286" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="265" cy="286" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="180" y="397.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">倾斜关节</text>
+<path d="M190 390H289L311 390" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="311" cy="390" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="180" y="512.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">镜座</text>
+<path d="M190 505H260L282 505" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="282" cy="505" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="631" y="43.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">目镜</text>
+<path d="M621 36H471L449 35" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="449" cy="35" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="631" y="208.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">转换器</text>
+<path d="M621 201H502L480 243" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="480" cy="243" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="631" y="265.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">物镜</text>
+<path d="M621 258H511L489 274" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="489" cy="274" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="631" y="325.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">压片夹</text>
+<path d="M621 318H510L488 328" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="488" cy="328" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="631" y="355.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">载物台</text>
+<path d="M621 348H572L550 348" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="550" cy="348" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="631" y="394.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">通光孔</text>
+<path d="M621 387H574L443 339" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="443" cy="339" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="631" y="431.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">遮光器</text>
+<path d="M621 424H520L498 374" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="498" cy="374" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="631" y="476.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">反光镜</text>
+<path d="M621 469H467L445 441" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="445" cy="441" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+</g>
+</svg>

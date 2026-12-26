@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 381" role="img" aria-labelledby="t d"><title id="t">结构类比</title><desc id="d">三条独立路径各传送十个单位，各路径均不超载，共送达三十个单位。物流和数据传输的计量单位不同。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="23" y="35" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">分散负担与集中到达</text>
+<text x="804" y="35" fill="#527087" font-size="18" font-weight="400" text-anchor="end">同一关系的两种表示</text>
+<text x="209" y="84" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">三条供货线路</text>
+<rect x="40" y="119" width="102" height="45" rx="6" fill="#f3f8fa" stroke="#147463" stroke-width="1.5"/>
+<text x="91" y="148" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">10件</text>
+<path d="M91 171L161 242" stroke="#147463" stroke-width="2.4" fill="none" marker-end="url(#a147463)"/>
+<rect x="158" y="119" width="102" height="45" rx="6" fill="#f3f8fa" stroke="#186599" stroke-width="1.5"/>
+<text x="209" y="148" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">10件</text>
+<path d="M209 171L209 242" stroke="#186599" stroke-width="2.4" fill="none" marker-end="url(#a186599)"/>
+<rect x="276" y="119" width="102" height="45" rx="6" fill="#f3f8fa" stroke="#a9611e" stroke-width="1.5"/>
+<text x="327" y="148" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">10件</text>
+<path d="M327 171L257 242" stroke="#a9611e" stroke-width="2.4" fill="none" marker-end="url(#aa9611e)"/>
+<rect x="104" y="250" width="210" height="51" rx="5" fill="#f3f8fa" stroke="#527087" stroke-width="1.4"/>
+<text x="209" y="282" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">仓库共收30件</text>
+<text x="209" y="350" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">单位时间各线最多10件</text>
+<text x="630" y="84" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">三条数据通道</text>
+<rect x="461" y="119" width="102" height="45" rx="6" fill="#f3f8fa" stroke="#147463" stroke-width="1.5"/>
+<text x="512" y="148" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">10兆字节</text>
+<path d="M512 171L582 242" stroke="#147463" stroke-width="2.4" fill="none" marker-end="url(#a147463)"/>
+<rect x="579" y="119" width="102" height="45" rx="6" fill="#f3f8fa" stroke="#186599" stroke-width="1.5"/>
+<text x="630" y="148" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">10兆字节</text>
+<path d="M630 171L630 242" stroke="#186599" stroke-width="2.4" fill="none" marker-end="url(#a186599)"/>
+<rect x="697" y="119" width="102" height="45" rx="6" fill="#f3f8fa" stroke="#a9611e" stroke-width="1.5"/>
+<text x="748" y="148" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">10兆字节</text>
+<path d="M748 171L678 242" stroke="#a9611e" stroke-width="2.4" fill="none" marker-end="url(#aa9611e)"/>
+<rect x="525" y="250" width="210" height="51" rx="5" fill="#f3f8fa" stroke="#527087" stroke-width="1.4"/>
+<text x="630" y="282" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">接收共30兆字节</text>
+<text x="630" y="350" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">单位时间各路最多10兆字节</text>
+<path d="M420 69L420 356" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+</g>
+</svg>

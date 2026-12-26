@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 388" role="img" aria-labelledby="t d"><title id="t">运输和附加负担的示例</title><desc id="d">两户的正额和附加相同，近仓户运输折半石，远仓户折一点五石。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="45" y="45" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">农户交粮的实物与折算成本（石）</text>
+<rect x="437" y="28" width="18" height="18" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="462" y="44" fill="#147463" font-size="18" font-weight="400" text-anchor="start">正额</text>
+<rect x="531" y="28" width="18" height="18" rx="2" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="556" y="44" fill="#a9611e" font-size="18" font-weight="400" text-anchor="start">附加</text>
+<rect x="625" y="28" width="18" height="18" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="650" y="44" fill="#186599" font-size="18" font-weight="400" text-anchor="start">运输折粮</text>
+<path d="M183 78L183 298" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="183" y="325" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M277 78L277 298" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="277" y="325" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<path d="M371 78L371 298" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="371" y="325" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">4</text>
+<path d="M465 78L465 298" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="465" y="325" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">6</text>
+<path d="M559 78L559 298" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="559" y="325" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">8</text>
+<path d="M653 78L653 298" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="653" y="325" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<path d="M747 78L747 298" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="747" y="325" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">12</text>
+<text x="159" y="126" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">近仓农户</text>
+<rect x="183" y="99" width="470" height="40" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="418" y="126" fill="white" font-size="19" font-weight="400" text-anchor="middle">10</text>
+<rect x="653" y="99" width="23.5" height="40" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="664.75" y="124" fill="white" font-size="17" font-weight="400" text-anchor="middle">半</text>
+<rect x="676.5" y="99" width="23.5" height="40" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="688.25" y="126" fill="white" font-size="17" font-weight="400" text-anchor="middle">半</text>
+<text x="715" y="126" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">11</text>
+<text x="159" y="239" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">远仓农户</text>
+<rect x="183" y="212" width="470" height="40" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="418" y="239" fill="white" font-size="19" font-weight="400" text-anchor="middle">10</text>
+<rect x="653" y="212" width="23.5" height="40" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="664.75" y="237" fill="white" font-size="17" font-weight="400" text-anchor="middle">半</text>
+<rect x="676.5" y="212" width="70.5" height="40" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="711.75" y="239" fill="white" font-size="19" font-weight="400" text-anchor="middle">1.5</text>
+<text x="762" y="239" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">12</text>
+<path d="M183 298L747 298" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="450" y="368" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">两户的田赋正额都为十石，运输费用按同一粮价折算</text>
+</g>
+</svg>

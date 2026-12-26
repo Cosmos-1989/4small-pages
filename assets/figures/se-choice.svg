@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 364" role="img" aria-labelledby="t d"><title id="t">按任务内容配对的选择实验</title><desc id="d">三人分别选择任务，另一组三人分别被指定完成相同任务。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="36" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">如何区分选择机会和任务内容的影响</text>
+<text x="210" y="87" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">有选择权的学生</text>
+<text x="630" y="87" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">由研究者指定的学生</text>
+<rect x="72" y="102" width="276" height="45" rx="4" fill="#f3f8fa" stroke="#147463" stroke-width="1.5"/>
+<text x="210" y="131" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">甲选定地图判读</text>
+<rect x="486" y="102" width="276" height="45" rx="4" fill="#f3f8fa" stroke="#186599" stroke-width="1.5"/>
+<text x="624" y="131" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">丁获派地图判读</text>
+<path d="M353 123L479 123" stroke="#527087" stroke-width="1.7" fill="none" marker-end="url(#a527087)"/>
+<rect x="72" y="164" width="276" height="45" rx="4" fill="#f3f8fa" stroke="#147463" stroke-width="1.5"/>
+<text x="210" y="193" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">乙选定文字说明</text>
+<rect x="486" y="164" width="276" height="45" rx="4" fill="#f3f8fa" stroke="#186599" stroke-width="1.5"/>
+<text x="624" y="193" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">戊获派文字说明</text>
+<path d="M353 185L479 185" stroke="#527087" stroke-width="1.7" fill="none" marker-end="url(#a527087)"/>
+<rect x="72" y="226" width="276" height="45" rx="4" fill="#f3f8fa" stroke="#147463" stroke-width="1.5"/>
+<text x="210" y="255" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">丙选定地图判读</text>
+<rect x="486" y="226" width="276" height="45" rx="4" fill="#f3f8fa" stroke="#186599" stroke-width="1.5"/>
+<text x="624" y="255" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">己获派地图判读</text>
+<path d="M353 247L479 247" stroke="#527087" stroke-width="1.7" fill="none" marker-end="url(#a527087)"/>
+<text x="24" y="326" fill="#527087" font-size="17" font-weight="400" text-anchor="start">同一行的任务相同。若随机分派选择权，任务构成的差异就较容易排除。</text>
+</g>
+</svg>

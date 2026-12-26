@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 348" role="img" aria-labelledby="t d"><title id="t">同一时段的两项责任</title><desc id="d">值班从十六时到十七时，接送家人从十六时半到十七时半，重叠三十分钟。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="23" y="37" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">两个任务的时间冲突</text>
+<path d="M183 94L183 263" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="183" y="80" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">16:00</text>
+<path d="M324 94L324 263" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="324" y="80" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">16:30</text>
+<path d="M465 94L465 263" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="465" y="80" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">17:00</text>
+<path d="M606 94L606 263" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="606" y="80" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">17:30</text>
+<path d="M747 94L747 263" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="747" y="80" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">18:00</text>
+<text x="157" y="131" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">社团值班</text>
+<rect x="183" y="104" width="282" height="39" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="324" y="130" fill="white" font-size="17" font-weight="400" text-anchor="middle">60分钟</text>
+<text x="157" y="189" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">接送家人</text>
+<rect x="324" y="162" width="282" height="39" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="465" y="188" fill="white" font-size="17" font-weight="400" text-anchor="middle">60分钟</text>
+<text x="157" y="247" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">重叠时间</text>
+<rect x="324" y="220" width="141" height="39" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="394.5" y="246" fill="white" font-size="17" font-weight="400" text-anchor="middle">30分钟</text>
+<path d="M324 96L324 110" stroke="#20354a" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/>
+<path d="M324 145L324 159" stroke="#20354a" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/>
+<path d="M324 203L324 217" stroke="#20354a" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/>
+<path d="M465 96L465 110" stroke="#20354a" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/>
+<path d="M465 145L465 159" stroke="#20354a" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/>
+<path d="M465 203L465 217" stroke="#20354a" stroke-width="1.3" fill="none" stroke-dasharray="3 4"/>
+<text x="23" y="317" fill="#527087" font-size="18" font-weight="400" text-anchor="start">假设已计入路途，且两项任务必须由不同地点的人分别完成。</text>
+</g>
+</svg>

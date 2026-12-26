@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 462" role="img" aria-labelledby="t d"><title id="t">土壤、植物和大气之间的水流</title><desc id="d">根从土壤中吸水，木质部连接根与叶，叶肉细胞壁水分蒸发，水蒸气经气孔与大气交换。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M368 362L373 116" stroke="#147463" stroke-width="22" fill="none"/>
+<path d="M368 362L373 116" stroke="#c1dfbf" stroke-width="14" fill="none"/>
+<path d="M368 146q-65 -2 -98 -51Q202 31 143 77Q204 152 278 103Q336 146 368 146Z" stroke="#147463" stroke-width="2" fill="#aed69f"/>
+<path d="M368 146q-69 -3 -95 -46l-130 -23" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M369 214q65 -2 98 -51Q535 99 594 145Q533 220 459 171Q401 214 369 214Z" stroke="#147463" stroke-width="2" fill="#aed69f"/>
+<path d="M369 214q69 -3 95 -46l130 -23" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M369 277q-65 -2 -98 -51Q203 162 144 208Q205 283 279 234Q337 277 369 277Z" stroke="#147463" stroke-width="2" fill="#aed69f"/>
+<path d="M369 277q-69 -3 -95 -46l-130 -23" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M364 361Q361 415 328 447M361 378Q254 361 238 417M358 407L413 447M362 366Q470 365 498 415" stroke="#a9611e" stroke-width="9" fill="none"/>
+<path d="M371 351V122Q372 81 289 80H247" stroke="#186599" stroke-width="3.2" fill="none" marker-end="url(#a186599)"/>
+<path d="M377 351V219Q432 204 485 178" stroke="#186599" stroke-width="3.2" fill="none" marker-end="url(#a186599)"/>
+<path d="M140 73Q104 50 121 24M184 63Q159 43 171 17M580 150Q624 119 621 82" stroke="#186599" stroke-width="2.5" fill="none" marker-end="url(#a186599)" stroke-dasharray="7 5"/>
+<path d="M137 376Q200 382 236 392" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)"/>
+<text x="120" y="360" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">土壤水</text>
+<text x="642" y="45.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">水蒸气扩散</text>
+<path d="M632 39H625L608 111" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="608" cy="111" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="642" y="140.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">叶内蒸发</text>
+<path d="M632 134H625L534 169" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="534" cy="169" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="642" y="242.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">导管中水柱受拉</text>
+<path d="M632 236H625L376 260" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="376" cy="260" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="642" y="371.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">根部吸水</text>
+<path d="M632 365H625L461 381" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="461" cy="381" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="180" y="315" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">木质部水流</text>
+<path d="M251 306L371 304" stroke="#186599" stroke-width="1.6" fill="none" marker-end="url(#a186599)"/>
+</g>
+</svg>

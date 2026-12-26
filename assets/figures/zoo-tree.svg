@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 498" role="img" aria-labelledby="t d"><title id="t">两侧对称动物的部分支系</title><desc id="d">原口动物中既有螺旋动物，也有蜕皮动物。后口动物选列棘皮动物和脊索动物。仅列所选类群，不表示全部内部关系。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="420" y="45" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">两侧对称动物的部分支系</text>
+<path d="M380 94L380 200" stroke="#147463" stroke-width="2.15" fill="none"/>
+<path d="M380 94L467 94" stroke="#147463" stroke-width="2.15" fill="none"/>
+<ellipse cx="467" cy="94" rx="4.4" ry="4.4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="488" y="101" fill="#147463" font-size="21" font-weight="550" text-anchor="start">扁形动物</text>
+<text x="620" y="101" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">涡虫</text>
+<path d="M380 147L467 147" stroke="#147463" stroke-width="2.15" fill="none"/>
+<ellipse cx="467" cy="147" rx="4.4" ry="4.4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="488" y="154" fill="#147463" font-size="21" font-weight="550" text-anchor="start">环节动物</text>
+<text x="620" y="154" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">蚯蚓、沙蚕</text>
+<path d="M380 200L467 200" stroke="#147463" stroke-width="2.15" fill="none"/>
+<ellipse cx="467" cy="200" rx="4.4" ry="4.4" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="488" y="207" fill="#147463" font-size="21" font-weight="550" text-anchor="start">软体动物</text>
+<text x="620" y="207" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">河蚌、章鱼</text>
+<path d="M380 270L380 323" stroke="#186599" stroke-width="2.15" fill="none"/>
+<path d="M380 270L467 270" stroke="#186599" stroke-width="2.15" fill="none"/>
+<ellipse cx="467" cy="270" rx="4.4" ry="4.4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="488" y="277" fill="#186599" font-size="21" font-weight="550" text-anchor="start">线虫动物</text>
+<text x="620" y="277" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">秀丽隐杆线虫</text>
+<path d="M380 323L467 323" stroke="#186599" stroke-width="2.15" fill="none"/>
+<ellipse cx="467" cy="323" rx="4.4" ry="4.4" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="488" y="330" fill="#186599" font-size="21" font-weight="550" text-anchor="start">节肢动物</text>
+<text x="620" y="330" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">蝗虫、蜘蛛</text>
+<path d="M380 393L380 446" stroke="#735188" stroke-width="2.15" fill="none"/>
+<path d="M380 393L467 393" stroke="#735188" stroke-width="2.15" fill="none"/>
+<ellipse cx="467" cy="393" rx="4.4" ry="4.4" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="488" y="400" fill="#735188" font-size="21" font-weight="550" text-anchor="start">棘皮动物</text>
+<text x="620" y="400" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">海星</text>
+<path d="M380 446L467 446" stroke="#735188" stroke-width="2.15" fill="none"/>
+<ellipse cx="467" cy="446" rx="4.4" ry="4.4" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="488" y="453" fill="#735188" font-size="21" font-weight="550" text-anchor="start">脊索动物</text>
+<text x="620" y="453" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">文昌鱼、青蛙</text>
+<path d="M191 147L191 296.5" stroke="#527087" stroke-width="2.15" fill="none"/>
+<path d="M191 147L380 147" stroke="#147463" stroke-width="2.15" fill="none"/>
+<path d="M191 296.5L380 296.5" stroke="#186599" stroke-width="2.15" fill="none"/>
+<path d="M56 221.75L56 419.5" stroke="#527087" stroke-width="2.15" fill="none"/>
+<path d="M56 221.75L191 221.75" stroke="#527087" stroke-width="2.15" fill="none"/>
+<path d="M56 419.5L380 419.5" stroke="#735188" stroke-width="2.15" fill="none"/>
+<path d="M21 319L56 319" stroke="#527087" stroke-width="2.15" fill="none"/>
+<text x="287" y="136" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">螺旋动物</text>
+<text x="287" y="284" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">蜕皮动物</text>
+<text x="287" y="406" fill="#735188" font-size="20" font-weight="400" text-anchor="middle">后口动物</text>
+<text x="120" y="208" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">原口动物</text>
+</g>
+</svg>

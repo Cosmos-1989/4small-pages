@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 476" role="img" aria-labelledby="t d"><title id="t">造血干细胞的自我更新和分化</title><desc id="d">省略中间阶段。造血干细胞可维持自己的群体，或产生红系、巨核细胞和多种白细胞谱系的后代。血小板由巨核细胞胞质分离形成。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><radialGradient id="ery"><stop offset="0" stop-color="#f8e4d8"/><stop offset=".46" stop-color="#efb29d"/><stop offset=".79" stop-color="#da7a71"/><stop offset="1" stop-color="#c8615b"/></radialGradient><linearGradient id="stem" x2="1" y2="0"><stop offset="0.0" stop-color="#dbf2ea"/><stop offset="1.0" stop-color="#9ad0c2"/></linearGradient><linearGradient id="cyto" x2="1" y2="0"><stop offset="0.0" stop-color="#f0ecf5"/><stop offset="1.0" stop-color="#d4c9e5"/></linearGradient><linearGradient id="mk" x2="1" y2="0"><stop offset="0.0" stop-color="#dfecfa"/><stop offset="1.0" stop-color="#afc3df"/></linearGradient><linearGradient id="nuc" x2="1" y2="0"><stop offset="0.0" stop-color="#927aa8"/><stop offset="1.0" stop-color="#664e85"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="124" cy="208" rx="44" ry="44" fill="url(#stem)" stroke="#147463" stroke-width="1.65"/>
+<ellipse cx="125" cy="205" rx="33.44" ry="33.44" fill="url(#nuc)" stroke="#735188" stroke-width="1.2"/>
+<ellipse cx="131" cy="199" rx="5.72" ry="5.72" fill="#d3c5db" stroke="none" stroke-width="1"/>
+<path d="M83 179C5 92 221 89 162 178" stroke="#147463" stroke-width="2.5" fill="none" marker-end="url(#a147463)"/>
+<text x="124" y="93" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">自我更新</text>
+<text x="124" y="291" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">造血干细胞</text>
+<path d="M175 208L217 208" stroke="#527087" stroke-width="2" fill="none"/>
+<path d="M217 208Q244 208 254 143.0T315 78" stroke="#527087" stroke-width="2.2" fill="none" marker-end="url(#a527087)" stroke-dasharray="7 5"/>
+<path d="M217 208Q244 208 254 286.0T315 364" stroke="#527087" stroke-width="2.2" fill="none" marker-end="url(#a527087)" stroke-dasharray="7 5"/>
+<ellipse cx="363" cy="78" rx="33" ry="33" fill="#ffe3dc" stroke="#bf8178" stroke-width="1.65"/>
+<ellipse cx="355" cy="78" rx="18" ry="18" fill="url(#nuc)" stroke="#735188" stroke-width="1.2"/>
+<path d="M409 78L602 78" stroke="#527087" stroke-width="2.3" fill="none" marker-end="url(#a527087)" stroke-dasharray="7 5"/>
+<ellipse cx="644" cy="62" rx="29" ry="23" fill="url(#ery)" stroke="#a43f3e" stroke-width="1" transform="rotate(-18 644 62)"/>
+<ellipse cx="698" cy="84" rx="29" ry="23" fill="url(#ery)" stroke="#a43f3e" stroke-width="1" transform="rotate(-18 698 84)"/>
+<text x="749" y="85" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">红细胞</text>
+<text x="363" y="147" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">红系前体</text>
+<path d="M217 208L481 208" stroke="#527087" stroke-width="2.1" fill="none" stroke-dasharray="7 5"/>
+<path d="M479 208Q506 208 517 180T589 152" stroke="#527087" stroke-width="2.2" fill="none" marker-end="url(#a527087)" stroke-dasharray="7 5"/>
+<path d="M479 208Q506 208 517 235T589 263" stroke="#527087" stroke-width="2.2" fill="none" marker-end="url(#a527087)" stroke-dasharray="7 5"/>
+<ellipse cx="641" cy="152" rx="29" ry="29" fill="url(#mk)" stroke="#186599" stroke-width="1.65"/>
+<ellipse cx="637" cy="150" rx="23" ry="23" fill="url(#nuc)" stroke="#735188" stroke-width="1.2"/>
+<ellipse cx="641" cy="263" rx="42" ry="42" fill="#f3e6ed" stroke="#735188" stroke-width="1.65"/>
+<ellipse cx="674" cy="263" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="669.624" cy="267.652" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="664.713" cy="270.917" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="670.22" cy="278.336" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="664.184" cy="280.422" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="658.318" cy="281.03" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="659.746" cy="290.158" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="653.432" cy="289.2" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="647.955" cy="287.013" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="644.978" cy="295.759" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="639.832" cy="291.976" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="635.999" cy="287.495" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="629.298" cy="293.856" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="626.5" cy="288.115" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="625.189" cy="282.365" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="616.299" cy="284.883" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="616.489" cy="278.5" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="618.001" cy="272.799" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="608.959" cy="270.897" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="612.094" cy="265.334" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="616.081" cy="260.988" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="608.959" cy="255.103" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="614.321" cy="251.633" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="619.87" cy="249.638" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="616.299" cy="241.117" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="622.659" cy="240.536" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="628.5" cy="241.349" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="629.298" cy="232.144" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="635.199" cy="234.586" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="639.993" cy="238.02" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="644.978" cy="230.241" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="649.068" cy="235.145" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="651.717" cy="240.414" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="659.746" cy="235.842" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="661.089" cy="242.085" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="660.986" cy="247.981" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="670.22" cy="247.664" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="668.508" cy="253.817" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<ellipse cx="665.676" cy="258.99" rx="1.65" ry="1.65" fill="#c49cb1" stroke="none" stroke-width="1"/>
+<path d="M624 269C642 290 659 275 656 248" stroke="#735188" stroke-width="3.2" fill="none"/>
+<ellipse cx="623" cy="260" rx="12" ry="12" fill="url(#nuc)" stroke="#735188" stroke-width="1.2"/>
+<ellipse cx="644" cy="277" rx="12" ry="12" fill="url(#nuc)" stroke="#735188" stroke-width="1.2"/>
+<ellipse cx="656" cy="250" rx="12" ry="12" fill="url(#nuc)" stroke="#735188" stroke-width="1.2"/>
+<text x="713" y="159" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">淋巴细胞</text>
+<text x="713" y="269" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">中性粒细胞</text>
+<text x="377" y="249" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">白细胞的不同谱系</text>
+<ellipse cx="398" cy="364" rx="70" ry="70" fill="url(#mk)" stroke="#186599" stroke-width="1.65"/>
+<path d="M454 353C489 359 502 372 517 366C529 361 526 352 539 352C550 352 552 371 538 374C524 376 520 370 518 370C503 376 477 375 449 381" stroke="#4282a4" stroke-width="1.6" fill="#bdcee4"/>
+<ellipse cx="446" cy="364" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="433.965" cy="367.103" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="448.291" cy="372.744" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="455.162" cy="379.097" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="437.637" cy="378.212" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="432.886" cy="380.014" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="447.004" cy="391.826" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="443.708" cy="395.438" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="427.137" cy="387.977" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="428.839" cy="394.182" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="436.793" cy="409.124" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="427.159" cy="404.499" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="416.448" cy="394.92" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="419.468" cy="408.231" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="419.353" cy="419.746" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="410.104" cy="406.137" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="405.192" cy="400.67" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="403.893" cy="418.563" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="399.224" cy="420.857" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="395.494" cy="402.769" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="391.777" cy="405.002" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="384.207" cy="421.181" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="381.582" cy="413.087" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="383.602" cy="397.232" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="375.556" cy="405.586" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="365.084" cy="414.133" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="369.739" cy="399.888" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="372.955" cy="390.717" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="358.389" cy="399.563" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="351.638" cy="398.919" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="363.931" cy="385.334" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="362.438" cy="382.216" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="344.425" cy="385.855" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="346.89" cy="379.88" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="362.121" cy="371.842" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="353.012" cy="369.841" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="338.107" cy="366.579" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="350.467" cy="361.953" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="362.141" cy="359.344" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="347.733" cy="353.014" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="341.699" cy="346.507" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="359.349" cy="348.233" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="363.604" cy="346.381" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="349.986" cy="333.933" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="353.955" cy="330.826" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="370.08" cy="338.933" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="368.221" cy="332.234" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="361.115" cy="317.16" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="370.841" cy="322.635" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="380.902" cy="332.319" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="378.287" cy="318.5" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="379.097" cy="307.483" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="387.812" cy="321.765" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="392.362" cy="326.854" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="394.438" cy="308.892" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="399.217" cy="307.433" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="402.143" cy="325.642" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="406.05" cy="322.952" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="414.289" cy="307.296" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="416.37" cy="316.043" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="413.782" cy="331.484" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="422.429" cy="323.055" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="433.022" cy="315.358" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="427.509" cy="329.675" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="424.273" cy="338.287" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="439.396" cy="329.934" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="445.625" cy="331.243" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="432.68" cy="344.308" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="434.603" cy="347.197" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="452.687" cy="344.391" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="449.379" cy="350.43" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="434.047" cy="357.733" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<ellipse cx="443.611" cy="360.065" rx="1.5" ry="1.5" fill="#819bbc" stroke="none" stroke-width="1"/>
+<path d="M390 336Q430 340 421 378T377 385L366 359" stroke="#735188" stroke-width="5" fill="none"/>
+<ellipse cx="382" cy="341" rx="16" ry="16" fill="url(#nuc)" stroke="#735188" stroke-width="1.2"/>
+<ellipse cx="411" cy="348" rx="23" ry="23" fill="url(#nuc)" stroke="#735188" stroke-width="1.2"/>
+<ellipse cx="419" cy="384" rx="15" ry="15" fill="url(#nuc)" stroke="#735188" stroke-width="1.2"/>
+<ellipse cx="382" cy="387" rx="18" ry="18" fill="url(#nuc)" stroke="#735188" stroke-width="1.2"/>
+<ellipse cx="369" cy="360" rx="11" ry="11" fill="url(#nuc)" stroke="#735188" stroke-width="1.2"/>
+<text x="397" y="462" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">巨核细胞</text>
+<path d="M557 366L604 366" stroke="#527087" stroke-width="2.1" fill="none" marker-end="url(#a527087)"/>
+<ellipse cx="635" cy="381" rx="10" ry="6" fill="#bdcee4" stroke="#186599" stroke-width="1.5" transform="rotate(27 635 381)"/>
+<ellipse cx="633" cy="381" rx="1.7" ry="1.7" fill="#735188" stroke="none" stroke-width="1"/>
+<ellipse cx="637" cy="381" rx="1.7" ry="1.7" fill="#735188" stroke="none" stroke-width="1"/>
+<ellipse cx="650" cy="358" rx="10" ry="6" fill="#bdcee4" stroke="#186599" stroke-width="1.5" transform="rotate(10 650 358)"/>
+<ellipse cx="648" cy="358" rx="1.7" ry="1.7" fill="#735188" stroke="none" stroke-width="1"/>
+<ellipse cx="652" cy="358" rx="1.7" ry="1.7" fill="#735188" stroke="none" stroke-width="1"/>
+<ellipse cx="673" cy="372" rx="10" ry="6" fill="#bdcee4" stroke="#186599" stroke-width="1.5" transform="rotate(-7 673 372)"/>
+<ellipse cx="671" cy="372" rx="1.7" ry="1.7" fill="#735188" stroke="none" stroke-width="1"/>
+<ellipse cx="675" cy="372" rx="1.7" ry="1.7" fill="#735188" stroke="none" stroke-width="1"/>
+<ellipse cx="686" cy="350" rx="10" ry="6" fill="#bdcee4" stroke="#186599" stroke-width="1.5" transform="rotate(-24 686 350)"/>
+<ellipse cx="684" cy="350" rx="1.7" ry="1.7" fill="#735188" stroke="none" stroke-width="1"/>
+<ellipse cx="688" cy="350" rx="1.7" ry="1.7" fill="#735188" stroke="none" stroke-width="1"/>
+<ellipse cx="697" cy="385" rx="10" ry="6" fill="#bdcee4" stroke="#186599" stroke-width="1.5" transform="rotate(-41 697 385)"/>
+<ellipse cx="695" cy="385" rx="1.7" ry="1.7" fill="#735188" stroke="none" stroke-width="1"/>
+<ellipse cx="699" cy="385" rx="1.7" ry="1.7" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="747" y="374" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">血小板</text>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 367" role="img" aria-labelledby="t d"><title id="t">增发股份与持股比例</title><desc id="d">原股东持股100万股，向新股东发行25万股后，总量为125万股。原股东持股数不变，占比从100%降为80%。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="23" y="36" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">新股发行前后的股份数量</text>
+<text x="810" y="36" fill="#527087" font-size="18" font-weight="400" text-anchor="end">单位　万股</text>
+<path d="M162 85L162 253" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="162" y="279" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M285.5 85L285.5 253" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="285.5" y="279" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">25</text>
+<path d="M409 85L409 253" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="409" y="279" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">50</text>
+<path d="M532.5 85L532.5 253" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="532.5" y="279" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">75</text>
+<path d="M656 85L656 253" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="656" y="279" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">100</text>
+<path d="M779.5 85L779.5 253" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="779.5" y="279" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">125</text>
+<text x="136" y="128" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">发行前</text>
+<rect x="162" y="99" width="494" height="46" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="409" y="128" fill="#fff" font-size="19" font-weight="400" text-anchor="middle">原股东持有100万股，占100%</text>
+<text x="136" y="220" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">发行后</text>
+<rect x="162" y="191" width="494" height="46" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="409" y="220" fill="#fff" font-size="19" font-weight="400" text-anchor="middle">原股东持有100万股，占80%</text>
+<rect x="656" y="191" width="123.5" height="46" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="717.75" y="220" fill="white" font-size="18" font-weight="400" text-anchor="middle">新股占20%</text>
+<path d="M23 302L808 302" stroke="#dce6ec" stroke-width="1.34" fill="none"/>
+<text x="25" y="340" fill="#527087" font-size="18" font-weight="400" text-anchor="start">假定向新股东发行25万股，原股东没有增持或出售股份。</text>
+</g>
+</svg>

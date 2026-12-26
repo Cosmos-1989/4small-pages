@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 780" role="img" aria-labelledby="t d"><title id="t">两晋与南北诸朝的重叠时段</title><desc id="d">西晋和东晋之后，南方的宋齐梁陈与北方的北魏、东魏西魏、北齐北周先后并立，隋在589年灭陈。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="478" y="32" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">公元纪年（年）</text>
+<text x="156" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">260</text>
+<path d="M156 83L156 699" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="231.765" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">300</text>
+<path d="M231.765 83L231.765 699" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="307.529" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">340</text>
+<path d="M307.529 83L307.529 699" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="383.294" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">380</text>
+<path d="M383.294 83L383.294 699" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="459.059" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">420</text>
+<path d="M459.059 83L459.059 699" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="534.824" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">460</text>
+<path d="M534.824 83L534.824 699" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="610.588" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">500</text>
+<path d="M610.588 83L610.588 699" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="686.353" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">540</text>
+<path d="M686.353 83L686.353 699" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="762.118" y="70" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">580</text>
+<path d="M762.118 83L762.118 699" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="130" y="115" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">西晋</text>
+<rect x="165.471" y="97" width="96.6" height="22" rx="1.5" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="270.071" y="114" fill="#147463" font-size="17" font-weight="600" text-anchor="start">265—316</text>
+<text x="130" y="171" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">东晋</text>
+<rect x="263.965" y="153" width="195.094" height="22" rx="1.5" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="361.512" y="170" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">317—420</text>
+<text x="130" y="227" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">刘宋</text>
+<rect x="459.059" y="209" width="111.753" height="22" rx="1.5" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="514.935" y="226" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">420—479</text>
+<text x="130" y="283" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">南齐</text>
+<rect x="570.812" y="265" width="43.5647" height="22" rx="1.5" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="622.376" y="282" fill="#147463" font-size="17" font-weight="600" text-anchor="start">479—502</text>
+<text x="130" y="339" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">梁</text>
+<rect x="614.376" y="321" width="104.176" height="22" rx="1.5" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="606.376" y="338" fill="#147463" font-size="17" font-weight="600" text-anchor="end">502—557</text>
+<text x="130" y="395" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">陈</text>
+<rect x="718.553" y="377" width="60.6118" height="22" rx="1.5" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="710.553" y="394" fill="#147463" font-size="17" font-weight="600" text-anchor="end">557—589</text>
+<text x="130" y="451" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">北魏</text>
+<rect x="394.659" y="433" width="280.329" height="22" rx="1.5" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="534.824" y="450" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle">386—534</text>
+<text x="130" y="507" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">东魏</text>
+<rect x="674.988" y="489" width="30.3059" height="22" rx="1.5" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="666.988" y="506" fill="#186599" font-size="17" font-weight="600" text-anchor="end">534—550</text>
+<text x="130" y="563" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">北齐</text>
+<rect x="705.294" y="545" width="51.1412" height="22" rx="1.5" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="697.294" y="562" fill="#186599" font-size="17" font-weight="600" text-anchor="end">550—577</text>
+<text x="130" y="619" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">西魏</text>
+<rect x="676.882" y="601" width="41.6706" height="22" rx="1.5" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="668.882" y="618" fill="#735188" font-size="17" font-weight="600" text-anchor="end">535—557</text>
+<text x="130" y="675" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">北周</text>
+<rect x="718.553" y="657" width="45.4588" height="22" rx="1.5" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="710.553" y="674" fill="#735188" font-size="17" font-weight="600" text-anchor="end">557—581</text>
+<text x="420" y="745" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">横带长度按起讫年份之差绘制，年内月份略去。</text>
+</g>
+</svg>

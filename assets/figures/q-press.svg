@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">气压（千帕）与海拔（米）</title><desc id="d">大气模型中，海拔从零升至4000米，气压从约101千帕减至约62千帕。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">气压（千帕）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">海拔（米）</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 317.83L780 317.83" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 317.83L92 317.83" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="324.83" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M92 271.67L780 271.67" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 271.67L92 271.67" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="278.67" fill="#527087" font-size="18" font-weight="400" text-anchor="end">40</text>
+<path d="M92 225.5L780 225.5" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 225.5L92 225.5" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="232.5" fill="#527087" font-size="18" font-weight="400" text-anchor="end">60</text>
+<path d="M92 179.33L780 179.33" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 179.33L92 179.33" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="186.33" fill="#527087" font-size="18" font-weight="400" text-anchor="end">80</text>
+<path d="M92 133.17L780 133.17" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 133.17L92 133.17" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="140.17" fill="#527087" font-size="18" font-weight="400" text-anchor="end">100</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">120</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M206.67 364L206.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="206.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1000</text>
+<path d="M321.33 364L321.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="321.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2000</text>
+<path d="M436 364L436 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="436" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">3000</text>
+<path d="M550.67 364L550.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="550.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">4000</text>
+<path d="M665.33 364L665.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="665.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">5000</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">6000</text>
+<path d="M92 221.5L550.67 221.5" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<path d="M550.67 221.5L550.67 364" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<ellipse cx="550.67" cy="221.5" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="92" cy="129.93" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<path d="M92.0 129.93L98.88 131.59L105.76 133.24L112.64 134.88L119.52 136.51L126.4 138.13L133.28 139.74L140.16 141.34L147.04 142.93L153.92 144.51L160.8 146.09L167.68 147.65L174.56 149.21L181.44 150.75L188.32 152.29L195.2 153.82L202.08 155.34L208.96 156.85L215.84 158.35L222.72 159.84L229.6 161.33L236.48 162.8L243.36 164.27L250.24 165.73L257.12 167.18L264.0 168.62L270.88 170.05L277.76 171.47L284.64 172.89L291.52 174.29L298.4 175.69L305.28 177.08L312.16 178.46L319.04 179.84L325.92 181.2L332.8 182.56L339.68 183.91L346.56 185.25L353.44 186.58L360.32 187.91L367.2 189.22L374.08 190.53L380.96 191.83L387.84 193.12L394.72 194.41L401.6 195.69L408.48 196.95L415.36 198.22L422.24 199.47L429.12 200.72L436.0 201.95L442.88 203.18L449.76 204.41L456.64 205.62L463.52 206.83L470.4 208.03L477.28 209.22L484.16 210.41L491.04 211.59L497.92 212.76L504.8 213.92L511.68 215.08L518.56 216.23L525.44 217.37L532.32 218.51L539.2 219.63L546.08 220.75L552.96 221.87L559.84 222.97L566.72 224.07L573.6 225.17L580.48 226.25L587.36 227.33L594.24 228.4L601.12 229.47L608.0 230.53L614.88 231.58L621.76 232.62L628.64 233.66L635.52 234.69L642.4 235.72L649.28 236.74L656.16 237.75L663.04 238.75L669.92 239.75L676.8 240.74L683.68 241.73L690.56 242.71L697.44 243.68L704.32 244.65L711.2 245.61L718.08 246.56L724.96 247.51L731.84 248.45L738.72 249.39L745.6 250.32L752.48 251.24L759.36 252.16L766.24 253.07L773.12 253.98L780.0 254.88" stroke="#147463" stroke-width="3" fill="none"/>
+<text x="186.03" y="112.39" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">海平面约101千帕</text>
+<text x="562.13" y="179.33" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">海拔4000米约62千帕</text>
+</g>
+</svg>

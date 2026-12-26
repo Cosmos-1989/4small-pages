@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 393" role="img" aria-labelledby="t d"><title id="t">储量与边界通量</title><desc id="d">从外部输入与向外部输出决定边界内总储量的改变。内部组分之间的转移不改变系统总量。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="225" y="158" width="397" height="107" rx="7" fill="#e6f1f6" stroke="#147463" stroke-width="2.8"/>
+<text x="426" y="208" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">指定生态系统内的储量</text>
+<text x="426" y="242" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">如森林中的碳</text>
+<path d="M59 205L221 205" stroke="#147463" stroke-width="4" fill="none" marker-end="url(#a147463)"/>
+<text x="132" y="178" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">输入通量</text>
+<path d="M625 205L786 205" stroke="#a9611e" stroke-width="4" fill="none" marker-end="url(#aa9611e)"/>
+<text x="703" y="178" fill="#a9611e" font-size="20" font-weight="400" text-anchor="middle">输出通量</text>
+<text x="420" y="53" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">同一面积、同一时段、同一元素</text>
+<path d="M338 156C270 88 523 69 495 155" stroke="#186599" stroke-width="2.1" fill="none" marker-end="url(#a186599)"/>
+<text x="629" y="106" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">内部转移</text>
+<text x="420" y="337" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">期末储量 − 期初储量 ＝ 时段内总输入 − 时段内总输出</text>
+</g>
+</svg>

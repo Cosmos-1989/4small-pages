@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 366" role="img" aria-labelledby="t d"><title id="t">取水与回归水量平衡</title><desc id="d">取水100立方米，其中40立方米耗用、60立方米返回原水系，储水量不变。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="430" y="39" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">同一时段内的水量收支（立方米）</text>
+<path d="M40 121H312 C430 121 430 82 569 82H659V146H569C430 146 430 185 312 185H40Z" stroke="none" stroke-width="0" fill="#97d6cb"/>
+<path d="M40 185H312 C433 185 453 219 569 219H659V315H569C453 315 433 281 312 281H40Z" stroke="none" stroke-width="0" fill="#99c6e1"/>
+<rect x="40" y="121" width="12" height="160" rx="0" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="172" y="98" fill="#20354a" font-size="24" font-weight="600" text-anchor="middle">取水量　100</text>
+<path d="M80 201L252 201" stroke="#20354a" stroke-width="2.1" fill="none" marker-end="url(#a20354a)"/>
+<rect x="647" y="82" width="12" height="64" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="647" y="219" width="12" height="96" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="686" y="116" fill="#147463" font-size="23" font-weight="600" text-anchor="start">耗水量　40</text>
+<text x="686" y="146" fill="#527087" font-size="20" font-weight="400" text-anchor="start">如蒸发</text>
+<text x="686" y="268" fill="#186599" font-size="23" font-weight="600" text-anchor="start">回归水　60</text>
+<text x="686" y="298" fill="#527087" font-size="20" font-weight="400" text-anchor="start">返回水体</text>
+<path d="M520 114L615 114" stroke="#147463" stroke-width="2.5" fill="none" marker-end="url(#a147463)"/>
+<path d="M520 265L615 265" stroke="#186599" stroke-width="2.5" fill="none" marker-end="url(#a186599)"/>
+<text x="426" y="351" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">取水量 ＝ 耗水量 ＋ 回归水量</text>
+</g>
+</svg>

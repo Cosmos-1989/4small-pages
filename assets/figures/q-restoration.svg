@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 856 392" role="img" aria-labelledby="t d"><title id="t">三江源早期保护工程的治理措施</title><desc id="d">图册中的已治理总面积为9.54万平方千米，治理措施按已治理面积分组。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="428" y="39" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">已治理土地中各类措施所占的面积比例（％）</text>
+<path d="M229 66L229 329" stroke="#20354a" stroke-width="1" fill="none"/>
+<text x="229" y="361" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M305.5 66L305.5 329" stroke="#dce6ec" stroke-width="1" fill="none"/>
+<text x="305.5" y="361" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<path d="M382 66L382 329" stroke="#dce6ec" stroke-width="1" fill="none"/>
+<text x="382" y="361" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">20</text>
+<path d="M458.5 66L458.5 329" stroke="#dce6ec" stroke-width="1" fill="none"/>
+<text x="458.5" y="361" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">30</text>
+<path d="M535 66L535 329" stroke="#dce6ec" stroke-width="1" fill="none"/>
+<text x="535" y="361" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">40</text>
+<path d="M611.5 66L611.5 329" stroke="#dce6ec" stroke-width="1" fill="none"/>
+<text x="611.5" y="361" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">50</text>
+<path d="M688 66L688 329" stroke="#dce6ec" stroke-width="1" fill="none"/>
+<text x="688" y="361" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">60</text>
+<path d="M764.5 66L764.5 329" stroke="#dce6ec" stroke-width="1" fill="none"/>
+<text x="764.5" y="361" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">70</text>
+<text x="203" y="105" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">鼠害防治</text>
+<rect x="229" y="85" width="469.71" height="26" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="710.71" y="106" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">61.4</text>
+<text x="203" y="155" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">退牧还草</text>
+<rect x="229" y="135" width="263.925" height="26" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="504.925" y="156" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">34.5</text>
+<text x="203" y="205" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">其他治理措施</text>
+<rect x="229" y="185" width="20.655" height="26" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="261.655" y="206" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">2.7</text>
+<text x="203" y="255" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">黑土滩治理</text>
+<rect x="229" y="235" width="7.65" height="26" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="248.65" y="256" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">1.0</text>
+<text x="203" y="305" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">湿地保护</text>
+<rect x="229" y="285" width="3.06" height="26" rx="0" fill="#527087" stroke="none" stroke-width="1"/>
+<text x="244.06" y="306" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">0.4</text>
+<path d="M229 329L765 329" stroke="#20354a" stroke-width="1.4" fill="none"/>
+</g>
+</svg>

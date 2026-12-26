@@ -1,56 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
-<title id="title">乳糖操纵子的阻遏与诱导</title><desc id="desc">上下比较乳糖操纵子的阻遏与诱导，并注明葡萄糖影响转录强度。</desc>
-<defs>
- <marker id="arrow" markerWidth="10" markerHeight="10" refX="8.6" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#3f7182"/></marker>
- <marker id="arrow2" markerWidth="10" markerHeight="10" refX="8.6" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#a5647b"/></marker>
- <marker id="arrow3" markerWidth="10" markerHeight="10" refX="8.6" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#b68642"/></marker>
- <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fbfcf9"/><stop offset="1" stop-color="#f5f8f5"/></linearGradient>
- <linearGradient id="nucleus" x2="0" y2="1"><stop stop-color="#eaf1fb"/><stop offset="1" stop-color="#f5f8fe"/></linearGradient>
-</defs>
-<style>
- text{font-family:'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif;fill:#243d47}
- .h{font-size:24px;font-weight:700}.lab{font-size:20px;font-weight:600}.mid{font-size:18px}.sm{font-size:16px;fill:#5d7077}.tiny{font-size:14px;fill:#65777e}
- .dna{fill:none;stroke:#4d7184;stroke-width:9;stroke-linecap:round}.dna2{fill:none;stroke:#98b5bc;stroke-width:4;stroke-linecap:round}
- .flow{fill:none;stroke:#3f7182;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}
- .flow2{fill:none;stroke:#a5647b;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow2)}
- .flow3{fill:none;stroke:#b68642;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow3)}
- .guide{fill:none;stroke:#9fb4ba;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
- .card{fill:#fff;stroke:#d9e4e0;stroke-width:1.8}
-</style>
-<rect width="1000" height="560" fill="url(#paper)"/>
-
-<text x="62" y="53" class="h">乳糖操纵子：底物信号改变阻遏蛋白结合</text>
-<rect x="46" y="92" width="908" height="177" rx="22" class="card"/>
-<rect x="46" y="287" width="908" height="213" rx="22" class="card"/>
-<circle cx="104" cy="150" r="30" fill="#e9d4dc" stroke="#b97d91" stroke-width="2"/><text x="104" y="158" text-anchor="middle" class="lab">无</text>
-<text x="151" y="145" class="lab">缺少乳糖</text><text x="151" y="170" class="sm">阻遏蛋白结合操纵序列</text>
-<path class="dna" d="M155 221H846"/><path class="dna2" d="M155 232H846"/>
-<rect x="300" y="204" width="100" height="34" rx="7" fill="#c9dfe5" stroke="#7197a4" stroke-width="2"/>
-<rect x="412" y="204" width="79" height="34" rx="7" fill="#f3d9df" stroke="#b97d91" stroke-width="2"/>
-<rect x="505" y="204" width="86" height="34" rx="6" fill="#d9e9d7" stroke="#8caf84"/>
-<rect x="602" y="204" width="86" height="34" rx="6" fill="#d9e9d7" stroke="#8caf84"/>
-<rect x="699" y="204" width="86" height="34" rx="6" fill="#d9e9d7" stroke="#8caf84"/>
-<text x="349" y="227" text-anchor="middle" class="sm">启动子</text><text x="451" y="227" text-anchor="middle" class="sm">操纵序列</text>
-<text x="548" y="226" text-anchor="middle" class="sm">lacZ</text><text x="645" y="226" text-anchor="middle" class="sm">lacY</text><text x="742" y="226" text-anchor="middle" class="sm">lacA</text>
-<path d="M437 173q14-42 36 0l-8 26h-21Z" fill="#b97d91" stroke="#8c5268" stroke-width="2"/><circle cx="452" cy="160" r="5" fill="#fff"/>
-<path class="guide" d="M461 150l30-26H603"/><text x="607" y="127" class="sm">阻遏蛋白阻碍转录</text>
-<path d="M246 191q7-27 34-23q23 4 27 22q-18-7-31 4Z" fill="#91afbd" stroke="#52788b" stroke-width="2"/><text x="231" y="181" class="tiny" text-anchor="end">聚合酶</text>
-<path d="M490 180l18 18m0-18l-18 18" stroke="#be6270" stroke-width="4" stroke-linecap="round"/>
-<circle cx="104" cy="347" r="30" fill="#dfeeda" stroke="#8cb384" stroke-width="2"/><text x="104" y="355" text-anchor="middle" class="lab">有</text>
-<text x="151" y="340" class="lab">乳糖进入细胞</text><text x="151" y="366" class="sm">异乳糖结合阻遏蛋白</text>
-<path class="dna" d="M155 426H846"/><path class="dna2" d="M155 437H846"/>
-<rect x="300" y="409" width="100" height="34" rx="7" fill="#c9dfe5" stroke="#7197a4" stroke-width="2"/>
-<rect x="412" y="409" width="79" height="34" rx="7" fill="#f3d9df" stroke="#b97d91" stroke-width="2"/>
-<rect x="505" y="409" width="86" height="34" rx="6" fill="#d9e9d7" stroke="#8caf84"/>
-<rect x="602" y="409" width="86" height="34" rx="6" fill="#d9e9d7" stroke="#8caf84"/>
-<rect x="699" y="409" width="86" height="34" rx="6" fill="#d9e9d7" stroke="#8caf84"/>
-<text x="349" y="432" text-anchor="middle" class="sm">启动子</text><text x="451" y="432" text-anchor="middle" class="sm">操纵序列</text>
-<text x="548" y="431" text-anchor="middle" class="sm">lacZ</text><text x="645" y="431" text-anchor="middle" class="sm">lacY</text><text x="742" y="431" text-anchor="middle" class="sm">lacA</text>
-<path d="M275 392q7-27 34-23q23 4 27 22q-18-7-31 4Z" fill="#91afbd" stroke="#52788b" stroke-width="2"/><path class="flow" d="M340 383H510"/>
-<path d="M424 332q14-42 36 0l-8 26h-21Z" fill="#b97d91" stroke="#8c5268" stroke-width="2"/><circle cx="451" cy="328" r="10" fill="#dfb76a" stroke="#ad853c" stroke-width="1.5"/>
-<text x="503" y="328" class="sm">异乳糖使阻遏蛋白脱离 DNA</text>
-<path d="M504 463q110 24 278 0" fill="none" stroke="#5b9a7b" stroke-width="4" stroke-linecap="round"/>
-<path d="M783 462l-14-8 2 16Z" fill="#5b9a7b"/><text x="648" y="487" text-anchor="middle" class="sm">产生多顺反子 mRNA</text>
-<text x="55" y="537" class="sm">注：葡萄糖降低时，cAMP–CRP 还可提高转录水平。</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 924 510" role="img" aria-labelledby="t d"><title id="t">大肠杆菌乳糖操纵子的负调控</title><desc id="d">阻遏蛋白结合操纵序列可抑制转录。异乳糖使其对操纵序列的亲和力下降，RNA 聚合酶能转录 lacZ、lacY、lacA。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="17" y="27" width="890" height="219" rx="8" fill="#f5f8fa" stroke="none" stroke-width="1"/>
+<text x="37" y="70" fill="#20354a" font-size="23" font-weight="600" text-anchor="start">甲　未诱导</text>
+<text x="44" y="143" fill="#527087" font-size="19" font-weight="400" text-anchor="start">DNA</text>
+<path d="M106 132L867 132" stroke="#527087" stroke-width="2.6" fill="none"/>
+<path d="M106 141L867 141" stroke="#527087" stroke-width="2.6" fill="none"/>
+<rect x="154" y="118" width="137" height="37" rx="4" fill="#d0e5f2" stroke="#186599" stroke-width="1.4"/>
+<text x="222.5" y="184" fill="#186599" font-size="20" font-weight="400" text-anchor="middle" font-style="normal">启动子</text>
+<rect x="292" y="118" width="101" height="37" rx="4" fill="#fde1db" stroke="#a43f3e" stroke-width="1.4"/>
+<text x="342.5" y="184" fill="#a43f3e" font-size="20" font-weight="400" text-anchor="middle" font-style="normal">操纵序列</text>
+<rect x="409" y="118" width="171" height="37" rx="4" fill="#d7eddd" stroke="#147463" stroke-width="1.4"/>
+<text x="494.5" y="143" fill="#147463" font-size="20" font-weight="400" text-anchor="middle" font-style="italic">lacZ</text>
+<rect x="584" y="118" width="128" height="37" rx="4" fill="#d7eddd" stroke="#147463" stroke-width="1.4"/>
+<text x="648" y="143" fill="#147463" font-size="20" font-weight="400" text-anchor="middle" font-style="italic">lacY</text>
+<rect x="716" y="118" width="78" height="37" rx="4" fill="#d7eddd" stroke="#147463" stroke-width="1.4"/>
+<text x="755" y="143" fill="#147463" font-size="20" font-weight="400" text-anchor="middle" font-style="italic">lacA</text>
+<path d="M341 85Q311 74 318 102Q312 116 328 130Q341 131 341 85Z" stroke="#904760" stroke-width="1.8" fill="#d98e9b"/>
+<path d="M341 85Q371 74 364 102Q370 116 354 130Q341 131 341 85Z" stroke="#904760" stroke-width="1.8" fill="#d98e9b"/>
+<path d="M219 115c9 -19 47 -14 47 7q7 10 -4 18q-8 4 -19 -4h-44q-15 5 -22 -2q-8 -24 16 -25q12 -17 26 6Z" stroke="#186599" stroke-width="2.2" fill="#99c6e1"/>
+<text x="218" y="90" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">RNA 聚合酶</text>
+<text x="429" y="73" fill="#a43f3e" font-size="20" font-weight="400" text-anchor="start">阻遏蛋白结合操纵序列</text>
+<path d="M417 66H387L360 93" stroke="#527087" stroke-width="1.3" fill="none"/>
+<path d="M269 108L301 108" stroke="#a43f3e" stroke-width="2" fill="none" marker-end="url(#aa43f3e)"/>
+<path d="M304 98L304 118" stroke="#a43f3e" stroke-width="3" fill="none"/>
+<text x="618" y="199" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">转录受阻，只有少量转录本</text>
+<rect x="17" y="273" width="890" height="219" rx="8" fill="#f3f8f5" stroke="none" stroke-width="1"/>
+<text x="37" y="316" fill="#20354a" font-size="23" font-weight="600" text-anchor="start">乙　诱导</text>
+<text x="44" y="389" fill="#527087" font-size="19" font-weight="400" text-anchor="start">DNA</text>
+<path d="M106 378L867 378" stroke="#527087" stroke-width="2.6" fill="none"/>
+<path d="M106 387L867 387" stroke="#527087" stroke-width="2.6" fill="none"/>
+<rect x="154" y="364" width="137" height="37" rx="4" fill="#d0e5f2" stroke="#186599" stroke-width="1.4"/>
+<text x="222.5" y="430" fill="#186599" font-size="20" font-weight="400" text-anchor="middle" font-style="normal">启动子</text>
+<rect x="292" y="364" width="101" height="37" rx="4" fill="#fde1db" stroke="#a43f3e" stroke-width="1.4"/>
+<text x="342.5" y="430" fill="#a43f3e" font-size="20" font-weight="400" text-anchor="middle" font-style="normal">操纵序列</text>
+<rect x="409" y="364" width="171" height="37" rx="4" fill="#d7eddd" stroke="#147463" stroke-width="1.4"/>
+<text x="494.5" y="389" fill="#147463" font-size="20" font-weight="400" text-anchor="middle" font-style="italic">lacZ</text>
+<rect x="584" y="364" width="128" height="37" rx="4" fill="#d7eddd" stroke="#147463" stroke-width="1.4"/>
+<text x="648" y="389" fill="#147463" font-size="20" font-weight="400" text-anchor="middle" font-style="italic">lacY</text>
+<rect x="716" y="364" width="78" height="37" rx="4" fill="#d7eddd" stroke="#147463" stroke-width="1.4"/>
+<text x="755" y="389" fill="#147463" font-size="20" font-weight="400" text-anchor="middle" font-style="italic">lacA</text>
+<path d="M387 292Q357 281 356 309Q350 323 366 337Q387 338 387 292Z" stroke="#904760" stroke-width="1.8" fill="#d98e9b"/>
+<path d="M387 292Q417 281 418 309Q424 323 408 337Q387 338 387 292Z" stroke="#904760" stroke-width="1.8" fill="#d98e9b"/>
+<ellipse cx="377" cy="312" rx="7" ry="7" fill="#f6c464" stroke="#a9611e" stroke-width="1.7"/>
+<ellipse cx="392" cy="311" rx="8" ry="8" fill="#f6c464" stroke="#a9611e" stroke-width="1.7"/>
+<path d="M839 361c9 -19 47 -14 47 7q7 10 -4 18q-8 4 -19 -4h-44q-15 5 -22 -2q-8 -24 16 -25q12 -17 26 6Z" stroke="#186599" stroke-width="2.2" fill="#99c6e1"/>
+<text x="295" y="322.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">异乳糖</text>
+<path d="M305 316H330L378 312" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="378" cy="312" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="471" y="300" fill="#a43f3e" font-size="20" font-weight="400" text-anchor="start">阻遏蛋白与操纵序列的亲和力降低</text>
+<path d="M460 293H436L410 312" stroke="#527087" stroke-width="1.35" fill="none"/>
+<path d="M537 335L787 335" stroke="#147463" stroke-width="2.9" fill="none" marker-end="url(#a147463)"/>
+<text x="671" y="323" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">转录方向</text>
+<path d="M830 381Q813 427 747 430Q691 442 660 431T573 431Q542 446 481 429" stroke="#735188" stroke-width="3.1" fill="none"/>
+<text x="461" y="434" fill="#735188" font-size="19" font-weight="400" text-anchor="middle">5′</text>
+<text x="636" y="472" fill="#735188" font-size="19" font-weight="400" text-anchor="middle">一条多顺反子 mRNA</text>
+</g>
 </svg>

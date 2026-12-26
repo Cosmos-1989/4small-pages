@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 468" role="img" aria-labelledby="t d"><title id="t">同源染色体间的交换与配子组合</title><desc id="d">两个标记之间一次交换，使四条染色单体中两条保留亲本组合，两条带有重组组合。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="420" y="41" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">一对同源染色体中两条非姐妹染色单体发生交换</text>
+<path d="M139 120L338 120" stroke="#147463" stroke-width="10" fill="none"/>
+<path d="M338 120L491 120" stroke="#147463" stroke-width="10" fill="none"/>
+<path d="M491 120L685 120" stroke="#147463" stroke-width="10" fill="none"/>
+<ellipse cx="209" cy="120" rx="8.2" ry="8.2" fill="#147463" stroke="white" stroke-width="1.3"/>
+<text x="209" y="103" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">A</text>
+<ellipse cx="607" cy="120" rx="8.2" ry="8.2" fill="#147463" stroke="white" stroke-width="1.3"/>
+<text x="607" y="103" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">B</text>
+<path d="M139 155L338 155" stroke="#147463" stroke-width="10" fill="none"/>
+<path d="M335 155L413 201" stroke="#147463" stroke-width="10" fill="none"/>
+<path d="M413 201L491 246" stroke="#735188" stroke-width="10" fill="none"/>
+<path d="M491 246L685 246" stroke="#735188" stroke-width="10" fill="none"/>
+<ellipse cx="209" cy="155" rx="8.2" ry="8.2" fill="#147463" stroke="white" stroke-width="1.3"/>
+<text x="209" y="187" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">A</text>
+<ellipse cx="607" cy="246" rx="8.2" ry="8.2" fill="#735188" stroke="white" stroke-width="1.3"/>
+<text x="607" y="229" fill="#735188" font-size="20" font-weight="400" text-anchor="middle">b</text>
+<path d="M139 246L338 246" stroke="#735188" stroke-width="10" fill="none"/>
+<path d="M335 246L413 201" stroke="#735188" stroke-width="10" fill="none"/>
+<path d="M413 201L491 155" stroke="#147463" stroke-width="10" fill="none"/>
+<path d="M335 246L413 201L491 155" stroke="white" stroke-width="18" fill="none"/>
+<path d="M335 246L413 201" stroke="#735188" stroke-width="10" fill="none"/>
+<path d="M413 201L491 155" stroke="#147463" stroke-width="10" fill="none"/>
+<path d="M300 246L335 246" stroke="#735188" stroke-width="10" fill="none"/>
+<path d="M491 155L685 155" stroke="#147463" stroke-width="10" fill="none"/>
+<ellipse cx="209" cy="246" rx="8.2" ry="8.2" fill="#735188" stroke="white" stroke-width="1.3"/>
+<text x="209" y="229" fill="#735188" font-size="20" font-weight="400" text-anchor="middle">a</text>
+<ellipse cx="607" cy="155" rx="8.2" ry="8.2" fill="#147463" stroke="white" stroke-width="1.3"/>
+<text x="607" y="187" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">B</text>
+<path d="M139 281L338 281" stroke="#735188" stroke-width="10" fill="none"/>
+<path d="M338 281L491 281" stroke="#735188" stroke-width="10" fill="none"/>
+<path d="M491 281L685 281" stroke="#735188" stroke-width="10" fill="none"/>
+<ellipse cx="209" cy="281" rx="8.2" ry="8.2" fill="#735188" stroke="white" stroke-width="1.3"/>
+<text x="209" y="313" fill="#735188" font-size="20" font-weight="400" text-anchor="middle">a</text>
+<ellipse cx="607" cy="281" rx="8.2" ry="8.2" fill="#735188" stroke="white" stroke-width="1.3"/>
+<text x="607" y="313" fill="#735188" font-size="20" font-weight="400" text-anchor="middle">b</text>
+<text x="419" y="346" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">交换、分离后可得到的四种组合</text>
+<path d="M105 389L156 389" stroke="#147463" stroke-width="9" fill="none"/>
+<path d="M156 389L207 389" stroke="#147463" stroke-width="9" fill="none"/>
+<text x="156" y="427" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">AB</text>
+<path d="M280 389L331 389" stroke="#147463" stroke-width="9" fill="none"/>
+<path d="M331 389L382 389" stroke="#735188" stroke-width="9" fill="none"/>
+<text x="331" y="427" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">Ab</text>
+<path d="M455 389L506 389" stroke="#735188" stroke-width="9" fill="none"/>
+<path d="M506 389L557 389" stroke="#147463" stroke-width="9" fill="none"/>
+<text x="506" y="427" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">aB</text>
+<path d="M630 389L681 389" stroke="#735188" stroke-width="9" fill="none"/>
+<path d="M681 389L732 389" stroke="#735188" stroke-width="9" fill="none"/>
+<text x="681" y="427" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">ab</text>
+</g>
+</svg>

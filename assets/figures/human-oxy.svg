@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">血红蛋白氧饱和度（％）与氧分压（毫米汞柱）</title><desc id="d">相同氧分压下，半饱和分压高的血红蛋白氧饱和度低。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">血红蛋白氧饱和度（％）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">氧分压（毫米汞柱）</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 308.6L780 308.6" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 308.6L92 308.6" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="315.6" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M92 253.2L780 253.2" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 253.2L92 253.2" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="260.2" fill="#527087" font-size="18" font-weight="400" text-anchor="end">40</text>
+<path d="M92 197.8L780 197.8" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 197.8L92 197.8" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="204.8" fill="#527087" font-size="18" font-weight="400" text-anchor="end">60</text>
+<path d="M92 142.4L780 142.4" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 142.4L92 142.4" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="149.4" fill="#527087" font-size="18" font-weight="400" text-anchor="end">80</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">100</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M229.6 364L229.6 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="229.6" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">20</text>
+<path d="M367.2 364L367.2 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="367.2" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">40</text>
+<path d="M504.8 364L504.8 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="504.8" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">60</text>
+<path d="M642.4 364L642.4 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="642.4" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">80</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">100</text>
+<path d="M92 225.5L319.04 225.5" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<path d="M270.88 225.5L270.88 364" stroke="#147463" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<path d="M319.04 225.5L319.04 364" stroke="#186599" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<text x="785" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="end">半饱和分压为33</text>
+<path d="M612.2 32L645.2 32" stroke="#186599" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<path d="M92.0 364.0L98.88 363.98L105.76 363.86L112.64 363.57L119.52 363.07L126.4 362.31L133.28 361.25L140.16 359.85L147.04 358.09L153.92 355.94L160.8 353.39L167.68 350.43L174.56 347.06L181.44 343.28L188.32 339.1L195.2 334.55L202.08 329.64L208.96 324.4L215.84 318.87L222.72 313.08L229.6 307.07L236.48 300.88L243.36 294.55L250.24 288.12L257.12 281.63L264.0 275.11L270.88 268.6L277.76 262.13L284.64 255.73L291.52 249.42L298.4 243.22L305.28 237.16L312.16 231.25L319.04 225.5L325.92 219.92L332.8 214.52L339.68 209.31L346.56 204.28L353.44 199.44L360.32 194.78L367.2 190.32L374.08 186.04L380.96 181.94L387.84 178.01L394.72 174.26L401.6 170.68L408.48 167.25L415.36 163.98L422.24 160.86L429.12 157.89L436.0 155.05L442.88 152.34L449.76 149.76L456.64 147.3L463.52 144.95L470.4 142.71L477.28 140.58L484.16 138.54L491.04 136.6L497.92 134.75L504.8 132.99L511.68 131.3L518.56 129.69L525.44 128.15L532.32 126.69L539.2 125.28L546.08 123.94L552.96 122.66L559.84 121.44L566.72 120.27L573.6 119.15L580.48 118.07L587.36 117.05L594.24 116.06L601.12 115.12L608.0 114.22L614.88 113.35L621.76 112.52L628.64 111.73L635.52 110.96L642.4 110.23L649.28 109.53L656.16 108.85L663.04 108.2L669.92 107.58L676.8 106.98L683.68 106.4L690.56 105.84L697.44 105.31L704.32 104.79L711.2 104.3L718.08 103.82L724.96 103.36L731.84 102.92L738.72 102.49L745.6 102.08L752.48 101.68L759.36 101.29L766.24 100.92L773.12 100.57L780.0 100.22" stroke="#186599" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<text x="590.2" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">半饱和分压为26</text>
+<path d="M417.4 32L450.4 32" stroke="#147463" stroke-width="3" fill="none"/>
+<path d="M92.0 364.0L98.88 363.96L105.76 363.73L112.64 363.19L119.52 362.24L126.4 360.81L133.28 358.81L140.16 356.21L147.04 352.97L153.92 349.06L160.8 344.49L167.68 339.27L174.56 333.45L181.44 327.06L188.32 320.17L195.2 312.85L202.08 305.18L208.96 297.24L215.84 289.11L222.72 280.88L229.6 272.6L236.48 264.36L243.36 256.22L250.24 248.22L257.12 240.41L264.0 232.83L270.88 225.5L277.76 218.45L284.64 211.69L291.52 205.23L298.4 199.07L305.28 193.22L312.16 187.66L319.04 182.4L325.92 177.42L332.8 172.72L339.68 168.29L346.56 164.11L353.44 160.16L360.32 156.45L367.2 152.95L374.08 149.66L380.96 146.56L387.84 143.65L394.72 140.9L401.6 138.32L408.48 135.88L415.36 133.59L422.24 131.43L429.12 129.39L436.0 127.47L442.88 125.65L449.76 123.94L456.64 122.33L463.52 120.8L470.4 119.36L477.28 117.99L484.16 116.7L491.04 115.48L497.92 114.32L504.8 113.22L511.68 112.18L518.56 111.2L525.44 110.26L532.32 109.37L539.2 108.52L546.08 107.72L552.96 106.95L559.84 106.23L566.72 105.53L573.6 104.87L580.48 104.24L587.36 103.64L594.24 103.07L601.12 102.52L608.0 102.0L614.88 101.5L621.76 101.02L628.64 100.57L635.52 100.13L642.4 99.71L649.28 99.31L656.16 98.93L663.04 98.56L669.92 98.21L676.8 97.87L683.68 97.54L690.56 97.23L697.44 96.93L704.32 96.64L711.2 96.37L718.08 96.1L724.96 95.84L731.84 95.6L738.72 95.36L745.6 95.13L752.48 94.91L759.36 94.7L766.24 94.49L773.12 94.3L780.0 94.11" stroke="#147463" stroke-width="3" fill="none"/>
+</g>
+</svg>

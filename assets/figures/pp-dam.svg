@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 455" role="img" aria-labelledby="t d"><title id="t">分层水库的取水深度</title><desc id="d">夏季分层水库上层较暖，深层较冷。两条出水通道分别从不同深度取水送入下游。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="water" x2="0" y2="1"><stop offset="0.0" stop-color="#bcdeeb"/><stop offset="0.5" stop-color="#7bb4d1"/><stop offset="1.0" stop-color="#347ca6"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="36" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">水库调度与下游水温</text>
+<text x="812" y="36" fill="#527087" font-size="18" font-weight="400" text-anchor="end">纵剖面示意</text>
+<path d="M22 93L87 123L140 221L198 285L330 338L472 345L591 361L700 384L819 374V412H22Z" stroke="none" stroke-width="0" fill="#e6dece"/>
+<path d="M87 123H461V345L330 338L198 285L140 221Z" stroke="none" stroke-width="0" fill="url(#water)"/>
+<path d="M87 123L458 123" stroke="#186599" stroke-width="2" fill="none"/>
+<path d="M461 88H489L592 361L455 344Z" stroke="#527087" stroke-width="1.6" fill="#a1aeb5"/>
+<path d="M567 340Q663 341 710 355T819 359V374L700 384L591 361Z" stroke="none" stroke-width="0" fill="#79b8d5"/>
+<text x="77" y="89" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">来水</text>
+<path d="M28 102L142 145" stroke="#186599" stroke-width="2.5" fill="none" marker-end="url(#a186599)"/>
+<text x="271" y="165" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">较暖的上层水</text>
+<text x="315" y="302" fill="#fff" font-size="19" font-weight="400" text-anchor="middle">较冷的深层水</text>
+<text x="584" y="103" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">坝体</text>
+<path d="M557 98H533L490 132" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M424 182H492L624 345" stroke="#186599" stroke-width="6" fill="none"/>
+<path d="M424 287H524L581 344" stroke="#147463" stroke-width="6" fill="none"/>
+<path d="M384 182L420 182" stroke="#186599" stroke-width="2.9" fill="none" marker-end="url(#a186599)"/>
+<path d="M384 287L420 287" stroke="#147463" stroke-width="2.9" fill="none" marker-end="url(#a147463)"/>
+<path d="M698 367L776 368" stroke="#186599" stroke-width="2.4" fill="none" marker-end="url(#a186599)"/>
+<text x="631" y="154.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">上层取水口</text>
+<path d="M621 148H585L430 182" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="430" cy="182" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="631" y="244.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">深层取水口</text>
+<path d="M621 238H553L430 287" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="430" cy="287" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="707" y="316" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">下游河道</text>
+<text x="25" y="441" fill="#527087" font-size="17" font-weight="400" text-anchor="start">水温分层明显时，即使下泄水量相同，取水深度也可能改变下游水温。</text>
+</g>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 460" role="img" aria-labelledby="t d"><title id="t">成熟叶肉细胞的区室</title><desc id="d">细胞壁在质膜外侧，细胞核和多种细胞器分布在中央液泡周围的细胞质中。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><linearGradient id="aq" x2="0" y2="1"><stop offset="0.0" stop-color="#bce1ee"/><stop offset="0.5" stop-color="#e3f5f6"/><stop offset="1.0" stop-color="#bfdfeb"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="184" y="34" width="460" height="388" rx="45" fill="#f0dfa8" stroke="#997131" stroke-width="2.2"/>
+<rect x="197" y="47" width="434" height="362" rx="36" fill="#e3f4e2" stroke="#147463" stroke-width="3.4"/>
+<path d="M270 154C284 88 337 142 428 128S636 110 577 224Q533 264 534 312C520 381 407 316 357 340C245 370 222 298 255 237Z" stroke="#186599" stroke-width="2.4" fill="url(#aq)"/>
+<ellipse cx="277" cy="109" rx="59" ry="49" fill="#e8ddee" stroke="#735188" stroke-width="2.4"/>
+<ellipse cx="277" cy="109" rx="53" ry="43" fill="none" stroke="#735188" stroke-width="1"/>
+<ellipse cx="268" cy="111" rx="14" ry="14" fill="#9c70af" stroke="none" stroke-width="1"/>
+<g transform="translate(450 81) rotate(-9)">
+<ellipse cx="0" cy="0" rx="43" ry="19" fill="#cae9b9" stroke="#147463" stroke-width="2.2"/>
+<rect x="-29" y="-9.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-29" y="-5.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-29" y="-1.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-29" y="2.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-29" y="6.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="-9.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="-5.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="-1.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="2.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="6.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="-9.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="-5.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="-1.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="2.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="6.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<path d="M-13 0H-8M8 4H13" stroke="#147463" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(596 252) rotate(-70)">
+<ellipse cx="0" cy="0" rx="43" ry="19" fill="#cae9b9" stroke="#147463" stroke-width="2.2"/>
+<rect x="-29" y="-9.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-29" y="-5.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-29" y="-1.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-29" y="2.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-29" y="6.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="-9.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="-5.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="-1.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="2.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="6.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="-9.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="-5.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="-1.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="2.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="6.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<path d="M-13 0H-8M8 4H13" stroke="#147463" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(294 376) rotate(7)">
+<ellipse cx="0" cy="0" rx="43" ry="19" fill="#cae9b9" stroke="#147463" stroke-width="2.2"/>
+<rect x="-29" y="-9.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-29" y="-5.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-29" y="-1.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-29" y="2.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-29" y="6.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="-9.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="-5.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="-1.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="2.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="-8" y="6.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="-9.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="-5.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="-1.3" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="2.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<rect x="13" y="6.7" width="16" height="2.6" rx="1.3" fill="#298060" stroke="none" stroke-width="1"/>
+<path d="M-13 0H-8M8 4H13" stroke="#147463" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(223 231) rotate(100) scale(0.88)">
+<rect x="-37" y="-15" width="74" height="30" rx="15" fill="#fbe1bc" stroke="#9e5620" stroke-width="2"/>
+<path d="M-25 -9C-42 1 -24 14 -19 10L-18 -1Q-14 -8 -11 4L-10 10H-4V1Q1 -7 4 2L5 10H23C39 7 34 -14 20 -10L19 2Q16 8 13 1L12 -10H-1L-4 -2Q-6 0 -9 -4L-11 -10Z" stroke="#a9611e" stroke-width="1.4" fill="#fff3dc"/>
+</g>
+<g transform="translate(491 371) rotate(-6) scale(1.15)">
+<rect x="-37" y="-15" width="74" height="30" rx="15" fill="#fbe1bc" stroke="#9e5620" stroke-width="2"/>
+<path d="M-25 -9C-42 1 -24 14 -19 10L-18 -1Q-14 -8 -11 4L-10 10H-4V1Q1 -7 4 2L5 10H23C39 7 34 -14 20 -10L19 2Q16 8 13 1L12 -10H-1L-4 -2Q-6 0 -9 -4L-11 -10Z" stroke="#a9611e" stroke-width="1.4" fill="#fff3dc"/>
+</g>
+<path d="M551 336 q20 20 33 -10" stroke="#735188" stroke-width="4" fill="none"/>
+<path d="M559 344 q20 20 33 -10" stroke="#735188" stroke-width="4" fill="none"/>
+<path d="M567 352 q20 20 33 -10" stroke="#735188" stroke-width="4" fill="none"/>
+<path d="M575 360 q20 20 33 -10" stroke="#735188" stroke-width="4" fill="none"/>
+<text x="143" y="59.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">细胞壁</text>
+<path d="M153 52H173L195 61" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="195" cy="61" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="143" y="125.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">细胞核</text>
+<path d="M153 118H243L265 111" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="265" cy="111" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="143" y="199.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">细胞膜</text>
+<path d="M153 192H176L198 192" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="198" cy="192" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="143" y="308.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">液泡膜</text>
+<path d="M153 301H217L251 313" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="251" cy="313" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="676" y="79.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">叶绿体</text>
+<path d="M666 72H546L473 81" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="473" cy="81" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="676" y="189.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">中央液泡</text>
+<path d="M666 182H588L423 203" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="423" cy="203" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="676" y="307.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">细胞质基质</text>
+<path d="M666 300H591L569 295" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="569" cy="295" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="676" y="380.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">线粒体</text>
+<path d="M666 373H537L515 375" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="515" cy="375" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 422" role="img" aria-labelledby="t d"><title id="t">同一地区两种比例尺的比较</title><desc id="d">两个图框一样大，乙图表示的实际长度约为甲图的一半，显示了更多支路。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="77" y="85" width="316" height="251" rx="0" fill="#ecf3ef" stroke="none" stroke-width="1"/>
+<text x="235" y="46" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">图幅甲</text>
+<clipPath id="tile235"><rect x="77.0" y="85" width="316" height="251"/></clipPath>
+<g clip-path="url(#tile235)"><g transform="translate(235 210) scale(1)">
+<path d="M-170 -35C-65 -94 -162 126 -50 59S17 -109 72 -44S92 98 167 117" stroke="#90c8df" stroke-width="13" fill="none"/>
+<path d="M-170 -35C-65 -94 -162 126 -50 59S17 -109 72 -44S92 98 167 117" stroke="#186599" stroke-width="1.5" fill="none"/>
+<path d="M-94 31L-50 3L29 2L67 46L-20 68Z" stroke="none" stroke-width="0" fill="#e3c497"/>
+<path d="M-141 -150L-29 -17L5 45L130 149" stroke="#a9611e" stroke-width="3" fill="none"/>
+<path d="M-180 20L-32 16L182 -74" stroke="#20354a" stroke-width="2" fill="none"/>
+</g></g>
+<path d="M363 152L363 116" stroke="#20354a" stroke-width="2" fill="none" marker-end="url(#a20354a)"/>
+<text x="363" y="110" fill="#20354a" font-size="15" font-weight="400" text-anchor="middle">北</text>
+<path d="M105 362L205 362" stroke="#20354a" stroke-width="2" fill="none"/>
+<path d="M105 358L105 369" stroke="#20354a" stroke-width="1.7" fill="none"/>
+<text x="105" y="390" fill="#20354a" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<path d="M155 358L155 369" stroke="#20354a" stroke-width="1.7" fill="none"/>
+<text x="155" y="390" fill="#20354a" font-size="16" font-weight="400" text-anchor="middle">1</text>
+<path d="M205 358L205 369" stroke="#20354a" stroke-width="1.7" fill="none"/>
+<text x="205" y="390" fill="#20354a" font-size="16" font-weight="400" text-anchor="middle">2 千米</text>
+<rect x="447" y="85" width="316" height="251" rx="0" fill="#ecf3ef" stroke="none" stroke-width="1"/>
+<text x="605" y="46" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">图幅乙</text>
+<clipPath id="tile605"><rect x="447.0" y="85" width="316" height="251"/></clipPath>
+<g clip-path="url(#tile605)"><g transform="translate(605 210) scale(2)">
+<path d="M-170 -35C-65 -94 -162 126 -50 59S17 -109 72 -44S92 98 167 117" stroke="#90c8df" stroke-width="13" fill="none"/>
+<path d="M-170 -35C-65 -94 -162 126 -50 59S17 -109 72 -44S92 98 167 117" stroke="#186599" stroke-width="1.5" fill="none"/>
+<path d="M-94 31L-50 3L29 2L67 46L-20 68Z" stroke="none" stroke-width="0" fill="#e3c497"/>
+<path d="M-141 -150L-29 -17L5 45L130 149" stroke="#a9611e" stroke-width="3" fill="none"/>
+<path d="M-180 20L-32 16L182 -74" stroke="#20354a" stroke-width="2" fill="none"/>
+<path d="M-59 7l16 38" stroke="#527087" stroke-width="1" fill="none"/>
+<path d="M-41 6l16 38" stroke="#527087" stroke-width="1" fill="none"/>
+<path d="M-23 5l16 38" stroke="#527087" stroke-width="1" fill="none"/>
+<path d="M-5 4l16 38" stroke="#527087" stroke-width="1" fill="none"/>
+<path d="M-66 27L-8 23L41 1" stroke="#527087" stroke-width="1.2" fill="none"/>
+</g></g>
+<path d="M733 152L733 116" stroke="#20354a" stroke-width="2" fill="none" marker-end="url(#a20354a)"/>
+<text x="733" y="110" fill="#20354a" font-size="15" font-weight="400" text-anchor="middle">北</text>
+<path d="M475 362L675 362" stroke="#20354a" stroke-width="2" fill="none"/>
+<path d="M475 358L475 369" stroke="#20354a" stroke-width="1.7" fill="none"/>
+<text x="475" y="390" fill="#20354a" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<path d="M575 358L575 369" stroke="#20354a" stroke-width="1.7" fill="none"/>
+<text x="575" y="390" fill="#20354a" font-size="16" font-weight="400" text-anchor="middle">1</text>
+<path d="M675 358L675 369" stroke="#20354a" stroke-width="1.7" fill="none"/>
+<text x="675" y="390" fill="#20354a" font-size="16" font-weight="400" text-anchor="middle">2 千米</text>
+</g>
+</svg>

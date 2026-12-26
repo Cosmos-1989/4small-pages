@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 480" role="img" aria-labelledby="t d"><title id="t">年初起经过的月数</title><desc id="d">每轮生产用两个月，销售和收款用一个月，连续重复四次共十二个月。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M138 25L138 405" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="138" y="435" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M193.08 25L193.08 405" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="193.08" y="435" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<path d="M248.17 25L248.17 405" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="248.17" y="435" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<path d="M303.25 25L303.25 405" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="303.25" y="435" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">3</text>
+<path d="M358.33 25L358.33 405" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="358.33" y="435" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">4</text>
+<path d="M413.42 25L413.42 405" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="413.42" y="435" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">5</text>
+<path d="M468.5 25L468.5 405" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="468.5" y="435" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">6</text>
+<path d="M523.58 25L523.58 405" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="523.58" y="435" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">7</text>
+<path d="M578.67 25L578.67 405" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="578.67" y="435" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">8</text>
+<path d="M633.75 25L633.75 405" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="633.75" y="435" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">9</text>
+<path d="M688.83 25L688.83 405" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="688.83" y="435" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<path d="M743.92 25L743.92 405" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="743.92" y="435" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">11</text>
+<path d="M799 25L799 405" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<text x="799" y="435" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">12</text>
+<path d="M138 76L799 76" stroke="#dce6ec" stroke-width="1" fill="none"/>
+<text x="112" y="82" fill="#20354a" font-size="21" font-weight="600" text-anchor="end">第一轮</text>
+<rect x="138" y="69" width="110.17" height="14" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="193.085" y="56" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">生产</text>
+<rect x="248.17" y="69" width="55.08" height="14" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="275.71" y="56" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">流通</text>
+<path d="M138 162L799 162" stroke="#dce6ec" stroke-width="1" fill="none"/>
+<text x="112" y="168" fill="#20354a" font-size="21" font-weight="600" text-anchor="end">第二轮</text>
+<rect x="303.25" y="155" width="110.17" height="14" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="358.335" y="142" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">生产</text>
+<rect x="413.42" y="155" width="55.08" height="14" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="440.96" y="142" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">流通</text>
+<path d="M138 248L799 248" stroke="#dce6ec" stroke-width="1" fill="none"/>
+<text x="112" y="254" fill="#20354a" font-size="21" font-weight="600" text-anchor="end">第三轮</text>
+<rect x="468.5" y="241" width="110.17" height="14" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="523.585" y="228" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">生产</text>
+<rect x="578.67" y="241" width="55.08" height="14" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="606.21" y="228" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">流通</text>
+<path d="M138 334L799 334" stroke="#dce6ec" stroke-width="1" fill="none"/>
+<text x="112" y="340" fill="#20354a" font-size="21" font-weight="600" text-anchor="end">第四轮</text>
+<rect x="633.75" y="327" width="110.17" height="14" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="688.835" y="314" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">生产</text>
+<rect x="743.92" y="327" width="55.08" height="14" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="771.46" y="314" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">流通</text>
+<path d="M138 403L799 403" stroke="#20354a" stroke-width="1.45" fill="none"/>
+<text x="468.5" y="470" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">年初起经过的月数</text>
+</g>
+</svg>

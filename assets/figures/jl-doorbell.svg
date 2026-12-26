@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 444" role="img" aria-labelledby="t d"><title id="t">相邻住宅与可视门铃可能覆盖的范围</title><desc id="d">根据典型案例中的相对位置作图。前栋住户的卧室、阳台可能被后栋住户的门铃摄像头拍到。仅说明判断所需的空间关系。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="35" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">门铃摄像范围与住宅空间　平面示意</text>
+<text x="804" y="35" fill="#527087" font-size="18" font-weight="400" text-anchor="end">非测绘图</text>
+<rect x="37" y="81" width="151" height="304" rx="0" fill="#f3f8fa" stroke="#527087" stroke-width="2"/>
+<rect x="594" y="81" width="213" height="304" rx="0" fill="#f3f8fa" stroke="#527087" stroke-width="2"/>
+<path d="M594 239L807 239" stroke="#527087" stroke-width="1.6" fill="none"/>
+<rect x="185" y="186" width="6" height="96" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<path d="M188 282H92M92 282A96 96 0 0 1 188 186" stroke="#527087" stroke-width="1.5" fill="none" stroke-dasharray="4,4"/>
+<rect x="187" y="168" width="18" height="31" rx="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<ellipse cx="202" cy="184" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M205 184L594 111V344Z" stroke="none" stroke-width="0" fill="#f7e4c9"/>
+<path d="M205 184L594 111M205 184L594 344" stroke="#a9611e" stroke-width="1.7" fill="none" stroke-dasharray="7,4"/>
+<path d="M594 112L761.49 81H806V211.81L594 202ZM594 273L806 321.5V384H691.25L594 344Z" stroke="none" stroke-width="0" fill="#f7e4c9" opacity="0.65"/>
+<rect x="589" y="112" width="10" height="90" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<path d="M591 112L591 202" stroke="#186599" stroke-width="2.3" fill="none"/>
+<path d="M598 112L598 202" stroke="#186599" stroke-width="2.3" fill="none"/>
+<rect x="589" y="273" width="10" height="90" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<path d="M591 273L591 363" stroke="#186599" stroke-width="2.3" fill="none"/>
+<path d="M598 273L598 363" stroke="#186599" stroke-width="2.3" fill="none"/>
+<text x="112" y="134" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">后栋住户</text>
+<text x="111" y="348" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">入户门</text>
+<text x="695" y="177" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">卧室</text>
+<text x="695" y="303" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">阳台</text>
+<text x="420" y="207" fill="#a9611e" font-size="18.8" font-weight="400" text-anchor="middle">可能进入画面的范围</text>
+<text x="293" y="102.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">可视门铃</text>
+<path d="M283 96H235L201 170" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="201" cy="170" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="699" y="416" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">前栋住户</text>
+<text x="283" y="377" fill="#527087" font-size="19" font-weight="400" text-anchor="start">两户住宅最近距离不足20米</text>
+</g>
+</svg>

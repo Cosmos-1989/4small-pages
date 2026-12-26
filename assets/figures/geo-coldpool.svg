@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 434" role="img" aria-labelledby="t d"><title id="t">谷地夜间冷空气的积聚</title><desc id="d">晴朗弱风的夜晚，地表辐射冷却，冷空气沿坡下流，谷地可出现逆温。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="198" y="43" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">甲　日落后逐渐冷却</text>
+<text x="637" y="43" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">乙　夜间冷空气积聚</text>
+<rect x="32" y="76" width="356" height="261" rx="0" fill="#edf5fb" stroke="none" stroke-width="1"/>
+<path d="M32 168L67 200Q212 376 352 208L388 159V350H32Z" stroke="#147463" stroke-width="1.8" fill="#bbd1b8"/>
+<path d="M67 178Q113 230 178 257M352 183Q297 244 247 257" stroke="#186599" stroke-width="2.9" fill="none" marker-end="url(#a186599)"/>
+<path d="M201 226L201 129M127 178L127 102M280 167L280 95" stroke="#a43f3e" stroke-width="2.5" fill="none" marker-end="url(#aa43f3e)"/>
+<text x="207" y="390" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">冷空气沿坡下流</text>
+<rect x="465" y="76" width="356" height="261" rx="0" fill="#edf5fb" stroke="none" stroke-width="1"/>
+<path d="M465 168L500 200Q645 376 785 208L821 159V350H465Z" stroke="#147463" stroke-width="1.8" fill="#bbd1b8"/>
+<path d="M500 200Q645 376 785 208L797.49 191H490.16Z" stroke="none" stroke-width="0" fill="#91c4e3"/>
+<text x="644" y="259" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">较冷</text>
+<text x="644" y="162" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">较暖</text>
+<path d="M644 170L644 235" stroke="#527087" stroke-width="1.8" fill="none"/>
+<text x="640" y="390" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">谷底上方出现逆温</text>
+</g>
+</svg>

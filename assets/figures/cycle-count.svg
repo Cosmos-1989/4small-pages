@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 389" role="img" aria-labelledby="t d"><title id="t">有丝分裂中的计数</title><desc id="d">示意两个染色体的模型细胞。姐妹染色单体分开后独立计为染色体。只计核染色体中的双链DNA。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="149" y="42" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">中期</text>
+<ellipse cx="149" cy="178" rx="123" ry="94" fill="#f5f8fa" stroke="#527087" stroke-width="2.2"/>
+<ellipse cx="49" cy="178" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M49 178L142 142" stroke="#147463" stroke-width="1.8" fill="none"/>
+<path d="M157 118Q129 142 157 166" stroke="#186599" stroke-width="7" fill="none"/>
+<ellipse cx="142" cy="142" rx="4.2" ry="4.2" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M49 178L142 214" stroke="#147463" stroke-width="1.8" fill="none"/>
+<path d="M157 190Q129 214 157 238" stroke="#735188" stroke-width="7" fill="none"/>
+<ellipse cx="142" cy="214" rx="4.2" ry="4.2" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="249" cy="178" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M249 178L156 142" stroke="#147463" stroke-width="1.8" fill="none"/>
+<path d="M141 118Q169 142 141 166" stroke="#186599" stroke-width="7" fill="none"/>
+<ellipse cx="156" cy="142" rx="4.2" ry="4.2" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M249 178L156 214" stroke="#147463" stroke-width="1.8" fill="none"/>
+<path d="M141 190Q169 214 141 238" stroke="#735188" stroke-width="7" fill="none"/>
+<ellipse cx="156" cy="214" rx="4.2" ry="4.2" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M149 87L149 269" stroke="#527087" stroke-width="1.3" fill="none" stroke-dasharray="4 6"/>
+<text x="149" y="323" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">2 条染色体</text>
+<text x="149" y="360" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">4 个 DNA 分子</text>
+<text x="420" y="42" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">后期</text>
+<ellipse cx="420" cy="178" rx="123" ry="94" fill="#f5f8fa" stroke="#527087" stroke-width="2.2"/>
+<ellipse cx="320" cy="178" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M320 178L364 142" stroke="#147463" stroke-width="1.8" fill="none"/>
+<path d="M379 118Q351 142 379 166" stroke="#186599" stroke-width="7" fill="none"/>
+<ellipse cx="364" cy="142" rx="4.2" ry="4.2" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M320 178L364 214" stroke="#147463" stroke-width="1.8" fill="none"/>
+<path d="M379 190Q351 214 379 238" stroke="#735188" stroke-width="7" fill="none"/>
+<ellipse cx="364" cy="214" rx="4.2" ry="4.2" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="520" cy="178" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M520 178L476 142" stroke="#147463" stroke-width="1.8" fill="none"/>
+<path d="M461 118Q489 142 461 166" stroke="#186599" stroke-width="7" fill="none"/>
+<ellipse cx="476" cy="142" rx="4.2" ry="4.2" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M520 178L476 214" stroke="#147463" stroke-width="1.8" fill="none"/>
+<path d="M461 190Q489 214 461 238" stroke="#735188" stroke-width="7" fill="none"/>
+<ellipse cx="476" cy="214" rx="4.2" ry="4.2" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="420" y="323" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">4 条子染色体</text>
+<text x="420" y="360" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">4 个 DNA 分子</text>
+<text x="689" y="42" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">子细胞</text>
+<ellipse cx="689" cy="120" rx="83" ry="51" fill="#e8f4f8" stroke="#527087" stroke-width="2"/>
+<ellipse cx="689" cy="120" rx="52" ry="36" fill="#ede6f2" stroke="#735188" stroke-width="1.7"/>
+<path d="M669 100q13 11 1 23t0 18" stroke="#186599" stroke-width="5" fill="none"/>
+<path d="M709 100q13 11 1 23t0 18" stroke="#735188" stroke-width="5" fill="none"/>
+<ellipse cx="689" cy="234" rx="83" ry="51" fill="#e8f4f8" stroke="#527087" stroke-width="2"/>
+<ellipse cx="689" cy="234" rx="52" ry="36" fill="#ede6f2" stroke="#735188" stroke-width="1.7"/>
+<path d="M669 214q13 11 1 23t0 18" stroke="#186599" stroke-width="5" fill="none"/>
+<path d="M709 214q13 11 1 23t0 18" stroke="#735188" stroke-width="5" fill="none"/>
+<text x="689" y="323" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">每个细胞 2 条</text>
+<text x="689" y="360" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">每个细胞 2 个 DNA 分子</text>
+</g>
+</svg>

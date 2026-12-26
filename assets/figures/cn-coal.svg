@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 441" role="img" aria-labelledby="t d"><title id="t">泥炭累积与煤化</title><desc id="d">植物残体在缺氧环境积累形成泥炭，受沉积物覆盖后被压实，在适当温度和埋藏条件下逐步煤化。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="143" y="39" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">泥炭积累</text>
+<path d="M24 329 q68 6 125 0 t114 0 v-53 q-55 -6 -114 0 t-125 0Z" stroke="#c9ae8f" stroke-width="1" fill="#c9ae8f"/>
+<path d="M24 276 q68 6 125 0 t114 0 v-49 q-55 -6 -114 0 t-125 0Z" stroke="#6d543b" stroke-width="1" fill="#6d543b"/>
+<path d="M31 266q61 6 118 0t107 0" stroke="#ab8e67" stroke-width="1.5" fill="none"/>
+<path d="M31 256q61 6 118 0t107 0" stroke="#ab8e67" stroke-width="1.5" fill="none"/>
+<path d="M24 227 q68 6 125 0 t114 0 v-31 q-55 -6 -114 0 t-125 0Z" stroke="#a9d6da" stroke-width="1" fill="#a9d6da"/>
+<path d="M65 228q-4 -39 -15 -59 M65 228q6 -40 16 -50 M65 228v-67" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M97 228q-4 -39 -15 -59 M97 228q6 -40 16 -50 M97 228v-67" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M205 228q-4 -39 -15 -59 M205 228q6 -40 16 -50 M205 228v-67" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M216 228q-4 -39 -15 -59 M216 228q6 -40 16 -50 M216 228v-67" stroke="#147463" stroke-width="2" fill="none"/>
+<text x="142" y="127" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">湿地植被</text>
+<text x="143" y="262" fill="white" font-size="19" font-weight="400" text-anchor="middle">泥炭层</text>
+<text x="143" y="373" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">缺氧，分解缓慢</text>
+<path d="M276 241L293 241" stroke="#527087" stroke-width="2" fill="none" marker-end="url(#a527087)"/>
+<text x="424" y="39" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">沉积物覆盖</text>
+<path d="M305 329 q68 6 125 0 t114 0 v-53 q-55 -6 -114 0 t-125 0Z" stroke="#c9ae8f" stroke-width="1" fill="#c9ae8f"/>
+<path d="M305 276 q68 6 125 0 t114 0 v-34 q-55 -6 -114 0 t-125 0Z" stroke="#8c633e" stroke-width="1" fill="#8c633e"/>
+<path d="M312 269q61 6 118 0t107 0" stroke="#ab8e67" stroke-width="1.5" fill="none"/>
+<path d="M312 262q61 6 118 0t107 0" stroke="#ab8e67" stroke-width="1.5" fill="none"/>
+<path d="M305 242 q68 6 125 0 t114 0 v-29 q-55 -6 -114 0 t-125 0Z" stroke="#e1d4b3" stroke-width="1" fill="#e1d4b3"/>
+<path d="M305 213 q68 6 125 0 t114 0 v-39 q-55 -6 -114 0 t-125 0Z" stroke="#d4b28a" stroke-width="1" fill="#d4b28a"/>
+<path d="M305 174 q68 6 125 0 t114 0 v-31 q-55 -6 -114 0 t-125 0Z" stroke="#e4ceae" stroke-width="1" fill="#e4ceae"/>
+<text x="424" y="206" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">砂泥等沉积物</text>
+<text x="424" y="266" fill="white" font-size="17" font-weight="400" text-anchor="middle">压实的泥炭</text>
+<text x="424" y="373" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">上覆负荷增加</text>
+<path d="M557 241L574 241" stroke="#527087" stroke-width="2" fill="none" marker-end="url(#a527087)"/>
+<text x="705" y="39" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">埋藏和煤化</text>
+<path d="M586 329 q68 6 125 0 t114 0 v-53 q-55 -6 -114 0 t-125 0Z" stroke="#c9ae8f" stroke-width="1" fill="#c9ae8f"/>
+<path d="M586 276 q68 6 125 0 t114 0 v-19 q-55 -6 -114 0 t-125 0Z" stroke="#202e3e" stroke-width="1" fill="#202e3e"/>
+<path d="M593 272q61 6 118 0t107 0" stroke="#748399" stroke-width="1.5" fill="none"/>
+<path d="M593 268q61 6 118 0t107 0" stroke="#748399" stroke-width="1.5" fill="none"/>
+<path d="M586 257 q68 6 125 0 t114 0 v-31 q-55 -6 -114 0 t-125 0Z" stroke="#ebd9bc" stroke-width="1" fill="#ebd9bc"/>
+<path d="M586 226 q68 6 125 0 t114 0 v-28 q-55 -6 -114 0 t-125 0Z" stroke="#cab193" stroke-width="1" fill="#cab193"/>
+<path d="M586 198 q68 6 125 0 t114 0 v-30 q-55 -6 -114 0 t-125 0Z" stroke="#e9cdad" stroke-width="1" fill="#e9cdad"/>
+<path d="M586 168 q68 6 125 0 t114 0 v-43 q-55 -6 -114 0 t-125 0Z" stroke="#c1b8ac" stroke-width="1" fill="#c1b8ac"/>
+<path d="M586 125 q68 6 125 0 t114 0 v-27 q-55 -6 -114 0 t-125 0Z" stroke="#e6cead" stroke-width="1" fill="#e6cead"/>
+<path d="M586 98 q68 6 125 0 t114 0 v-26 q-55 -6 -114 0 t-125 0Z" stroke="#d1b185" stroke-width="1" fill="#d1b185"/>
+<text x="705" y="154" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">沉积岩层</text>
+<text x="629" y="220.78" fill="#20354a" font-size="17" font-weight="400" text-anchor="end">煤层</text>
+<path d="M639 215H662L682 265" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="682" cy="265" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="705" y="373" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">温度与埋藏时间影响煤化</text>
+<text x="421" y="422" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">同一有机质层在不同阶段的剖面示意，厚度不按比例</text>
+</g>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 425" role="img" aria-labelledby="t d"><title id="t">线虫的消化道和蚯蚓的体节</title><desc id="d">线虫体表有角质层，消化道有口和肛门。蚯蚓体表有体节，成熟个体靠近前端可见环带。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><linearGradient id="worm" x2="0" y2="1"><stop offset="0.0" stop-color="#b76849"/><stop offset="0.5" stop-color="#f1c29b"/><stop offset="1.0" stop-color="#b26848"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="420" y="49" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">线虫的纵向结构</text>
+<path d="M58 146C115 86 563 98 784 141C604 172 145 194 58 146Z" stroke="#a9611e" stroke-width="2.1" fill="#f4dbb4"/>
+<path d="M63 146L190 138Q210 123 228 137L663 142L690 155" stroke="#a43f3e" stroke-width="10" fill="none"/>
+<path d="M63 146L190 138Q210 123 228 137L663 142L690 155" stroke="#f7dad0" stroke-width="6" fill="none"/>
+<text x="77" y="105.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">口</text>
+<path d="M87 99H91L64 145" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="64" cy="145" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="362" y="97.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">肠</text>
+<path d="M372 91H394L434 139" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="434" cy="139" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="583" y="93.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">角质层</text>
+<path d="M593 87H611L647 122" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="647" cy="122" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="752" y="203.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">肛门</text>
+<path d="M742 197H715L691 155" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="691" cy="155" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M38 225L802 225" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="420" y="264" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">蚯蚓的体节与环带</text>
+<path d="M55 337C140 300 598 294 783 337C653 368 160 372 55 337Z" stroke="#a43f3e" stroke-width="1.8" fill="url(#worm)"/>
+<path d="M67 330.18q7 3.81974 0 10.6395" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M79 328.112q7 5.88836 0 14.7767" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M91 326.451q7 7.54943 0 18.0989" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M103 325.025q7 8.97456 0 20.9491" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M115 323.765q7 10.235 0 23.4699" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M127 322.631q7 11.369 0 25.7381" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M139 321.6q7 12.4005 0 27.801" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M151 320.655q7 13.3452 0 29.6904" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M163 319.785q7 14.2146 0 31.4292" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M175 318.983q7 15.0171 0 33.0343" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M187 318.241q7 15.7593 0 34.5187" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M199 317.554q7 16.4463 0 35.8927" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M211 316.918q7 17.0823 0 37.1646" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M223 316.329q7 17.6706 0 38.3412" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M235 315.786q7 18.2141 0 39.4281" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M319 313.078q7 20.9224 0 44.8447" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M331 312.832q7 21.1682 0 45.3363" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M343 312.619q7 21.3813 0 45.7626" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M355 312.438q7 21.5623 0 46.1245" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M367 312.288q7 21.7116 0 46.4232" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M379 312.17q7 21.8296 0 46.6592" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M391 312.083q7 21.9166 0 46.8332" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M403 312.027q7 21.9728 0 46.9456" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M415 312.002q7 21.9983 0 46.9966" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M427 312.007q7 21.9932 0 46.9864" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M439 312.043q7 21.9575 0 46.9149" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M451 312.109q7 21.891 0 46.7821" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M463 312.206q7 21.7937 0 46.5874" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M475 312.335q7 21.6653 0 46.3306" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M487 312.495q7 21.5055 0 46.011" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M499 312.686q7 21.3138 0 45.6277" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M511 312.91q7 21.0899 0 45.1798" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M523 313.167q7 20.8331 0 44.6661" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M535 313.457q7 20.5426 0 44.0853" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M547 313.782q7 20.2178 0 43.4356" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M559 314.142q7 19.8576 0 42.7152" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M571 314.539q7 19.4609 0 41.9219" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M583 314.974q7 19.0265 0 41.0529" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M595 315.447q7 18.5526 0 40.1053" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M607 315.962q7 18.0377 0 39.0755" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M619 316.52q7 17.4796 0 37.9592" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M631 317.124q7 16.8758 0 36.7515" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M643 317.777q7 16.2232 0 35.4464" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M655 318.482q7 15.5183 0 34.0366" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M667 319.243q7 14.7566 0 32.5132" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M679 320.067q7 13.9326 0 30.8652" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M691 320.961q7 13.0392 0 29.0783" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M703 321.933q7 12.067 0 27.134" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M715 322.997q7 11.0034 0 25.0068" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M727 324.17q7 9.83036 0 22.6607" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M739 325.48q7 8.52037 0 20.0407" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M751 326.973q7 7.02714 0 17.0543" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<path d="M763 328.741q7 5.25888 0 13.5178" stroke="#8e4535" stroke-width="1.35" fill="none"/>
+<rect x="230" y="304" width="86" height="59" rx="11" fill="#ddb97e" stroke="#a43f3e" stroke-width="1.6"/>
+<text x="90" y="401" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">前端</text>
+<text x="749" y="401" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">后端</text>
+<text x="214" y="404.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">环带</text>
+<path d="M224 398H244L260 350" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="260" cy="350" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="516" y="404.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">体节</text>
+<path d="M506 398H490L464 344" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="464" cy="344" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+</g>
+</svg>

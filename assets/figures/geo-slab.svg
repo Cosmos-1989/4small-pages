@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 441" role="img" aria-labelledby="t d"><title id="t">大洋岩石圈在大陆边缘俯冲</title><desc id="d">俯冲板片释放的含水流体进入地幔楔，部分熔融可供给弧岩浆。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="m" x2="0" y2="1"><stop offset="0.0" stop-color="#f5d7b4"/><stop offset="1.0" stop-color="#f5b47e"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="28" y="162" width="832" height="243" rx="0" fill="url(#m)" stroke="none" stroke-width="1"/>
+<path d="M28 93H507L421 164H28Z" stroke="none" stroke-width="0" fill="#c3e4f0"/>
+<path d="M28 138H265Q362 138 412 178Q520 268 639 405H556Q443 278 365 224Q319 197 265 197H28Z" stroke="#527087" stroke-width="1.8" fill="#8ea9bc"/>
+<path d="M28 138H265Q362 138 412 178Q520 268 639 405" stroke="#186599" stroke-width="10" fill="none"/>
+<path d="M400 162L482 95L553 76L640 68L696 74L860 64V222Q721 209 607 238L516 264Q418 177 400 162Z" stroke="#527087" stroke-width="1.6" fill="#c8b58f"/>
+<path d="M400 162L482 95L553 76L579 56L596 54L625 23L663 66L696 74L860 64V142L745 155L627 145L519 136Z" stroke="#a9611e" stroke-width="1.4" fill="#f5d8af"/>
+<path d="M617 27L625 23L635 34L628 33L627 96L618 107L622 34Z" stroke="#a43f3e" stroke-width="1" fill="#d25637"/>
+<path d="M605 251Q628 226 618 196T624 93" stroke="#a43f3e" stroke-width="3" fill="none" marker-end="url(#aa43f3e)"/>
+<path d="M554 295L574 265M532 274L548 243M581 320L605 289" stroke="#186599" stroke-width="2.5" fill="none" marker-end="url(#a186599)"/>
+<text x="94" y="73" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">大洋岩石圈</text>
+<path d="M104 81L104 164" stroke="#20354a" stroke-width="1.5" fill="none" marker-end="url(#a20354a)"/>
+<path d="M179 171L261 171" stroke="#20354a" stroke-width="2.7" fill="none" marker-end="url(#a20354a)"/>
+<path d="M815 183L750 183" stroke="#20354a" stroke-width="2.7" fill="none" marker-end="url(#a20354a)"/>
+<text x="364" y="54" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">海沟</text>
+<path d="M368 66L396 154" stroke="#20354a" stroke-width="1.8" fill="none" marker-end="url(#a20354a)"/>
+<text x="731" y="37" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">火山弧</text>
+<path d="M688 31L641 31" stroke="#20354a" stroke-width="1.6" fill="none" marker-end="url(#a20354a)"/>
+<text x="757" y="118" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">大陆地壳</text>
+<text x="618" y="353" fill="#186599" font-size="18" font-weight="400" text-anchor="start">含水流体</text>
+<text x="658" y="265" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">地幔楔</text>
+<text x="687" y="200" fill="#a43f3e" font-size="18" font-weight="400" text-anchor="middle">岩浆上升</text>
+<text x="167" y="307" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">俯冲板片</text>
+<path d="M228 299H337L442 258" stroke="#527087" stroke-width="1.6" fill="none" marker-end="url(#a527087)"/>
+<text x="236" y="241" fill="#a9611e" font-size="20" font-weight="400" text-anchor="middle">软流圈</text>
+</g>
+</svg>

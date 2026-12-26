@@ -28,7 +28,7 @@
     form.dataset.ready = 'true';
     const index = records.map((record, position) => ({ record, position,
       title: normalise(record.title), aliases: (Array.isArray(record.aliases) ? record.aliases : []).map(normalise),
-      text: normalise([record.title, record.field, record.id, ...(Array.isArray(record.aliases) ? record.aliases : []), record.summary, record.subjectLabel].join(' ')) }));
+      text: normalise([record.title, record.field, record.id, ...(record.bookTerms || []), ...(Array.isArray(record.aliases) ? record.aliases : []), record.summary, record.subjectLabel].join(' ')) }));
     form.hidden = false;
     const panel = document.getElementById('knowledge-search');
     const surprise = document.querySelector('[data-surprise]');

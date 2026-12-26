@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 410" role="img" aria-labelledby="t d"><title id="t">总人口与平均人口密度相同的两个地区</title><desc id="d">每格面积一平方千米，两个地区各有六千四百人。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="55" y="49" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="95.5" y="91" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="55" y="117" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="95.5" y="159" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="55" y="185" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="95.5" y="227" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="55" y="253" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="95.5" y="295" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="136" y="49" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="176.5" y="91" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="136" y="117" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="176.5" y="159" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="136" y="185" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="176.5" y="227" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="136" y="253" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="176.5" y="295" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="217" y="49" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="257.5" y="91" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="217" y="117" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="257.5" y="159" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="217" y="185" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="257.5" y="227" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="217" y="253" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="257.5" y="295" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="298" y="49" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="338.5" y="91" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="298" y="117" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="338.5" y="159" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="298" y="185" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="338.5" y="227" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<rect x="298" y="253" width="81" height="68" rx="0" fill="#f4c695" stroke="white" stroke-width="2"/>
+<text x="338.5" y="295" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">400</text>
+<text x="218" y="363" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">甲　均匀分布</text>
+<rect x="465" y="49" width="81" height="68" rx="0" fill="#fff3df" stroke="white" stroke-width="2"/>
+<text x="505.5" y="91" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">100</text>
+<rect x="465" y="117" width="81" height="68" rx="0" fill="#fff3df" stroke="white" stroke-width="2"/>
+<text x="505.5" y="159" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">100</text>
+<rect x="465" y="185" width="81" height="68" rx="0" fill="#fff3df" stroke="white" stroke-width="2"/>
+<text x="505.5" y="227" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">100</text>
+<rect x="465" y="253" width="81" height="68" rx="0" fill="#fff3df" stroke="white" stroke-width="2"/>
+<text x="505.5" y="295" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">100</text>
+<rect x="546" y="49" width="81" height="68" rx="0" fill="#f9e1b6" stroke="white" stroke-width="2"/>
+<text x="586.5" y="91" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">300</text>
+<rect x="546" y="117" width="81" height="68" rx="0" fill="#f9e1b6" stroke="white" stroke-width="2"/>
+<text x="586.5" y="159" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">300</text>
+<rect x="546" y="185" width="81" height="68" rx="0" fill="#f9e1b6" stroke="white" stroke-width="2"/>
+<text x="586.5" y="227" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">300</text>
+<rect x="546" y="253" width="81" height="68" rx="0" fill="#f9e1b6" stroke="white" stroke-width="2"/>
+<text x="586.5" y="295" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">300</text>
+<rect x="627" y="49" width="81" height="68" rx="0" fill="#e6b57e" stroke="white" stroke-width="2"/>
+<text x="667.5" y="91" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">500</text>
+<rect x="627" y="117" width="81" height="68" rx="0" fill="#e6b57e" stroke="white" stroke-width="2"/>
+<text x="667.5" y="159" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">500</text>
+<rect x="627" y="185" width="81" height="68" rx="0" fill="#e6b57e" stroke="white" stroke-width="2"/>
+<text x="667.5" y="227" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">500</text>
+<rect x="627" y="253" width="81" height="68" rx="0" fill="#e6b57e" stroke="white" stroke-width="2"/>
+<text x="667.5" y="295" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">500</text>
+<rect x="708" y="49" width="81" height="68" rx="0" fill="#cc865a" stroke="white" stroke-width="2"/>
+<text x="748.5" y="91" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">700</text>
+<rect x="708" y="117" width="81" height="68" rx="0" fill="#cc865a" stroke="white" stroke-width="2"/>
+<text x="748.5" y="159" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">700</text>
+<rect x="708" y="185" width="81" height="68" rx="0" fill="#cc865a" stroke="white" stroke-width="2"/>
+<text x="748.5" y="227" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">700</text>
+<rect x="708" y="253" width="81" height="68" rx="0" fill="#cc865a" stroke="white" stroke-width="2"/>
+<text x="748.5" y="295" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">700</text>
+<text x="628" y="363" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">乙　东密西疏</text>
+</g>
+</svg>

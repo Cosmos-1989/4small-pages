@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 302" role="img" aria-labelledby="t d"><title id="t">跨越公元纪年起点的时间间隔</title><desc id="d">从公元前3年初至公元2年初，中间依次经历前3年、前2年、前1年、公元1年，相隔4年。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="420" y="36" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">从公元前 3 年初到公元 2 年初</text>
+<path d="M56 121L794 121" stroke="#20354a" stroke-width="1.8" fill="none" marker-end="url(#a20354a)"/>
+<path d="M102 110L102 134" stroke="#147463" stroke-width="2.4" fill="none"/>
+<text x="102" y="87" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">前 3 年</text>
+<text x="179.5" y="160" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1 年</text>
+<path d="M257 110L257 134" stroke="#147463" stroke-width="2.4" fill="none"/>
+<text x="257" y="87" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">前 2 年</text>
+<text x="334.5" y="160" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1 年</text>
+<path d="M412 110L412 134" stroke="#147463" stroke-width="2.4" fill="none"/>
+<text x="412" y="87" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">前 1 年</text>
+<text x="489.5" y="160" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1 年</text>
+<path d="M567 110L567 134" stroke="#147463" stroke-width="2.4" fill="none"/>
+<text x="567" y="87" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">公元 1 年</text>
+<text x="644.5" y="160" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1 年</text>
+<path d="M722 110L722 134" stroke="#147463" stroke-width="2.4" fill="none"/>
+<text x="722" y="87" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">公元 2 年</text>
+<path d="M412 181v13h155v-13" stroke="#a9611e" stroke-width="2" fill="none"/>
+<text x="488" y="226" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">相邻两年之间没有公元 0 年</text>
+<text x="412" y="275" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">实际相隔 4 年</text>
+</g>
+</svg>

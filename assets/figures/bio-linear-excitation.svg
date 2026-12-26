@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 485" role="img" aria-labelledby="t d"><title id="t">线性光合电子流的 Z 方案</title><desc id="d">相对能量随两次光激发升高，电子由水流经两套光系统，最终用于还原 NADP⁺。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M49 412L49 52" stroke="#20354a" stroke-width="1.8" fill="none" marker-end="url(#a20354a)"/>
+<text x="49" y="29" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">电子能量</text>
+<path d="M83 435L864 435" stroke="#20354a" stroke-width="1.8" fill="none" marker-end="url(#a20354a)"/>
+<text x="477" y="467" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">电子传递方向</text>
+<rect x="184" y="74" width="66" height="347" rx="25" fill="#eef5fa" stroke="none" stroke-width="1"/>
+<text x="217" y="422" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">光系统Ⅱ</text>
+<path d="M217 356L217 138" stroke="#a9611e" stroke-width="3.8" fill="none" marker-end="url(#aa9611e)"/>
+<text x="235" y="249" fill="#a9611e" font-size="20" font-weight="400" text-anchor="start">光</text>
+<ellipse cx="217" cy="384" rx="38" ry="20" fill="#ffffff" stroke="#186599" stroke-width="2"/>
+<text x="217" y="390" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">P680</text>
+<ellipse cx="217" cy="107" rx="38" ry="20" fill="#ffffff" stroke="#186599" stroke-width="2"/>
+<text x="217" y="113" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">P680*</text>
+<path d="M135 281q8 -14 17 -3t17 -3t17 -3L208 248" stroke="#a9611e" stroke-width="2.5" fill="none" marker-end="url(#aa9611e)"/>
+<rect x="527" y="20" width="66" height="344" rx="25" fill="#eef5fa" stroke="none" stroke-width="1"/>
+<text x="560" y="388" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">光系统Ⅰ</text>
+<path d="M560 299L560 84" stroke="#a9611e" stroke-width="3.8" fill="none" marker-end="url(#aa9611e)"/>
+<text x="578" y="149" fill="#a9611e" font-size="20" font-weight="400" text-anchor="start">光</text>
+<ellipse cx="560" cy="327" rx="38" ry="20" fill="#ffffff" stroke="#186599" stroke-width="2"/>
+<text x="560" y="333" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">P700</text>
+<ellipse cx="560" cy="53" rx="38" ry="20" fill="#ffffff" stroke="#186599" stroke-width="2"/>
+<text x="560" y="59" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">P700*</text>
+<path d="M478 181q8 -14 17 -3t17 -3t17 -3L551 148" stroke="#a9611e" stroke-width="2.5" fill="none" marker-end="url(#aa9611e)"/>
+<text x="93" y="402" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">水</text>
+<path d="M113 398L170 385" stroke="#186599" stroke-width="2.4" fill="none" marker-end="url(#a186599)"/>
+<text x="116" y="355" fill="#186599" font-size="17" font-weight="400" text-anchor="middle">放氧复合体</text>
+<path d="M260 106L325 180" stroke="#147463" stroke-width="3" fill="none" marker-end="url(#a147463)"/>
+<ellipse cx="332" cy="190" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="351" y="180" fill="#147463" font-size="19" font-weight="400" text-anchor="start">质体醌</text>
+<path d="M337 199L396 243" stroke="#147463" stroke-width="3" fill="none" marker-end="url(#a147463)"/>
+<ellipse cx="403" cy="249" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="418" y="237" fill="#147463" font-size="19" font-weight="400" text-anchor="start">细胞色素</text>
+<text x="501" y="237" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">b</text>
+<text x="511" y="243" fill="#147463" font-size="14" font-weight="400" text-anchor="middle">6</text>
+<text x="519" y="237" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">f</text>
+<path d="M411 255L462 293" stroke="#147463" stroke-width="3" fill="none" marker-end="url(#a147463)"/>
+<ellipse cx="469" cy="298" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="449" y="326" fill="#147463" font-size="19" font-weight="400" text-anchor="end">质体蓝素</text>
+<path d="M477 303L515 325" stroke="#147463" stroke-width="3" fill="none" marker-end="url(#a147463)"/>
+<path d="M602 53L680 102" stroke="#147463" stroke-width="3" fill="none" marker-end="url(#a147463)"/>
+<ellipse cx="689" cy="108" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="703" y="96" fill="#147463" font-size="19" font-weight="400" text-anchor="start">铁氧还蛋白</text>
+<path d="M698 115L818 193" stroke="#147463" stroke-width="3" fill="none" marker-end="url(#a147463)"/>
+<text x="817" y="225" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">NADPH</text>
+<path d="M757 244V198L779 172" stroke="#735188" stroke-width="1.6" fill="none" marker-end="url(#a735188)"/>
+<text x="743" y="266" fill="#735188" font-size="19" font-weight="400" text-anchor="middle">NADP⁺ 还原酶</text>
+<text x="740" y="325" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">NADP⁺ ＋ H⁺ ＋ 2e⁻</text>
+<path d="M741 337L741 359" stroke="#20354a" stroke-width="1.6" fill="none" marker-end="url(#a20354a)"/>
+<text x="741" y="385" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">NADPH</text>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 422" role="img" aria-labelledby="t d"><title id="t">草地上的部分食物链</title><desc id="d">草可被兔、鼠和植食性昆虫取食，鼠又可能被狐、蛇和猫头鹰捕食。蛙吃昆虫，也可成为蛇和猫头鹰的食物。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="16" y="184" width="138" height="50" rx="18" fill="#f6fafb" stroke="#147463" stroke-width="1.6"/>
+<text x="85" y="217" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">草</text>
+<rect x="225" y="53" width="138" height="50" rx="18" fill="#f6fafb" stroke="#a9611e" stroke-width="1.6"/>
+<text x="294" y="86" fill="#a9611e" font-size="22" font-weight="600" text-anchor="middle">兔</text>
+<rect x="225" y="184" width="138" height="50" rx="18" fill="#f6fafb" stroke="#a9611e" stroke-width="1.6"/>
+<text x="294" y="217" fill="#a9611e" font-size="22" font-weight="600" text-anchor="middle">鼠</text>
+<rect x="225" y="315" width="138" height="50" rx="18" fill="#f6fafb" stroke="#a9611e" stroke-width="1.6"/>
+<text x="294" y="348" fill="#a9611e" font-size="22" font-weight="600" text-anchor="middle">植食性昆虫</text>
+<rect x="473" y="51" width="138" height="50" rx="18" fill="#f6fafb" stroke="#735188" stroke-width="1.6"/>
+<text x="542" y="84" fill="#735188" font-size="22" font-weight="600" text-anchor="middle">狐</text>
+<rect x="473" y="184" width="138" height="50" rx="18" fill="#f6fafb" stroke="#186599" stroke-width="1.6"/>
+<text x="542" y="217" fill="#186599" font-size="22" font-weight="600" text-anchor="middle">蛇</text>
+<rect x="473" y="315" width="138" height="50" rx="18" fill="#f6fafb" stroke="#186599" stroke-width="1.6"/>
+<text x="542" y="348" fill="#186599" font-size="22" font-weight="600" text-anchor="middle">蛙</text>
+<rect x="684" y="184" width="138" height="50" rx="18" fill="#f6fafb" stroke="#735188" stroke-width="1.6"/>
+<text x="753" y="217" fill="#735188" font-size="22" font-weight="600" text-anchor="middle">猫头鹰</text>
+<path d="M154 209L221 209" stroke="#147463" stroke-width="2.5" fill="none" marker-end="url(#a147463)"/>
+<path d="M365 78L469 77" stroke="#a9611e" stroke-width="2.5" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M365 209L469 209" stroke="#a9611e" stroke-width="2.5" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M365 340L469 340" stroke="#a9611e" stroke-width="2.5" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M613 209L681 209" stroke="#186599" stroke-width="2.5" fill="none" marker-end="url(#a186599)"/>
+<path d="M102 180Q130 85 221 78" stroke="#147463" stroke-width="2.6" fill="none" marker-end="url(#a147463)"/>
+<path d="M102 238Q130 332 221 340" stroke="#147463" stroke-width="2.6" fill="none" marker-end="url(#a147463)"/>
+<path d="M324 180Q366 119 469 86" stroke="#a9611e" stroke-width="2.6" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M365 197Q541 74 724 181" stroke="#a9611e" stroke-width="2.6" fill="none" marker-end="url(#aa9611e)"/>
+<path d="M542 312V237" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)"/>
+<path d="M613 330Q710 315 742 237" stroke="#186599" stroke-width="2.6" fill="none" marker-end="url(#a186599)"/>
+<text x="420" y="406" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">食物指向取食者，颜色区分不同来源</text>
+</g>
+</svg>

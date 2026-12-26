@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 426" role="img" aria-labelledby="t d"><title id="t">线粒体的两种分裂位置</title><desc id="d">较长的线粒体可在中段或近末端发生分裂。虚线标记可能进入降解途径的片段，虚线并非膜结构。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="201" y="55" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">中段分裂</text>
+<rect x="57" y="91" width="292" height="58" rx="29" fill="#ffdfb3" stroke="#a9611e" stroke-width="2"/>
+<rect x="64" y="98" width="278" height="44" rx="22" fill="#fff3e3" stroke="#a9611e" stroke-width="1.7"/>
+<path d="M85 99v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M108 141v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M131 99v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M154 141v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M177 99v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M200 141v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M223 99v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M246 141v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M269 99v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M292 141v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M315 99v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M203 67L203 94" stroke="#a43f3e" stroke-width="2.7" fill="none" marker-end="url(#aa43f3e)"/>
+<path d="M203 173L203 146" stroke="#a43f3e" stroke-width="2.7" fill="none" marker-end="url(#aa43f3e)"/>
+<path d="M376 120L458 120" stroke="#527087" stroke-width="2.7" fill="none" marker-end="url(#a527087)"/>
+<rect x="476" y="91" width="141" height="58" rx="29" fill="#ffdfb3" stroke="#a9611e" stroke-width="2"/>
+<rect x="483" y="98" width="127" height="44" rx="22" fill="#fff3e3" stroke="#a9611e" stroke-width="1.7"/>
+<path d="M504 99v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M527 141v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M550 99v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M573 141v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M596 99v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<rect x="645" y="91" width="141" height="58" rx="29" fill="#ffdfb3" stroke="#a9611e" stroke-width="2"/>
+<rect x="652" y="98" width="127" height="44" rx="22" fill="#fff3e3" stroke="#a9611e" stroke-width="1.7"/>
+<path d="M673 99v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M696 141v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M719 99v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M742 141v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M765 99v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<text x="629" y="188" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">两个大小相近的子线粒体</text>
+<text x="201" y="250" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">靠近末端的分裂</text>
+<rect x="57" y="286" width="292" height="58" rx="29" fill="#ffdfb3" stroke="#a9611e" stroke-width="2"/>
+<rect x="64" y="293" width="278" height="44" rx="22" fill="#fff3e3" stroke="#a9611e" stroke-width="1.7"/>
+<path d="M85 294v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M108 336v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M131 294v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M154 336v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M177 294v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M200 336v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M223 294v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M246 336v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M269 294v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M292 336v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M315 294v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M269 262L269 289" stroke="#a43f3e" stroke-width="2.7" fill="none" marker-end="url(#aa43f3e)"/>
+<path d="M269 368L269 341" stroke="#a43f3e" stroke-width="2.7" fill="none" marker-end="url(#aa43f3e)"/>
+<path d="M376 315L458 315" stroke="#527087" stroke-width="2.7" fill="none" marker-end="url(#a527087)"/>
+<rect x="476" y="286" width="200" height="58" rx="29" fill="#ffdfb3" stroke="#a9611e" stroke-width="2"/>
+<rect x="483" y="293" width="186" height="44" rx="22" fill="#fff3e3" stroke="#a9611e" stroke-width="1.7"/>
+<path d="M504 294v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M527 336v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M550 294v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M573 336v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M596 294v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M619 336v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M642 294v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<rect x="719" y="286" width="68" height="58" rx="29" fill="#ffdfb3" stroke="#a9611e" stroke-width="2"/>
+<rect x="726" y="293" width="54" height="44" rx="22" fill="#fff3e3" stroke="#a9611e" stroke-width="1.7"/>
+<path d="M747 294v29q4 9 8 0v-29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<path d="M770 336v-29q4 -9 8 0v29" stroke="#a9611e" stroke-width="2" fill="#fbd299"/>
+<ellipse cx="753" cy="315" rx="49" ry="50" fill="none" stroke="#735188" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="634" y="399" fill="#735188" font-size="20" font-weight="400" text-anchor="middle">较小的片段可能被选择性清除</text>
+<path d="M48 216L792 216" stroke="#dce6ec" stroke-width="1.7" fill="none"/>
+</g>
+</svg>

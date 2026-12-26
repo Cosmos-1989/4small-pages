@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 902 422" role="img" aria-labelledby="t d"><title id="t">物镜工作距离与浸液</title><desc id="d">焦面位于盖玻片下方。工作距离从前透镜下表面量至盖玻片上表面，图中两种物镜的间隙介质分别是空气和浸液。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><linearGradient id="steel" x2="1" y2="0"><stop offset="0.0" stop-color="#314351"/><stop offset="0.5" stop-color="#99b6c7"/><stop offset="1.0" stop-color="#2b4252"/></linearGradient><linearGradient id="glass" x2="0" y2="1"><stop offset="0.0" stop-color="#e5f5fa"/><stop offset="0.5" stop-color="#9cc5d9"/><stop offset="1.0" stop-color="#e9f4fb"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="219" y="34" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">甲　干式物镜</text>
+<rect x="60" y="289" width="318" height="28" rx="3" fill="url(#glass)" stroke="#527087" stroke-width="1"/>
+<rect x="60" y="317" width="318" height="35" rx="0" fill="#eff6e8" stroke="none" stroke-width="1"/>
+<rect x="60" y="352" width="318" height="19" rx="2" fill="url(#glass)" stroke="#527087" stroke-width="1"/>
+<ellipse cx="93" cy="335" rx="20" ry="8" fill="#d4e6bd" stroke="#8eb883" stroke-width="1"/>
+<ellipse cx="135" cy="335" rx="20" ry="8" fill="#d4e6bd" stroke="#8eb883" stroke-width="1"/>
+<ellipse cx="177" cy="335" rx="20" ry="8" fill="#d4e6bd" stroke="#8eb883" stroke-width="1"/>
+<ellipse cx="219" cy="335" rx="20" ry="8" fill="#d4e6bd" stroke="#8eb883" stroke-width="1"/>
+<ellipse cx="261" cy="335" rx="20" ry="8" fill="#d4e6bd" stroke="#8eb883" stroke-width="1"/>
+<ellipse cx="303" cy="335" rx="20" ry="8" fill="#d4e6bd" stroke="#8eb883" stroke-width="1"/>
+<ellipse cx="345" cy="335" rx="20" ry="8" fill="#d4e6bd" stroke="#8eb883" stroke-width="1"/>
+<ellipse cx="219" cy="335" rx="5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="114" y="62" width="210" height="66" rx="5" fill="url(#steel)" stroke="none" stroke-width="1"/>
+<path d="M114 127H324L283 159H155Z" stroke="#20354a" stroke-width="1.5" fill="url(#steel)"/>
+<path d="M165 153Q219 177 273 153Z" stroke="#20354a" stroke-width="1.3" fill="url(#glass)"/>
+<path d="M114 83L324 83" stroke="#186599" stroke-width="7" fill="none"/>
+<path d="M219 165L359 165" stroke="#527087" stroke-width="1.4" fill="none" stroke-dasharray="4 4"/>
+<path d="M339 167L339 287" stroke="#527087" stroke-width="1.6" fill="none" marker-end="url(#a527087)" marker-start="url(#a527087)"/>
+<text x="380" y="221.03" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">工作</text>
+<text x="380" y="244.97" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">距离</text>
+<text x="219" y="232" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">空气</text>
+<text x="73" y="309" fill="#527087" font-size="17" font-weight="400" text-anchor="start">盖玻片</text>
+<text x="62" y="405" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">载玻片</text>
+<path d="M90 368L90 384" stroke="#527087" stroke-width="1.3" fill="none"/>
+<text x="279" y="404.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">合焦物点</text>
+<path d="M269 398H238L219 335" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="219" cy="335" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="117" y="186.78" fill="#20354a" font-size="17" font-weight="400" text-anchor="end">前透镜</text>
+<path d="M127 181H147L188 162" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="188" cy="162" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="676" y="34" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">乙　浸液物镜</text>
+<rect x="517" y="289" width="318" height="28" rx="3" fill="url(#glass)" stroke="#527087" stroke-width="1"/>
+<rect x="517" y="317" width="318" height="35" rx="0" fill="#eff6e8" stroke="none" stroke-width="1"/>
+<rect x="517" y="352" width="318" height="19" rx="2" fill="url(#glass)" stroke="#527087" stroke-width="1"/>
+<ellipse cx="550" cy="335" rx="20" ry="8" fill="#d4e6bd" stroke="#8eb883" stroke-width="1"/>
+<ellipse cx="592" cy="335" rx="20" ry="8" fill="#d4e6bd" stroke="#8eb883" stroke-width="1"/>
+<ellipse cx="634" cy="335" rx="20" ry="8" fill="#d4e6bd" stroke="#8eb883" stroke-width="1"/>
+<ellipse cx="676" cy="335" rx="20" ry="8" fill="#d4e6bd" stroke="#8eb883" stroke-width="1"/>
+<ellipse cx="718" cy="335" rx="20" ry="8" fill="#d4e6bd" stroke="#8eb883" stroke-width="1"/>
+<ellipse cx="760" cy="335" rx="20" ry="8" fill="#d4e6bd" stroke="#8eb883" stroke-width="1"/>
+<ellipse cx="802" cy="335" rx="20" ry="8" fill="#d4e6bd" stroke="#8eb883" stroke-width="1"/>
+<ellipse cx="676" cy="335" rx="5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M603 189Q621 244 553 288H799Q731 244 749 189Z" stroke="#589caa" stroke-width="1.6" fill="#d7edf3"/>
+<rect x="571" y="62" width="210" height="113" rx="5" fill="url(#steel)" stroke="none" stroke-width="1"/>
+<path d="M571 174H781L740 206H612Z" stroke="#20354a" stroke-width="1.5" fill="url(#steel)"/>
+<path d="M622 200Q676 224 730 200Z" stroke="#20354a" stroke-width="1.3" fill="url(#glass)"/>
+<path d="M571 83L781 83" stroke="#a9611e" stroke-width="7" fill="none"/>
+<path d="M676 212L816 212" stroke="#527087" stroke-width="1.4" fill="none" stroke-dasharray="4 4"/>
+<path d="M796 214L796 287" stroke="#527087" stroke-width="1.6" fill="none" marker-end="url(#a527087)" marker-start="url(#a527087)"/>
+<text x="837" y="244.53" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">工作</text>
+<text x="837" y="268.47" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">距离</text>
+<text x="676" y="255.5" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">浸液</text>
+<text x="530" y="309" fill="#527087" font-size="17" font-weight="400" text-anchor="start">盖玻片</text>
+<text x="519" y="405" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">载玻片</text>
+<path d="M547 368L547 384" stroke="#527087" stroke-width="1.3" fill="none"/>
+<text x="736" y="404.12" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">合焦物点</text>
+<path d="M726 398H695L676 335" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="676" cy="335" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="574" y="233.78" fill="#20354a" font-size="17" font-weight="400" text-anchor="end">前透镜</text>
+<path d="M584 228H604L645 209" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="645" cy="209" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M451 16L451 404" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+</g>
+</svg>

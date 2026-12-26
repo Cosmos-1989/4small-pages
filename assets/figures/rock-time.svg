@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 856 454" role="img" aria-labelledby="t d"><title id="t">地质年代与年代地层单位</title><desc id="d">宙代纪世期与宇界系统阶逐级对应，以显生宙中生代三叠纪为例。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="205" y="44" fill="#186599" font-size="24" font-weight="600" text-anchor="middle">时间单位</text>
+<text x="655" y="44" fill="#147463" font-size="24" font-weight="600" text-anchor="middle">年代地层单位</text>
+<rect x="39" y="71" width="318" height="49" rx="3" fill="#e8f2f8" stroke="none" stroke-width="1"/>
+<rect x="499" y="71" width="318" height="49" rx="3" fill="#e3f3ee" stroke="none" stroke-width="1"/>
+<text x="99" y="103" fill="#186599" font-size="23" font-weight="600" text-anchor="middle">宙</text>
+<text x="562" y="103" fill="#147463" font-size="23" font-weight="600" text-anchor="middle">宇</text>
+<text x="240" y="103" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">显生宙</text>
+<text x="691" y="103" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">显生宇</text>
+<path d="M370 95L486 95" stroke="#527087" stroke-width="1.6" fill="none" stroke-dasharray="6 5"/>
+<rect x="39" y="135" width="318" height="49" rx="3" fill="#e8f2f8" stroke="none" stroke-width="1"/>
+<rect x="499" y="135" width="318" height="49" rx="3" fill="#e3f3ee" stroke="none" stroke-width="1"/>
+<text x="99" y="167" fill="#186599" font-size="23" font-weight="600" text-anchor="middle">代</text>
+<text x="562" y="167" fill="#147463" font-size="23" font-weight="600" text-anchor="middle">界</text>
+<text x="240" y="167" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">中生代</text>
+<text x="691" y="167" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">中生界</text>
+<path d="M370 159L486 159" stroke="#527087" stroke-width="1.6" fill="none" stroke-dasharray="6 5"/>
+<rect x="39" y="199" width="318" height="49" rx="3" fill="#e8f2f8" stroke="none" stroke-width="1"/>
+<rect x="499" y="199" width="318" height="49" rx="3" fill="#e3f3ee" stroke="none" stroke-width="1"/>
+<text x="99" y="231" fill="#186599" font-size="23" font-weight="600" text-anchor="middle">纪</text>
+<text x="562" y="231" fill="#147463" font-size="23" font-weight="600" text-anchor="middle">系</text>
+<text x="240" y="231" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">三叠纪</text>
+<text x="691" y="231" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">三叠系</text>
+<path d="M370 223L486 223" stroke="#527087" stroke-width="1.6" fill="none" stroke-dasharray="6 5"/>
+<rect x="39" y="263" width="318" height="49" rx="3" fill="#e8f2f8" stroke="none" stroke-width="1"/>
+<rect x="499" y="263" width="318" height="49" rx="3" fill="#e3f3ee" stroke="none" stroke-width="1"/>
+<text x="99" y="295" fill="#186599" font-size="23" font-weight="600" text-anchor="middle">世</text>
+<text x="562" y="295" fill="#147463" font-size="23" font-weight="600" text-anchor="middle">统</text>
+<text x="240" y="295" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">早三叠世</text>
+<text x="691" y="295" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">下三叠统</text>
+<path d="M370 287L486 287" stroke="#527087" stroke-width="1.6" fill="none" stroke-dasharray="6 5"/>
+<rect x="39" y="327" width="318" height="49" rx="3" fill="#e8f2f8" stroke="none" stroke-width="1"/>
+<rect x="499" y="327" width="318" height="49" rx="3" fill="#e3f3ee" stroke="none" stroke-width="1"/>
+<text x="99" y="359" fill="#186599" font-size="23" font-weight="600" text-anchor="middle">期</text>
+<text x="562" y="359" fill="#147463" font-size="23" font-weight="600" text-anchor="middle">阶</text>
+<text x="240" y="359" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">印度期</text>
+<text x="691" y="359" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">印度阶</text>
+<path d="M370 351L486 351" stroke="#527087" stroke-width="1.6" fill="none" stroke-dasharray="6 5"/>
+<text x="426" y="422" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">同一横行相互对应。越往下层级越细，行高不表示持续时间或岩层厚度。</text>
+</g>
+</svg>

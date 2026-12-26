@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 424" role="img" aria-labelledby="t d"><title id="t">流域水量平衡的边界</title><desc id="d">在无跨流域调水、可忽略地下水越界流动时，降水减蒸散和河川径流等于储量变化。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="202" y="72" width="419" height="276" rx="16" fill="#f3f8fa" stroke="#527087" stroke-width="1.8" stroke-dasharray="8 6"/>
+<text x="409" y="45" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">流域界线</text>
+<text x="412" y="119" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">水量储存</text>
+<rect x="229" y="149" width="158" height="58" rx="9" fill="#d9eef5" stroke="none" stroke-width="1"/>
+<text x="308" y="185" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">积雪与冰川</text>
+<rect x="431" y="149" width="158" height="58" rx="9" fill="#c2e3eb" stroke="none" stroke-width="1"/>
+<text x="510" y="185" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">河流与湖泊</text>
+<rect x="229" y="250" width="158" height="58" rx="9" fill="#e8debf" stroke="none" stroke-width="1"/>
+<text x="308" y="286" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">土壤水</text>
+<rect x="431" y="250" width="158" height="58" rx="9" fill="#c2d6ec" stroke="none" stroke-width="1"/>
+<text x="510" y="286" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">地下水</text>
+<path d="M309 213L309 246" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)"/>
+<path d="M394 178L424 178" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)"/>
+<path d="M394 278L424 278" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)" marker-start="url(#a186599)"/>
+<path d="M511 214L511 244" stroke="#186599" stroke-width="2" fill="none" marker-end="url(#a186599)" marker-start="url(#a186599)"/>
+<text x="100" y="160" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">降水</text>
+<path d="M50 187L211 187" stroke="#147463" stroke-width="2.8" fill="none" marker-end="url(#a147463)"/>
+<text x="721" y="111" fill="#a43f3e" font-size="21" font-weight="400" text-anchor="middle">蒸散</text>
+<path d="M609 137L786 137" stroke="#a43f3e" stroke-width="2.8" fill="none" marker-end="url(#aa43f3e)"/>
+<text x="721" y="236" fill="#186599" font-size="21" font-weight="400" text-anchor="middle">河川径流</text>
+<path d="M604 261L790 261" stroke="#186599" stroke-width="2.8" fill="none" marker-end="url(#a186599)"/>
+<text x="415" y="391" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">流域内水体之间的交换不计作穿过边界的净输入或输出</text>
+</g>
+</svg>

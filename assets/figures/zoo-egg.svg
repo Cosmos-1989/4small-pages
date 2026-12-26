@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 435" role="img" aria-labelledby="t d"><title id="t">鸡卵的纵剖面</title><desc id="d">胚盘在卵黄表面，系带连接并稳定卵黄。气室位于钝端的两层壳膜之间。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><linearGradient id="alb" x2="1" y2="0"><stop offset="0.0" stop-color="#fbf1d8"/><stop offset="0.5" stop-color="#fffdf5"/><stop offset="1.0" stop-color="#f9f0d4"/></linearGradient><linearGradient id="yolk" x2="0" y2="1"><stop offset="0.0" stop-color="#f5ac34"/><stop offset="0.5" stop-color="#ffe493"/><stop offset="1.0" stop-color="#e5a033"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M115 214C115 106 235 53 413 54C606 55 707 117 707 211C707 309 611 377 416 377C245 377 115 295 115 214Z" stroke="#a9611e" stroke-width="9" fill="url(#alb)"/>
+<path d="M115 214C115 106 235 53 413 54C606 55 707 117 707 211C707 309 611 377 416 377C245 377 115 295 115 214Z" stroke="#edc388" stroke-width="5.4" fill="none"/>
+<path d="M115 214C115 106 235 53 413 54C606 55 707 117 707 211C707 309 611 377 416 377C245 377 115 295 115 214Z" stroke="#527087" stroke-width="1.75" fill="none" transform="translate(413,214) scale(.972,.949) translate(-413,-214)"/>
+<path d="M642 104Q594 217 644 321C706 284 734 162 642 104Z" stroke="#527087" stroke-width="1.8" fill="#e7f5f8"/>
+<g transform="translate(0,0)">
+<path d="M140 214Q158 192 181 218T228 218T271 218T310 218" stroke="#527087" stroke-width="2" fill="none"/>
+<path d="M510 214Q528 192 551 218T598 218T622 218" stroke="#527087" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(0,6)">
+<path d="M140 214Q158 192 181 218T228 218T271 218T310 218" stroke="#527087" stroke-width="2" fill="none"/>
+<path d="M510 214Q528 192 551 218T598 218T622 218" stroke="#527087" stroke-width="2" fill="none"/>
+</g>
+<g transform="translate(0,-6)">
+<path d="M140 214Q158 192 181 218T228 218T271 218T310 218" stroke="#527087" stroke-width="2" fill="none"/>
+<path d="M510 214Q528 192 551 218T598 218T622 218" stroke="#527087" stroke-width="2" fill="none"/>
+</g>
+<ellipse cx="414" cy="215" rx="119" ry="117" fill="url(#yolk)" stroke="#a9611e" stroke-width="2.3"/>
+<ellipse cx="414" cy="102" rx="17" ry="5" fill="#fff9db" stroke="#a9611e" stroke-width="1.7"/>
+<text x="134" y="80.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">卵壳</text>
+<path d="M144 73H216L238 74" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="238" cy="74" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="103" y="154.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">卵白</text>
+<path d="M113 147H218L240 158" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="240" cy="158" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="108" y="298.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">系带</text>
+<path d="M118 291H166L188 219" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="188" cy="219" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="256" y="393.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">卵黄</text>
+<path d="M266 386H363L385 267" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="385" cy="267" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="543" y="39.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">胚盘</text>
+<path d="M533 32H438L416 102" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="416" cy="102" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="714" y="96.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">壳膜</text>
+<path d="M704 89H636L614 101" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="614" cy="101" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="735" y="220.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">气室</text>
+<path d="M725 213H687L665 214" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="665" cy="214" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="613" y="396.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">卵黄膜</text>
+<path d="M603 389H539L517 270" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="517" cy="270" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+</g>
+</svg>

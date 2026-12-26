@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">体积流量与初值之比与管腔半径与初值之比</title><desc id="d">压差、长度和黏度不变时，在理想圆管中，半径增至原来的1.5倍，流量增至约5.06倍。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">体积流量与初值之比</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">管腔半径与初值之比</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 312.7L780 312.7" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 312.7L92 312.7" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="319.7" fill="#527087" font-size="18" font-weight="400" text-anchor="end">1</text>
+<path d="M92 261.41L780 261.41" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 261.41L92 261.41" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="268.41" fill="#527087" font-size="18" font-weight="400" text-anchor="end">2</text>
+<path d="M92 210.11L780 210.11" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 210.11L92 210.11" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="217.11" fill="#527087" font-size="18" font-weight="400" text-anchor="end">3</text>
+<path d="M92 158.81L780 158.81" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 158.81L92 158.81" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="165.81" fill="#527087" font-size="18" font-weight="400" text-anchor="end">4</text>
+<path d="M92 107.52L780 107.52" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 107.52L92 107.52" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="114.52" fill="#527087" font-size="18" font-weight="400" text-anchor="end">5</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0.5</text>
+<path d="M264 364L264 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="264" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0.75</text>
+<path d="M436 364L436 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="436" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<path d="M608 364L608 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="608" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1.25</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1.5</text>
+<path d="M92 312.7L436 312.7" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<path d="M436 364L436 312.7" stroke="#527087" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<ellipse cx="436" cy="312.7" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="780" cy="104.31" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<path d="M92.0 360.79L98.88 360.53L105.76 360.25L112.64 359.95L119.52 359.64L126.4 359.31L133.28 358.96L140.16 358.59L147.04 358.2L153.92 357.78L160.8 357.35L167.68 356.9L174.56 356.42L181.44 355.92L188.32 355.39L195.2 354.84L202.08 354.27L208.96 353.66L215.84 353.03L222.72 352.37L229.6 351.68L236.48 350.96L243.36 350.21L250.24 349.43L257.12 348.62L264.0 347.77L270.88 346.89L277.76 345.97L284.64 345.01L291.52 344.02L298.4 342.99L305.28 341.92L312.16 340.81L319.04 339.66L325.92 338.46L332.8 337.22L339.68 335.94L346.56 334.61L353.44 333.24L360.32 331.82L367.2 330.34L374.08 328.82L380.96 327.25L387.84 325.63L394.72 323.95L401.6 322.22L408.48 320.43L415.36 318.59L422.24 316.69L429.12 314.72L436.0 312.7L442.88 310.62L449.76 308.48L456.64 306.27L463.52 303.99L470.4 301.65L477.28 299.24L484.16 296.76L491.04 294.21L497.92 291.59L504.8 288.9L511.68 286.13L518.56 283.28L525.44 280.36L532.32 277.36L539.2 274.28L546.08 271.12L552.96 267.88L559.84 264.55L566.72 261.13L573.6 257.63L580.48 254.04L587.36 250.36L594.24 246.59L601.12 242.72L608.0 238.76L614.88 234.71L621.76 230.56L628.64 226.3L635.52 221.95L642.4 217.49L649.28 212.93L656.16 208.27L663.04 203.49L669.92 198.61L676.8 193.62L683.68 188.51L690.56 183.3L697.44 177.96L704.32 172.51L711.2 166.94L718.08 161.25L724.96 155.44L731.84 149.5L738.72 143.44L745.6 137.24L752.48 130.92L759.36 124.47L766.24 117.89L773.12 111.17L780.0 104.31" stroke="#147463" stroke-width="3" fill="none"/>
+<text x="552.96" y="128.04" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">半径增至1.5倍，流量约为5.06倍</text>
+</g>
+</svg>

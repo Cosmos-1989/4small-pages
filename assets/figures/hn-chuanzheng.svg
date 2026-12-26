@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 405" role="img" aria-labelledby="t d"><title id="t">船政前后学堂教学的主要分工，法</title><desc id="d">船政前后学堂教学的主要分工，法语教学联系造船工程，后学堂英语教学联系驾驶和轮机。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="141" y="36" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">教学分工</text>
+<rect x="30" y="82" width="222" height="73" rx="6" fill="#f8fbfc" stroke="none" stroke-width="1"/>
+<path d="M30 82L30 155" stroke="#147463" stroke-width="3.6" fill="none"/>
+<text x="141" y="111.7" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">前学堂</text>
+<text x="141" y="138.3" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">法语</text>
+<path d="M259 119L282 119" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<text x="401" y="36" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">专业学习</text>
+<rect x="290" y="82" width="222" height="73" rx="6" fill="#f8fbfc" stroke="none" stroke-width="1"/>
+<path d="M290 82L290 155" stroke="#186599" stroke-width="3.6" fill="none"/>
+<text x="401" y="125" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">船体制造与设计</text>
+<path d="M519 119L542 119" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<text x="661" y="36" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">培养方向</text>
+<rect x="550" y="82" width="222" height="73" rx="6" fill="#f8fbfc" stroke="none" stroke-width="1"/>
+<path d="M550 82L550 155" stroke="#735188" stroke-width="3.6" fill="none"/>
+<text x="661" y="125" fill="#735188" font-size="20" font-weight="400" text-anchor="middle">造船工程人才</text>
+<rect x="30" y="180" width="222" height="73" rx="6" fill="#f8fbfc" stroke="none" stroke-width="1"/>
+<path d="M30 180L30 253" stroke="#147463" stroke-width="3.6" fill="none"/>
+<text x="141" y="209.7" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">后学堂</text>
+<text x="141" y="236.3" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">英语</text>
+<path d="M259 217L282 217" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<rect x="290" y="180" width="222" height="73" rx="6" fill="#f8fbfc" stroke="none" stroke-width="1"/>
+<path d="M290 180L290 253" stroke="#186599" stroke-width="3.6" fill="none"/>
+<text x="401" y="223" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">航海测算与驾驶</text>
+<path d="M519 217L542 217" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<rect x="550" y="180" width="222" height="73" rx="6" fill="#f8fbfc" stroke="none" stroke-width="1"/>
+<path d="M550 180L550 253" stroke="#735188" stroke-width="3.6" fill="none"/>
+<text x="661" y="223" fill="#735188" font-size="20" font-weight="400" text-anchor="middle">舰船驾驶人才</text>
+<rect x="30" y="278" width="222" height="73" rx="6" fill="#f8fbfc" stroke="none" stroke-width="1"/>
+<path d="M30 278L30 351" stroke="#147463" stroke-width="3.6" fill="none"/>
+<text x="141" y="307.7" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">后学堂</text>
+<text x="141" y="334.3" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">英语</text>
+<path d="M259 315L282 315" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<rect x="290" y="278" width="222" height="73" rx="6" fill="#f8fbfc" stroke="none" stroke-width="1"/>
+<path d="M290 278L290 351" stroke="#186599" stroke-width="3.6" fill="none"/>
+<text x="401" y="321" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">轮机原理及维护</text>
+<path d="M519 315L542 315" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<rect x="550" y="278" width="222" height="73" rx="6" fill="#f8fbfc" stroke="none" stroke-width="1"/>
+<path d="M550 278L550 351" stroke="#735188" stroke-width="3.6" fill="none"/>
+<text x="661" y="321" fill="#735188" font-size="20" font-weight="400" text-anchor="middle">轮机人才</text>
+</g>
+</svg>

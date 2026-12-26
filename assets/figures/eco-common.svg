@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 385" role="img" aria-labelledby="t d"><title id="t">共同园比较的思路</title><desc id="d">来自两个地点的材料在同一园地比较。颜色区分材料来源，图中株高是假想情形。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="149" y="42" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">繁殖地甲</text>
+<rect x="35" y="80" width="228" height="212" rx="4" fill="#e2eff3" stroke="none" stroke-width="1"/>
+<path d="M116 256L116 160" stroke="#186599" stroke-width="2.4" fill="none"/>
+<path d="M116 176q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#186599" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M116 209q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#186599" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M149 256L149 149" stroke="#186599" stroke-width="2.4" fill="none"/>
+<path d="M149 165q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#186599" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M149 198q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#186599" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M182 256L182 138" stroke="#186599" stroke-width="2.4" fill="none"/>
+<path d="M182 154q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#186599" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M182 187q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#186599" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M216 155L323 155" stroke="#527087" stroke-width="2.4" fill="none" marker-end="url(#a527087)"/>
+<text x="420" y="42" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">共同环境</text>
+<rect x="306" y="80" width="228" height="212" rx="4" fill="#f9f5eb" stroke="none" stroke-width="1"/>
+<path d="M339 256L339 142" stroke="#186599" stroke-width="2.4" fill="none"/>
+<path d="M339 158q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#186599" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M339 191q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#186599" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M372 256L372 131" stroke="#186599" stroke-width="2.4" fill="none"/>
+<path d="M372 147q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#186599" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M372 180q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#186599" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M405 256L405 120" stroke="#186599" stroke-width="2.4" fill="none"/>
+<path d="M405 136q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#186599" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M405 169q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#186599" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M435 256L435 197" stroke="#147463" stroke-width="2.4" fill="none"/>
+<path d="M435 213q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#147463" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M435 246q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#147463" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M468 256L468 186" stroke="#147463" stroke-width="2.4" fill="none"/>
+<path d="M468 202q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#147463" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M468 235q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#147463" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M501 256L501 175" stroke="#147463" stroke-width="2.4" fill="none"/>
+<path d="M501 191q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#147463" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M501 224q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#147463" stroke-width="1.2" fill="#b9d8c5"/>
+<text x="691" y="42" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">繁殖地乙</text>
+<rect x="577" y="80" width="228" height="212" rx="4" fill="#ebf4ef" stroke="none" stroke-width="1"/>
+<path d="M658 256L658 160" stroke="#147463" stroke-width="2.4" fill="none"/>
+<path d="M658 176q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#147463" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M658 209q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#147463" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M691 256L691 149" stroke="#147463" stroke-width="2.4" fill="none"/>
+<path d="M691 165q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#147463" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M691 198q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#147463" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M724 256L724 138" stroke="#147463" stroke-width="2.4" fill="none"/>
+<path d="M724 154q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#147463" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M724 187q-28 -8 -12 -17q10 0 12 17q8 -31 15 -19q6 13 -15 19Z" stroke="#147463" stroke-width="1.2" fill="#b9d8c5"/>
+<path d="M624 155L517 155" stroke="#527087" stroke-width="2.4" fill="none" marker-end="url(#a527087)"/>
+<text x="418" y="333" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">同一环境中，来源不同的植株仍可能表现出差异。</text>
+</g>
+</svg>

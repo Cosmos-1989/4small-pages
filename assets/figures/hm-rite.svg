@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 396" role="img" aria-labelledby="t d"><title id="t">大礼议中的皇位与父子名分</title><desc id="d">明孝宗与兴献王同为宪宗之子，孝宗之子武宗去世后，兴献王之子世宗继位。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M22 204L819 204" stroke="#dce6ec" stroke-width="1.2" fill="none"/>
+<text x="238" y="41" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">明宪宗</text>
+<path d="M238 55V75H85V98 M238 75H392V98 M85 142V250 M392 142V250" stroke="#147463" stroke-width="1.9" fill="none"/>
+<text x="85" y="132" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">孝宗</text>
+<text x="392" y="132" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">兴献王</text>
+<text x="85" y="280" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">武宗</text>
+<text x="392" y="280" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">世宗</text>
+<path d="M115 272H353" stroke="#a9611e" stroke-width="2.6" fill="none" marker-end="url(#aa9611e)"/>
+<text x="236" y="252" fill="#a9611e" font-size="19" font-weight="400" text-anchor="middle">帝位更替</text>
+<path d="M120 140L348 257" stroke="#735188" stroke-width="1.9" fill="none" marker-end="url(#a735188)" stroke-dasharray="6 6"/>
+<text x="637" y="77" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">继承皇位后</text>
+<text x="637" y="123" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">宗庙中尊谁为父？</text>
+<path d="M531 171L577 171" stroke="#147463" stroke-width="2" fill="none"/>
+<text x="592" y="178" fill="#147463" font-size="19" font-weight="400" text-anchor="start">血缘关系</text>
+<path d="M531 238L577 238" stroke="#735188" stroke-width="1.9" fill="none" marker-end="url(#a735188)" stroke-dasharray="6 6"/>
+<text x="592" y="245" fill="#735188" font-size="19" font-weight="400" text-anchor="start">尊孝宗为父之议</text>
+<text x="420" y="354" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">武宗与世宗为堂兄弟。图中仅列与争论直接有关的成员。</text>
+</g>
+</svg>

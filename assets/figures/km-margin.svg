@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">单位产品金额（元）与新增的是第几件产品</title><desc id="d">假设每多卖一件增加收入10元，追加成本依次3、5、8、12、16元。第四件起新增成本高于新增收入。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">单位产品金额（元）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">新增的是第几件产品</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 294.75L780 294.75" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 294.75L92 294.75" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="301.75" fill="#527087" font-size="18" font-weight="400" text-anchor="end">5</text>
+<path d="M92 225.5L780 225.5" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 225.5L92 225.5" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="232.5" fill="#527087" font-size="18" font-weight="400" text-anchor="end">10</text>
+<path d="M92 156.25L780 156.25" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 156.25L92 156.25" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="163.25" fill="#527087" font-size="18" font-weight="400" text-anchor="end">15</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M160.8 364L160.8 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="160.8" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">第一件</text>
+<path d="M298.4 364L298.4 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="298.4" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">第二件</text>
+<path d="M436 364L436 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="436" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">第三件</text>
+<path d="M573.6 364L573.6 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="573.6" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">第四件</text>
+<path d="M711.2 364L711.2 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="711.2" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">第五件</text>
+<text x="785" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="end">新增成本</text>
+<rect x="674" y="23" width="27" height="15" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="161.81" y="322.45" width="47.52" height="41.55" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="185.57" y="308.45" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">3</text>
+<rect x="299.41" y="294.75" width="47.52" height="69.25" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="323.17" y="280.75" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">5</text>
+<rect x="437.01" y="253.2" width="47.52" height="110.8" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="460.77" y="239.2" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">8</text>
+<rect x="574.61" y="197.8" width="47.52" height="166.2" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="598.37" y="183.8" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">12</text>
+<rect x="712.21" y="142.4" width="47.52" height="221.6" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="735.97" y="128.4" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">16</text>
+<text x="646" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">新增收入</text>
+<rect x="535" y="23" width="27" height="15" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="112.27" y="225.5" width="47.52" height="138.5" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="136.03" y="211.5" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<rect x="249.87" y="225.5" width="47.52" height="138.5" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="273.63" y="211.5" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<rect x="387.47" y="225.5" width="47.52" height="138.5" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="411.23" y="211.5" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<rect x="525.07" y="225.5" width="47.52" height="138.5" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="548.83" y="211.5" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<rect x="662.67" y="225.5" width="47.52" height="138.5" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="686.43" y="211.5" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">10</text>
+</g>
+</svg>

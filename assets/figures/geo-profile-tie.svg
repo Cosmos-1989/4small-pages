@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 586" role="img" aria-labelledby="t d"><title id="t">一条剖面线上高程的对应关系</title><desc id="d">等高距一百米，甲乙之间十千米，山顶在剖面中点，高四百五十五米。竖虚线逐一对应剖面线与等高线的交点。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="109" y="25" width="637" height="252" rx="2" fill="#fafbf6" stroke="#dce6ec" stroke-width="1"/>
+<path d="M151 97L151 52" stroke="#20354a" stroke-width="2.5" fill="none" marker-end="url(#a20354a)"/>
+<text x="151" y="45" fill="#20354a" font-size="16" font-weight="400" text-anchor="middle">北</text>
+<text x="91" y="157" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">甲</text>
+<text x="758" y="157" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">乙</text>
+<ellipse cx="418" cy="151" rx="225" ry="117" fill="#dfebc8" stroke="#a9611e" stroke-width="1.6"/>
+<text x="423" y="41" fill="#20354a" font-size="16" font-weight="400" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">100</text>
+<path d="M193 151L193 481" stroke="#527087" stroke-width="1.1" fill="none" stroke-dasharray="4 4"/>
+<ellipse cx="193" cy="151" rx="3.5" ry="3.5" fill="#527087" stroke="none" stroke-width="1"/>
+<path d="M643 151L643 481" stroke="#527087" stroke-width="1.1" fill="none" stroke-dasharray="4 4"/>
+<ellipse cx="643" cy="151" rx="3.5" ry="3.5" fill="#527087" stroke="none" stroke-width="1"/>
+<ellipse cx="418" cy="151" rx="170" ry="88.4" fill="#ecedc5" stroke="#a9611e" stroke-width="1.6"/>
+<text x="423" y="69.6" fill="#20354a" font-size="16" font-weight="400" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">200</text>
+<path d="M248 151L248 446" stroke="#527087" stroke-width="1.1" fill="none" stroke-dasharray="4 4"/>
+<ellipse cx="248" cy="151" rx="3.5" ry="3.5" fill="#527087" stroke="none" stroke-width="1"/>
+<path d="M588 151L588 446" stroke="#527087" stroke-width="1.1" fill="none" stroke-dasharray="4 4"/>
+<ellipse cx="588" cy="151" rx="3.5" ry="3.5" fill="#527087" stroke="none" stroke-width="1"/>
+<ellipse cx="418" cy="151" rx="130" ry="67.6" fill="#f5e6bb" stroke="#a9611e" stroke-width="1.6"/>
+<text x="423" y="90.4" fill="#20354a" font-size="16" font-weight="400" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">300</text>
+<path d="M288 151L288 411" stroke="#527087" stroke-width="1.1" fill="none" stroke-dasharray="4 4"/>
+<ellipse cx="288" cy="151" rx="3.5" ry="3.5" fill="#527087" stroke="none" stroke-width="1"/>
+<path d="M548 151L548 411" stroke="#527087" stroke-width="1.1" fill="none" stroke-dasharray="4 4"/>
+<ellipse cx="548" cy="151" rx="3.5" ry="3.5" fill="#527087" stroke="none" stroke-width="1"/>
+<ellipse cx="418" cy="151" rx="65" ry="33.8" fill="#f3c894" stroke="#a9611e" stroke-width="1.6"/>
+<text x="423" y="124.2" fill="#20354a" font-size="16" font-weight="400" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">400</text>
+<path d="M353 151L353 376" stroke="#527087" stroke-width="1.1" fill="none" stroke-dasharray="4 4"/>
+<ellipse cx="353" cy="151" rx="3.5" ry="3.5" fill="#527087" stroke="none" stroke-width="1"/>
+<path d="M483 151L483 376" stroke="#527087" stroke-width="1.1" fill="none" stroke-dasharray="4 4"/>
+<ellipse cx="483" cy="151" rx="3.5" ry="3.5" fill="#527087" stroke="none" stroke-width="1"/>
+<path d="M118 151L718 151" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<ellipse cx="118" cy="151" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="130" y="144" fill="#20354a" font-size="15" font-weight="400" text-anchor="middle">60</text>
+<ellipse cx="718" cy="151" rx="4" ry="4" fill="#20354a" stroke="none" stroke-width="1"/>
+<text x="730" y="144" fill="#20354a" font-size="15" font-weight="400" text-anchor="middle">60</text>
+<ellipse cx="418" cy="151" rx="4.5" ry="4.5" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<text x="437" y="174" fill="#a43f3e" font-size="17" font-weight="400" text-anchor="middle">455</text>
+<path d="M654 245L714 245" stroke="#20354a" stroke-width="2.3" fill="none"/>
+<path d="M654 239L654 249" stroke="#20354a" stroke-width="1.7" fill="none"/>
+<path d="M684 239L684 249" stroke="#20354a" stroke-width="1.7" fill="none"/>
+<path d="M714 239L714 249" stroke="#20354a" stroke-width="1.7" fill="none"/>
+<text x="686" y="267" fill="#20354a" font-size="15" font-weight="400" text-anchor="middle">1 千米</text>
+<text x="63" y="319" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">海拔（米）</text>
+<path d="M115 516L722 516" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="100" y="521" fill="#527087" font-size="16" font-weight="400" text-anchor="end">0</text>
+<path d="M115 481L722 481" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="100" y="486" fill="#527087" font-size="16" font-weight="400" text-anchor="end">100</text>
+<path d="M115 446L722 446" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="100" y="451" fill="#527087" font-size="16" font-weight="400" text-anchor="end">200</text>
+<path d="M115 411L722 411" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="100" y="416" fill="#527087" font-size="16" font-weight="400" text-anchor="end">300</text>
+<path d="M115 376L722 376" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="100" y="381" fill="#527087" font-size="16" font-weight="400" text-anchor="end">400</text>
+<path d="M115 341L722 341" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="100" y="346" fill="#527087" font-size="16" font-weight="400" text-anchor="end">500</text>
+<path d="M118 516L118 520" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="118" y="539" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M178 516L178 520" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="178" y="539" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<path d="M238 516L238 520" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="238" y="539" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M298 516L298 520" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="298" y="539" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">3</text>
+<path d="M358 516L358 520" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="358" y="539" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<path d="M418 516L418 520" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="418" y="539" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<path d="M478 516L478 520" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="478" y="539" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">6</text>
+<path d="M538 516L538 520" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="538" y="539" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">7</text>
+<path d="M598 516L598 520" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="598" y="539" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">8</text>
+<path d="M658 516L658 520" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="658" y="539" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">9</text>
+<path d="M718 516L718 520" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="718" y="539" fill="#20354a" font-size="17" font-weight="400" text-anchor="middle">10</text>
+<path d="M118 337V516H718" stroke="#20354a" stroke-width="1.7" fill="none"/>
+<path d="M118 495L193 481L248 446L288 411L353 376L418 356.75L483 376L548 411L588 446L643 481L718 495" stroke="#147463" stroke-width="2.6" fill="none"/>
+<text x="410" y="571" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">自甲向乙的水平距离（千米）</text>
+</g>
+</svg>

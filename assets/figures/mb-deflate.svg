@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">假定价格指数（起点为100）与经过的年数</title><desc id="d">两种路径起点均为100。前三年物价分别上涨4%、2%、1%时，指数升至107.14左右。连续三年每年下降1%时，指数降到97.03左右。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">假定价格指数（起点为100）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">经过的年数</text>
+<path d="M92 364L780 364" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">94</text>
+<path d="M92 329.38L780 329.38" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 329.38L92 329.38" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="336.38" fill="#527087" font-size="18" font-weight="400" text-anchor="end">96</text>
+<path d="M92 294.75L780 294.75" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 294.75L92 294.75" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="301.75" fill="#527087" font-size="18" font-weight="400" text-anchor="end">98</text>
+<path d="M92 260.12L780 260.12" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 260.12L92 260.12" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="267.12" fill="#527087" font-size="18" font-weight="400" text-anchor="end">100</text>
+<path d="M92 225.5L780 225.5" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 225.5L92 225.5" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="232.5" fill="#527087" font-size="18" font-weight="400" text-anchor="end">102</text>
+<path d="M92 190.88L780 190.88" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 190.88L92 190.88" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="197.88" fill="#527087" font-size="18" font-weight="400" text-anchor="end">104</text>
+<path d="M92 156.25L780 156.25" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 156.25L92 156.25" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="163.25" fill="#527087" font-size="18" font-weight="400" text-anchor="end">106</text>
+<path d="M92 121.62L780 121.62" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 121.62L92 121.62" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="128.62" fill="#527087" font-size="18" font-weight="400" text-anchor="end">108</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">110</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M321.33 364L321.33 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="321.33" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<path d="M550.67 364L550.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="550.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">3</text>
+<text x="785" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="end">价格下降</text>
+<ellipse cx="687" cy="32" rx="5" ry="5" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M92.0 260.12L321.33 277.44L550.67 294.58L780.0 311.54" stroke="#186599" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<ellipse cx="92" cy="260.12" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="321.33" cy="277.44" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="550.67" cy="294.58" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="780" cy="311.54" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<text x="646" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">涨幅递减</text>
+<ellipse cx="548" cy="32" rx="5" ry="5" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M92.0 260.12L321.33 190.88L550.67 154.87L780.0 136.5" stroke="#147463" stroke-width="3" fill="none"/>
+<ellipse cx="92" cy="260.12" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="321.33" cy="190.88" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="550.67" cy="154.87" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="780" cy="136.5" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="321.33" y="161.44" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">104</text>
+<text x="550.67" y="125.09" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">106.08</text>
+<text x="754.77" y="106.04" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">107.14</text>
+<text x="321.33" y="299.94" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">99</text>
+<text x="550.67" y="318.99" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">98.01</text>
+<text x="747.89" y="335.43" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">97.03</text>
+</g>
+</svg>

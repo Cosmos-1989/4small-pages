@@ -1,48 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
-<title id="title">基因组的不同组织层次</title><desc id="desc">从细菌的染色体与质粒，到真核染色体、核小体和基因区域的多尺度组织。</desc>
-<defs>
- <marker id="arrow" markerWidth="10" markerHeight="10" refX="8.6" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#3f7182"/></marker>
- <marker id="arrow2" markerWidth="10" markerHeight="10" refX="8.6" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#a5647b"/></marker>
- <marker id="arrow3" markerWidth="10" markerHeight="10" refX="8.6" refY="5" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#b68642"/></marker>
- <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fbfcf9"/><stop offset="1" stop-color="#f5f8f5"/></linearGradient>
- <linearGradient id="nucleus" x2="0" y2="1"><stop stop-color="#eaf1fb"/><stop offset="1" stop-color="#f5f8fe"/></linearGradient>
-</defs>
-<style>
- text{font-family:'Songti SC',STSong,SimSun,'Noto Serif CJK SC',serif;fill:#243d47}
- .h{font-size:24px;font-weight:700}.lab{font-size:20px;font-weight:600}.mid{font-size:18px}.sm{font-size:16px;fill:#5d7077}.tiny{font-size:14px;fill:#65777e}
- .dna{fill:none;stroke:#4d7184;stroke-width:9;stroke-linecap:round}.dna2{fill:none;stroke:#98b5bc;stroke-width:4;stroke-linecap:round}
- .flow{fill:none;stroke:#3f7182;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}
- .flow2{fill:none;stroke:#a5647b;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow2)}
- .flow3{fill:none;stroke:#b68642;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow3)}
- .guide{fill:none;stroke:#9fb4ba;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
- .card{fill:#fff;stroke:#d9e4e0;stroke-width:1.8}
-</style>
-<rect width="1000" height="560" fill="url(#paper)"/>
-
-<text x="62" y="54" class="h">从染色体到基因区域：结构层次与序列类型</text>
-<rect x="48" y="92" width="330" height="366" rx="22" class="card"/>
-<rect x="400" y="92" width="552" height="366" rx="22" class="card"/>
-<text x="212" y="134" text-anchor="middle" class="lab">细菌：典型组织</text>
-<ellipse cx="198" cy="273" rx="105" ry="72" fill="none" stroke="#6d9d9f" stroke-width="10"/>
-<ellipse cx="198" cy="273" rx="89" ry="57" fill="none" stroke="#b9d5d0" stroke-width="3"/>
-<path d="M157 207l20 14m60 7l25-13m-85 107l23 14" stroke="#b1748e" stroke-width="15" stroke-linecap="round"/>
-<circle cx="298" cy="362" r="37" fill="none" stroke="#bd8c62" stroke-width="8"/>
-<text x="137" y="399" class="sm">主要染色体</text><text x="260" y="426" class="sm">质粒（可有）</text>
-<text x="671" y="134" text-anchor="middle" class="lab">真核：染色体上的局部区域</text>
-<path d="M476 199q30-24 50 0l30 55q25 37 53-1l29-54q20-28 48 0l31 55q27 37 55-1l29-54q23-28 51 0" fill="none" stroke="#557a8b" stroke-width="10" stroke-linecap="round"/>
-<g fill="#dcb8c7" stroke="#a8778d" stroke-width="2"><circle cx="488" cy="196" r="22"/><circle cx="624" cy="209" r="22"/><circle cx="756" cy="209" r="22"/></g>
-<text x="853" y="203" class="sm">核小体</text>
-<path class="flow" d="M655 280V322"/>
-<path class="dna" d="M447 367H905"/><path class="dna2" d="M447 378H905"/>
-<rect x="470" y="350" width="68" height="35" rx="7" fill="#d7e8e5" stroke="#7fa7aa"/>
-<rect x="549" y="350" width="61" height="35" rx="7" fill="#edc8a1" stroke="#bb8957"/>
-<rect x="610" y="350" width="57" height="35" rx="7" fill="#e1c1cb" stroke="#ad798c"/>
-<rect x="667" y="350" width="52" height="35" rx="7" fill="#e7e6d6" stroke="#a5a994"/>
-<rect x="719" y="350" width="60" height="35" rx="7" fill="#e1c1cb" stroke="#ad798c"/>
-<rect x="801" y="350" width="70" height="35" rx="7" fill="#d9dbe9" stroke="#9a9ec0"/>
-<text x="504" y="410" text-anchor="middle" class="tiny">调控区</text><text x="580" y="410" text-anchor="middle" class="tiny">启动子</text>
-<text x="638" y="410" text-anchor="middle" class="tiny">外显子</text><text x="692" y="410" text-anchor="middle" class="tiny">内含子</text>
-<text x="748" y="410" text-anchor="middle" class="tiny">外显子</text><text x="837" y="410" text-anchor="middle" class="tiny">重复序列</text>
-<text x="501" y="501" text-anchor="middle" class="sm">结构相邻不等于功能相同；示意长度不反映各序列的真实比例。</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 487" role="img" aria-labelledby="t d"><title id="t">基因组的不同组织层次</title><desc id="d">左侧为一种细菌的主要染色体和质粒。右侧示意真核染色质和展开的DNA序列，两个外显子之间有一个内含子。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M332 30L332 450" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="167" y="43" fill="#20354a" font-size="24" font-weight="400" text-anchor="middle">细菌的一种情形</text>
+<text x="603" y="43" fill="#20354a" font-size="24" font-weight="400" text-anchor="middle">真核细胞核内的一段染色质</text>
+<ellipse cx="155" cy="203" rx="103.74" ry="91" fill="none" stroke="#186599" stroke-width="2.5"/>
+<ellipse cx="155" cy="203" rx="111.72" ry="98" fill="none" stroke="#186599" stroke-width="2.5"/>
+<text x="155" y="210" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">环状染色体</text>
+<ellipse cx="223" cy="388" rx="35.34" ry="31" fill="none" stroke="#a9611e" stroke-width="2.8"/>
+<ellipse cx="223" cy="388" rx="42.18" ry="37" fill="none" stroke="#a9611e" stroke-width="2.8"/>
+<text x="121" y="395.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">质粒</text>
+<path d="M131 388H156L178 389" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="178" cy="389" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M382 155L833 155" stroke="#186599" stroke-width="4" fill="none"/>
+<ellipse cx="465" cy="155" rx="44" ry="44" fill="#f1caaa" stroke="#a9611e" stroke-width="1.8"/>
+<path d="M405 155Q419 181 448 174T496 133 Q518 113 525 155" stroke="#186599" stroke-width="4" fill="none"/>
+<path d="M434 126 Q454 165 499 152" stroke="#186599" stroke-width="3.6" fill="none" stroke-dasharray="4 6" opacity=".63"/>
+<ellipse cx="610" cy="155" rx="44" ry="44" fill="#f1caaa" stroke="#a9611e" stroke-width="1.8"/>
+<path d="M550 155Q564 181 593 174T641 133 Q663 113 670 155" stroke="#186599" stroke-width="4" fill="none"/>
+<path d="M579 126 Q599 165 644 152" stroke="#186599" stroke-width="3.6" fill="none" stroke-dasharray="4 6" opacity=".63"/>
+<ellipse cx="755" cy="155" rx="44" ry="44" fill="#f1caaa" stroke="#a9611e" stroke-width="1.8"/>
+<path d="M695 155Q709 181 738 174T786 133 Q808 113 815 155" stroke="#186599" stroke-width="4" fill="none"/>
+<path d="M724 126 Q744 165 789 152" stroke="#186599" stroke-width="3.6" fill="none" stroke-dasharray="4 6" opacity=".63"/>
+<text x="540" y="92" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">连接 DNA</text>
+<text x="755" y="92" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">核小体</text>
+<path d="M540 102L540 155" stroke="#527087" stroke-width="1.5" fill="none"/>
+<ellipse cx="540" cy="155" rx="3.8" ry="3.8" fill="#20354a" stroke="white" stroke-width="1.4"/>
+<path d="M755 102L755 129" stroke="#527087" stroke-width="1.5" fill="none"/>
+<ellipse cx="755" cy="129" rx="3.8" ry="3.8" fill="#20354a" stroke="white" stroke-width="1.4"/>
+<path d="M413 207L372 296M666 207L844 296" stroke="#527087" stroke-width="1.4" fill="none" stroke-dasharray="4 5"/>
+<text x="608" y="260" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">展开的局部序列</text>
+<path d="M372 345L844 345" stroke="#186599" stroke-width="3" fill="none"/>
+<path d="M372 352L844 352" stroke="#186599" stroke-width="3" fill="none"/>
+<rect x="378" y="336" width="56" height="25" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="406" y="315" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">调控区</text>
+<rect x="469" y="336" width="56" height="25" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="497" y="315" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">外显子</text>
+<rect x="608" y="336" width="74" height="25" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="645" y="315" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">外显子</text>
+<rect x="754" y="336" width="81" height="25" rx="2" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="794.5" y="315" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">重复序列</text>
+<path d="M527 375L606 375" stroke="#527087" stroke-width="1.6" fill="none" marker-end="url(#a527087)" marker-start="url(#a527087)"/>
+<text x="566" y="403" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">内含子</text>
+<path d="M466 435L699 435" stroke="#20354a" stroke-width="1.5" fill="none" marker-end="url(#a20354a)"/>
+<text x="581" y="466" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">转录方向</text>
+</g>
 </svg>

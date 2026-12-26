@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 385" role="img" aria-labelledby="t d"><title id="t">1983年娄葑乡专业户分类</title><desc id="d">劳务运输545户，捕捞97户，养禽21户，经商7户，加工服务5户，集体承包养猪4户，养猪2户。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="20" y="31" fill="#20354a" font-size="19" font-weight="600" text-anchor="start">经营类别</text>
+<text x="800" y="31" fill="#20354a" font-size="19" font-weight="600" text-anchor="end">专业户数量（户）</text>
+<path d="M186 49L186 330" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="186" y="362" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M284.667 49L284.667 330" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="284.667" y="362" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">100</text>
+<path d="M383.333 49L383.333 330" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="383.333" y="362" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">200</text>
+<path d="M482 49L482 330" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="482" y="362" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">300</text>
+<path d="M580.667 49L580.667 330" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="580.667" y="362" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">400</text>
+<path d="M679.333 49L679.333 330" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="679.333" y="362" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">500</text>
+<path d="M778 49L778 330" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="778" y="362" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">600</text>
+<text x="163" y="73" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">劳务运输</text>
+<rect x="186" y="56" width="537.733" height="22" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="733.733" y="73" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">545</text>
+<text x="163" y="113" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">捕捞</text>
+<rect x="186" y="96" width="95.7067" height="22" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="291.707" y="113" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">97</text>
+<text x="163" y="153" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">养禽</text>
+<rect x="186" y="136" width="20.72" height="22" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="216.72" y="153" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">21</text>
+<text x="163" y="193" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">经商</text>
+<rect x="186" y="176" width="6.90667" height="22" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="202.907" y="193" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">7</text>
+<text x="163" y="233" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">加工服务</text>
+<rect x="186" y="216" width="4.93333" height="22" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="200.933" y="233" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">5</text>
+<text x="163" y="273" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">集体承包养猪</text>
+<rect x="186" y="256" width="3.94667" height="22" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="199.947" y="273" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">4</text>
+<text x="163" y="313" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">养猪</text>
+<rect x="186" y="296" width="1.97333" height="22" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="197.973" y="313" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">2</text>
+</g>
+</svg>

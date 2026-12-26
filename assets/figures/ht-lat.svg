@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 452" role="img" aria-labelledby="t d"><title id="t">纬差与经线弧长</title><desc id="d">在球面模型中，同一经线上甲、乙两点的地心夹角等于两地纬度之差，弧长随夹角成正比。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="420" y="39" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">同一条经线上的两地</text>
+<path d="M223 377H502A279 279 0 0 0 223 98Z" stroke="#527087" stroke-width="1.8" fill="#e7f1f6"/>
+<path d="M223 399L223 69" stroke="#527087" stroke-width="1.7" fill="none" marker-end="url(#a527087)"/>
+<path d="M200 377L536 377" stroke="#527087" stroke-width="1.6" fill="none" marker-end="url(#a527087)"/>
+<text x="180" y="110" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">北极</text>
+<text x="574" y="384" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">赤道</text>
+<path d="M223 377L511.49 272" stroke="#147463" stroke-width="1.9" fill="none"/>
+<ellipse cx="485.17" cy="281.58" rx="5.5" ry="5.5" fill="#20354a" stroke="#fff" stroke-width="1"/>
+<text x="524.49" y="273" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">甲</text>
+<path d="M223 377L390.2 119.53" stroke="#147463" stroke-width="1.9" fill="none"/>
+<ellipse cx="374.95" cy="143.01" rx="5.5" ry="5.5" fill="#20354a" stroke="#fff" stroke-width="1"/>
+<text x="403.2" y="120.53" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">乙</text>
+<path d="M485.17 281.58L483.47 277.02L481.68 272.48L479.82 267.99L477.88 263.52L475.86 259.09L473.76 254.69L471.59 250.34L469.34 246.02L467.02 241.74L464.62 237.5L462.15 233.3L459.61 229.15L456.99 225.05L454.3 220.99L451.54 216.97L448.72 213.01L445.82 209.09L442.86 205.23L439.82 201.42L436.73 197.66L433.56 193.96L430.34 190.31L427.05 186.72L423.7 183.19L420.28 179.72L416.81 176.3L413.28 172.95L409.69 169.66L406.04 166.44L402.34 163.27L398.58 160.18L394.77 157.14L390.91 154.18L386.99 151.28L383.03 148.46L379.01 145.7L374.95 143.01" stroke="#a9611e" stroke-width="4" fill="none"/>
+<path d="M300.99 348.61L300.49 347.26L299.96 345.91L299.4 344.57L298.82 343.24L298.22 341.92L297.6 340.62L296.95 339.32L296.28 338.03L295.59 336.76L294.88 335.5L294.14 334.25L293.39 333.02L292.61 331.79L291.81 330.59L290.99 329.39L290.15 328.21L289.29 327.05L288.4 325.9L287.5 324.77L286.58 323.65L285.64 322.55L284.68 321.46L283.7 320.39L282.71 319.34L281.69 318.31L280.66 317.29L279.61 316.3L278.54 315.32L277.45 314.36L276.35 313.42L275.23 312.5L274.1 311.6L272.95 310.71L271.79 309.85L270.61 309.01L269.41 308.19L268.21 307.39" stroke="#a9611e" stroke-width="2.2" fill="none"/>
+<text x="334" y="293" fill="#a9611e" font-size="20" font-weight="400" text-anchor="middle">纬差</text>
+<text x="172" y="381" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">地心</text>
+<text x="569" y="186.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">沿经线的距离</text>
+<path d="M559 179H514L445.82 209.09" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="445.82" cy="209.09" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="663" y="240.365" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">同样的纬差对应</text>
+<text x="663" y="265.635" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">同样长的一段弧</text>
+<text x="420" y="434" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">球面模型，图中角度为示意，非唐代实测数据。</text>
+</g>
+</svg>

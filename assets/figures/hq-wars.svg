@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 385" role="img" aria-labelledby="t d"><title id="t">秦兼并六国的主要时间节点</title><desc id="d">按年份等距画出秦灭韩、破赵都、灭魏、灭楚、灭燕与代、灭齐的节点。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M77 160L77 185" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="77" y="214" fill="#147463" font-size="24" font-weight="600" text-anchor="middle">韩</text>
+<text x="77" y="246" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">韩国灭亡</text>
+<path d="M227 160L227 93" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="227" y="83" fill="#147463" font-size="24" font-weight="600" text-anchor="middle">赵</text>
+<text x="227" y="44" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">秦军攻占邯郸</text>
+<path d="M452 160L452 185" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="452" y="214" fill="#147463" font-size="24" font-weight="600" text-anchor="middle">魏</text>
+<text x="452" y="246" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">魏降秦</text>
+<path d="M602 160L602 93" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="602" y="83" fill="#147463" font-size="24" font-weight="600" text-anchor="middle">楚</text>
+<text x="602" y="44" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">楚王被俘</text>
+<path d="M677 160L677 185" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="677" y="214" fill="#147463" font-size="24" font-weight="600" text-anchor="middle">燕、代</text>
+<text x="677" y="246" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">燕、代残余政权覆灭</text>
+<path d="M752 160L752 93" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="752" y="83" fill="#147463" font-size="24" font-weight="600" text-anchor="middle">齐</text>
+<text x="752" y="44" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">齐降秦</text>
+<path d="M41 160L797 160" stroke="#20354a" stroke-width="2.3" fill="none" marker-end="url(#a20354a)"/>
+<path d="M77 253L77 260" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M77 154L77 166" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="77" y="285" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">230</text>
+<ellipse cx="77" cy="160" rx="6.5" ry="6.5" fill="#147463" stroke="white" stroke-width="1"/>
+<path d="M152 253L152 260" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M152 154L152 166" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="152" y="285" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">229</text>
+<path d="M227 253L227 260" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M227 154L227 166" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="227" y="285" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">228</text>
+<ellipse cx="227" cy="160" rx="6.5" ry="6.5" fill="#147463" stroke="white" stroke-width="1"/>
+<path d="M302 253L302 260" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M302 154L302 166" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="302" y="285" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">227</text>
+<path d="M377 253L377 260" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M377 154L377 166" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="377" y="285" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">226</text>
+<path d="M452 253L452 260" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M452 154L452 166" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="452" y="285" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">225</text>
+<ellipse cx="452" cy="160" rx="6.5" ry="6.5" fill="#147463" stroke="white" stroke-width="1"/>
+<path d="M527 253L527 260" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M527 154L527 166" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="527" y="285" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">224</text>
+<path d="M602 253L602 260" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M602 154L602 166" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="602" y="285" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">223</text>
+<ellipse cx="602" cy="160" rx="6.5" ry="6.5" fill="#147463" stroke="white" stroke-width="1"/>
+<path d="M677 253L677 260" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M677 154L677 166" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="677" y="285" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">222</text>
+<ellipse cx="677" cy="160" rx="6.5" ry="6.5" fill="#147463" stroke="white" stroke-width="1"/>
+<path d="M752 253L752 260" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M752 154L752 166" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<text x="752" y="285" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">221</text>
+<ellipse cx="752" cy="160" rx="6.5" ry="6.5" fill="#147463" stroke="white" stroke-width="1"/>
+<text x="417" y="338" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">公元前年份（向右推移）</text>
+</g>
+</svg>

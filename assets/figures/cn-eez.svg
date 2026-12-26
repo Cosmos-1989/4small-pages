@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 855 363" role="img" aria-labelledby="t d"><title id="t">领海与专属经济区</title><desc id="d">从同一基线量算，领海宽度上限12海里，专属经济区外缘距基线上限200海里。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="423" y="39" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">由领海基线向海量算的距离（海里）</text>
+<rect x="46" y="106" width="61" height="122" rx="0" fill="#e6d3ad" stroke="none" stroke-width="1"/>
+<rect x="107" y="106" width="42" height="122" rx="0" fill="#81c3d3" stroke="none" stroke-width="1"/>
+<rect x="149" y="106" width="658" height="122" rx="0" fill="#d3edf4" stroke="none" stroke-width="1"/>
+<rect x="315" y="130" width="318" height="78" rx="0" fill="#d3edf4" stroke="none" stroke-width="1"/>
+<path d="M107 95L107 228" stroke="#186599" stroke-width="1.6" fill="none"/>
+<text x="107" y="84" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<path d="M149 95L149 228" stroke="#186599" stroke-width="1.6" fill="none"/>
+<text x="149" y="84" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">12</text>
+<path d="M282 95L282 228" stroke="#8bb8cf" stroke-width="1.6" fill="none" stroke-dasharray="7 6"/>
+<text x="282" y="84" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">50</text>
+<path d="M457 95L457 228" stroke="#8bb8cf" stroke-width="1.6" fill="none" stroke-dasharray="7 6"/>
+<text x="457" y="84" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">100</text>
+<path d="M632 95L632 228" stroke="#8bb8cf" stroke-width="1.6" fill="none" stroke-dasharray="7 6"/>
+<text x="632" y="84" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">150</text>
+<path d="M807 95L807 228" stroke="#186599" stroke-width="1.6" fill="none"/>
+<text x="807" y="84" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">200</text>
+<path d="M107 106L807 106" stroke="#20354a" stroke-width="1.2" fill="none"/>
+<text x="76" y="156.37" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">陆</text>
+<text x="76" y="185.63" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">侧</text>
+<text x="128" y="157.035" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">领</text>
+<text x="128" y="184.965" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">海</text>
+<text x="476" y="158" fill="#186599" font-size="23" font-weight="600" text-anchor="middle">专属经济区</text>
+<text x="476" y="195" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">位于领海以外并邻接领海</text>
+<text x="185" y="270.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">领海基线</text>
+<path d="M175 264H151L107 228" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="107" cy="228" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="704" y="270.46" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">距基线不超过200海里</text>
+<path d="M714 264H760L807 228" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="807" cy="228" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="427" y="330" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">示意一侧沿海国主张达到公约上限的情况，未画其他海域制度。</text>
+</g>
+</svg>

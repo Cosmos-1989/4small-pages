@@ -393,3 +393,30 @@ a.course-card > span, .study-go { color: var(--catalog-accent); font-weight: 650
   .study-grid article { padding: 16px 18px; }
   .study-grid h3 { font-size: 17px; }
 }
+
+/* Printed folios, not PDF file offsets, determine the sequence. */
+.collection-tabs { flex-wrap:wrap; }
+.book-picker { padding-block:16px; gap:9px; }
+.book-picker .chip { min-height:38px; text-decoration:none; }
+.book-volume { border-top:1px solid var(--line); margin:18px 0 46px; }
+.book-volume > header { padding:23px 0 21px; display:grid; grid-template-columns:1fr auto; gap:6px; }
+.book-volume > header h2 { font-size:23px; margin:0; grid-column:1; }
+.book-volume > header p { margin:0; font-size:14px; color:var(--text-dim); grid-column:1; }
+.book-volume > header .isbn { display:inline-block; font-variant-numeric:tabular-nums; }
+.book-volume > header a { grid-area:1/2/4/3; align-self:center; font-size:14px; color:var(--tone); }
+.book-sections { display:grid; gap:26px clamp(28px,4vw,60px); grid-template-columns:repeat(auto-fit,minmax(min(100%,365px),1fr)); }
+.book-chapter { min-width:0; }
+.book-chapter:target h3 { text-decoration:underline; text-underline-offset:.28em; }
+.book-chapter h3 { font:680 17px/1.5 var(--sans); background:var(--wash); color:var(--tone); padding:10px 15px; border-radius:10px; }
+.book-chapter ul { list-style:none; }
+.book-chapter li + li { border-top:1px solid var(--line-soft); }
+.book-chapter li a { padding:12px 7px 12px 15px; display:flex; gap:15px; justify-content:space-between; align-items:baseline; color:var(--ink); font:570 16px/1.55 var(--sans); text-decoration:none; }
+.book-chapter small { display:block; margin-top:3px; }
+.book-chapter li a > span:last-child, .book-chapter small { font-size:13px; font-weight:400; color:var(--text-dim); }
+.book-chapter li a > span:last-child { white-space:nowrap; font-variant-numeric:tabular-nums; }
+.book-chapter li a:hover { color:var(--tone); background:var(--card-2); }
+.has-school { font-size:12px; font-weight:600; color:var(--tone); display:inline-block; margin-left:8px; }
+@media (max-width:540px) {
+  .collection-tabs .ui-icon { display:none; }
+  .book-volume > header a { grid-area:auto; grid-column:1; }
+}

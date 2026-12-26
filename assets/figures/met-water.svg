@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 454" role="img" aria-labelledby="t d"><title id="t">水分子在离子附近的取向倾向</title><desc id="d">阳离子一侧较常接近水的氧端，阴离子一侧较常接近水的氢端。实际水分子的取向不断变化。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="211" cy="204" rx="38" ry="38" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="211" y="214" fill="white" font-size="36" font-weight="400" text-anchor="middle">＋</text>
+<g transform="rotate(0.0 211 204)">
+<path d="M307 204L322 185" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="322" cy="185" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<path d="M307 204L322 223" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="322" cy="223" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<ellipse cx="307" cy="204" rx="14" ry="14" fill="#cd665c" stroke="#a43f3e" stroke-width="1.7"/>
+</g>
+<g transform="rotate(51.42857142857143 211 204)">
+<path d="M307 204L322 185" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="322" cy="185" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<path d="M307 204L322 223" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="322" cy="223" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<ellipse cx="307" cy="204" rx="14" ry="14" fill="#cd665c" stroke="#a43f3e" stroke-width="1.7"/>
+</g>
+<g transform="rotate(102.85714285714286 211 204)">
+<path d="M307 204L322 185" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="322" cy="185" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<path d="M307 204L322 223" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="322" cy="223" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<ellipse cx="307" cy="204" rx="14" ry="14" fill="#cd665c" stroke="#a43f3e" stroke-width="1.7"/>
+</g>
+<g transform="rotate(154.28571428571428 211 204)">
+<path d="M307 204L322 185" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="322" cy="185" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<path d="M307 204L322 223" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="322" cy="223" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<ellipse cx="307" cy="204" rx="14" ry="14" fill="#cd665c" stroke="#a43f3e" stroke-width="1.7"/>
+</g>
+<g transform="rotate(205.71428571428572 211 204)">
+<path d="M307 204L322 185" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="322" cy="185" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<path d="M307 204L322 223" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="322" cy="223" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<ellipse cx="307" cy="204" rx="14" ry="14" fill="#cd665c" stroke="#a43f3e" stroke-width="1.7"/>
+</g>
+<g transform="rotate(257.14285714285717 211 204)">
+<path d="M307 204L322 185" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="322" cy="185" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<path d="M307 204L322 223" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="322" cy="223" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<ellipse cx="307" cy="204" rx="14" ry="14" fill="#cd665c" stroke="#a43f3e" stroke-width="1.7"/>
+</g>
+<g transform="rotate(308.57142857142856 211 204)">
+<path d="M307 204L322 185" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="322" cy="185" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<path d="M307 204L322 223" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="322" cy="223" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<ellipse cx="307" cy="204" rx="14" ry="14" fill="#cd665c" stroke="#a43f3e" stroke-width="1.7"/>
+</g>
+<text x="211" y="368" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">阳离子周围</text>
+<ellipse cx="625" cy="204" rx="38" ry="38" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="625" y="214" fill="white" font-size="36" font-weight="400" text-anchor="middle">−</text>
+<g transform="rotate(0.0 625 204)">
+<path d="M721 204L706 185" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="706" cy="185" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<path d="M721 204L706 223" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="706" cy="223" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<ellipse cx="721" cy="204" rx="14" ry="14" fill="#cd665c" stroke="#a43f3e" stroke-width="1.7"/>
+</g>
+<g transform="rotate(51.42857142857143 625 204)">
+<path d="M721 204L706 185" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="706" cy="185" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<path d="M721 204L706 223" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="706" cy="223" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<ellipse cx="721" cy="204" rx="14" ry="14" fill="#cd665c" stroke="#a43f3e" stroke-width="1.7"/>
+</g>
+<g transform="rotate(102.85714285714286 625 204)">
+<path d="M721 204L706 185" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="706" cy="185" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<path d="M721 204L706 223" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="706" cy="223" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<ellipse cx="721" cy="204" rx="14" ry="14" fill="#cd665c" stroke="#a43f3e" stroke-width="1.7"/>
+</g>
+<g transform="rotate(154.28571428571428 625 204)">
+<path d="M721 204L706 185" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="706" cy="185" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<path d="M721 204L706 223" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="706" cy="223" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<ellipse cx="721" cy="204" rx="14" ry="14" fill="#cd665c" stroke="#a43f3e" stroke-width="1.7"/>
+</g>
+<g transform="rotate(205.71428571428572 625 204)">
+<path d="M721 204L706 185" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="706" cy="185" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<path d="M721 204L706 223" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="706" cy="223" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<ellipse cx="721" cy="204" rx="14" ry="14" fill="#cd665c" stroke="#a43f3e" stroke-width="1.7"/>
+</g>
+<g transform="rotate(257.14285714285717 625 204)">
+<path d="M721 204L706 185" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="706" cy="185" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<path d="M721 204L706 223" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="706" cy="223" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<ellipse cx="721" cy="204" rx="14" ry="14" fill="#cd665c" stroke="#a43f3e" stroke-width="1.7"/>
+</g>
+<g transform="rotate(308.57142857142856 625 204)">
+<path d="M721 204L706 185" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="706" cy="185" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<path d="M721 204L706 223" stroke="#527087" stroke-width="4" fill="none"/>
+<ellipse cx="706" cy="223" rx="9" ry="9" fill="#f4f7f8" stroke="#527087" stroke-width="1.7"/>
+<ellipse cx="721" cy="204" rx="14" ry="14" fill="#cd665c" stroke="#a43f3e" stroke-width="1.7"/>
+</g>
+<text x="625" y="368" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">阴离子周围</text>
+<ellipse cx="259" cy="419" rx="10" ry="10" fill="#a43f3e" stroke="none" stroke-width="1"/>
+<text x="283" y="426" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">氧原子</text>
+<ellipse cx="430" cy="419" rx="8" ry="8" fill="#fafcfe" stroke="#527087" stroke-width="1.8"/>
+<text x="453" y="426" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">氢原子</text>
+</g>
+</svg>

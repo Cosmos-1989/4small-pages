@@ -1,1 +1,127 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc"><title id="title">DNA复制叉</title><desc id="desc">复制叉向右移动，前导链向右连续合成，后随链的冈崎片段向左合成；显示模板与产物的5′及3′方向和RNA引物。</desc><defs><marker id="arrb" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6 1 11Z" fill="#347b94"/></marker><marker id="arrc" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6 1 11Z" fill="#d5735f"/></marker><marker id="arrm" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6 1 11Z" fill="#5c7280"/></marker></defs><rect width="1100" height="620" fill="#fffdfa"/><g font-family="Songti SC,STSong,SimSun,Noto Serif CJK SC,serif"><text x="62" y="71" text-anchor="start" font-size="29" fill="#263f4a" font-weight="bold" >复制叉向右移动</text><line x1="745" y1="61" x2="1000" y2="61" stroke="#347b94" stroke-width="4" stroke-linecap="round"  marker-end="url(#arrb)"/><path d="M100 155L695 289L1000 289" fill="none" stroke="#347b94" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><path d="M100 493L695 336L1000 336" fill="none" stroke="#347b94" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><line x1="718" y1="300" x2="1000" y2="300" stroke="#b6d3dc" stroke-width="2" stroke-linecap="round"  /><line x1="718" y1="326" x2="1000" y2="326" stroke="#b6d3dc" stroke-width="2" stroke-linecap="round"  /><text x="93" y="140" text-anchor="middle" font-size="23" fill="#347b94" font-weight="bold" >3′</text><text x="976" y="273" text-anchor="middle" font-size="23" fill="#347b94" font-weight="bold" >5′</text><text x="93" y="529" text-anchor="middle" font-size="23" fill="#347b94" font-weight="bold" >5′</text><text x="977" y="370" text-anchor="middle" font-size="23" fill="#347b94" font-weight="bold" >3′</text><path d="M110 208L657 309" fill="none" stroke="#d5735f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><line x1="382" y1="257" x2="632" y2="305" stroke="#d5735f" stroke-width="5" stroke-linecap="round"  marker-end="url(#arrc)"/><text x="126" y="216" text-anchor="start" font-size="22" fill="#d5735f" font-weight="normal" >5′</text><text x="668" y="312" text-anchor="start" font-size="22" fill="#d5735f" font-weight="normal" >3′</text><text x="409" y="115" text-anchor="middle" font-size="25" fill="#d5735f" font-weight="bold" >前导链：连续合成</text><path d="M140 449L329 400" fill="none" stroke="#d5735f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><line x1="300" y1="407" x2="329" y2="400" stroke="#c58b36" stroke-width="10" stroke-linecap="round"  /><line x1="249" y1="421" x2="158" y2="444" stroke="#d5735f" stroke-width="4" stroke-linecap="round"  marker-end="url(#arrc)"/><text x="123" y="472" text-anchor="start" font-size="21" fill="#d5735f" font-weight="normal" >3′</text><text x="334" y="404" text-anchor="start" font-size="21" fill="#d5735f" font-weight="normal" >5′</text><path d="M382 386L596 346" fill="none" stroke="#d5735f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><line x1="567" y1="353" x2="596" y2="346" stroke="#c58b36" stroke-width="10" stroke-linecap="round"  /><line x1="516" y1="367" x2="400" y2="381" stroke="#d5735f" stroke-width="4" stroke-linecap="round"  marker-end="url(#arrc)"/><text x="365" y="409" text-anchor="start" font-size="21" fill="#d5735f" font-weight="normal" >3′</text><text x="601" y="350" text-anchor="start" font-size="21" fill="#d5735f" font-weight="normal" >5′</text><text x="392" y="521" text-anchor="middle" font-size="25" fill="#d5735f" font-weight="bold" >后随链：冈崎片段</text><text x="811" y="457" text-anchor="start" font-size="22" fill="#c58b36" font-weight="normal" >RNA引物</text><path d="M782 439L580 353" fill="none" stroke="#c58b36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="697" cy="313" r="19" fill="#f8e8c8" stroke="#c58b36" stroke-width="2"/><text x="695" y="320" text-anchor="middle" font-size="18" fill="#c58b36" font-weight="normal" >酶</text><text x="770" y="244" text-anchor="start" font-size="22" fill="#c58b36" font-weight="normal" >解旋酶</text><path d="M747 251L708 295" fill="none" stroke="#c58b36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><text x="83" y="582" text-anchor="start" font-size="23" fill="#5c7280" font-weight="normal" >两条新链均沿5′→3′方向延长</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 918 530" role="img" aria-labelledby="t d"><title id="t">复制叉处两条新链的延伸方向</title><desc id="d">上方模板从左到右为3′至5′，下方方向相反。前导链向右连续延长，后随链的冈崎片段从各自的 RNA 引物出发，向左延长。</desc><defs><marker id="a20354a" viewBox="0 0 9 9" markerWidth="14" markerHeight="14" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" viewBox="0 0 9 9" markerWidth="14" markerHeight="14" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" viewBox="0 0 9 9" markerWidth="14" markerHeight="14" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" viewBox="0 0 9 9" markerWidth="14" markerHeight="14" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" viewBox="0 0 9 9" markerWidth="14" markerHeight="14" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" viewBox="0 0 9 9" markerWidth="14" markerHeight="14" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" viewBox="0 0 9 9" markerWidth="14" markerHeight="14" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" viewBox="0 0 9 9" markerWidth="14" markerHeight="14" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M571 53L850 53" stroke="#735188" stroke-width="3" fill="none" marker-end="url(#a735188)"/>
+<text x="707" y="36" fill="#735188" font-size="21" font-weight="400" text-anchor="middle">复制叉推进方向</text>
+<path d="M39 496L83 496" stroke="#186599" stroke-width="4.5" fill="none"/>
+<text x="98" y="503" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">亲代 DNA</text>
+<path d="M297 496L341 496" stroke="#a43f3e" stroke-width="4.5" fill="none"/>
+<text x="356" y="503" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">新合成的 DNA</text>
+<path d="M555 496L599 496" stroke="#a9611e" stroke-width="4.5" fill="none"/>
+<text x="614" y="503" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">RNA 引物</text>
+<path d="M649 220L649 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M662 220L662 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M675 220L675 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M688 220L688 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M701 220L701 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M714 220L714 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M727 220L727 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M740 220L740 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M753 220L753 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M766 220L766 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M779 220L779 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M792 220L792 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M805 220L805 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M818 220L818 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M831 220L831 252" stroke="#dce6ec" stroke-width="2.4" fill="none"/>
+<path d="M76 80.624L638 220.0H842" stroke="#186599" stroke-width="4" fill="none"/>
+<text x="64" y="86.624" fill="#186599" font-size="22" font-weight="400" text-anchor="end">3′</text>
+<text x="856" y="226" fill="#186599" font-size="22" font-weight="400" text-anchor="start">5′</text>
+<path d="M98 89.08L98 109.08" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M109 91.808L109 111.808" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M120 94.536L120 114.536" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M131 97.264L131 117.264" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M142 99.992L142 119.992" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M153 102.72L153 122.72" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M164 105.448L164 125.448" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M175 108.176L175 128.176" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M186 110.904L186 130.904" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M197 113.632L197 133.632" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M208 116.36L208 136.36" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M219 119.088L219 139.088" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M230 121.816L230 141.816" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M241 124.544L241 144.544" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M252 127.272L252 147.272" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M263 130L263 150" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M274 132.728L274 152.728" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M285 135.456L285 155.456" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M296 138.184L296 158.184" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M307 140.912L307 160.912" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M318 143.64L318 163.64" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M329 146.368L329 166.368" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M340 149.096L340 169.096" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M351 151.824L351 171.824" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M362 154.552L362 174.552" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M373 157.28L373 177.28" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M384 160.008L384 180.008" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M395 162.736L395 182.736" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M406 165.464L406 185.464" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M417 168.192L417 188.192" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M428 170.92L428 190.92" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M439 173.648L439 193.648" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M450 176.376L450 196.376" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M461 179.104L461 199.104" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M472 181.832L472 201.832" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M483 184.56L483 204.56" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M494 187.288L494 207.288" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M505 190.016L505 210.016" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M516 192.744L516 212.744" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M527 195.472L527 215.472" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M90 110.096L543 222.44" stroke="#a43f3e" stroke-width="4.8" fill="none" marker-end="url(#aa43f3e)"/>
+<text x="83" y="137.096" fill="#a43f3e" font-size="21" font-weight="400" text-anchor="end">5′</text>
+<text x="557" y="224.44" fill="#a43f3e" font-size="21" font-weight="400" text-anchor="start">3′</text>
+<path d="M76 391.376L638 252.0H842" stroke="#186599" stroke-width="4" fill="none"/>
+<text x="64" y="397.376" fill="#186599" font-size="22" font-weight="400" text-anchor="end">5′</text>
+<text x="856" y="258" fill="#186599" font-size="22" font-weight="400" text-anchor="start">3′</text>
+<path d="M95 383.664L95 363.664" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M106 380.936L106 360.936" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M117 378.208L117 358.208" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M128 375.48L128 355.48" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M139 372.752L139 352.752" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M150 370.024L150 350.024" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M161 367.296L161 347.296" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M172 364.568L172 344.568" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M183 361.84L183 341.84" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M170 342.064L87 362.648" stroke="#a43f3e" stroke-width="4.8" fill="none" marker-end="url(#aa43f3e)"/>
+<path d="M194 336.112L170 342.064" stroke="#a9611e" stroke-width="4.8" fill="none"/>
+<text x="80" y="347.648" fill="#a43f3e" font-size="21" font-weight="400" text-anchor="end">3′</text>
+<text x="197" y="341.112" fill="#a9611e" font-size="21" font-weight="400" text-anchor="start">5′</text>
+<path d="M258 343.24L258 323.24" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M269 340.512L269 320.512" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M280 337.784L280 317.784" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M291 335.056L291 315.056" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M302 332.328L302 312.328" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M313 329.6L313 309.6" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M324 326.872L324 306.872" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M335 324.144L335 304.144" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M346 321.416L346 301.416" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M333 301.64L250 322.224" stroke="#a43f3e" stroke-width="4.8" fill="none" marker-end="url(#aa43f3e)"/>
+<path d="M357 295.688L333 301.64" stroke="#a9611e" stroke-width="4.8" fill="none"/>
+<text x="243" y="307.224" fill="#a43f3e" font-size="21" font-weight="400" text-anchor="end">3′</text>
+<text x="360" y="300.688" fill="#a9611e" font-size="21" font-weight="400" text-anchor="start">5′</text>
+<path d="M421 302.816L421 282.816" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M432 300.088L432 280.088" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M443 297.36L443 277.36" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M454 294.632L454 274.632" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M465 291.904L465 271.904" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M476 289.176L476 269.176" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M487 286.448L487 266.448" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M498 283.72L498 263.72" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M509 280.992L509 260.992" stroke="#dce6ec" stroke-width="2" fill="none"/>
+<path d="M496 261.216L413 281.8" stroke="#a43f3e" stroke-width="4.8" fill="none" marker-end="url(#aa43f3e)"/>
+<path d="M520 255.264L496 261.216" stroke="#a9611e" stroke-width="4.8" fill="none"/>
+<text x="406" y="266.8" fill="#a43f3e" font-size="21" font-weight="400" text-anchor="end">3′</text>
+<text x="523" y="260.264" fill="#a9611e" font-size="21" font-weight="400" text-anchor="start">5′</text>
+<text x="282" y="53" fill="#a43f3e" font-size="21" font-weight="400" text-anchor="middle">前导链连续合成</text>
+<path d="M281 67L242 147.8" stroke="#527087" stroke-width="1.5" fill="none"/>
+<ellipse cx="242" cy="147.792" rx="3.5" ry="3.5" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="723" y="308" fill="#147463" font-size="19" font-weight="400" text-anchor="middle">解旋酶</text>
+<path d="M704 282L644 247" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M624 210L649 218L659 241L642 261L615 259L604 237Z" stroke="#147463" stroke-width="2" fill="#bee0ce"/>
+<ellipse cx="631" cy="236" rx="10" ry="10" fill="#fff" stroke="#147463" stroke-width="1.5"/>
+<text x="243" y="440" fill="#a43f3e" font-size="21" font-weight="400" text-anchor="middle">后随链分段合成</text>
+<text x="683" y="393" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">一个冈崎片段</text>
+<path d="M678 368V352L466 269" stroke="#527087" stroke-width="1.5" fill="none"/>
+<ellipse cx="466" cy="268.656" rx="3.5" ry="3.5" fill="#20354a" stroke="white" stroke-width="1"/>
+<path d="M77 465L841 465" stroke="#dce6ec" stroke-width="1.55" fill="none"/>
+</g>
+</svg>

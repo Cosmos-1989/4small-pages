@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 407" role="img" aria-labelledby="t d"><title id="t">几条参考序列及其共享路径</title><desc id="d">三条序列共同具有首尾两个区段，中部存在不同走向。路径图合并相同区段并保留不同分支。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="51" y="66" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">序列一</text>
+<rect x="170" y="41" width="97" height="40" rx="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="218" y="67" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">甲</text>
+<rect x="273" y="41" width="97" height="40" rx="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="321" y="67" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">乙</text>
+<rect x="376" y="41" width="97" height="40" rx="6" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="424" y="67" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">丙</text>
+<rect x="479" y="41" width="97" height="40" rx="6" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="527" y="67" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">丁</text>
+<rect x="582" y="41" width="97" height="40" rx="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="630" y="67" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">戊</text>
+<rect x="685" y="41" width="97" height="40" rx="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="733" y="67" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">己</text>
+<text x="51" y="142" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">序列二</text>
+<rect x="170" y="117" width="97" height="40" rx="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="218" y="143" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">甲</text>
+<rect x="273" y="117" width="97" height="40" rx="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="321" y="143" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">乙</text>
+<rect x="376" y="117" width="97" height="40" rx="6" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="424" y="143" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">丙</text>
+<rect x="479" y="117" width="97" height="40" rx="6" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="527" y="143" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">庚</text>
+<rect x="582" y="117" width="97" height="40" rx="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="630" y="143" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">戊</text>
+<rect x="685" y="117" width="97" height="40" rx="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="733" y="143" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">己</text>
+<text x="51" y="218" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">序列三</text>
+<rect x="170" y="193" width="97" height="40" rx="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="218" y="219" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">甲</text>
+<rect x="273" y="193" width="97" height="40" rx="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="321" y="219" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">乙</text>
+<rect x="376" y="193" width="97" height="40" rx="6" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="424" y="219" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">辛</text>
+<rect x="479" y="193" width="97" height="40" rx="6" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="527" y="219" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">壬</text>
+<rect x="582" y="193" width="97" height="40" rx="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="630" y="219" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">戊</text>
+<rect x="685" y="193" width="97" height="40" rx="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="733" y="219" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">己</text>
+<rect x="182" y="302" width="72" height="42" rx="7" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="218" y="331" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">甲</text>
+<rect x="285" y="302" width="72" height="42" rx="7" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="321" y="331" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">乙</text>
+<rect x="594" y="302" width="72" height="42" rx="7" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="630" y="331" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">戊</text>
+<rect x="697" y="302" width="72" height="42" rx="7" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="733" y="331" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">己</text>
+<text x="51" y="332" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">路径图</text>
+<rect x="389" y="252" width="70" height="40" rx="6" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="424" y="279" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">丙</text>
+<path d="M357 321L385 272" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<rect x="492" y="252" width="70" height="40" rx="6" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="527" y="279" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">丁</text>
+<path d="M459 272L490 272" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<path d="M562 272L590 321" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<rect x="492" y="301" width="70" height="40" rx="6" fill="#735188" stroke="none" stroke-width="1"/>
+<text x="527" y="328" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">庚</text>
+<path d="M459 272L490 321" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<path d="M562 321L590 321" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<rect x="389" y="350" width="70" height="40" rx="6" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="424" y="377" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">辛</text>
+<path d="M357 321L385 370" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<rect x="492" y="350" width="70" height="40" rx="6" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="527" y="377" fill="#fff" font-size="21" font-weight="400" text-anchor="middle">壬</text>
+<path d="M459 370L490 370" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<path d="M562 370L590 321" stroke="#527087" stroke-width="1.8" fill="none" marker-end="url(#a527087)"/>
+<path d="M254 323L285 323" stroke="#20354a" stroke-width="1.7" fill="none" marker-end="url(#a20354a)"/>
+<path d="M666 323L695 323" stroke="#20354a" stroke-width="1.7" fill="none" marker-end="url(#a20354a)"/>
+</g>
+</svg>

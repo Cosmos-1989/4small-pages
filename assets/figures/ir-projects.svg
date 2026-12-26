@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 430" role="img" aria-labelledby="t d"><title id="t">项目进度与当地就业调查</title><desc id="d">假设三个调查时点。两地项目先后开工，为估计施工期间和建成后的就业变化提供比较。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="246" y="47" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">第一次调查</text>
+<path d="M246 70L246 339" stroke="#dce6ec" stroke-width="1.6" fill="none" stroke-dasharray="5,5"/>
+<text x="480" y="47" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">第二次调查</text>
+<path d="M480 70L480 339" stroke="#dce6ec" stroke-width="1.6" fill="none" stroke-dasharray="5,5"/>
+<text x="714" y="47" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">第三次调查</text>
+<path d="M714 70L714 339" stroke="#dce6ec" stroke-width="1.6" fill="none" stroke-dasharray="5,5"/>
+<text x="22" y="153" fill="#527087" font-size="20" font-weight="400" text-anchor="start">甲地区</text>
+<path d="M142 146L788 146" stroke="#527087" stroke-width="2.2" fill="none" marker-end="url(#a527087)"/>
+<ellipse cx="246" cy="146" rx="9" ry="9" fill="#527087" stroke="white" stroke-width="1.7"/>
+<text x="246" y="125" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">建设以前</text>
+<ellipse cx="480" cy="146" rx="9" ry="9" fill="#147463" stroke="white" stroke-width="1.7"/>
+<text x="480" y="125" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">开工后</text>
+<ellipse cx="714" cy="146" rx="9" ry="9" fill="#186599" stroke="white" stroke-width="1.7"/>
+<text x="714" y="125" fill="#186599" font-size="20" font-weight="400" text-anchor="middle">建成后</text>
+<path d="M355 120L355 173" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<text x="355" y="198" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">开工</text>
+<path d="M589 120L589 173" stroke="#186599" stroke-width="2.6" fill="none"/>
+<text x="589" y="198" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">竣工</text>
+<text x="22" y="277" fill="#527087" font-size="20" font-weight="400" text-anchor="start">乙地区</text>
+<path d="M142 270L788 270" stroke="#527087" stroke-width="2.2" fill="none" marker-end="url(#a527087)"/>
+<ellipse cx="246" cy="270" rx="9" ry="9" fill="#527087" stroke="white" stroke-width="1.7"/>
+<text x="246" y="249" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">待开工</text>
+<ellipse cx="480" cy="270" rx="9" ry="9" fill="#527087" stroke="white" stroke-width="1.7"/>
+<text x="480" y="249" fill="#527087" font-size="20" font-weight="400" text-anchor="middle">尚未开工</text>
+<ellipse cx="714" cy="270" rx="9" ry="9" fill="#147463" stroke="white" stroke-width="1.7"/>
+<text x="714" y="249" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">开工后</text>
+<path d="M589 244L589 297" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<text x="589" y="322" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">开工</text>
+<path d="M25 351L809 351" stroke="#527087" stroke-width="1.1" fill="none"/>
+<text x="25" y="394" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">第二次调查时，甲地区项目已开工，乙地区项目尚未开工。</text>
+</g>
+</svg>

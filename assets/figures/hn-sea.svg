@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">近海调查断面及其测站</title><desc id="d">三处测站所处海域深度不同，各站取若干深度的观测值，可以建立海温、海水盐度的垂向剖面。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="182" y="127" width="619" height="278" rx="0" fill="#dff0f7" stroke="none" stroke-width="1"/>
+<path d="M36 80 Q136 71 210 151T339 211C423 211 482 258 543 294S698 351 801 372V405H36Z" stroke="#94764f" stroke-width="2" fill="#e5d4b6"/>
+<path d="M36 80 Q136 71 210 151T339 211C423 211 482 258 543 294S698 351 801 372" stroke="none" stroke-width="0" fill="none"/>
+<path d="M187 127L799 127" stroke="#186599" stroke-width="2.3" fill="none"/>
+<path d="M385 151L701 151" stroke="#186599" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+<path d="M385 132V214M545 132V294M701 132V350" stroke="#147463" stroke-width="1.4" fill="none" stroke-dasharray="4 6"/>
+<ellipse cx="385" cy="151" rx="6.2" ry="6.2" fill="#147463" stroke="#fff" stroke-width="1.6"/>
+<ellipse cx="385" cy="197" rx="6.2" ry="6.2" fill="#147463" stroke="#fff" stroke-width="1.6"/>
+<text x="385" y="111" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">测站甲</text>
+<ellipse cx="545" cy="151" rx="6.2" ry="6.2" fill="#147463" stroke="#fff" stroke-width="1.6"/>
+<ellipse cx="545" cy="197" rx="6.2" ry="6.2" fill="#147463" stroke="#fff" stroke-width="1.6"/>
+<ellipse cx="545" cy="243" rx="6.2" ry="6.2" fill="#147463" stroke="#fff" stroke-width="1.6"/>
+<text x="545" y="111" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">测站乙</text>
+<ellipse cx="701" cy="151" rx="6.2" ry="6.2" fill="#147463" stroke="#fff" stroke-width="1.6"/>
+<ellipse cx="701" cy="197" rx="6.2" ry="6.2" fill="#147463" stroke="#fff" stroke-width="1.6"/>
+<ellipse cx="701" cy="243" rx="6.2" ry="6.2" fill="#147463" stroke="#fff" stroke-width="1.6"/>
+<ellipse cx="701" cy="289" rx="6.2" ry="6.2" fill="#147463" stroke="#fff" stroke-width="1.6"/>
+<ellipse cx="701" cy="335" rx="6.2" ry="6.2" fill="#147463" stroke="#fff" stroke-width="1.6"/>
+<text x="701" y="111" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">测站丙</text>
+<text x="554" y="46" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">站位和采样深度（示意）</text>
+<text x="256" y="303.14" fill="#20354a" font-size="21" font-weight="400" text-anchor="end">海底地形</text>
+<path d="M266 296H318L428 230" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="428" cy="230" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="142" y="128" fill="#614f35" font-size="20" font-weight="400" text-anchor="middle">陆地</text>
+<text x="320" y="362" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">水深、温度和盐度的记录可供比较</text>
+</g>
+</svg>

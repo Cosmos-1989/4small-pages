@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 365" role="img" aria-labelledby="t d"><title id="t">人数与人次的区别</title><desc id="d">甲三次、乙一次、丙四次、丁未使用。参保四人、享受待遇三人、发生八人次。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="24" y="34" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">同一人可以使用多项服务</text>
+<text x="529" y="80" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">四名参保人一年中的部分服务记录</text>
+<text x="83" y="114" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">甲</text>
+<path d="M138 108L663 108" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<ellipse cx="207" cy="108" rx="11" ry="11" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="326" y="98" width="20" height="20" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="455" y="98" width="20" height="20" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="729" y="114" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">3次</text>
+<text x="83" y="163" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">乙</text>
+<path d="M138 157L663 157" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<ellipse cx="207" cy="157" rx="11" ry="11" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="729" y="163" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">1次</text>
+<text x="83" y="212" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">丙</text>
+<path d="M138 206L663 206" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<ellipse cx="207" cy="206" rx="11" ry="11" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="326" y="196" width="20" height="20" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="465" cy="206" rx="11" ry="11" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="584" y="196" width="20" height="20" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="729" y="212" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">4次</text>
+<text x="83" y="261" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">丁</text>
+<path d="M138 255L663 255" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="729" y="261" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">0次</text>
+<ellipse cx="80" cy="318" rx="9" ry="9" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="99" y="324" fill="#147463" font-size="17" font-weight="400" text-anchor="start">门诊</text>
+<rect x="184" y="309" width="18" height="18" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="214" y="324" fill="#186599" font-size="17" font-weight="400" text-anchor="start">药店</text>
+<text x="363" y="325" fill="#20354a" font-size="17" font-weight="400" text-anchor="start">4人参保，其中3人使用过服务，共8人次。</text>
+</g>
+</svg>

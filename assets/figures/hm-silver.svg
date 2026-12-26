@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">换取一两银所需售粮量（石）与粮价（两银／石）</title><desc id="d">赋银一定，粮价下跌时，农户为完税需售出更多的粮食。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">换取一两银所需售粮量（石）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">粮价（两银／石）</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 294.75L780 294.75" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 294.75L92 294.75" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="301.75" fill="#527087" font-size="18" font-weight="400" text-anchor="end">1</text>
+<path d="M92 225.5L780 225.5" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 225.5L92 225.5" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="232.5" fill="#527087" font-size="18" font-weight="400" text-anchor="end">2</text>
+<path d="M92 156.25L780 156.25" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 156.25L92 156.25" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="163.25" fill="#527087" font-size="18" font-weight="400" text-anchor="end">3</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">4</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0.25</text>
+<path d="M190.29 364L190.29 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="190.29" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0.50</text>
+<path d="M288.57 364L288.57 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="288.57" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0.75</text>
+<path d="M386.86 364L386.86 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="386.86" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1.00</text>
+<path d="M485.14 364L485.14 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="485.14" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1.25</text>
+<path d="M583.43 364L583.43 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="583.43" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1.50</text>
+<path d="M681.71 364L681.71 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="681.71" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1.75</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2.00</text>
+<ellipse cx="190.29" cy="225.5" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="386.86" cy="294.75" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="780" cy="329.38" rx="6.4" ry="6.4" fill="#186599" stroke="#fff" stroke-width="1.7"/>
+<path d="M92.0 87.0L98.88 105.12L105.76 121.02L112.64 135.07L119.52 147.59L126.4 158.81L133.28 168.93L140.16 178.09L147.04 186.44L153.92 194.06L160.8 201.06L167.68 207.5L174.56 213.46L181.44 218.97L188.32 224.1L195.2 228.88L202.08 233.34L208.96 237.52L215.84 241.43L222.72 245.12L229.6 248.58L236.48 251.85L243.36 254.94L250.24 257.87L257.12 260.64L264.0 263.27L270.88 265.77L277.76 268.15L284.64 270.42L291.52 272.58L298.4 274.65L305.28 276.62L312.16 278.51L319.04 280.31L325.92 282.05L332.8 283.71L339.68 285.31L346.56 286.84L353.44 288.32L360.32 289.74L367.2 291.11L374.08 292.42L380.96 293.7L387.84 294.92L394.72 296.11L401.6 297.25L408.48 298.36L415.36 299.43L422.24 300.47L429.12 301.47L436.0 302.44L442.88 303.39L449.76 304.3L456.64 305.19L463.52 306.05L470.4 306.89L477.28 307.7L484.16 308.49L491.04 309.26L497.92 310.0L504.8 310.73L511.68 311.44L518.56 312.13L525.44 312.8L532.32 313.45L539.2 314.09L546.08 314.71L552.96 315.32L559.84 315.91L566.72 316.49L573.6 317.05L580.48 317.6L587.36 318.14L594.24 318.66L601.12 319.18L608.0 319.68L614.88 320.17L621.76 320.65L628.64 321.12L635.52 321.58L642.4 322.03L649.28 322.47L656.16 322.9L663.04 323.32L669.92 323.74L676.8 324.14L683.68 324.54L690.56 324.93L697.44 325.31L704.32 325.69L711.2 326.05L718.08 326.42L724.96 326.77L731.84 327.12L738.72 327.46L745.6 327.79L752.48 328.12L759.36 328.44L766.24 328.76L773.12 329.07L780.0 329.38" stroke="#147463" stroke-width="3" fill="none"/>
+<text x="257.12" y="220.65" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">0.5 两，2 石</text>
+<text x="445.83" y="286.44" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">1 两，1 石</text>
+<text x="724.96" y="309.99" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">2 两，半石</text>
+</g>
+</svg>

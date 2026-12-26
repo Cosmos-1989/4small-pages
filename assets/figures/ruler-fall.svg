@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 418" role="img" aria-labelledby="t d"><title id="t">从尺子下落的距离估计用时</title><desc id="d">从静止开始自由下落，在相同重力加速度下，落距与所用时间的平方成正比。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="41" y="33" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">用时 / 毫秒</text>
+<path d="M75 349L615 349" stroke="#dce6ec" stroke-width="1.2" fill="none"/>
+<text x="59" y="356" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M75 293L615 293" stroke="#dce6ec" stroke-width="1.2" fill="none"/>
+<text x="59" y="300" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">50</text>
+<path d="M75 237L615 237" stroke="#dce6ec" stroke-width="1.2" fill="none"/>
+<text x="59" y="244" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">100</text>
+<path d="M75 181L615 181" stroke="#dce6ec" stroke-width="1.2" fill="none"/>
+<text x="59" y="188" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">150</text>
+<path d="M75 125L615 125" stroke="#dce6ec" stroke-width="1.2" fill="none"/>
+<text x="59" y="132" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">200</text>
+<path d="M75 69L615 69" stroke="#dce6ec" stroke-width="1.2" fill="none"/>
+<text x="59" y="76" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">250</text>
+<path d="M75 349L75 354" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="75" y="373" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M165 349L165 354" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="165" y="373" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">5</text>
+<path d="M255 349L255 354" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="255" y="373" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<path d="M345 349L345 354" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="345" y="373" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">15</text>
+<path d="M435 349L435 354" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="435" y="373" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">20</text>
+<path d="M525 349L525 354" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="525" y="373" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">25</text>
+<path d="M615 349L615 354" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="615" y="373" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">30</text>
+<path d="M75 55V349H615" stroke="#20354a" stroke-width="1.7" fill="none"/>
+<text x="346" y="405" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">落距 / 厘米</text>
+<path d="M75.000 349.000L75.009 347.880L75.035 346.760L75.079 345.640L75.141 344.520L75.221 343.400L75.318 342.280L75.432 341.160L75.564 340.040L75.714 338.920L75.882 337.800L76.067 336.680L76.270 335.560L76.491 334.440L76.729 333.320L76.984 332.200L77.258 331.080L77.549 329.960L77.858 328.840L78.184 327.720L78.528 326.600L78.890 325.480L79.269 324.360L79.666 323.240L80.080 322.120L80.513 321.000L80.962 319.880L81.430 318.760L81.915 317.640L82.418 316.520L82.938 315.400L83.476 314.280L84.032 313.160L84.605 312.040L85.196 310.920L85.805 309.800L86.431 308.680L87.075 307.560L87.736 306.440L88.415 305.320L89.112 304.200L89.826 303.080L90.558 301.960L91.308 300.840L92.076 299.720L92.861 298.600L93.663 297.480L94.483 296.360L95.321 295.240L96.177 294.120L97.050 293.000L97.941 291.880L98.849 290.760L99.775 289.640L100.719 288.520L101.680 287.400L102.660 286.280L103.656 285.160L104.670 284.040L105.702 282.920L106.752 281.800L107.819 280.680L108.904 279.560L110.007 278.440L111.127 277.320L112.264 276.200L113.420 275.080L114.593 273.960L115.784 272.840L116.992 271.720L118.218 270.600L119.462 269.480L120.723 268.360L122.002 267.240L123.298 266.120L124.613 265.000L125.944 263.880L127.294 262.760L128.661 261.640L130.046 260.520L131.448 259.400L132.868 258.280L134.306 257.160L135.761 256.040L137.234 254.920L138.725 253.800L140.233 252.680L141.759 251.560L143.302 250.440L144.863 249.320L146.442 248.200L148.038 247.080L149.652 245.960L151.284 244.840L152.934 243.720L154.601 242.600L156.285 241.480L157.987 240.360L159.707 239.240L161.445 238.120L163.200 237.000L164.973 235.880L166.763 234.760L168.571 233.640L170.397 232.520L172.240 231.400L174.102 230.280L175.980 229.160L177.876 228.040L179.790 226.920L181.722 225.800L183.671 224.680L185.638 223.560L187.623 222.440L189.625 221.320L191.644 220.200L193.682 219.080L195.737 217.960L197.810 216.840L199.900 215.720L202.008 214.600L204.134 213.480L206.277 212.360L208.438 211.240L210.616 210.120L212.812 209.000L215.026 207.880L217.258 206.760L219.507 205.640L221.774 204.520L224.058 203.400L226.360 202.280L228.680 201.160L231.017 200.040L233.372 198.920L235.744 197.800L238.135 196.680L240.543 195.560L242.968 194.440L245.411 193.320L247.872 192.200L250.350 191.080L252.846 189.960L255.360 188.840L257.892 187.720L260.440 186.600L263.007 185.480L265.591 184.360L268.193 183.240L270.813 182.120L273.450 181.000L276.105 179.880L278.777 178.760L281.467 177.640L284.175 176.520L286.900 175.400L289.644 174.280L292.404 173.160L295.182 172.040L297.978 170.920L300.792 169.800L303.623 168.680L306.472 167.560L309.339 166.440L312.223 165.320L315.125 164.200L318.044 163.080L320.981 161.960L323.936 160.840L326.908 159.720L329.898 158.600L332.906 157.480L335.931 156.360L338.974 155.240L342.034 154.120L345.113 153.000L348.208 151.880L351.322 150.760L354.453 149.640L357.602 148.520L360.768 147.400L363.952 146.280L367.154 145.160L370.373 144.040L373.610 142.920L376.865 141.800L380.137 140.680L383.427 139.560L386.734 138.440L390.059 137.320L393.402 136.200L396.762 135.080L400.140 133.960L403.536 132.840L406.950 131.720L410.380 130.600L413.829 129.480L417.295 128.360L420.779 127.240L424.281 126.120L427.800 125.000L431.337 123.880L434.891 122.760L438.463 121.640L442.053 120.520L445.661 119.400L449.286 118.280L452.928 117.160L456.588 116.040L460.266 114.920L463.962 113.800L467.675 112.680L471.406 111.560L475.155 110.440L478.921 109.320L482.704 108.200L486.506 107.080L490.325 105.960L494.162 104.840L498.016 103.720L501.888 102.600L505.778 101.480L509.685 100.360L513.610 99.240L517.552 98.120L521.513 97.000L525.490 95.880L529.486 94.760L533.499 93.640L537.530 92.520L541.578 91.400L545.644 90.280L549.728 89.160L553.829 88.040L557.948 86.920L562.084 85.800L566.239 84.680L570.411 83.560L574.600 82.440L578.807 81.320L583.032 80.200L587.274 79.080L591.534 77.960L595.812 76.840L600.108 75.720L604.420 74.600L608.751 73.480L613.099 72.360L615 71.87187078897966" stroke="#186599" stroke-width="3.3" fill="none"/>
+<text x="683" y="72" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">厘米</text>
+<text x="806" y="72" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">毫秒</text>
+<path d="M647 88L851 88" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M120 349L120 269" stroke="#147463" stroke-width="1.5" fill="none" stroke-dasharray="4 5"/>
+<ellipse cx="120" cy="269" rx="6.3" ry="6.3" fill="#147463" stroke="#fff" stroke-width="1"/>
+<text x="683" y="125" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">2.5</text>
+<text x="806" y="125" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">71</text>
+<path d="M647 139L851 139" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M165 349L165 235.863" stroke="#147463" stroke-width="1.5" fill="none" stroke-dasharray="4 5"/>
+<ellipse cx="165" cy="235.863" rx="6.3" ry="6.3" fill="#147463" stroke="#fff" stroke-width="1"/>
+<text x="683" y="178" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">5</text>
+<text x="806" y="178" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">101</text>
+<path d="M647 192L851 192" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M255 349L255 189" stroke="#147463" stroke-width="1.5" fill="none" stroke-dasharray="4 5"/>
+<ellipse cx="255" cy="189" rx="6.3" ry="6.3" fill="#147463" stroke="#fff" stroke-width="1"/>
+<text x="683" y="231" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">10</text>
+<text x="806" y="231" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">143</text>
+<path d="M647 245L851 245" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M435 349L435 122.726" stroke="#147463" stroke-width="1.5" fill="none" stroke-dasharray="4 5"/>
+<ellipse cx="435" cy="122.726" rx="6.3" ry="6.3" fill="#147463" stroke="#fff" stroke-width="1"/>
+<text x="683" y="284" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">20</text>
+<text x="806" y="284" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">202</text>
+<path d="M647 298L851 298" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M615 349L615 71.8719" stroke="#147463" stroke-width="1.5" fill="none" stroke-dasharray="4 5"/>
+<ellipse cx="615" cy="71.8719" rx="6.3" ry="6.3" fill="#147463" stroke="#fff" stroke-width="1"/>
+<text x="683" y="337" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">30</text>
+<text x="806" y="337" fill="#147463" font-size="21" font-weight="400" text-anchor="middle">247</text>
+<path d="M647 351L851 351" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+</g>
+</svg>

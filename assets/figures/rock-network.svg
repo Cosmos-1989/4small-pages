@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 419" role="img" aria-labelledby="t d"><title id="t">岩石转化的三条例示路径</title><desc id="d">已有岩石受到不同过程作用，可成为碎屑沉积岩、变质岩，也可熔融成岩浆并在冷却固结后成为岩浆岩。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="438" y="40" fill="#20354a" font-size="23" font-weight="600" text-anchor="middle">同一块原岩在不同地质条件下的可能去向</text>
+<rect x="27" y="151" width="156" height="110" rx="6" fill="#ecf3f6" stroke="none" stroke-width="1"/>
+<text x="105" y="198" fill="#20354a" font-size="24" font-weight="600" text-anchor="middle">已有岩石</text>
+<text x="105" y="230" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">三类均可</text>
+<path d="M183 206H213V104H243" stroke="#a9611e" stroke-width="2.3" fill="none" marker-end="url(#aa9611e)"/>
+<text x="379" y="87" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">出露、风化、搬运和沉积</text>
+<text x="376" y="123" fill="#a9611e" font-size="22" font-weight="600" text-anchor="middle">碎屑沉积物</text>
+<path d="M497 117L659 117" stroke="#a9611e" stroke-width="2" fill="none" marker-end="url(#aa9611e)"/>
+<text x="578" y="96" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">压实、胶结等</text>
+<rect x="674" y="77" width="160" height="73" rx="6" fill="#f2dedc" stroke="none" stroke-width="1"/>
+<text x="754" y="121" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">碎屑沉积岩</text>
+<path d="M183 206H213V209H243" stroke="#147463" stroke-width="2.3" fill="none" marker-end="url(#a147463)"/>
+<text x="379" y="192" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">温度、压力或流体条件改变</text>
+<text x="376" y="228" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">固态矿物反应</text>
+<path d="M497 222L659 222" stroke="#147463" stroke-width="2" fill="none" marker-end="url(#a147463)"/>
+<text x="578" y="201" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">重结晶等</text>
+<rect x="674" y="182" width="160" height="73" rx="6" fill="#d7eeeb" stroke="none" stroke-width="1"/>
+<text x="754" y="226" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">变质岩</text>
+<path d="M183 206H213V314H243" stroke="#735188" stroke-width="2.3" fill="none" marker-end="url(#a735188)"/>
+<text x="379" y="297" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">温压或含水条件适于熔融</text>
+<text x="376" y="333" fill="#735188" font-size="22" font-weight="600" text-anchor="middle">岩浆</text>
+<path d="M497 327L659 327" stroke="#735188" stroke-width="2" fill="none" marker-end="url(#a735188)"/>
+<text x="578" y="306" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">冷却固结</text>
+<rect x="674" y="287" width="160" height="73" rx="6" fill="#e5e2f1" stroke="none" stroke-width="1"/>
+<text x="754" y="331" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">岩浆岩</text>
+<text x="434" y="389" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">产物可以再次经历其中任一路径。图中省略化学沉淀和生物成岩等途径。</text>
+</g>
+</svg>

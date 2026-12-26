@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">每户实际年收入（千元）与家庭编号</title><desc id="d">假设四户人口相等，两年实际收入均增加，最高与最低收入的绝对差额也增大。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">每户实际年收入（千元）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">家庭编号</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 294.75L780 294.75" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 294.75L92 294.75" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="301.75" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20</text>
+<path d="M92 225.5L780 225.5" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 225.5L92 225.5" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="232.5" fill="#527087" font-size="18" font-weight="400" text-anchor="end">40</text>
+<path d="M92 156.25L780 156.25" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 156.25L92 156.25" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="163.25" fill="#527087" font-size="18" font-weight="400" text-anchor="end">60</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">80</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M178 364L178 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="178" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">甲</text>
+<path d="M350 364L350 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="350" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">乙</text>
+<path d="M522 364L522 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="522" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">丙</text>
+<path d="M694 364L694 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="694" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">丁</text>
+<text x="785" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="end">第二年</text>
+<rect x="692" y="23" width="27" height="15" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<rect x="179.26" y="291.29" width="59.4" height="72.71" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="208.96" y="277.29" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">21</text>
+<rect x="351.26" y="284.36" width="59.4" height="79.64" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="380.96" y="270.36" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">23</text>
+<rect x="523.26" y="242.81" width="59.4" height="121.19" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="552.96" y="228.81" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">35</text>
+<rect x="695.26" y="100.85" width="59.4" height="263.15" rx="2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="724.96" y="86.85" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">76</text>
+<text x="664" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">第一年</text>
+<rect x="571" y="23" width="27" height="15" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="117.34" y="312.06" width="59.4" height="51.94" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="147.04" y="298.06" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">15</text>
+<rect x="289.34" y="301.68" width="59.4" height="62.32" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="319.04" y="287.68" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">18</text>
+<rect x="461.34" y="280.9" width="59.4" height="83.1" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="491.04" y="266.9" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">24</text>
+<rect x="633.34" y="225.5" width="59.4" height="138.5" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="663.04" y="211.5" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">40</text>
+</g>
+</svg>

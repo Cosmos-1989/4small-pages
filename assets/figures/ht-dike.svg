@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 390" role="img" aria-labelledby="t d"><title id="t">圩田的水位关系</title><desc id="d">圩堤围护低地，沟渠连接田块。在外水较高时，圩内不能靠重力沿沟自流排水。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="420" y="40" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">围堤与圩内沟渠的相对位置</text>
+<rect x="23" y="192" width="794" height="119" rx="0" fill="#e5cc9c" stroke="none" stroke-width="1"/>
+<rect x="23" y="153" width="794" height="41" rx="0" fill="#b4dcf1" stroke="none" stroke-width="1"/>
+<path d="M23 264 Q141 284 266 256T572 257T817 243V311H23Z" stroke="none" stroke-width="0" fill="#d3b988"/>
+<rect x="191" y="140" width="460" height="50" rx="0" fill="#fff" stroke="none" stroke-width="1"/>
+<path d="M88 205L148 105H195L237 187H602L645 105H692L752 205Z" stroke="none" stroke-width="0" fill="#e5cc9c"/>
+<path d="M88 205L148 105H195L237 187H602L645 105H692L752 205" stroke="#a9611e" stroke-width="2.2" fill="none"/>
+<path d="M236 187l14 48h25l15-48" stroke="#a9611e" stroke-width="1.6" fill="#acdbee"/>
+<path d="M236 187l6 19h40l6-19" stroke="none" stroke-width="0" fill="#ffffff"/>
+<path d="M242 206L282 206" stroke="#186599" stroke-width="1.6" fill="none"/>
+<path d="M390 187l14 48h25l15-48" stroke="#a9611e" stroke-width="1.6" fill="#acdbee"/>
+<path d="M390 187l6 19h40l6-19" stroke="none" stroke-width="0" fill="#ffffff"/>
+<path d="M396 206L436 206" stroke="#186599" stroke-width="1.6" fill="none"/>
+<path d="M544 187l14 48h25l15-48" stroke="#a9611e" stroke-width="1.6" fill="#acdbee"/>
+<path d="M544 187l6 19h40l6-19" stroke="none" stroke-width="0" fill="#ffffff"/>
+<path d="M550 206L590 206" stroke="#186599" stroke-width="1.6" fill="none"/>
+<path d="M293 186v-33 m0 17q-5-11-12-13 m12 19q6-12 13-13" stroke="#147463" stroke-width="1.9" fill="none"/>
+<path d="M322 186v-33 m0 17q-5-11-12-13 m12 19q6-12 13-13" stroke="#147463" stroke-width="1.9" fill="none"/>
+<path d="M351 186v-33 m0 17q-5-11-12-13 m12 19q6-12 13-13" stroke="#147463" stroke-width="1.9" fill="none"/>
+<path d="M380 186v-33 m0 17q-5-11-12-13 m12 19q6-12 13-13" stroke="#147463" stroke-width="1.9" fill="none"/>
+<path d="M450 186v-33 m0 17q-5-11-12-13 m12 19q6-12 13-13" stroke="#147463" stroke-width="1.9" fill="none"/>
+<path d="M479 186v-33 m0 17q-5-11-12-13 m12 19q6-12 13-13" stroke="#147463" stroke-width="1.9" fill="none"/>
+<path d="M508 186v-33 m0 17q-5-11-12-13 m12 19q6-12 13-13" stroke="#147463" stroke-width="1.9" fill="none"/>
+<path d="M537 186v-33 m0 17q-5-11-12-13 m12 19q6-12 13-13" stroke="#147463" stroke-width="1.9" fill="none"/>
+<text x="60" y="137" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">外水</text>
+<text x="780" y="137" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">外水</text>
+<text x="170" y="85" fill="#a9611e" font-size="21" font-weight="400" text-anchor="middle">圩堤</text>
+<text x="668" y="85" fill="#a9611e" font-size="21" font-weight="400" text-anchor="middle">圩堤</text>
+<text x="419" y="121" fill="#147463" font-size="20" font-weight="400" text-anchor="middle">圩内稻田</text>
+<text x="338" y="281.8" fill="#20354a" font-size="20" font-weight="400" text-anchor="end">排灌沟渠</text>
+<path d="M348 275H370L415 216" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="415" cy="216" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="420" y="358" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">外河水位高于田面时，排水需等待落潮、退水或借助提水设施。</text>
+</g>
+</svg>

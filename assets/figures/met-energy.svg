@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 440" role="img" aria-labelledby="t d"><title id="t">酶催化与反应自由能</title><desc id="d">催化途径的最高能垒降低，起点和终点的自由能不变。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M88 53V366H782" stroke="#20354a" stroke-width="2" fill="none" marker-end="url(#a20354a)"/>
+<text x="90" y="29" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">吉布斯自由能</text>
+<text x="445" y="413" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">反应坐标</text>
+<path d="M130 242H196C307 242 279 64 421 64S562 320 672 320H745" stroke="#a9611e" stroke-width="3" fill="none" stroke-dasharray="9 5"/>
+<path d="M130 242H196C297 242 310 156 421 156S565 320 672 320H745" stroke="#147463" stroke-width="3.4" fill="none"/>
+<path d="M210 64L419 64" stroke="#527087" stroke-width="1.25" fill="none" stroke-dasharray="6 6"/>
+<path d="M210 156L419 156" stroke="#527087" stroke-width="1.25" fill="none" stroke-dasharray="6 6"/>
+<path d="M210 242L419 242" stroke="#527087" stroke-width="1.25" fill="none" stroke-dasharray="6 6"/>
+<path d="M215 68L215 238" stroke="#a9611e" stroke-width="2" fill="none" marker-end="url(#aa9611e)" marker-start="url(#aa9611e)"/>
+<path d="M334 160L334 238" stroke="#147463" stroke-width="2" fill="none" marker-end="url(#a147463)" marker-start="url(#a147463)"/>
+<text x="147" y="278" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">反应物</text>
+<text x="704" y="348" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">产物</text>
+<text x="536" y="56" fill="#a9611e" font-size="21" font-weight="400" text-anchor="start">未催化途径</text>
+<text x="400" y="201" fill="#147463" font-size="21" font-weight="400" text-anchor="start">催化途径</text>
+<path d="M427 242L750 242" stroke="#527087" stroke-width="1.25" fill="none" stroke-dasharray="6 6"/>
+<path d="M708 248L708 313" stroke="#20354a" stroke-width="2" fill="none" marker-end="url(#a20354a)" marker-start="url(#a20354a)"/>
+<text x="684" y="286" fill="#20354a" font-size="19" font-weight="400" text-anchor="end">总变化</text>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 875 478" role="img" aria-labelledby="t d"><title id="t">陆地和海洋表层的部分碳交换</title><desc id="d">大气通过光合固定和呼吸释放与陆地植被交换碳，植物凋落的有机物经土壤归还大气。表层海洋双向交换二氧化碳。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="36" y="22" width="803" height="62" rx="4" fill="#eaf2fa" stroke="none" stroke-width="1"/>
+<text x="439" y="61" fill="#20354a" font-size="24" font-weight="600" text-anchor="middle">大气中的二氧化碳</text>
+<rect x="63" y="186" width="268" height="64" rx="5" fill="#d8ebdf" stroke="none" stroke-width="1"/>
+<text x="197" y="225.04" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">植被中的有机碳</text>
+<rect x="63" y="363" width="268" height="64" rx="5" fill="#f2e7d5" stroke="none" stroke-width="1"/>
+<text x="197" y="402.04" fill="#20354a" font-size="22" font-weight="600" text-anchor="middle">土壤中的有机碳</text>
+<rect x="516" y="363" width="324" height="64" rx="5" fill="#dceef5" stroke="none" stroke-width="1"/>
+<text x="678" y="402.04" fill="#186599" font-size="22" font-weight="600" text-anchor="middle">表层海水中的溶解无机碳</text>
+<path d="M96 92L96 179" stroke="#147463" stroke-width="2.5" fill="none" marker-end="url(#a147463)"/>
+<text x="112" y="145" fill="#147463" font-size="19" font-weight="400" text-anchor="start">光合作用</text>
+<path d="M267 179L267 92" stroke="#a9611e" stroke-width="2.5" fill="none" marker-end="url(#aa9611e)"/>
+<text x="281" y="145" fill="#a9611e" font-size="19" font-weight="400" text-anchor="start">植物呼吸</text>
+<path d="M197 258L197 356" stroke="#147463" stroke-width="2.5" fill="none" marker-end="url(#a147463)"/>
+<text x="215" y="315" fill="#147463" font-size="19" font-weight="400" text-anchor="start">枯落物输入</text>
+<path d="M338 397H423V92" stroke="#a9611e" stroke-width="2.5" fill="none" marker-end="url(#aa9611e)"/>
+<text x="411" y="273.365" fill="#a9611e" font-size="19" font-weight="400" text-anchor="end">微生物分解</text>
+<text x="411" y="298.635" fill="#a9611e" font-size="19" font-weight="400" text-anchor="end">与呼吸</text>
+<path d="M597 92L597 356" stroke="#186599" stroke-width="2.5" fill="none" marker-end="url(#a186599)"/>
+<text x="582" y="229" fill="#186599" font-size="19" font-weight="400" text-anchor="end">溶入</text>
+<path d="M752 356L752 92" stroke="#186599" stroke-width="2.5" fill="none" marker-end="url(#a186599)"/>
+<text x="768" y="229" fill="#186599" font-size="19" font-weight="400" text-anchor="start">逸出</text>
+</g>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 856 478" role="img" aria-labelledby="t d"><title id="t">叶绿体的包膜与内部膜系统</title><desc id="d">椭圆形双层包膜围成叶绿体。基质内数叠类囊体构成基粒，向外延伸的基质片层连接不同基粒。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="429" cy="232" rx="358" ry="176" fill="#f2fbfa" stroke="#266459" stroke-width="3"/>
+<ellipse cx="429" cy="232" rx="346" ry="164" fill="#f5f9ec" stroke="#407e66" stroke-width="3"/>
+<rect x="160" y="184" width="112" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="162.758" y="201" width="112" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="168.497" y="218" width="112" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="171.94" y="235" width="112" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="169.922" y="252" width="112" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="164.298" y="269" width="112" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="365" y="128" width="132" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="367.758" y="145" width="132" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="373.497" y="162" width="132" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="376.94" y="179" width="132" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="374.922" y="196" width="132" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="369.298" y="213" width="132" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="365.239" y="230" width="132" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="577" y="190" width="103" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="579.758" y="207" width="103" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="585.497" y="224" width="103" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="588.94" y="241" width="103" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="586.922" y="258" width="103" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="361" y="286" width="120" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="363.758" y="303" width="120" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="369.497" y="320" width="120" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<rect x="372.94" y="337" width="120" height="12" rx="6" fill="#bbdfec" stroke="#266459" stroke-width="3"/>
+<path d="M263 207C312.14 207 330.86 151 380 151" stroke="#266459" stroke-width="12" fill="none"/>
+<path d="M265 241C314.56 241 333.44 219 383 219" stroke="#266459" stroke-width="12" fill="none"/>
+<path d="M271 275C315.94 275 333.06 328 378 328" stroke="#266459" stroke-width="12" fill="none"/>
+<path d="M497 168C537.32 168 552.68 196 593 196" stroke="#266459" stroke-width="12" fill="none"/>
+<path d="M494 202C535.16 202 550.84 230 592 230" stroke="#266459" stroke-width="12" fill="none"/>
+<path d="M476 327C526.4 327 545.6 264 596 264" stroke="#266459" stroke-width="12" fill="none"/>
+<rect x="161.45" y="185.45" width="109.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="164.208" y="202.45" width="109.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="169.947" y="219.45" width="109.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="173.39" y="236.45" width="109.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="171.372" y="253.45" width="109.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="165.748" y="270.45" width="109.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="366.45" y="129.45" width="129.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="369.208" y="146.45" width="129.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="374.947" y="163.45" width="129.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="378.39" y="180.45" width="129.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="376.372" y="197.45" width="129.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="370.748" y="214.45" width="129.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="366.689" y="231.45" width="129.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="578.45" y="191.45" width="100.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="581.208" y="208.45" width="100.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="586.947" y="225.45" width="100.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="590.39" y="242.45" width="100.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="588.372" y="259.45" width="100.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="362.45" y="287.45" width="117.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="365.208" y="304.45" width="117.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="370.947" y="321.45" width="117.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<rect x="374.39" y="338.45" width="117.1" height="9.1" rx="4.55" fill="#bbdfec" stroke="none" stroke-width="1"/>
+<path d="M263 207C312.14 207 330.86 151 380 151" stroke="#bbdfec" stroke-width="7" fill="none"/>
+<path d="M265 241C314.56 241 333.44 219 383 219" stroke="#bbdfec" stroke-width="7" fill="none"/>
+<path d="M271 275C315.94 275 333.06 328 378 328" stroke="#bbdfec" stroke-width="7" fill="none"/>
+<path d="M497 168C537.32 168 552.68 196 593 196" stroke="#bbdfec" stroke-width="7" fill="none"/>
+<path d="M494 202C535.16 202 550.84 230 592 230" stroke="#bbdfec" stroke-width="7" fill="none"/>
+<path d="M476 327C526.4 327 545.6 264 596 264" stroke="#bbdfec" stroke-width="7" fill="none"/>
+<text x="121" y="51.82" fill="#20354a" font-size="23" font-weight="400" text-anchor="end">外膜</text>
+<path d="M131 44H185L242 82" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="242" cy="82" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="77" y="112.82" fill="#20354a" font-size="23" font-weight="400" text-anchor="end">内膜</text>
+<path d="M87 105H146L187 115" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="187" cy="115" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="673" y="52.82" fill="#20354a" font-size="23" font-weight="400" text-anchor="start">基质</text>
+<path d="M663 45H598L522 117" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="522" cy="117" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="702" y="371.82" fill="#20354a" font-size="23" font-weight="400" text-anchor="start">基质片层</text>
+<path d="M692 364H642L530 302" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="530" cy="302" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="134" y="379.82" fill="#20354a" font-size="23" font-weight="400" text-anchor="end">基粒</text>
+<path d="M144 372H186L202 266" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="202" cy="266" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+<text x="543" y="450.48" fill="#20354a" font-size="22" font-weight="400" text-anchor="start">类囊体腔</text>
+<path d="M533 443H508L434 326" stroke="#527087" stroke-width="1.45" fill="none"/>
+<ellipse cx="434" cy="326" rx="3.3" ry="3.3" fill="#20354a" stroke="white" stroke-width="1"/>
+</g>
+</svg>

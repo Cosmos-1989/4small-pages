@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 426" role="img" aria-labelledby="t d"><title id="t">治所和界址的证据精度</title><desc id="d">两城城址确定，只能确认边界大致经过某一带，不能把两城中点或现有河道当作精确界址。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker><clipPath id="area"><rect x="34" y="26" width="437" height="367" rx="6"/></clipPath></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="34" y="26" width="437" height="367" rx="6" fill="#f5f7ee" stroke="none" stroke-width="1"/>
+<path d="M41 72Q180 146 165 201T323 292T464 367" stroke="#65a7c8" stroke-width="8" fill="none"/>
+<path d="M41 72Q180 146 165 201T323 292T464 367" stroke="#c6e5f1" stroke-width="4" fill="none"/>
+<g clip-path="url(#area)">
+<path d="M145 30 Q282 97 290 198T430 390" stroke="#ecd9b7" stroke-width="61" fill="none" opacity="0.7" stroke-linecap="butt"/>
+<path d="M145 30 Q282 97 290 198T430 390" stroke="#a9611e" stroke-width="2" fill="none" stroke-dasharray="8 6"/>
+</g>
+<ellipse cx="119" cy="197" rx="7" ry="7" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="111" y="174" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">甲城</text>
+<ellipse cx="390" cy="163" rx="7" ry="7" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="390" y="137" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">乙城</text>
+<text x="117" y="319" fill="#186599" font-size="18" font-weight="400" text-anchor="middle">河流</text>
+<path d="M116 288L169 233" stroke="#186599" stroke-width="1.2" fill="none"/>
+<text x="653" y="76" fill="#20354a" font-size="21" font-weight="600" text-anchor="middle">史料的空间精度</text>
+<ellipse cx="519" cy="136" rx="7" ry="7" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="557" y="142" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">城址可定位</text>
+<rect x="497" y="196" width="45" height="21" rx="0" fill="#ecd9b7" stroke="none" stroke-width="1"/>
+<path d="M497 206L542 206" stroke="#a9611e" stroke-width="2" fill="none" stroke-dasharray="7 4"/>
+<text x="557" y="214" fill="#20354a" font-size="19" font-weight="400" text-anchor="start">界线大致经过的地带</text>
+<path d="M497 275L542 275" stroke="#186599" stroke-width="4" fill="none"/>
+<text x="557" y="283" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">当时的一段河道</text>
+<text x="645" y="357" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">虚线只是候选位置之一。</text>
+</g>
+</svg>

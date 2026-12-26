@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">相对于初始母体的数量比与经历的半衰期数</title><desc id="d">理想封闭体系中，母体每经一个半衰期减少一半，最终稳定子体以相同的原子数增加。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">相对于初始母体的数量比</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">经历的半衰期数</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 294.75L780 294.75" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 294.75L92 294.75" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="301.75" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.25</text>
+<path d="M92 225.5L780 225.5" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 225.5L92 225.5" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="232.5" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.50</text>
+<path d="M92 156.25L780 156.25" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 156.25L92 156.25" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="163.25" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0.75</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">1.00</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M92 364L92 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="92" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M264 364L264 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="264" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<path d="M436 364L436 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="436" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M608 364L608 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="608" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">3</text>
+<path d="M780 364L780 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="780" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<path d="M264 225.5L343.12 208.88" stroke="#a9611e" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<path d="M436 294.75L460.94 278.68" stroke="#a9611e" stroke-width="1.65" fill="none" stroke-dasharray="7 5"/>
+<ellipse cx="264" cy="225.5" rx="6.4" ry="6.4" fill="#a9611e" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="436" cy="294.75" rx="6.4" ry="6.4" fill="#a9611e" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="608" cy="329.38" rx="6.4" ry="6.4" fill="#a9611e" stroke="#fff" stroke-width="1.7"/>
+<ellipse cx="780" cy="346.69" rx="6.4" ry="6.4" fill="#a9611e" stroke="#fff" stroke-width="1.7"/>
+<text x="785" y="39" fill="#186599" font-size="18" font-weight="400" text-anchor="end">新生的稳定子体</text>
+<path d="M614 32L647 32" stroke="#186599" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<path d="M92.0 364.0L98.88 356.43L105.76 349.06L112.64 341.89L119.52 334.92L126.4 328.14L133.28 321.55L140.16 315.13L147.04 308.9L153.92 302.83L160.8 296.93L167.68 291.19L174.56 285.6L181.44 280.17L188.32 274.89L195.2 269.75L202.08 264.75L208.96 259.89L215.84 255.17L222.72 250.57L229.6 246.09L236.48 241.74L243.36 237.51L250.24 233.4L257.12 229.39L264.0 225.5L270.88 221.71L277.76 218.03L284.64 214.45L291.52 210.96L298.4 207.57L305.28 204.27L312.16 201.07L319.04 197.95L325.92 194.91L332.8 191.96L339.68 189.09L346.56 186.3L353.44 183.59L360.32 180.94L367.2 178.38L374.08 175.88L380.96 173.45L387.84 171.08L394.72 168.78L401.6 166.55L408.48 164.37L415.36 162.26L422.24 160.2L429.12 158.2L436.0 156.25L442.88 154.36L449.76 152.51L456.64 150.72L463.52 148.98L470.4 147.29L477.28 145.64L484.16 144.03L491.04 142.47L497.92 140.96L504.8 139.48L511.68 138.05L518.56 136.65L525.44 135.29L532.32 133.97L539.2 132.69L546.08 131.44L552.96 130.22L559.84 129.04L566.72 127.89L573.6 126.77L580.48 125.69L587.36 124.63L594.24 123.6L601.12 122.6L608.0 121.62L614.88 120.68L621.76 119.76L628.64 118.86L635.52 117.99L642.4 117.14L649.28 116.32L656.16 115.52L663.04 114.74L669.92 113.98L676.8 113.24L683.68 112.52L690.56 111.83L697.44 111.15L704.32 110.49L711.2 109.84L718.08 109.22L724.96 108.61L731.84 108.02L738.72 107.45L745.6 106.89L752.48 106.34L759.36 105.81L766.24 105.3L773.12 104.8L780.0 104.31" stroke="#186599" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<text x="592" y="39" fill="#147463" font-size="18" font-weight="400" text-anchor="end">母体剩余</text>
+<path d="M475 32L508 32" stroke="#147463" stroke-width="3" fill="none"/>
+<path d="M92.0 87.0L98.88 94.57L105.76 101.94L112.64 109.11L119.52 116.08L126.4 122.86L133.28 129.45L140.16 135.87L147.04 142.1L153.92 148.17L160.8 154.07L167.68 159.81L174.56 165.4L181.44 170.83L188.32 176.11L195.2 181.25L202.08 186.25L208.96 191.11L215.84 195.83L222.72 200.43L229.6 204.91L236.48 209.26L243.36 213.49L250.24 217.6L257.12 221.61L264.0 225.5L270.88 229.29L277.76 232.97L284.64 236.55L291.52 240.04L298.4 243.43L305.28 246.73L312.16 249.93L319.04 253.05L325.92 256.09L332.8 259.04L339.68 261.91L346.56 264.7L353.44 267.41L360.32 270.06L367.2 272.62L374.08 275.12L380.96 277.55L387.84 279.92L394.72 282.22L401.6 284.45L408.48 286.63L415.36 288.74L422.24 290.8L429.12 292.8L436.0 294.75L442.88 296.64L449.76 298.49L456.64 300.28L463.52 302.02L470.4 303.71L477.28 305.36L484.16 306.97L491.04 308.53L497.92 310.04L504.8 311.52L511.68 312.95L518.56 314.35L525.44 315.71L532.32 317.03L539.2 318.31L546.08 319.56L552.96 320.78L559.84 321.96L566.72 323.11L573.6 324.23L580.48 325.31L587.36 326.37L594.24 327.4L601.12 328.4L608.0 329.38L614.88 330.32L621.76 331.24L628.64 332.14L635.52 333.01L642.4 333.86L649.28 334.68L656.16 335.48L663.04 336.26L669.92 337.02L676.8 337.76L683.68 338.48L690.56 339.17L697.44 339.85L704.32 340.51L711.2 341.16L718.08 341.78L724.96 342.39L731.84 342.98L738.72 343.55L745.6 344.11L752.48 344.66L759.36 345.19L766.24 345.7L773.12 346.2L780.0 346.69" stroke="#147463" stroke-width="3" fill="none"/>
+<text x="389.56" y="208.33" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">二分之一</text>
+<text x="503.08" y="276.19" fill="#a9611e" font-size="18" font-weight="400" text-anchor="middle">四分之一</text>
+</g>
+</svg>

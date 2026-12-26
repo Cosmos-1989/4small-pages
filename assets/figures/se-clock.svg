@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 360" role="img" aria-labelledby="t d"><title id="t">限定一小时内两种时间分配方案</title><desc id="d">两种安排均为一小时，阅读分别占五十和三十五分钟，余下时间用于核查。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="37" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">一次对照任务中的时间安排</text>
+<path d="M162 105L162 237" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="162" y="89" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M262 105L262 237" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="262" y="89" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">10</text>
+<path d="M362 105L362 237" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="362" y="89" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">20</text>
+<path d="M462 105L462 237" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="462" y="89" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">30</text>
+<path d="M562 105L562 237" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="562" y="89" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">40</text>
+<path d="M662 105L662 237" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="662" y="89" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">50</text>
+<path d="M762 105L762 237" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="762" y="89" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">60</text>
+<text x="137" y="149" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">安排甲</text>
+<rect x="162" y="117" width="500" height="48" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="412" y="148" fill="white" font-size="17" font-weight="400" text-anchor="middle">读材料50</text>
+<rect x="662" y="117" width="100" height="48" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="712" y="148" fill="white" font-size="17" font-weight="400" text-anchor="middle">核查10</text>
+<text x="137" y="219" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">安排乙</text>
+<rect x="162" y="187" width="350" height="48" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="337" y="218" fill="white" font-size="17" font-weight="400" text-anchor="middle">读材料35</text>
+<rect x="512" y="187" width="250" height="48" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="637" y="218" fill="white" font-size="17" font-weight="400" text-anchor="middle">核查25</text>
+<text x="460" y="277" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">用时（分钟）</text>
+<text x="25" y="329" fill="#527087" font-size="17" font-weight="400" text-anchor="start">总时长相同。比较方案时，可分别检查阅读完成量和经核实的引文数。</text>
+</g>
+</svg>

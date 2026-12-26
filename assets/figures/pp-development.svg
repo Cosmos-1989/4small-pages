@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 388" role="img" aria-labelledby="t d"><title id="t">两项发展指标的比较</title><desc id="d">甲地供水覆盖率从72%升到92%，人均用水量从114升到163升。乙地覆盖率从75%升到89%，人均用水量从171降到139升。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="22" y="35" fill="#20354a" font-size="21" font-weight="600" text-anchor="start">两个地区的社会与环境指标变化</text>
+<text x="814" y="35" fill="#527087" font-size="18" font-weight="400" text-anchor="end">假设值</text>
+<text x="212" y="87" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">供水服务覆盖率（%）</text>
+<path d="M101 114L101 280" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="101" y="305" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">50</text>
+<path d="M147.4 114L147.4 280" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="147.4" y="305" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">60</text>
+<path d="M193.8 114L193.8 280" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="193.8" y="305" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">70</text>
+<path d="M240.2 114L240.2 280" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="240.2" y="305" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">80</text>
+<path d="M286.6 114L286.6 280" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="286.6" y="305" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">90</text>
+<path d="M333 114L333 280" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="333" y="305" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">100</text>
+<text x="62" y="164" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">甲地</text>
+<path d="M203.08 158L295.88 158" stroke="#147463" stroke-width="2.2" fill="none" marker-end="url(#a147463)"/>
+<ellipse cx="203.08" cy="158" rx="6" ry="6" fill="white" stroke="#147463" stroke-width="2"/>
+<ellipse cx="295.88" cy="158" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="203.08" y="142" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">72</text>
+<text x="295.88" y="142" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">92</text>
+<text x="62" y="249" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">乙地</text>
+<path d="M217 243L281.96 243" stroke="#147463" stroke-width="2.2" fill="none" marker-end="url(#a147463)"/>
+<ellipse cx="217" cy="243" rx="6" ry="6" fill="white" stroke="#147463" stroke-width="2"/>
+<ellipse cx="281.96" cy="243" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="217" y="227" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">75</text>
+<text x="281.96" y="227" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">89</text>
+<text x="646" y="87" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">人均用水量（升／日）</text>
+<path d="M535 114L535 280" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="535" y="305" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">100</text>
+<path d="M581.4 114L581.4 280" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="581.4" y="305" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">120</text>
+<path d="M627.8 114L627.8 280" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="627.8" y="305" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">140</text>
+<path d="M674.2 114L674.2 280" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="674.2" y="305" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">160</text>
+<path d="M720.6 114L720.6 280" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="720.6" y="305" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">180</text>
+<path d="M767 114L767 280" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="767" y="305" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">200</text>
+<text x="496" y="164" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">甲地</text>
+<path d="M567.48 158L681.16 158" stroke="#147463" stroke-width="2.2" fill="none" marker-end="url(#a147463)"/>
+<ellipse cx="567.48" cy="158" rx="6" ry="6" fill="white" stroke="#147463" stroke-width="2"/>
+<ellipse cx="681.16" cy="158" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="567.48" y="142" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">114</text>
+<text x="681.16" y="142" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">163</text>
+<text x="496" y="249" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">乙地</text>
+<path d="M699.72 243L625.48 243" stroke="#147463" stroke-width="2.2" fill="none" marker-end="url(#a147463)"/>
+<ellipse cx="699.72" cy="243" rx="6" ry="6" fill="white" stroke="#147463" stroke-width="2"/>
+<ellipse cx="625.48" cy="243" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="699.72" y="227" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">171</text>
+<text x="625.48" y="227" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">139</text>
+<path d="M412 76L412 316" stroke="#dce6ec" stroke-width="1.6" fill="none"/>
+<text x="24" y="360" fill="#527087" font-size="18" font-weight="400" text-anchor="start">空心点为期初，实心点为期末。两幅图横轴的单位和起点不同。</text>
+</g>
+</svg>

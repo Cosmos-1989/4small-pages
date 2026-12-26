@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 449" role="img" aria-labelledby="t d"><title id="t">地表起伏的几种组合</title><desc id="d">五种假想剖面，表现高低、起伏及周缘关系。用同样的水平与垂直比例比较。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="47" y="71" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">平原</text>
+<path d="M157 92L157 86.88L227 85.6L297 86.24L367 84.32L437 87.52L507 84.96L577 86.88L647 86.24L717 84.32L717 92Z" stroke="none" stroke-width="0" fill="#ddede0"/>
+<path d="M157 86.88L227 85.6L297 86.24L367 84.32L437 87.52L507 84.96L577 86.88L647 86.24L717 84.32" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M155 92L722 92" stroke="#527087" stroke-width="1" fill="none"/>
+<text x="47" y="154" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">高原</text>
+<path d="M157 175L157 168.6L227 133.4L297 129.56L367 130.2L437 127.64L507 130.2L577 128.28L647 133.4L717 163.48L717 175Z" stroke="none" stroke-width="0" fill="#ddede0"/>
+<path d="M157 168.6L227 133.4L297 129.56L367 130.2L437 127.64L507 130.2L577 128.28L647 133.4L717 163.48" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M155 175L722 175" stroke="#527087" stroke-width="1" fill="none"/>
+<text x="47" y="237" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">丘陵</text>
+<path d="M157 258L157 254.8L227 242.64L297 251.6L367 239.44L437 252.88L507 241.36L577 248.4L647 240.07999999999998L717 252.24L717 258Z" stroke="none" stroke-width="0" fill="#ddede0"/>
+<path d="M157 254.8L227 242.64L297 251.6L367 239.44L437 252.88L507 241.36L577 248.4L647 240.07999999999998L717 252.24" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M155 258L722 258" stroke="#527087" stroke-width="1" fill="none"/>
+<text x="47" y="320" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">山地</text>
+<path d="M157 341L157 335.88L227 308.36L297 321.16L367 278.92L437 303.88L507 294.28L577 313.48L647 287.24L717 332.68L717 341Z" stroke="none" stroke-width="0" fill="#ddede0"/>
+<path d="M157 335.88L227 308.36L297 321.16L367 278.92L437 303.88L507 294.28L577 313.48L647 287.24L717 332.68" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M155 341L722 341" stroke="#527087" stroke-width="1" fill="none"/>
+<text x="47" y="403" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">盆地</text>
+<path d="M157 424L157 381.76L227 390.08L297 414.4L367 416.32L437 414.4L507 415.04L577 411.84L647 391.36L717 368.32L717 424Z" stroke="none" stroke-width="0" fill="#ddede0"/>
+<path d="M157 381.76L227 390.08L297 414.4L367 416.32L437 414.4L507 415.04L577 411.84L647 391.36L717 368.32" stroke="#147463" stroke-width="2" fill="none"/>
+<path d="M155 424L722 424" stroke="#527087" stroke-width="1" fill="none"/>
+</g>
+</svg>

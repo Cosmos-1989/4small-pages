@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 435" role="img" aria-labelledby="t d"><title id="t">车厢内的箱子与站台刻度</title><desc id="d">车厢向右平移十米。箱子距车厢左端始终四米，站台读数从四米变成十四米。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="28" y="34" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">同一物体相对于车厢和站台的位置</text>
+<text x="811" y="34" fill="#527087" font-size="18" font-weight="400" text-anchor="end">示意　单位为米</text>
+<text x="112" y="137" fill="#527087" font-size="20" font-weight="400" text-anchor="end">起始时</text>
+<path d="M154 170L794 170" stroke="#527087" stroke-width="2" fill="none"/>
+<path d="M154 169L154 176" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="154" y="195" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M314 169L314 176" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="314" y="195" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<path d="M474 169L474 176" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="474" y="195" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">10</text>
+<path d="M634 169L634 176" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="634" y="195" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">15</text>
+<path d="M794 169L794 176" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="794" y="195" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">20</text>
+<rect x="154" y="90" width="320" height="64" rx="7" fill="#f3f8fa" stroke="#186599" stroke-width="1.8"/>
+<rect x="270" y="116" width="24" height="36" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="202" cy="162" rx="8" ry="8" fill="#527087" stroke="none" stroke-width="1"/>
+<ellipse cx="426" cy="162" rx="8" ry="8" fill="#527087" stroke="none" stroke-width="1"/>
+<path d="M154 75L282 75" stroke="#147463" stroke-width="1.6" fill="none" marker-end="url(#a147463)" marker-start="url(#a147463)"/>
+<path d="M154 70L154 90" stroke="#147463" stroke-width="1.35" fill="none"/>
+<path d="M282 70L282 113" stroke="#147463" stroke-width="1.35" fill="none"/>
+<text x="218" y="69" fill="#147463" font-size="17" font-weight="400" text-anchor="middle">4米</text>
+<text x="378" y="128" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">车厢</text>
+<text x="112" y="295" fill="#527087" font-size="20" font-weight="400" text-anchor="end">1秒后</text>
+<path d="M154 328L794 328" stroke="#527087" stroke-width="2" fill="none"/>
+<path d="M154 327L154 334" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="154" y="353" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<path d="M314 327L314 334" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="314" y="353" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<path d="M474 327L474 334" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="474" y="353" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">10</text>
+<path d="M634 327L634 334" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="634" y="353" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">15</text>
+<path d="M794 327L794 334" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="794" y="353" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">20</text>
+<rect x="474" y="248" width="320" height="64" rx="7" fill="#f3f8fa" stroke="#186599" stroke-width="1.8"/>
+<rect x="590" y="274" width="24" height="36" rx="2" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="522" cy="320" rx="8" ry="8" fill="#527087" stroke="none" stroke-width="1"/>
+<ellipse cx="746" cy="320" rx="8" ry="8" fill="#527087" stroke="none" stroke-width="1"/>
+<path d="M474 233L602 233" stroke="#147463" stroke-width="1.6" fill="none" marker-end="url(#a147463)" marker-start="url(#a147463)"/>
+<path d="M474 228L474 248" stroke="#147463" stroke-width="1.35" fill="none"/>
+<path d="M602 228L602 271" stroke="#147463" stroke-width="1.35" fill="none"/>
+<text x="538" y="227" fill="#147463" font-size="17" font-weight="400" text-anchor="middle">4米</text>
+<text x="698" y="286" fill="#186599" font-size="19" font-weight="400" text-anchor="middle">车厢</text>
+<text x="25" y="411" fill="#527087" font-size="17" font-weight="400" text-anchor="start">箱子固定在车内，位置以箱子中线为准。两行刻度都固定在站台上。</text>
+</g>
+</svg>

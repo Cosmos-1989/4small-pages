@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 892 348" role="img" aria-labelledby="t d"><title id="t">犬只免疫覆盖率的地区平均与村际差异</title><desc id="d">每村犬只总数一样。两个地区平均覆盖率均为百分之七十，村际差异不同。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="248" y="36" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">甲地　各村相近</text>
+<text x="677" y="36" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">乙地　村际差异较大</text>
+<text x="59" y="276" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M77 270L423 270" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<path d="M508 270L854 270" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="59" y="226" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">25</text>
+<path d="M77 220L423 220" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<path d="M508 220L854 220" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="59" y="176" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">50</text>
+<path d="M77 170L423 170" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<path d="M508 170L854 170" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="59" y="126" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">75</text>
+<path d="M77 120L423 120" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<path d="M508 120L854 120" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="59" y="76" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">100</text>
+<path d="M77 70L423 70" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<path d="M508 70L854 70" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<rect x="95" y="130" width="54" height="140" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="122" y="156" fill="#fff" font-size="19" font-weight="400" text-anchor="middle">70</text>
+<text x="122" y="299" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">村一</text>
+<rect x="180" y="130" width="54" height="140" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="207" y="156" fill="#fff" font-size="19" font-weight="400" text-anchor="middle">70</text>
+<text x="207" y="299" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">村二</text>
+<rect x="265" y="130" width="54" height="140" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="292" y="156" fill="#fff" font-size="19" font-weight="400" text-anchor="middle">70</text>
+<text x="292" y="299" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">村三</text>
+<rect x="350" y="130" width="54" height="140" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="377" y="156" fill="#fff" font-size="19" font-weight="400" text-anchor="middle">70</text>
+<text x="377" y="299" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">村四</text>
+<path d="M77 270L423 270" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M77 130L423 130" stroke="#a9611e" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<rect x="526" y="70" width="54" height="200" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="553" y="96" fill="#fff" font-size="19" font-weight="400" text-anchor="middle">100</text>
+<text x="553" y="299" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">村一</text>
+<rect x="611" y="90" width="54" height="180" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="638" y="116" fill="#fff" font-size="19" font-weight="400" text-anchor="middle">90</text>
+<text x="638" y="299" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">村二</text>
+<rect x="696" y="130" width="54" height="140" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="723" y="156" fill="#fff" font-size="19" font-weight="400" text-anchor="middle">70</text>
+<text x="723" y="299" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">村三</text>
+<rect x="781" y="230" width="54" height="40" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="808" y="256" fill="#fff" font-size="19" font-weight="400" text-anchor="middle">20</text>
+<text x="808" y="299" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">村四</text>
+<path d="M508 270L854 270" stroke="#20354a" stroke-width="1.4" fill="none"/>
+<path d="M508 130L854 130" stroke="#a9611e" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<path d="M225 329L285 329" stroke="#a9611e" stroke-width="3" fill="none" stroke-dasharray="8 5"/>
+<text x="301" y="335" fill="#20354a" font-size="18" font-weight="400" text-anchor="start">地区犬只免疫覆盖率（两地均为 70%）</text>
+<text x="15" y="58" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">%</text>
+</g>
+</svg>

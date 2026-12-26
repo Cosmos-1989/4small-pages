@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 334" role="img" aria-labelledby="t d"><title id="t">古埃及民用历年</title><desc id="d">每年三季，每季四个月，每月三十日，年末另加五日。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="44" y="37" fill="#20354a" font-size="23" font-weight="600" text-anchor="start">民用历年</text>
+<text x="793" y="37" fill="#527087" font-size="21" font-weight="400" text-anchor="end">一年共365日</text>
+<rect x="46" y="132" width="60" height="65" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="76" y="171" fill="white" font-size="18" font-weight="400" text-anchor="middle">1月</text>
+<rect x="106" y="132" width="60" height="65" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M106 132L106 197" stroke="white" stroke-width="1.7" fill="none"/>
+<text x="136" y="171" fill="white" font-size="18" font-weight="400" text-anchor="middle">2月</text>
+<rect x="166" y="132" width="60" height="65" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M166 132L166 197" stroke="white" stroke-width="1.7" fill="none"/>
+<text x="196" y="171" fill="white" font-size="18" font-weight="400" text-anchor="middle">3月</text>
+<rect x="226" y="132" width="60" height="65" rx="0" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M226 132L226 197" stroke="white" stroke-width="1.7" fill="none"/>
+<text x="256" y="171" fill="white" font-size="18" font-weight="400" text-anchor="middle">4月</text>
+<rect x="286" y="132" width="60" height="65" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M286 132L286 197" stroke="white" stroke-width="1.7" fill="none"/>
+<text x="316" y="171" fill="white" font-size="18" font-weight="400" text-anchor="middle">1月</text>
+<rect x="346" y="132" width="60" height="65" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M346 132L346 197" stroke="white" stroke-width="1.7" fill="none"/>
+<text x="376" y="171" fill="white" font-size="18" font-weight="400" text-anchor="middle">2月</text>
+<rect x="406" y="132" width="60" height="65" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M406 132L406 197" stroke="white" stroke-width="1.7" fill="none"/>
+<text x="436" y="171" fill="white" font-size="18" font-weight="400" text-anchor="middle">3月</text>
+<rect x="466" y="132" width="60" height="65" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M466 132L466 197" stroke="white" stroke-width="1.7" fill="none"/>
+<text x="496" y="171" fill="white" font-size="18" font-weight="400" text-anchor="middle">4月</text>
+<rect x="526" y="132" width="60" height="65" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M526 132L526 197" stroke="white" stroke-width="1.7" fill="none"/>
+<text x="556" y="171" fill="white" font-size="18" font-weight="400" text-anchor="middle">1月</text>
+<rect x="586" y="132" width="60" height="65" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M586 132L586 197" stroke="white" stroke-width="1.7" fill="none"/>
+<text x="616" y="171" fill="white" font-size="18" font-weight="400" text-anchor="middle">2月</text>
+<rect x="646" y="132" width="60" height="65" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M646 132L646 197" stroke="white" stroke-width="1.7" fill="none"/>
+<text x="676" y="171" fill="white" font-size="18" font-weight="400" text-anchor="middle">3月</text>
+<rect x="706" y="132" width="60" height="65" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M706 132L706 197" stroke="white" stroke-width="1.7" fill="none"/>
+<text x="736" y="171" fill="white" font-size="18" font-weight="400" text-anchor="middle">4月</text>
+<text x="166" y="97" fill="#186599" font-size="22" font-weight="600" text-anchor="middle">泛滥季</text>
+<path d="M52 112L280 112" stroke="#186599" stroke-width="1.7" fill="none"/>
+<text x="166" y="235" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">4个月，共120日</text>
+<text x="406" y="97" fill="#147463" font-size="22" font-weight="600" text-anchor="middle">生长季</text>
+<path d="M292 112L520 112" stroke="#147463" stroke-width="1.7" fill="none"/>
+<text x="406" y="235" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">4个月，共120日</text>
+<text x="646" y="97" fill="#a9611e" font-size="22" font-weight="600" text-anchor="middle">收获季</text>
+<path d="M532 112L760 112" stroke="#a9611e" stroke-width="1.7" fill="none"/>
+<text x="646" y="235" fill="#527087" font-size="19" font-weight="400" text-anchor="middle">4个月，共120日</text>
+<rect x="766" y="132" width="10" height="65" rx="0" fill="#735188" stroke="none" stroke-width="1"/>
+<path d="M771 202V290H663" stroke="#735188" stroke-width="1.3" fill="none"/>
+<text x="649" y="297" fill="#735188" font-size="20" font-weight="400" text-anchor="end">年末附加5日</text>
+<text x="46" y="297" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">每格30日，各季分别计月</text>
+</g>
+</svg>

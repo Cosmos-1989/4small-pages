@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 324" role="img" aria-labelledby="t d"><title id="t">审查建议的两种提交方式</title><desc id="d">2025年收到审查建议6705件，其中书面寄送1420件、在线提交5285件。移送的338件是按处理途径统计。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="38" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">全国人大常委会收到的审查建议　2025年</text>
+<text x="812" y="38" fill="#527087" font-size="18" font-weight="400" text-anchor="end">单位　件</text>
+<text x="48" y="91" fill="#a9611e" font-size="19" font-weight="400" text-anchor="start">书面寄送 1 420</text>
+<text x="229.566" y="91" fill="#147463" font-size="19" font-weight="400" text-anchor="start">在线提交 5 285</text>
+<rect x="48" y="111" width="157.566" height="48" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<rect x="205.566" y="111" width="586.434" height="48" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M48 163L48 175" stroke="#527087" stroke-width="1" fill="none"/>
+<text x="48" y="198" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M205.566 163L205.566 175" stroke="#527087" stroke-width="1" fill="none"/>
+<text x="205.566" y="198" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">1420</text>
+<path d="M380.886 163L380.886 175" stroke="#527087" stroke-width="1" fill="none"/>
+<text x="380.886" y="198" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">3000</text>
+<path d="M491.848 163L491.848 175" stroke="#527087" stroke-width="1" fill="none"/>
+<text x="491.848" y="198" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">4000</text>
+<path d="M602.81 163L602.81 175" stroke="#527087" stroke-width="1" fill="none"/>
+<text x="602.81" y="198" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">5000</text>
+<path d="M713.772 163L713.772 175" stroke="#527087" stroke-width="1" fill="none"/>
+<text x="713.772" y="198" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">6000</text>
+<path d="M792 163L792 175" stroke="#527087" stroke-width="1" fill="none"/>
+<text x="792" y="198" fill="#527087" font-size="18" font-weight="400" text-anchor="middle">6705</text>
+<path d="M25 223L811 223" stroke="#dce6ec" stroke-width="1.35" fill="none"/>
+<text x="26" y="259" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">两种提交途径合计　6 705件</text>
+<text x="26" y="295" fill="#527087" font-size="18" font-weight="400" text-anchor="start">其中移送其他备案审查工作机构的338件，已包含在合计数中。</text>
+</g>
+</svg>

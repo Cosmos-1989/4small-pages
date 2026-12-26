@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 360" role="img" aria-labelledby="t d"><title id="t">注册商标的续展与宽展</title><desc id="d">示意图以原有效期届满日为零点，向前十二个月为续展时间，向后六个月为宽展时间。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="25" y="39" fill="#20354a" font-size="22" font-weight="600" text-anchor="start">注册商标的续展申请时间</text>
+<text x="810" y="39" fill="#527087" font-size="18" font-weight="400" text-anchor="end">相对期满日　月</text>
+<path d="M74 85L74 231" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="74" y="259" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">−12</text>
+<path d="M188 85L188 231" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="188" y="259" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">−9</text>
+<path d="M302 85L302 231" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="302" y="259" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">−6</text>
+<path d="M416 85L416 231" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="416" y="259" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">−3</text>
+<path d="M530 85L530 231" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="530" y="259" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">期满日</text>
+<path d="M644 85L644 231" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="644" y="259" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">3</text>
+<path d="M758 85L758 231" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="758" y="259" fill="#20354a" font-size="19" font-weight="400" text-anchor="middle">6</text>
+<text x="74" y="116" fill="#147463" font-size="18" font-weight="400" text-anchor="start">期满前12个月</text>
+<text x="758" y="116" fill="#a9611e" font-size="18" font-weight="400" text-anchor="end">期满后6个月</text>
+<rect x="74" y="141" width="456" height="57" rx="0" fill="#147463" stroke="none" stroke-width="1"/>
+<rect x="530" y="141" width="228" height="57" rx="0" fill="#a9611e" stroke="none" stroke-width="1"/>
+<text x="302" y="176" fill="white" font-size="20" font-weight="400" text-anchor="middle">法定续展期间</text>
+<text x="644" y="176" fill="white" font-size="20" font-weight="400" text-anchor="middle">宽展期</text>
+<path d="M26 285L812 285" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="26" y="326" fill="#527087" font-size="18" font-weight="400" text-anchor="start">每次续展注册的有效期为十年，自该商标上一届有效期满次日起计算。</text>
+</g>
+</svg>

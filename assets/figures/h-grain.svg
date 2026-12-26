@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" role="img" aria-labelledby="t d"><title id="t">全国粮食总产量（万吨）与年份</title><desc id="d">1957—1965年统计序列。1958年至1960年总产量从约两亿吨降至约一点四亿吨，此后恢复。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="92" y="39" fill="#20354a" font-size="20" font-weight="600" text-anchor="start">全国粮食总产量（万吨）</text>
+<text x="436" y="437" fill="#20354a" font-size="20" font-weight="400" text-anchor="middle">年份</text>
+<path d="M92 364L780 364" stroke="#527087" stroke-width="1.15" fill="none"/>
+<path d="M87 364L92 364" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="371" fill="#527087" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M92 308.6L780 308.6" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 308.6L92 308.6" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="315.6" fill="#527087" font-size="18" font-weight="400" text-anchor="end">5000</text>
+<path d="M92 253.2L780 253.2" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 253.2L92 253.2" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="260.2" fill="#527087" font-size="18" font-weight="400" text-anchor="end">10000</text>
+<path d="M92 197.8L780 197.8" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 197.8L92 197.8" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="204.8" fill="#527087" font-size="18" font-weight="400" text-anchor="end">15000</text>
+<path d="M92 142.4L780 142.4" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 142.4L92 142.4" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="149.4" fill="#527087" font-size="18" font-weight="400" text-anchor="end">20000</text>
+<path d="M92 87L780 87" stroke="#dce6ec" stroke-width="1.15" fill="none"/>
+<path d="M87 87L92 87" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="78" y="94" fill="#527087" font-size="18" font-weight="400" text-anchor="end">25000</text>
+<path d="M92 81V364H785" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M127.59 364L127.59 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="127.59" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1957</text>
+<path d="M206.67 364L206.67 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="206.67" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1958</text>
+<path d="M285.75 364L285.75 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="285.75" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1959</text>
+<path d="M364.83 364L364.83 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="364.83" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1960</text>
+<path d="M443.91 364L443.91 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="443.91" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1961</text>
+<path d="M522.99 364L522.99 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="522.99" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1962</text>
+<path d="M602.07 364L602.07 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="602.07" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1963</text>
+<path d="M681.15 364L681.15 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="681.15" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1964</text>
+<path d="M760.23 364L760.23 369" stroke="#527087" stroke-width="1.45" fill="none"/>
+<text x="760.23" y="395" fill="#527087" font-size="17" font-weight="400" text-anchor="middle">1965</text>
+<path d="M127.59 147.88L206.67 142.4L285.75 175.64L364.83 205.0L443.91 200.57L522.99 186.72L602.07 175.64L681.15 156.25L760.23 148.46" stroke="#147463" stroke-width="3" fill="none"/>
+<ellipse cx="127.59" cy="147.88" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="127.59" y="133.88" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">19505</text>
+<ellipse cx="206.67" cy="142.4" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="206.67" y="128.4" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">20000</text>
+<ellipse cx="285.75" cy="175.64" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="285.75" y="161.64" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">17000</text>
+<ellipse cx="364.83" cy="205" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="364.83" y="191" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">14350</text>
+<ellipse cx="443.91" cy="200.57" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="443.91" y="186.57" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">14750</text>
+<ellipse cx="522.99" cy="186.72" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="522.99" y="172.72" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">16000</text>
+<ellipse cx="602.07" cy="175.64" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="602.07" y="161.64" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">17000</text>
+<ellipse cx="681.15" cy="156.25" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="681.15" y="142.25" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">18750</text>
+<ellipse cx="760.23" cy="148.46" rx="6.4" ry="6.4" fill="#147463" stroke="#fff" stroke-width="1.7"/>
+<text x="760.23" y="134.46" fill="#147463" font-size="18" font-weight="400" text-anchor="middle">19453</text>
+</g>
+</svg>

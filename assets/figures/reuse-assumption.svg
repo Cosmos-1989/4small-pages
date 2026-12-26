@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 915 436" role="img" aria-labelledby="t d"><title id="t">重复使用次数与平均排放</title><desc id="d">假想案例。一次性袋使用一次的排放量定为1。耐用袋的一次性投入为6，每次清洁为0.18，第8次时平均排放低于1。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="34" y="31" fill="#20354a" font-size="21" font-weight="400" text-anchor="start">每次使用的相对排放量</text>
+<path d="M71 350L869 350" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="54" y="356" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">0</text>
+<path d="M71 307L869 307" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="54" y="313" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">1</text>
+<path d="M71 264L869 264" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="54" y="270" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">2</text>
+<path d="M71 221L869 221" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="54" y="227" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">3</text>
+<path d="M71 178L869 178" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="54" y="184" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">4</text>
+<path d="M71 135L869 135" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="54" y="141" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">5</text>
+<path d="M71 92L869 92" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="54" y="98" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">6</text>
+<path d="M71 49L869 49" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<text x="54" y="55" fill="#20354a" font-size="18" font-weight="400" text-anchor="end">7</text>
+<path d="M71 49V350H869" stroke="#20354a" stroke-width="1.6" fill="none"/>
+<path d="M71 350L71 356" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="71" y="376" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<path d="M71 350L71 84.26" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M118 350L118 213.26" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M165 350L165 356" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="165" y="376" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">3</text>
+<path d="M165 350L165 256.26" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M212 350L212 277.76" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M259 350L259 356" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="259" y="376" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">5</text>
+<path d="M259 350L259 290.66" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M306 350L306 299.26" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M353 350L353 356" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="353" y="376" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">7</text>
+<path d="M353 350L353 305.403" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M400 350L400 356" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="400" y="376" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">8</text>
+<path d="M400 350L400 310.01" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M447 350L447 356" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="447" y="376" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">9</text>
+<path d="M447 350L447 313.593" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M494 350L494 356" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="494" y="376" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">10</text>
+<path d="M494 350L494 316.46" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M541 350L541 356" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="541" y="376" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">11</text>
+<path d="M541 350L541 318.805" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M588 350L588 320.76" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M635 350L635 356" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="635" y="376" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">13</text>
+<path d="M635 350L635 322.414" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M682 350L682 323.831" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M729 350L729 356" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="729" y="376" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">15</text>
+<path d="M729 350L729 325.06" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M776 350L776 326.135" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M823 350L823 356" stroke="#20354a" stroke-width="1.5" fill="none"/>
+<text x="823" y="376" fill="#20354a" font-size="18" font-weight="400" text-anchor="middle">17</text>
+<path d="M823 350L823 327.084" stroke="#dce6ec" stroke-width="1.3" fill="none"/>
+<path d="M71 307L869 307" stroke="#a9611e" stroke-width="2.8" fill="none" stroke-dasharray="9 7"/>
+<ellipse cx="71" cy="84.26" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="118" cy="213.26" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="165" cy="256.26" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="212" cy="277.76" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="259" cy="290.66" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="306" cy="299.26" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="353" cy="305.403" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="400" cy="310.01" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="447" cy="313.593" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="494" cy="316.46" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="541" cy="318.805" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="588" cy="320.76" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="635" cy="322.414" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="682" cy="323.831" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="729" cy="325.06" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="776" cy="326.135" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<ellipse cx="823" cy="327.084" rx="6.2" ry="6.2" fill="#186599" stroke="white" stroke-width="1.2"/>
+<text x="462" y="416" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">一只耐用袋承担的购物次数</text>
+<ellipse cx="482" cy="79" rx="6.2" ry="6.2" fill="#186599" stroke="none" stroke-width="1"/>
+<text x="502" y="86" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">耐用袋，含每次清洁的排放</text>
+<path d="M463 119L501 119" stroke="#a9611e" stroke-width="2.5" fill="none" stroke-dasharray="9 7"/>
+<text x="509" y="126" fill="#20354a" font-size="20" font-weight="400" text-anchor="start">一次性袋，基准值为 1</text>
+<path d="M400 300.01L476 211H489" stroke="#147463" stroke-width="1.7" fill="none"/>
+<text x="503" y="207" fill="#147463" font-size="21" font-weight="400" text-anchor="start">使用 8 次时</text>
+<text x="503" y="238" fill="#147463" font-size="20" font-weight="400" text-anchor="start">平均每次为 0.93</text>
+</g>
+</svg>
