@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 988 389" width="988" height="389" role="img" aria-labelledby="title desc">
+<title id="title">一张收据的两种读法</title>
+<desc id="desc">收条上的还字可以读作尚有，也可以读作偿还。核查两万元实际交付情况才能判断。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="988" height="389" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><rect x="249" width="490" y="19" height="58" rx="6" fill="#224c6a"/><text x="494" y="56" fill="#fff" font-weight="bold">4月11日还剩余款贰万元整</text><rect x="29" width="450" y="132" height="90" rx="6" fill="#e3f1ed"/><text x="254" y="169" fill="#166960" font-weight="bold">还剩｜余款贰万元整</text><text x="254" y="201" fill="#243d56" >尚欠两万元</text><rect x="509" width="450" y="132" height="90" rx="6" fill="#f6eee5"/><text x="734" y="169" fill="#914327" font-weight="bold">还｜剩余款贰万元整</text><text x="734" y="201" fill="#243d56" >已付两万元</text><rect x="116.5" width="755" y="277" height="58" rx="6" fill="#eeecf5"/><text x="494" y="314" fill="#50476b" font-weight="bold">核对第二笔付款的日期、方式、收款人和双方记录</text><path fill="none" stroke="#086e71" stroke-width="2.2" marker-end="url(#flow)" d="M494 77V104.5H254V129"/><text x="374" text-anchor="middle" y="110.5" font-size="21" stroke="white" stroke-width="8" stroke-linejoin="round" paint-order="stroke">还读 hái</text><path fill="none" stroke="#086e71" stroke-width="2.2" marker-end="url(#flow)" d="M494 77V104.5H734V129"/><text x="614" text-anchor="middle" y="110.5" font-size="21" stroke="white" stroke-width="8" stroke-linejoin="round" paint-order="stroke">还读 huán</text><path fill="none" stroke="#086e71" stroke-width="2.2" marker-end="url(#flow)" d="M254 222V249.5H494V274"/><path fill="none" stroke="#086e71" stroke-width="2.2" marker-end="url(#flow)" d="M734 222V249.5H494V274"/><text x="494" y="371" fill="#415a6a">双方都认可收条出自债权人，争点在于余款是否已经清偿。</text></g>
+</g>
+</svg>

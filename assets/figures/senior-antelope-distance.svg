@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 887 361" width="887" height="361" role="img" aria-labelledby="title desc">
+<title id="title">跨越青藏铁路的藏羚羊迁徙距离估计</title>
+<desc id="desc">相对于模型给出的最小成本路径，一种算法估计平均多出33.75千米，标准误为8.29千米。另一种假定经过通道的算法估计平均多出86.19千米，标准误为17.29千米。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="887" height="361" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<text x="255" y="41" font-weight="600">比最小成本路径多出的距离（千米）</text>
+<path d="M255 67V255H837" fill="none" stroke="#485f75" stroke-width="2"/>
+<path d="M255 66V255" stroke="#38536b" stroke-width="1.5" /><text x="255" y="286" text-anchor="middle" font-size="22">0</text>
+<path d="M352 66V255" stroke="#d1dfe3" stroke-width="1.5" stroke-dasharray="5 4"/><text x="352" y="286" text-anchor="middle" font-size="22">20</text>
+<path d="M449 66V255" stroke="#d1dfe3" stroke-width="1.5" stroke-dasharray="5 4"/><text x="449" y="286" text-anchor="middle" font-size="22">40</text>
+<path d="M546 66V255" stroke="#d1dfe3" stroke-width="1.5" stroke-dasharray="5 4"/><text x="546" y="286" text-anchor="middle" font-size="22">60</text>
+<path d="M643 66V255" stroke="#d1dfe3" stroke-width="1.5" stroke-dasharray="5 4"/><text x="643" y="286" text-anchor="middle" font-size="22">80</text>
+<path d="M740 66V255" stroke="#d1dfe3" stroke-width="1.5" stroke-dasharray="5 4"/><text x="740" y="286" text-anchor="middle" font-size="22">100</text>
+<path d="M837 66V255" stroke="#d1dfe3" stroke-width="1.5" stroke-dasharray="5 4"/><text x="837" y="286" text-anchor="middle" font-size="22">120</text>
+<text x="232" y="124" text-anchor="end" fill="#186599">按位移变化估算</text>
+<path d="M378.48 106v20M378.48 116H458.89M458.89 106v20" stroke="#186599" stroke-width="2.8"/>
+<circle cx="418.69" cy="116" r="8" fill="#186599" stroke="white" stroke-width="1.7"/>
+<text x="418.69" y="95" fill="#186599" text-anchor="middle" font-weight="600">33.75 ± 8.29</text>
+<text x="232" y="219" text-anchor="end" fill="#985119">连结定位点与通道</text>
+<path d="M589.17 201v20M589.17 211H756.88M756.88 201v20" stroke="#985119" stroke-width="2.8"/>
+<circle cx="673.02" cy="211" r="8" fill="#985119" stroke="white" stroke-width="1.7"/>
+<text x="673.02" y="190" fill="#985119" text-anchor="middle" font-weight="600">86.19 ± 17.29</text>
+<text x="434" y="334" text-anchor="middle" font-size="22" fill="#37536b">圆点表示均值，横线向两侧各延伸一个标准误。</text>
+</g>
+</svg>

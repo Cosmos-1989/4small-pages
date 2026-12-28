@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 909 430" width="909" height="430" role="img" aria-labelledby="title desc">
+<title id="title">瞬时位置与瞬时速度</title>
+<desc id="desc">匀速直线运动的位置时间图像为斜率二米每秒的直线，任一时刻只有一个位置，速度仍不为零。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="909" height="430" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g stroke-width="2" stroke="#25516b">
+<path d="M100 369V36" marker-end="url(#dim)"/><path d="M100 369H591" marker-end="url(#dim)"/></g>
+<path d="M100 369V370M100 369H100" stroke="#a0b9be" stroke-dasharray="5 5" stroke-width="1.5" fill="none"/><path d="M93 369H100M100 369V376" stroke="#25516b" stroke-width="2"/>
+<text text-anchor="end" x="86" y="377">0</text><text text-anchor="middle" x="100" y="402">0</text><path d="M208 295V370M100 295H208" stroke="#a0b9be" stroke-dasharray="5 5" stroke-width="1.5" fill="none"/><path d="M93 295H100M208 369V376" stroke="#25516b" stroke-width="2"/>
+<text text-anchor="end" x="86" y="303">2</text><text text-anchor="middle" x="208" y="402">1</text><path d="M316 221V370M100 221H316" stroke="#a0b9be" stroke-dasharray="5 5" stroke-width="1.5" fill="none"/><path d="M93 221H100M316 369V376" stroke="#25516b" stroke-width="2"/>
+<text text-anchor="end" x="86" y="229">4</text><text text-anchor="middle" x="316" y="402">2</text><path d="M424 147V370M100 147H424" stroke="#a0b9be" stroke-dasharray="5 5" stroke-width="1.5" fill="none"/><path d="M93 147H100M424 369V376" stroke="#25516b" stroke-width="2"/>
+<text text-anchor="end" x="86" y="155">6</text><text text-anchor="middle" x="424" y="402">3</text><path d="M532 73V370M100 73H532" stroke="#a0b9be" stroke-dasharray="5 5" stroke-width="1.5" fill="none"/><path d="M93 73H100M532 369V376" stroke="#25516b" stroke-width="2"/>
+<text text-anchor="end" x="86" y="81">8</text><text text-anchor="middle" x="532" y="402">4</text>
+<path d="M316 221H424V147Z" fill="#e4faf6" stroke="#9d5124" stroke-width="2.5"/>
+<path d="M100 369L532 73" stroke-width="4.5" stroke="#086e71"/>
+<circle cx="100" cy="369" r="6.5" fill="#0e6a6a"/><circle cx="208" cy="295" r="6.5" fill="#0e6a6a"/><circle cx="316" cy="221" r="6.5" fill="#a13f23"/><circle cx="424" cy="147" r="6.5" fill="#0e6a6a"/><circle cx="532" cy="73" r="6.5" fill="#0e6a6a"/>
+<text x="23" y="23">位置（米）</text><text x="582" y="402">时间（秒）</text>
+<text x="357" y="250" fill="#8b411d">1 秒</text><text x="438" y="191" fill="#8b411d">2 米</text>
+<g text-anchor="middle"><text x="748" y="99" font-weight="600">第 2 秒末</text><text x="748" y="150">位置是 4 米</text><text x="748" y="201">速度是 2 米每秒</text><path d="M634 233H861" stroke="#a9bdbe"/><text x="748" y="281">横向时段缩短</text><text x="748" y="326">斜率保持不变</text></g>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 952 355" width="952" height="355" role="img" aria-labelledby="title desc">
+<title id="title">从共同财产中析出遗产并分配</title>
+<desc id="desc">假设夫妻有共同财产六十万元，无其他财产和债务，妻子和两个孩子为仅有的第一顺序继承人，三人均分遗产。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="952" height="355" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<text x="476" y="39" font-weight="600">丈夫去世前，夫妻共同财产共 60 万元</text>
+<rect x="56" y="62" width="420" height="66" fill="#205771"/><rect x="476" y="62" width="420" height="66" fill="#12736e"/>
+<text y="104" x="266" fill="#fff">先分出妻子所有的 30 万元</text><text y="104" x="686" fill="#fff">丈夫遗产 30 万元</text>
+<path d="M476 133V259M616 133V259M756 133V259" stroke-width="2" stroke-dasharray="4 5" stroke="#88a8b1"/>
+<text x="266" y="176" fill="#205771">这一部分不参加继承分配</text>
+<g transform="translate(546 0)"><text y="176" font-weight="600">妻子</text><rect x="-69" y="194" width="138" height="64" fill="#336b81"/><text y="235" fill="white">10 万元</text></g><g transform="translate(686 0)"><text y="176" font-weight="600">儿子</text><rect x="-69" y="194" width="138" height="64" fill="#11736e"/><text y="235" fill="white">10 万元</text></g><g transform="translate(826 0)"><text y="176" font-weight="600">女儿</text><rect x="-69" y="194" width="138" height="64" fill="#6a5877"/><text y="235" fill="white">10 万元</text></g>
+<rect x="56" y="194" width="419" height="64" fill="#dce8f1"/><text x="265" y="235">妻子原有 30 万元</text>
+<path d="M56 269V284H616V269" fill="none" stroke="#214762" stroke-width="2.2"/>
+<text x="337" y="326" font-weight="600">妻子合计 40 万元</text><text x="757" y="326">子女各得 10 万元</text></g>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 928 339" width="928" height="339" role="img" aria-labelledby="title desc">
+<title id="title">从实际摆到单摆模型</title>
+<desc id="desc">真实摆球有体积，质点模型只保留中心，并忽略摆线的质量和空气阻力。摆长取悬点到质点的距离。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="928" height="339" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<text x="157" y="35" font-weight="600">悬挂的小球</text><text x="467" y="35" font-weight="600">选取有关量</text>
+<text x="781" y="35" font-weight="600">理想单摆</text>
+<path stroke="#36556c" stroke-width="8" d="M41 74H249M663 74H871"/>
+<g stroke="#725738" stroke-width="4" fill="none"><path d="M114 75L179 224"/><circle cx="183" cy="228" r="6"/></g>
+<circle cx="198" cy="262" r="33" fill="#b6d6dd" stroke="#25536b" stroke-width="2.6"/>
+<path stroke="#214762" stroke-width="2.3" d="M736 74L820 262"/><circle cx="820" cy="262" r="7" fill="#1d6967"/>
+<circle cx="736" cy="74" r="6" fill="#214762"/><circle cx="114" cy="74" r="6" fill="#214762"/>
+<g fill="none" stroke="#086e71" stroke-width="2.9" marker-end="url(#flow)"><path d="M247 177H314"/><path d="M615 177H680"/></g>
+<g fill="#195d5f"><text x="467" y="118">摆线质量忽略不计</text><text x="467" y="164">小球当作质点</text><text x="467" y="210">摆线长度不变</text><text x="467" y="256">忽略阻力</text></g>
+<path stroke="#214762" stroke-width="1.7" d="M700 90L784 278" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<path stroke="#6e8694" stroke-width="1.5" d="M736 74L687 96M820 262L771 284"/><text x="702" y="230">摆长</text>
+<text x="848" y="308">质点</text><text x="89" y="270">有限大小</text>
+</g>
+</g>
+</svg>

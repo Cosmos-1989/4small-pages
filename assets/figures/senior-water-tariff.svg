@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 871 550" width="871" height="550" role="img" aria-labelledby="title desc">
+<title id="title">阶梯水价与总水费</title>
+<desc id="desc">前10吨每吨2元，超过10吨的部分每吨4元。用水量为10吨时总费为20元，为12吨时总费为28元。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="871" height="550" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="108" y="32">月水费（元）</text><path stroke="#c8d5df" stroke-width="1.6" d="M104 457H816"/><text text-anchor="end" x="94" y="465">0</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 424H816"/><text text-anchor="end" x="94" y="432">4</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 391H816"/><text text-anchor="end" x="94" y="399">8</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 358H816"/><text text-anchor="end" x="94" y="366">12</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 325H816"/><text text-anchor="end" x="94" y="333">16</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 292H816"/><text text-anchor="end" x="94" y="300">20</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 259H816"/><text text-anchor="end" x="94" y="267">24</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 226H816"/><text text-anchor="end" x="94" y="234">28</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 193H816"/><text text-anchor="end" x="94" y="201">32</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 160H816"/><text text-anchor="end" x="94" y="168">36</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 127H816"/><text text-anchor="end" x="94" y="135">40</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 94H816"/><text text-anchor="end" x="94" y="102">44</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 61H816"/><text text-anchor="end" x="94" y="69">48</text>
+<path stroke="#274663" stroke-width="1.8" d="M108 457v7"/><text text-anchor="middle" x="108" y="492">0</text>
+<path stroke="#274663" stroke-width="1.8" d="M196.5 457v7"/><text text-anchor="middle" x="196.5" y="492">2</text>
+<path stroke="#274663" stroke-width="1.8" d="M285 457v7"/><text text-anchor="middle" x="285" y="492">4</text>
+<path stroke="#274663" stroke-width="1.8" d="M373.5 457v7"/><text text-anchor="middle" x="373.5" y="492">6</text>
+<path stroke="#274663" stroke-width="1.8" d="M462 457v7"/><text text-anchor="middle" x="462" y="492">8</text>
+<path stroke="#274663" stroke-width="1.8" d="M550.5 457v7"/><text text-anchor="middle" x="550.5" y="492">10</text>
+<path stroke="#274663" stroke-width="1.8" d="M639 457v7"/><text text-anchor="middle" x="639" y="492">12</text>
+<path stroke="#274663" stroke-width="1.8" d="M727.5 457v7"/><text text-anchor="middle" x="727.5" y="492">14</text>
+<path stroke="#274663" stroke-width="1.8" d="M816 457v7"/><text text-anchor="middle" x="816" y="492">16</text>
+<path d="M108 61V457H816" fill="none" stroke="#274663" stroke-width="2"/><text text-anchor="middle" x="462" y="534">月用水量（吨）</text><path stroke="#086765" stroke-width="3.2" fill="none" stroke-linejoin="round" d="M108 457L550.5 292L639 226L816 94"/><circle cx="108" cy="457" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="550.5" cy="292" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="639" cy="226" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="816" cy="94" r="5" fill="white" stroke="#086765" stroke-width="3"/>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 358" width="840" height="358" role="img" aria-labelledby="title desc">
+<title id="title">羧化和还原前后的碳原子数</title>
+<desc id="desc">核酮糖二磷酸的五个碳与二氧化碳的一个碳合计六个碳。羧化后的产物裂解为两分子3-磷酸甘油酸。还原后形成两分子甘油醛-3-磷酸，碳数不变。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="840" height="358" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<path fill="#edf5f5" d="M15 15H248V281H15Z"/><path fill="#f4f7fa" d="M306 15H524V281H306Z"/><path fill="#edf5f5" d="M587 15H825V281H587Z"/>
+<g text-anchor="middle">
+<g font-weight="600"><text x="132" y="58">核酮糖二磷酸</text><text x="415" y="58">3-磷酸甘油酸</text><text x="706" y="58">甘油醛-3-磷酸</text></g>
+<circle cx="80" cy="100" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="106" cy="100" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="132" cy="100" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="158" cy="100" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="184" cy="100" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/>
+<text x="132" y="146" font-size="30">＋</text>
+<text x="132" y="183">二氧化碳</text>
+<circle cx="132" cy="216" r="12" fill="#c27728" stroke="#93551c" stroke-width="1.3"/>
+<circle cx="389" cy="100" r="12" fill="#c27728" stroke="#93551c" stroke-width="1.3"/><circle cx="415" cy="100" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="441" cy="100" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="389" cy="216" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="415" cy="216" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="441" cy="216" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><text x="415" y="167">＋</text>
+<circle cx="680" cy="100" r="12" fill="#c27728" stroke="#93551c" stroke-width="1.3"/><circle cx="706" cy="100" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="732" cy="100" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="680" cy="216" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="706" cy="216" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="732" cy="216" r="12" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><text x="706" y="167">＋</text>
+<g fill="#28465d" font-size="23"><text x="132" y="260">5 ＋ 1</text><text x="415" y="260">3 ＋ 3</text><text x="706" y="260">3 ＋ 3</text></g>
+<g fill="none" stroke="#0c6e6a" stroke-width="3.2" marker-end="url(#flow)"><path d="M222 152H336"/><path d="M488 152H619"/></g>
+<g fill="#145b5a" font-size="22"><text x="279" y="132">羧化、裂解</text><text x="553" y="132">磷酸化、还原</text></g>
+<text x="553" y="190" font-size="21">2 ATP</text><text x="553" y="217" font-size="21">2 NADPH</text></g>
+<circle cx="65" cy="318" r="9.5" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><text x="88" y="326">五碳受体原有的碳</text>
+<circle cx="388" cy="318" r="9.5" fill="#c27728" stroke="#93551c" stroke-width="1.3"/><text x="411" y="326">本次固定的二氧化碳中的碳</text>
+</g>
+</svg>

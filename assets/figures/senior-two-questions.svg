@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 295" width="864" height="295" role="img" aria-labelledby="title desc">
+<title id="title">思维和存在关系的两个方面</title>
+<desc id="desc">区分本原问题与可知性问题，以月球为例。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="864" height="295" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="824" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="119" y="49.7" fill="#ffffff" font-weight="600">问题</text>
+<text x="362.5" y="49.7" fill="#ffffff" font-weight="600">追问</text>
+<text x="675.5" y="49.7" fill="#ffffff" font-weight="600">有关月球的例子</text>
+<path fill="#e8f3f3" d="M20 68h824v84H20Z"/><text x="119" y="118.2" fill="#17645e" font-weight="600">本原问题</text>
+<text x="362.5" y="101.7" fill="#193952">自然与精神何者</text>
+<text x="362.5" y="134.7" fill="#193952">具有本原地位</text>
+<text x="675.5" y="101.7" fill="#193952">月球的存在是否依赖</text>
+<text x="675.5" y="134.7" fill="#193952">有人在观察它</text>
+<path fill="#f4f7fa" d="M20 152h824v84H20Z"/><text x="119" y="202.2" fill="#17645e" font-weight="600">可知性问题</text>
+<text x="362.5" y="185.7" fill="#193952">思维能否正确</text>
+<text x="362.5" y="218.7" fill="#193952">认识现实</text>
+<text x="675.5" y="185.7" fill="#193952">用什么证据可以判断</text>
+<text x="675.5" y="218.7" fill="#193952">着陆点下方有岩层</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M218 68V236"/><path stroke="#b5cbd0" stroke-width="1.2" d="M507 68V236"/><path stroke="#60838d" stroke-width="1.6" d="M20 236H844"/><text x="432" y="272" fill="#40566e">认识有待修正，不等于认识不可能。</text></g>
+</g>
+</svg>

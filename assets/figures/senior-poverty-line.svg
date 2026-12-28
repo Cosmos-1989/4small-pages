@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 473" width="1040" height="473" role="img" aria-labelledby="title desc">
+<title id="title">不同年份的农村贫困标准</title>
+<desc id="desc">2010到2020年以当年价格折算的同一农村贫困标准。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="1040" height="473" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="34" y="37">金额（元／人·年）</text>
+<rect x="858" y="19" width="28" height="18" fill="#076965"/><text x="896" y="37">当年价格</text><path d="M88 405H1002" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="413" text-anchor="end">0</text>
+<path d="M88 321.75H1002" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="329.75" text-anchor="end">1000</text>
+<path d="M88 238.5H1002" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="246.5" text-anchor="end">2000</text>
+<path d="M88 155.25H1002" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="163.25" text-anchor="end">3000</text>
+<path d="M88 72H1002" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="80" text-anchor="end">4000</text>
+<g text-anchor="middle"><text x="129.54545454545456" y="446">2010</text><rect x="115.50000000000001" y="213.525" width="28.090909090909093" height="191.475" fill="#076965"/><text x="129.54545454545456" y="204.525" fill="#076965">2300</text>
+<text x="212.63636363636363" y="446">2011</text><rect x="198.59090909090907" y="193.878" width="28.090909090909093" height="211.122" fill="#076965"/><text x="212.63636363636363" y="184.878" fill="#076965">2536</text>
+<text x="295.72727272727275" y="446">2012</text><rect x="281.6818181818182" y="186.46875" width="28.090909090909093" height="218.53125" fill="#076965"/><text x="295.72727272727275" y="177.46875" fill="#076965">2625</text>
+<text x="378.8181818181818" y="446">2013</text><rect x="364.77272727272725" y="177.228" width="28.090909090909093" height="227.772" fill="#076965"/><text x="378.8181818181818" y="168.228" fill="#076965">2736</text>
+<text x="461.90909090909093" y="446">2014</text><rect x="447.8636363636364" y="171.9" width="28.090909090909093" height="233.1" fill="#076965"/><text x="461.90909090909093" y="162.9" fill="#076965">2800</text>
+<text x="545" y="446">2015</text><rect x="530.9545454545455" y="167.32125" width="28.090909090909093" height="237.67875" fill="#076965"/><text x="545" y="158.32125" fill="#076965">2855</text>
+<text x="628.0909090909091" y="446">2016</text><rect x="614.0454545454546" y="159.246" width="28.090909090909093" height="245.754" fill="#076965"/><text x="628.0909090909091" y="150.246" fill="#076965">2952</text>
+<text x="711.1818181818182" y="446">2017</text><rect x="697.1363636363637" y="159.246" width="28.090909090909093" height="245.754" fill="#076965"/><text x="711.1818181818182" y="150.246" fill="#076965">2952</text>
+<text x="794.2727272727273" y="446">2018</text><rect x="780.2272727272727" y="155.66625" width="28.090909090909093" height="249.33375" fill="#076965"/><text x="794.2727272727273" y="146.66625" fill="#076965">2995</text>
+<text x="877.3636363636364" y="446">2019</text><rect x="863.3181818181819" y="137.1015" width="28.090909090909093" height="267.8985" fill="#076965"/><text x="877.3636363636364" y="128.1015" fill="#076965">3218</text>
+<text x="960.4545454545455" y="446">2020</text><rect x="946.409090909091" y="118.45350000000002" width="28.090909090909093" height="286.5465" fill="#076965"/><text x="960.4545454545455" y="109.45350000000002" fill="#076965">3442</text>
+</g><path stroke="#224362" stroke-width="2" fill="none" d="M88 72V405H1002"/>
+</g>
+</svg>

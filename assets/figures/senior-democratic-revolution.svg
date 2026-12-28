@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 953 346" width="953" height="346" role="img" aria-labelledby="title desc">
+<title id="title">新民主主义革命和社会主义革命</title>
+<desc id="desc">用土地制度的变化区分中国两阶段革命的不同任务。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="953" height="346" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="913" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="111" y="49.7" fill="#ffffff" font-weight="600">观察对象</text>
+<text x="387.5" y="49.7" fill="#ffffff" font-weight="600">新民主主义革命的任务</text>
+<text x="753" y="49.7" fill="#ffffff" font-weight="600">向社会主义过渡的任务</text>
+<path fill="#e8f3f3" d="M20 68h913v51H20Z"/><text x="111" y="101.7" fill="#17645e" font-weight="600">政治与经济</text>
+<text x="387.5" y="101.7" fill="#193952">争取民族独立、人民解放</text>
+<text x="753" y="101.7" fill="#193952">推进工业化和所有制改造</text>
+<path fill="#f4f7fa" d="M20 119h913v84H20Z"/><text x="111" y="169.2" fill="#17645e" font-weight="600">土地关系</text>
+<text x="387.5" y="152.7" fill="#193952">废除封建土地所有制，</text>
+<text x="387.5" y="185.7" fill="#193952">农民获得土地</text>
+<text x="753" y="152.7" fill="#193952">在农业合作化中</text>
+<text x="753" y="185.7" fill="#193952">逐步发展集体所有制</text>
+<path fill="#e8f3f3" d="M20 203h913v84H20Z"/><text x="111" y="253.2" fill="#17645e" font-weight="600">工商业</text>
+<text x="387.5" y="236.7" fill="#193952">没收官僚资本，</text>
+<text x="387.5" y="269.7" fill="#193952">保护民族工商业</text>
+<text x="753" y="236.7" fill="#193952">对资本主义工商业</text>
+<text x="753" y="269.7" fill="#193952">逐步实行社会主义改造</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M202 68V287"/><path stroke="#b5cbd0" stroke-width="1.2" d="M573 68V287"/><path stroke="#60838d" stroke-width="1.6" d="M20 287H933"/><text x="476.5" y="323" fill="#40566e">不同地区的土地改革完成有先后。任务的区分不能代替地方史的具体年代。</text></g>
+</g>
+</svg>

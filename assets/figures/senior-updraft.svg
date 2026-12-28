@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 977 472" width="977" height="472" role="img" aria-labelledby="title desc">
+<title id="title">太阳能上升气流塔的纵剖面</title>
+<desc id="desc">阳光穿过透光棚加热地面，热量传给空气，空气从周边进入集热棚，流过塔底涡轮后向上排出。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="977" height="472" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<defs>
+<linearGradient id="warm"><stop stop-color="#dcecf4"/><stop offset="0.43" stop-color="#fae5c5"/><stop offset="0.57" stop-color="#fae5c5"/><stop offset="1" stop-color="#dcecf4"/></linearGradient>
+<linearGradient id="tower" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffcf5"/><stop offset="1" stop-color="#f9e5c7"/></linearGradient>
+<marker id="hot" markerWidth="8" markerHeight="8" refX="7.7" refY="4" orient="auto"><path fill="#b64c22" d="M0 0L8 4L0 8L1 4Z"/></marker>
+<marker id="sun-ray" markerWidth="8" markerHeight="8" refX="7.7" refY="4" orient="auto"><path fill="#b67d15" d="M0 0L8 4L0 8L1 4Z"/></marker>
+</defs>
+<path fill="url(#warm)" d="M105 311L380 288Q432 282 435 239H541Q546 282 595 288L871 311V385H105Z"/>
+<path fill="url(#tower)" d="M435 57H541V242H435Z"/>
+<path stroke="#50748a" stroke-width="5" fill="none" d="M105 311L380 288Q432 282 435 239V57M541 57V239Q546 282 595 288L871 311"/>
+<path d="M27 386H950V412H27Z" fill="#e3ceb5"/><path d="M26 386H951" stroke="#8c6743" stroke-width="3.4"/>
+<g stroke="#b67d15" stroke-width="3" marker-end="url(#sun-ray)"><path d="M175 145l-19 221"/><path d="M255 145l-19 221"/><path d="M693 145l-19 221"/><path d="M775 145l-19 221"/></g>
+<g stroke="#214762" stroke-width="3.2" fill="none" marker-end="url(#dim)"><path d="M32 342H135"/><path d="M947 342H837"/></g>
+<g fill="none" stroke="#b64c22" stroke-width="3.4" marker-end="url(#hot)">
+<path d="M255 338Q451 344 462 253"/><path d="M710 338Q532 344 515 253"/><path d="M466 182V27"/><path d="M513 182V27"/>
+</g>
+<path d="M441 222L479 211V228Z M534 212L497 223V206Z" fill="#285569" stroke="#193d59" stroke-width="1.8"/><path d="M488 221V369" stroke="#40566d" stroke-width="4.8"/>
+<circle cx="488" cy="218" r="11" fill="#41677c" stroke="#173e57" stroke-width="2.5"/><rect x="455" y="352" width="66" height="33" fill="#285569" rx="4"/>
+<g stroke="#384f61" stroke-width="1.6" fill="none"><path d="M349 98H435"/><path d="M533 217H592"/><path d="M553 368H588L616 422"/><path d="M359 261L320 293"/></g>
+<g text-anchor="middle"><text x="212" y="111" fill="#8b5303">太阳辐射</text><text x="721" y="111" fill="#8b5303">太阳辐射</text>
+<text x="311" y="105">塔筒</text><text x="632" y="225">涡轮</text><text x="351" y="245">透光棚</text>
+<text x="73" y="286">进气</text><text x="901" y="286">进气</text>
+<text x="664" y="443">发电机</text><text x="219" y="447">地面吸热并加热空气</text><text x="646" y="43">暖空气排出</text></g>
+<path d="M553 33H533" stroke="#384f61" stroke-width="1.6"/><path d="M555 368H520" stroke="#384f61" stroke-width="1.6"/>
+</g>
+</svg>

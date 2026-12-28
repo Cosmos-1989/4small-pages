@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 902 215" width="902" height="215" role="img" aria-labelledby="title desc">
+<title id="title">三三制的名额分配原则</title>
+<desc id="desc">三段等长，每类人员原则上各占三分之一。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="902" height="215" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><rect x="34" y="24" width="276" height="109" fill="#245370"/><text x="172" y="67" font-weight="600" fill="white">共产党员</text><text x="172" y="109" fill="white">三分之一</text><rect x="313" y="24" width="276" height="109" fill="#177469"/><text x="451" y="67" font-weight="600" fill="white">党外进步人士</text><text x="451" y="109" fill="white">三分之一</text><rect x="592" y="24" width="276" height="109" fill="#864924"/><text x="730" y="67" font-weight="600" fill="white">中间人士</text><text x="730" y="109" fill="white">三分之一</text><text x="451" y="184" fill="#31516b">三类人员按当时的政治称谓划分，面积表示名额比例。</text></g>
+</g>
+</svg>

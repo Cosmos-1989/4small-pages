@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 962 382" width="962" height="382" role="img" aria-labelledby="title desc">
+<title id="title">近代政治变迁的不同路径</title>
+<desc id="desc">从政权变动和制度形成两个时点比较英国、法国、美国、德国和日本。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="962" height="382" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="922" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="88" y="49.7" fill="#ffffff" font-weight="600">对象</text>
+<text x="325" y="49.7" fill="#ffffff" font-weight="600">政治转折</text>
+<text x="718" y="49.7" fill="#ffffff" font-weight="600">制度变化的另一个时点</text>
+<path fill="#e8f3f3" d="M20 68h922v51H20Z"/><text x="88" y="101.7" fill="#17645e" font-weight="600">英国</text>
+<text x="325" y="101.7" fill="#193952">1649年处死查理一世</text>
+<text x="718" y="101.7" fill="#193952">1689年《权利法案》限制王权</text>
+<path fill="#f4f7fa" d="M20 119h922v51H20Z"/><text x="88" y="152.7" fill="#17645e" font-weight="600">法国</text>
+<text x="325" y="152.7" fill="#193952">1789年爆发大革命</text>
+<text x="718" y="152.7" fill="#193952">1792年废除君主制，此后政体多变</text>
+<path fill="#e8f3f3" d="M20 170h922v51H20Z"/><text x="88" y="203.7" fill="#17645e" font-weight="600">美国</text>
+<text x="325" y="203.7" fill="#193952">1776年发表《独立宣言》</text>
+<text x="718" y="203.7" fill="#193952">1787年制宪会议拟定联邦宪法</text>
+<path fill="#f4f7fa" d="M20 221h922v51H20Z"/><text x="88" y="254.7" fill="#17645e" font-weight="600">德国</text>
+<text x="325" y="254.7" fill="#193952">1871年德意志帝国成立</text>
+<text x="718" y="254.7" fill="#193952">帝国建立前已有德意志关税同盟</text>
+<path fill="#e8f3f3" d="M20 272h922v51H20Z"/><text x="88" y="305.7" fill="#17645e" font-weight="600">日本</text>
+<text x="325" y="305.7" fill="#193952">1868年明治维新开始</text>
+<text x="718" y="305.7" fill="#193952">1889年颁布《大日本帝国宪法》</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M156 68V323"/><path stroke="#b5cbd0" stroke-width="1.2" d="M494 68V323"/><path stroke="#60838d" stroke-width="1.6" d="M20 323H942"/><text x="481" y="359" fill="#40566e">政治制度与产业结构的变动各有过程，不能用一个年份标记全部转变。</text></g>
+</g>
+</svg>

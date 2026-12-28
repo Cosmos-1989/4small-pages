@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 978 456" width="978" height="456" role="img" aria-labelledby="title desc">
+<title id="title">1988至2025年中国高速公路里程</title>
+<desc id="desc">按年末里程统计，单位为万千米。1988、1990、1995、2000、2005、2010、2015、2020、2025年依次为0.01、0.05、0.21、1.63、4.10、7.41、12.35、16.10、19.94。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="978" height="456" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="108" y="32">高速公路里程（万千米）</text><path stroke="#c8d5df" stroke-width="1.6" d="M104 363H923"/><text text-anchor="end" x="80" y="371">0</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 287.5H923"/><text text-anchor="end" x="80" y="295.5">5</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 212H923"/><text text-anchor="end" x="80" y="220">10</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 136.5H923"/><text text-anchor="end" x="80" y="144.5">15</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 61H923"/><text text-anchor="end" x="80" y="69">20</text>
+<path stroke="#274663" stroke-width="1.8" d="M108 363v7"/><text text-anchor="middle" x="108" y="398">1988</text><path d="M152 363v6" stroke="#274663" stroke-width="1.7"/><text x="169" y="419" text-anchor="middle" font-size="21">1990</text>
+<path stroke="#274663" stroke-width="1.8" d="M262.19 363v7"/><text text-anchor="middle" x="262.19" y="398">1995</text>
+<path stroke="#274663" stroke-width="1.8" d="M372.32 363v7"/><text text-anchor="middle" x="372.32" y="398">2000</text>
+<path stroke="#274663" stroke-width="1.8" d="M482.46 363v7"/><text text-anchor="middle" x="482.46" y="398">2005</text>
+<path stroke="#274663" stroke-width="1.8" d="M592.59 363v7"/><text text-anchor="middle" x="592.59" y="398">2010</text>
+<path stroke="#274663" stroke-width="1.8" d="M702.73 363v7"/><text text-anchor="middle" x="702.73" y="398">2015</text>
+<path stroke="#274663" stroke-width="1.8" d="M812.86 363v7"/><text text-anchor="middle" x="812.86" y="398">2020</text>
+<path stroke="#274663" stroke-width="1.8" d="M923 363v7"/><text text-anchor="middle" x="923" y="398">2025</text>
+<path d="M108 61V363H923" fill="none" stroke="#274663" stroke-width="2"/><text text-anchor="middle" x="515.5" y="440">年份</text><path stroke="#086765" stroke-width="3.2" fill="none" stroke-linejoin="round" d="M108 362.85L152.05 362.25L262.19 359.83L372.32 338.39L482.46 301.09L592.59 251.11L702.73 176.52L812.86 119.89L923 61.91"/><circle cx="108" cy="362.85" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="152.05" cy="362.25" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="262.19" cy="359.83" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="372.32" cy="338.39" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="482.46" cy="301.09" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="592.59" cy="251.11" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="702.73" cy="176.52" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="812.86" cy="119.89" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="923" cy="61.91" r="5" fill="white" stroke="#086765" stroke-width="3"/>
+<path stroke="#546e83" d="M114 355L125 347M155 352L174 324" stroke-width="1.2"/><g stroke="#fff" stroke-width="3" paint-order="stroke" font-size="22px" text-anchor="middle" fill="#085f64">
+<text x="134" y="344">0.01</text><text x="180" y="319">0.05</text><text x="262" y="337">0.21</text><text x="365" y="315">1.63</text><text x="470" y="273">4.10</text><text x="578" y="226">7.41</text><text x="684" y="152">12.35</text><text x="796" y="94">16.10</text><text x="914" y="43">19.94</text></g>
+</g>
+</svg>

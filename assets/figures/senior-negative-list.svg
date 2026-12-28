@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 924 346" width="924" height="346" role="img" aria-labelledby="title desc">
+<title id="title">外商投资准入特别管理措施</title>
+<desc id="desc">禁止、限制及清单外的准入要求不同。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="924" height="346" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="884" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="122.5" y="49.7" fill="#ffffff" font-weight="600">适用情形</text>
+<text x="380" y="49.7" fill="#ffffff" font-weight="600">对外资的准入要求</text>
+<text x="719.5" y="49.7" fill="#ffffff" font-weight="600">后续判断</text>
+<path fill="#e8f3f3" d="M20 68h884v51H20Z"/><text x="122.5" y="101.7" fill="#17645e" font-weight="600">禁止投资领域</text>
+<text x="380" y="101.7" fill="#193952">不得投资</text>
+<text x="719.5" y="101.7" fill="#193952">不能以办理备案代替</text>
+<path fill="#f4f7fa" d="M20 119h884v84H20Z"/><text x="122.5" y="169.2" fill="#17645e" font-weight="600">限制投资领域</text>
+<text x="380" y="169.2" fill="#193952">须符合规定的条件</text>
+<text x="719.5" y="152.7" fill="#193952">先核实准入条件</text>
+<text x="719.5" y="185.7" fill="#193952">再查许可等手续</text>
+<path fill="#e8f3f3" d="M20 203h884v84H20Z"/><text x="122.5" y="253.2" fill="#17645e" font-weight="600">清单外的领域</text>
+<text x="380" y="253.2" fill="#193952">内外资一致管理</text>
+<text x="719.5" y="236.7" fill="#193952">核对行业规则、项目核准</text>
+<text x="719.5" y="269.7" fill="#193952">备案或许可要求</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M225 68V287"/><path stroke="#b5cbd0" stroke-width="1.2" d="M535 68V287"/><path stroke="#60838d" stroke-width="1.6" d="M20 287H904"/><text x="462" y="323" fill="#40566e">《中华人民共和国外商投资法》第四条、第二十八至三十条</text></g>
+</g>
+</svg>

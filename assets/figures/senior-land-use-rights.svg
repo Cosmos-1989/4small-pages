@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 363" width="960" height="363" role="img" aria-labelledby="title desc">
+<title id="title">一户家庭涉及的三宗土地</title>
+<desc id="desc">依次比较宅基地、家庭承包耕地与城镇商品房所占国有土地上的使用权。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="960" height="363" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g stroke="#24576a" stroke-width="2.5" stroke-linejoin="round">
+<path d="M30 160L103 112H307L234 160Z" fill="#cee3d6"/><path d="M30 160H234L307 112V133L234 181H30Z" fill="#b7c6b8"/>
+<path d="M93 131V74H181V131Z" fill="#fcf4e8"/><path d="M181 131V74L211 47L242 74V99Z" fill="#e7dacb"/><path d="M78 77L108 45H211L181 77Z" fill="#53878e"/><path d="M108 131V93H132V131M147 92h21v20h-21Z" fill="#cbdee3"/>
+<path d="M339 160L411 91H620L548 160Z" fill="#d6e6b9"/><path d="M339 160H548L620 91V111L548 180H339Z" fill="#cab794"/>
+<path d="M354 154l59 -56" stroke="#447e53" stroke-width="5"/><path d="M378 154l59 -56" stroke="#447e53" stroke-width="5"/><path d="M402 154l59 -56" stroke="#447e53" stroke-width="5"/><path d="M426 154l59 -56" stroke="#447e53" stroke-width="5"/><path d="M450 154l59 -56" stroke="#447e53" stroke-width="5"/><path d="M474 154l59 -56" stroke="#447e53" stroke-width="5"/><path d="M498 154l59 -56" stroke="#447e53" stroke-width="5"/><path d="M522 154l59 -56" stroke="#447e53" stroke-width="5"/>
+<path d="M656 160L727 110H927L856 160Z" fill="#dbe7ea"/><path d="M656 160H856L927 110V130L856 180H656Z" fill="#b2c5ca"/>
+<path d="M726 135V39H822V135Z" fill="#ebf1f7"/><path d="M726 39L766 15H862L822 39Z" fill="#a0bec9"/><path d="M822 39L862 15V111L822 135Z" fill="#bad4dd"/>
+<path d="M737 49h15v10h-15Z" stroke-width="1.3" fill="#578693"/><path d="M761 49h15v10h-15Z" stroke-width="1.3" fill="#578693"/><path d="M785 49h15v10h-15Z" stroke-width="1.3" fill="#578693"/><path d="M737 72h15v10h-15Z" stroke-width="1.3" fill="#578693"/><path d="M761 72h15v10h-15Z" stroke-width="1.3" fill="#578693"/><path d="M785 72h15v10h-15Z" stroke-width="1.3" fill="#578693"/><path d="M737 95h15v10h-15Z" stroke-width="1.3" fill="#578693"/><path d="M761 95h15v10h-15Z" stroke-width="1.3" fill="#578693"/><path d="M785 95h15v10h-15Z" stroke-width="1.3" fill="#578693"/><path d="M737 118h15v10h-15Z" stroke-width="1.3" fill="#578693"/><path d="M761 118h15v10h-15Z" stroke-width="1.3" fill="#578693"/><path d="M785 118h15v10h-15Z" stroke-width="1.3" fill="#578693"/>
+</g><path d="M323 40V313M636 40V313" stroke="#b4c8cf" stroke-dasharray="5 7" stroke-width="1.6"/><g text-anchor="middle">
+<g transform="translate(168 0)"><text y="221" font-weight="600">农村住宅</text><text y="262">集体土地</text><text y="299" fill="#126659">宅基地使用权</text></g><g transform="translate(480 0)"><text y="221" font-weight="600">家庭承包的耕地</text><text y="262">集体土地</text><text y="299" fill="#126659">土地承包经营权</text></g><g transform="translate(792 0)"><text y="221" font-weight="600">城镇商品房</text><text y="262">国有土地</text><text y="299" fill="#126659">建设用地使用权</text></g>
+<text x="480" y="343" fill="#36596a">按图中设定的土地权属举例。房屋所有权与土地上的权利分别判断。</text></g>
+</g>
+</svg>

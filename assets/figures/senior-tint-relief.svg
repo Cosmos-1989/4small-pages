@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="976" height="424" viewBox="0 0 976 424" role="img" aria-labelledby="title desc">
+<title id="title">同一高程色带内的两种地形剖面</title>
+<desc id="desc">两条四千米长的假设剖面都处于二百至五百米色带内，两端海拔均为三百五十米，左图中部为高处，右图中部为低处。箭头指示沿剖面的下坡方向。</desc>
+<defs>
+  <marker id="slope" viewBox="0 0 10 8" refX="9.5" refY="4" markerWidth="6.7" markerHeight="5.5" orient="auto"><path d="M0 0L10 4L0 8L2 4Z" fill="#07648d"/></marker>
+  <g id="axes">
+    <rect x="0" y="117" width="320" height="180" fill="#e4f1ce"/>
+    <path d="M0 117H320M0 177H320M0 237H320M160 117V297" fill="none" stroke="#aac8ae" stroke-dasharray="6 5" stroke-width="1.5"/>
+    <path d="M-7 117H0V297H320V305M-7 177H0M-7 237H0M-7 297H0V305M160 297V305" fill="none" stroke="#345566" stroke-width="2"/>
+    <g text-anchor="end"><text x="-16" y="125">500</text><text x="-16" y="185">400</text><text x="-16" y="245">300</text><text x="-16" y="305">200</text></g>
+    <g text-anchor="middle"><text x="0" y="334">0</text><text x="160" y="334">2</text><text x="320" y="334">4</text></g>
+    <text x="-44" y="90">海拔（米）</text>
+  </g>
+</defs>
+<rect width="976" height="424" fill="white"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#15384c">
+  <g transform="translate(98)">
+    <text x="160" y="40" font-weight="600" font-size="27" text-anchor="middle">中部高，两侧低</text>
+    <use href="#axes"/>
+    <path d="M0 207C54 204 98 147 160 147S257 204 320 207" fill="none" stroke="#255f47" stroke-width="4"/>
+    <g stroke="#07648d" stroke-width="3.8" fill="none" marker-end="url(#slope)">
+      <path d="M117 134L39 174"/><path d="M203 134L281 174"/>
+    </g>
+    <text paint-order="stroke" stroke="#e4f1ce" stroke-width="6" x="160" y="190" text-anchor="middle">450 米</text>
+  </g>
+  <g transform="translate(574)">
+    <text x="160" y="40" font-weight="600" font-size="27" text-anchor="middle">中部低，两侧高</text>
+    <use href="#axes"/>
+    <path d="M0 207C54 210 98 267 160 267S257 210 320 207" fill="none" stroke="#255f47" stroke-width="4"/>
+    <g stroke="#07648d" stroke-width="3.8" fill="none" marker-end="url(#slope)">
+      <path d="M35 188L113 228"/><path d="M285 188L207 228"/>
+    </g>
+    <text paint-order="stroke" stroke="#e4f1ce" stroke-width="6" x="160" y="218" text-anchor="middle">250 米</text>
+  </g>
+  <text x="496" y="380" text-anchor="middle">沿剖面的水平距离（千米）</text>
+</g>
+</svg>

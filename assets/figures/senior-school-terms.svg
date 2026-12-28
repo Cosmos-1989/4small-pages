@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 941 260" width="941" height="260" role="img" aria-labelledby="title desc">
+<title id="title">任教和就读的先后</title>
+<desc id="desc">王某已经退休，孙某之后才入校就读，二人的在校期间没有重叠。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="941" height="260" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<path d="M169 185H892" stroke="#214762" stroke-width="2.8" marker-end="url(#dim)"/>
+<path d="M438 53V189M610 53V189" stroke="#597382" stroke-width="1.7" stroke-dasharray="6 5"/>
+<text x="438" y="38">王某退休</text><text x="610" y="38">孙某入校</text>
+<text x="89" y="95">王某</text><text x="89" y="155">孙某</text>
+<rect x="171" y="64" width="267" height="44" rx="4" fill="#17685e"/><text x="305" y="94" fill="white">在校任教</text>
+<rect x="610" y="124" width="252" height="44" rx="4" fill="#284e71"/><text x="736" y="154" fill="white">在校就读</text>
+<text x="525" y="123" fill="#7c4427">无重叠</text><text x="525" y="229">时间先后（未按比例）</text></g>
+</g>
+</svg>

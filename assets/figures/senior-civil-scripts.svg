@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 739 229" width="739" height="229" role="img" aria-labelledby="title desc">
+<title id="title">宋代科举阅卷中的糊名与誊录</title>
+<desc id="desc">隐去姓名后原卷仍有考生笔迹。誊录后考官阅读由他人抄写的答卷。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="739" height="229" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="699" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="87" y="49.7" fill="#ffffff" font-weight="600">环节</text>
+<text x="286.5" y="49.7" fill="#ffffff" font-weight="600">考官少看到什么</text>
+<text x="569" y="49.7" fill="#ffffff" font-weight="600">仍需防范的问题</text>
+<path fill="#e8f3f3" d="M20 68h699v51H20Z"/><text x="87" y="101.7" fill="#17645e" font-weight="600">糊名</text>
+<text x="286.5" y="101.7" fill="#193952">姓名、籍贯等信息</text>
+<text x="569" y="101.7" fill="#193952">笔迹可能透露身份</text>
+<path fill="#f4f7fa" d="M20 119h699v51H20Z"/><text x="87" y="152.7" fill="#17645e" font-weight="600">誊录</text>
+<text x="286.5" y="152.7" fill="#193952">考生本人的笔迹</text>
+<text x="569" y="152.7" fill="#193952">抄写错漏可能改变文意</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M154 68V170"/><path stroke="#b5cbd0" stroke-width="1.2" d="M419 68V170"/><path stroke="#60838d" stroke-width="1.6" d="M20 170H719"/><text x="369.5" y="206" fill="#40566e">匿名阅卷和各地录取名额的分配属于不同环节。</text></g>
+</g>
+</svg>

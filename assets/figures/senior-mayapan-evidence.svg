@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 936 303" width="936" height="303" role="img" aria-labelledby="title desc">
+<title id="title">玛雅潘干旱期与政治瓦解的年代范围</title>
+<desc id="desc">研究所辨认的干旱时段约为1400至1450年，政治秩序瓦解的年代范围约为1441至1461年。两个年代范围部分重合。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="936" height="303" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g stroke="#a9bfca" stroke-width="1.25"><path d="M194 21V200" stroke-dasharray="5 4"/><path d="M330.4 21V200" stroke-dasharray="5 4"/><path d="M466.8 21V200" stroke-dasharray="5 4"/><path d="M603.2 21V200" stroke-dasharray="5 4"/><path d="M739.6 21V200" stroke-dasharray="5 4"/><path d="M876 21V200" stroke-dasharray="5 4"/><path d="M194 192H876" stroke="#29455b" stroke-width="2"/></g><g text-anchor="middle"><text x="194" y="226">1380</text><text x="330.4" y="226">1400</text><text x="466.8" y="226">1420</text><text x="603.2" y="226">1440</text><text x="739.6" y="226">1460</text><text x="876" y="226">1480</text><text x="913" y="226">年</text></g><text x="167" y="65" font-weight="600" text-anchor="end" fill="#087467">当地干旱</text><path stroke="#cfdee4" d="M194 57H876" /><rect x="330.4" y="44" width="341" height="26" rx="2" fill="#087467"/><text text-anchor="start" x="689.4" y="65" stroke="#fff" stroke-width="6" paint-order="stroke" font-weight="600" fill="#087467">约1400—1450年</text><text x="167" y="148" font-weight="600" text-anchor="end" fill="#2d628a">政治瓦解</text><path stroke="#cfdee4" d="M194 140H876" /><rect x="610" y="127" width="136.39999999999998" height="26" rx="2" fill="#2d628a"/><text text-anchor="end" x="585" y="148" stroke="#fff" stroke-width="6" paint-order="stroke" font-weight="600" fill="#2d628a">约1441—1461年</text><text text-anchor="middle" x="468" y="279" fill="#395365" font-size="22">下条表示事件可能发生的年代范围，长度不代表冲突持续时间。</text>
+</g>
+</svg>

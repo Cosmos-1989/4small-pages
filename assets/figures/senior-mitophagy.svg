@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 976 398" width="976" height="398" role="img" aria-labelledby="title desc">
+<title id="title">线粒体经宏自噬途径降解</title>
+<desc id="desc">隔离膜包裹受损线粒体，形成双层膜围成的自噬体。自噬体和溶酶体融合后，内层膜及所含物质在酸性腔内降解。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="976" height="398" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<defs><g id="m"><path d="M-47 -22Q-4 -42 48 -11C80 10 46 41 26 29Q-4 10 -36 26C-68 42 -80 -6 -47 -22Z" fill="#f3c9a7" stroke="#934c2c" stroke-width="2.8"/><path d="M-41 17Q-61 25 -57 1T-32 -18C-28 4 -21 12 -19 -18C-16 -25 -8 -23 -5 -17C-4 8 1 13 5 -15Q10 -20 20 -12C15 19 19 19 28 -9C70 2 49 36 32 22Q-2 4 -41 17Z" stroke="#b26436" stroke-width="2.6" fill="#fff6e7"/></g>
+<g id="bits" fill="#6c4a99"><circle cx="-16" cy="-6" r="5"/><circle cx="9" cy="-15" r="6"/><circle cx="-6" cy="13" r="5"/><circle cx="17" cy="10" r="4"/></g></defs>
+<g text-anchor="middle">
+<path d="M182 85C98 35 25 97 29 174C31 256 117 293 191 236L183 227C121 272 45 245 42 174C38 110 103 50 177 96Z" fill="#bae1da" stroke="#20695b" stroke-width="3"/>
+<use href="#m" x="117" y="164"/><text x="116" y="35">隔离膜</text><path d="M115 42V67" stroke="#23425e" stroke-width="1.8"/>
+<circle cx="357" cy="166" r="89" fill="#d6efe9" stroke="#20695b" stroke-width="3"/><circle cx="357" cy="166" r="77" fill="#fff" stroke="#20695b" stroke-width="3"/>
+<use href="#m" x="357" y="166"/>
+<ellipse cx="573" cy="190" rx="84" ry="85" fill="#d6efe9" stroke="#20695b" stroke-width="3"/>
+<circle cx="573" cy="190" r="72" fill="#fff" stroke="#20695b" stroke-width="3"/>
+<use href="#m" x="573" y="190"/><circle cx="608" cy="68" r="38" stroke="#6f5090" stroke-width="3" fill="#ece6f7"/><use href="#bits" x="608" y="68"/>
+<text x="550" y="44" text-anchor="end">溶酶体</text><path d="M554 42L576 52" stroke="#23425e" stroke-width="1.8"/>
+<path d="M757 173C733 83 846 102 850 64C855 11 950 31 923 91C910 120 972 200 903 248Q797 312 757 173Z" fill="#f1eef7" stroke="#705093" stroke-width="3"/>
+<use href="#bits" x="890" y="81"/><use href="#bits" x="815" y="148"/><use href="#bits" x="885" y="186"/>
+<path d="M786 139q-16 37 16 65M814 218q15 27 49 21M871 222q48 -16 41 -68" stroke="#247567" stroke-width="4" fill="none" stroke-dasharray="15 8"/>
+<path d="M785 167q20 5 21 10M826 174q12 32 33 32M834 149l18 -7M855 164l12 -12M868 131l11 -10M810 199l17 -7" fill="none" stroke="#bc6536" stroke-width="6" stroke-linecap="round"/>
+<g stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"><path d="M195 165H247"/><path d="M454 165H482"/><path d="M673 165H736"/></g>
+<text y="325" x="116">逐渐包围</text><text y="325" x="355">形成自噬体</text><text y="325" x="576">接近溶酶体</text><text y="325" x="850">融合后降解</text>
+<path stroke="#bdd0d3" stroke-width="1.5" d="M20 343H955"/><text y="381" x="492" fill="#354f62">外膜参与融合，内膜和所包裹的成分进入降解区室</text></g>
+</g>
+</svg>

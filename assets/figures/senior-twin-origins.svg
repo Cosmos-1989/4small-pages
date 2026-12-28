@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 881 390" width="881" height="390" role="img" aria-labelledby="title desc">
+<title id="title">两种双生关系中受精卵的数目</title>
+<desc id="desc">同卵双生的两人都来自一个受精卵，异卵双生的两人分别来自两个受精卵。此图只显示谱系关系，不对应具体胚胎分裂时期。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="881" height="390" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g text-anchor="middle" fill="#23576b"><text x="357" y="39">受精卵</text><text x="722" y="39">两名子代</text></g>
+<path d="M31 213H843" stroke="#bcced5" stroke-width="1.5"/>
+<text x="42" y="143" font-weight="700">同卵双生</text><text x="42" y="300" font-weight="700">异卵双生</text>
+<g stroke="#0c6e6a" stroke-width="2.6" fill="none" marker-end="url(#flow)"><path d="M397 135H524L640 93"/><path d="M524 135L640 177"/><path d="M397 251H640"/><path d="M397 333H640"/></g>
+<g transform="translate(357 135)"><circle r="30" fill="#fbf3de" stroke="#b28c52" stroke-width="2.1"/><circle r="12" fill="#8e6382"/></g><g transform="translate(357 251)"><circle r="30" fill="#fbf3de" stroke="#b28c52" stroke-width="2.1"/><circle r="12" fill="#8e6382"/></g><g transform="translate(357 333)"><circle r="30" fill="#fbf3de" stroke="#b28c52" stroke-width="2.1"/><circle r="12" fill="#8e6382"/></g><circle cx="524" cy="135" r="5" fill="#0d6f69"/>
+<g fill="#155a58"><rect x="657" y="68" rx="25" height="50" width="139" fill="#e4f4ee" stroke="#7bb4a8"/><text x="726" y="101" text-anchor="middle">甲</text><rect x="657" y="152" rx="25" height="50" width="139" fill="#e4f4ee" stroke="#7bb4a8"/><text x="726" y="185" text-anchor="middle">乙</text><rect x="657" y="226" rx="25" height="50" width="139" fill="#e4f4ee" stroke="#7bb4a8"/><text x="726" y="259" text-anchor="middle">甲</text><rect x="657" y="308" rx="25" height="50" width="139" fill="#e4f4ee" stroke="#7bb4a8"/><text x="726" y="341" text-anchor="middle">乙</text></g>
+</g>
+</svg>

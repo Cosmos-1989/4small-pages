@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 815 369" width="815" height="369" role="img" aria-labelledby="title desc">
+<title id="title">采用欧元的欧盟成员国数</title>
+<desc id="desc">选列1999、2002、2019、2023、2026年年初采用欧元的欧盟成员国数。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="815" height="369" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="157" y="29" fill="#405669">成员国数（个）</text>
+<path d="M157 47V323" stroke="#345564" stroke-width="1.8"/>
+<text x="157" y="353" text-anchor="middle">0</text>
+<path d="M248.66666666666669 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="248.66666666666669" y="353" text-anchor="middle">4</text>
+<path d="M340.33333333333337 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="340.33333333333337" y="353" text-anchor="middle">8</text>
+<path d="M432 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="432" y="353" text-anchor="middle">12</text>
+<path d="M523.6666666666667 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="523.6666666666667" y="353" text-anchor="middle">16</text>
+<path d="M615.3333333333333 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="615.3333333333333" y="353" text-anchor="middle">20</text>
+<path d="M707 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="707" y="353" text-anchor="middle">24</text>
+<path fill="none" stroke="#455566" stroke-width="1.6" d="M157 323H707"/>
+<text x="137" text-anchor="end" y="80">1999 年</text>
+<rect x="157.00" y="56" height="30" width="252.08" fill="#257976"/>
+<text x="419.08" y="80" text-anchor="start" fill="#257976">11</text>
+<text x="137" text-anchor="end" y="134">2002 年</text>
+<rect x="157.00" y="110" height="30" width="275.00" fill="#257976"/>
+<text x="442.00" y="134" text-anchor="start" fill="#257976">12</text>
+<text x="137" text-anchor="end" y="188">2019 年</text>
+<rect x="157.00" y="164" height="30" width="435.42" fill="#257976"/>
+<text x="602.42" y="188" text-anchor="start" fill="#257976">19</text>
+<text x="137" text-anchor="end" y="242">2023 年</text>
+<rect x="157.00" y="218" height="30" width="458.33" fill="#257976"/>
+<text x="625.33" y="242" text-anchor="start" fill="#257976">20</text>
+<text x="137" text-anchor="end" y="296">2026 年</text>
+<rect x="157.00" y="272" height="30" width="481.25" fill="#257976"/>
+<text x="648.25" y="296" text-anchor="start" fill="#257976">21</text>
+</g>
+</svg>

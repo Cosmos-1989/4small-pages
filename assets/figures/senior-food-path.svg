@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 260" width="970" height="260" role="img" aria-labelledby="title desc">
+<title id="title">食品生命周期的核算范围</title>
+<desc id="desc">从田间生产、加工包装、运输销售、家庭消费到废物处理，各环节消耗资源并产生排放。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="970" height="260" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><g transform="translate(110.6 0)"><rect x="-71.6" width="143.2" y="19" height="59" rx="7" fill="#086864"/><text font-weight="600" y="57" fill="white">田间生产</text><path d="M76.6 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#086864" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#086864"/><text y="138">肥料投入</text><text y="172">农业机械</text></g>
+<g transform="translate(297.79999999999995 0)"><rect x="-71.6" width="143.2" y="19" height="59" rx="7" fill="#224e70"/><text font-weight="600" y="57" fill="white">加工包装</text><path d="M76.6 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#224e70" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#224e70"/><text y="138">加工用能</text><text y="172">包装材料</text></g>
+<g transform="translate(485 0)"><rect x="-71.6" width="143.2" y="19" height="59" rx="7" fill="#224e70"/><text font-weight="600" y="57" fill="white">运输销售</text><path d="M76.6 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#224e70" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#224e70"/><text y="138">货运里程</text><text y="172">冷链用电</text></g>
+<g transform="translate(672.1999999999999 0)"><rect x="-71.6" width="143.2" y="19" height="59" rx="7" fill="#224e70"/><text font-weight="600" y="57" fill="white">家庭消费</text><path d="M76.6 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#224e70" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#224e70"/><text y="138">储藏烹饪</text><text y="172">食物损耗</text></g>
+<g transform="translate(859.4 0)"><rect x="-71.6" width="143.2" y="19" height="59" rx="7" fill="#99482b"/><text font-weight="600" y="57" fill="white">废物处理</text><path stroke="#99482b" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#99482b"/><text y="138">回收利用</text><text y="172">剩余物处置</text></g>
+<path d="M32 199H938" stroke="#acc5cd" stroke-width="1.8"/><text x="485" y="237" fill="#275570">每千克实际食用食品的排放量＝各环节排放量之和 ÷ 实际食用质量</text></g>
+</g>
+</svg>

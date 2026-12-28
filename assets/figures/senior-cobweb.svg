@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 974 459" width="974" height="459" role="img" aria-labelledby="title desc">
+<title id="title">价格围绕均衡值的逐期变化</title>
+<desc id="desc">上期价格决定下一期供应，模拟价格由2元升至5元，再降到3.5元，逐渐接近4元。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="974" height="459" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="108" y="32">单价（元／千克）</text><path stroke="#c8d5df" stroke-width="1.6" d="M104 366H919"/><text text-anchor="end" x="94" y="374">0</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 315.17H919"/><text text-anchor="end" x="94" y="323.17">1</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 264.33H919"/><text text-anchor="end" x="94" y="272.33">2</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 213.5H919"/><text text-anchor="end" x="94" y="221.5">3</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 162.67H919"/><text text-anchor="end" x="94" y="170.67">4</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 111.83H919"/><text text-anchor="end" x="94" y="119.83">5</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 61H919"/><text text-anchor="end" x="94" y="69">6</text>
+<path stroke="#274663" stroke-width="1.8" d="M108 366v7"/><text text-anchor="middle" x="108" y="401">0</text>
+<path stroke="#274663" stroke-width="1.8" d="M209.38 366v7"/><text text-anchor="middle" x="209.38" y="401">1</text>
+<path stroke="#274663" stroke-width="1.8" d="M310.75 366v7"/><text text-anchor="middle" x="310.75" y="401">2</text>
+<path stroke="#274663" stroke-width="1.8" d="M412.13 366v7"/><text text-anchor="middle" x="412.13" y="401">3</text>
+<path stroke="#274663" stroke-width="1.8" d="M513.5 366v7"/><text text-anchor="middle" x="513.5" y="401">4</text>
+<path stroke="#274663" stroke-width="1.8" d="M614.88 366v7"/><text text-anchor="middle" x="614.88" y="401">5</text>
+<path stroke="#274663" stroke-width="1.8" d="M716.25 366v7"/><text text-anchor="middle" x="716.25" y="401">6</text>
+<path stroke="#274663" stroke-width="1.8" d="M817.63 366v7"/><text text-anchor="middle" x="817.63" y="401">7</text>
+<path stroke="#274663" stroke-width="1.8" d="M919 366v7"/><text text-anchor="middle" x="919" y="401">8</text>
+<path d="M108 61V366H919" fill="none" stroke="#274663" stroke-width="2"/><text text-anchor="middle" x="513.5" y="443">季次</text><path stroke="#086765" stroke-width="3" d="M579 25h44"/><circle cx="601" cy="25" r="5" fill="white" stroke="#086765" stroke-width="3"/><text x="634" y="32">模拟价格</text><path stroke="#086765" stroke-width="3.2" fill="none" stroke-linejoin="round" d="M108 264.33L209.38 111.83L310.75 188.08L412.13 149.96L513.5 169.02L614.88 159.49L716.25 164.26L817.63 161.87L919 163.06"/><circle cx="108" cy="264.33" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="209.38" cy="111.83" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="310.75" cy="188.08" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="412.13" cy="149.96" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="513.5" cy="169.02" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="614.88" cy="159.49" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="716.25" cy="164.26" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="817.63" cy="161.87" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="919" cy="163.06" r="5" fill="white" stroke="#086765" stroke-width="3"/><path stroke="#974434" stroke-width="3" d="M754 25h44"/><rect x="771" y="20" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><text x="809" y="32">均衡价格</text><path stroke="#974434" stroke-width="3.2" fill="none" stroke-linejoin="round" d="M108 162.67L209.38 162.67L310.75 162.67L412.13 162.67L513.5 162.67L614.88 162.67L716.25 162.67L817.63 162.67L919 162.67"/><rect x="103" y="157.67" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><rect x="204.38" y="157.67" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><rect x="305.75" y="157.67" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><rect x="407.13" y="157.67" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><rect x="508.5" y="157.67" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><rect x="609.88" y="157.67" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><rect x="711.25" y="157.67" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><rect x="812.63" y="157.67" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><rect x="914" y="157.67" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 924 491" width="924" height="491" role="img" aria-labelledby="title desc">
+<title id="title">二氧化碳与肺泡通气的负反馈</title>
+<desc id="desc">动脉血二氧化碳分压升高，中枢和外周化学感受使呼吸驱动增强，肺泡通气量增加可促进二氧化碳排出。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="924" height="491" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g stroke-width="1.8"><rect x="227" y="15" width="471" height="58" rx="10" fill="#f7ebdc" stroke="#be8357"/>
+<rect x="24" y="135" width="356" height="112" rx="8" fill="#e7f3f1" stroke="#70a49c"/>
+<rect x="421" y="135" width="346" height="112" rx="8" fill="#edf3f8" stroke="#88abc3"/>
+<rect x="177" y="298" width="451" height="53" rx="8" stroke="#639696" fill="#ebf5f3"/>
+<rect x="177" y="392" width="451" height="53" rx="8" stroke="#639696" fill="#ebf5f3"/></g>
+<g fill="none" stroke="#0c6e6a" stroke-width="2.7" marker-end="url(#flow)"><path d="M409 75V98H202V128"/><path d="M527 75V98H593V128"/><path d="M202 249V271H309V292"/><path d="M593 249V271H489V292"/><path d="M401 354V386"/></g>
+<g stroke="#9a582b" stroke-width="2.7" fill="none"><path d="M631 419H862V44H722"/><path d="M720 32V56" stroke-width="4"/></g>
+<g text-anchor="middle">
+<text x="463" y="53" fill="#723e21" font-weight="700">动脉血二氧化碳分压升高</text>
+<text x="202" y="174" fill="#125e5c" font-weight="700">中枢化学感受</text>
+<text x="202" y="218">脑组织液中氢离子浓度改变</text>
+<text x="594" y="174" fill="#25547a" font-weight="700">外周化学感受</text>
+<text x="594" y="218">颈动脉体等处感知血气变化</text>
+<text x="402" y="333">呼吸驱动增强</text><text x="402" y="427">肺泡通气增加，排出更多二氧化碳</text>
+<g fill="#88451f"><text x="754" y="344">使升高的</text><text x="754" y="379">分压回落</text></g>
+<text x="450" y="480" font-size="21" fill="#3d5a70">假定代谢产生二氧化碳的速率保持不变。末端短横线表示抑制作用。</text></g>
+</g>
+</svg>

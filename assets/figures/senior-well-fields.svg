@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 418" width="890" height="418" role="img" aria-labelledby="title desc">
+<title id="title">《孟子·滕文公上》中的九区安排</title>
+<desc id="desc">中央为公田，四周八区为八户各自耕种的私田，每区一百亩。系据文义示意，非遗址复原。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="890" height="418" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><g transform="translate(25 26)"><rect width="119" height="119" fill="#e0ede5" stroke="#96b1a8"/><text x="59.5" y="53" fill="#174947" font-weight="500">私田</text><text x="59.5" y="87" fill="#174947">百亩</text></g>
+<g transform="translate(149 26)"><rect width="119" height="119" fill="#e0ede5" stroke="#96b1a8"/><text x="59.5" y="53" fill="#174947" font-weight="500">私田</text><text x="59.5" y="87" fill="#174947">百亩</text></g>
+<g transform="translate(273 26)"><rect width="119" height="119" fill="#e0ede5" stroke="#96b1a8"/><text x="59.5" y="53" fill="#174947" font-weight="500">私田</text><text x="59.5" y="87" fill="#174947">百亩</text></g>
+<g transform="translate(25 150)"><rect width="119" height="119" fill="#e0ede5" stroke="#96b1a8"/><text x="59.5" y="53" fill="#174947" font-weight="500">私田</text><text x="59.5" y="87" fill="#174947">百亩</text></g>
+<g transform="translate(149 150)"><rect width="119" height="119" fill="#22686b" stroke="#145454"/><text x="59.5" y="53" fill="white" font-weight="700">公田</text><text x="59.5" y="87" fill="white">百亩</text></g>
+<g transform="translate(273 150)"><rect width="119" height="119" fill="#e0ede5" stroke="#96b1a8"/><text x="59.5" y="53" fill="#174947" font-weight="500">私田</text><text x="59.5" y="87" fill="#174947">百亩</text></g>
+<g transform="translate(25 274)"><rect width="119" height="119" fill="#e0ede5" stroke="#96b1a8"/><text x="59.5" y="53" fill="#174947" font-weight="500">私田</text><text x="59.5" y="87" fill="#174947">百亩</text></g>
+<g transform="translate(149 274)"><rect width="119" height="119" fill="#e0ede5" stroke="#96b1a8"/><text x="59.5" y="53" fill="#174947" font-weight="500">私田</text><text x="59.5" y="87" fill="#174947">百亩</text></g>
+<g transform="translate(273 274)"><rect width="119" height="119" fill="#e0ede5" stroke="#96b1a8"/><text x="59.5" y="53" fill="#174947" font-weight="500">私田</text><text x="59.5" y="87" fill="#174947">百亩</text></g></g>
+<g transform="translate(457 0)"><text font-size="29" font-weight="600" y="95">方里为井，井九百亩</text>
+<path d="M0 118H368" stroke="#a3bcba" stroke-width="1.5"/>
+<rect y="159" width="23" height="23" fill="#e0ede5" stroke="#96b1a8"/>
+<text x="41" y="180">八户各有私田百亩</text>
+<rect y="216" width="23" height="23" fill="#22686b"/>
+<text x="41" y="237">八户共同耕作中央的公田</text>
+<text y="322" fill="#455d71">据《孟子·滕文公上》文义绘制</text>
+</g>
+</g>
+</svg>

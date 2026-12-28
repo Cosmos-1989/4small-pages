@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 371" width="890" height="371" role="img" aria-labelledby="title desc">
+<title id="title">不同氨基酸的供给量相对于同一合成任务的需要量</title>
+<desc id="desc">以三种必需氨基酸示意，亮氨酸供应为所需量的一点三倍，赖氨酸只有七成，甲硫氨酸与需要量相同。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="890" height="371" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<text x="24" y="37" fill="#2a495a" font-weight="700">可用量占本次合成所需量的比例</text>
+<g font-size="22" stroke-width="1.4" text-anchor="middle"><path d="M188 64V270" stroke="#c8d6dd" stroke-dasharray="4 4"/><text x="188" y="299">0%</text><path d="M400 64V270" stroke="#c8d6dd" stroke-dasharray="4 4"/><text x="400" y="299">50%</text><path d="M612 64V270" stroke="#c8d6dd" stroke-dasharray="4 4"/><text x="612" y="299">100%</text><path d="M824 64V270" stroke="#c8d6dd" stroke-dasharray="4 4"/><text x="824" y="299">150%</text></g>
+<text x="23" y="100">亮氨酸</text><rect x="188" y="71" width="551.2" height="42" fill="#1d6d69"/><text x="752.2" y="100" font-size="23">130%</text><text x="23" y="165">赖氨酸</text><rect x="188" y="136" width="296.8" height="42" fill="#aa5734"/><text x="497.8" y="165" font-size="23">70%</text><text x="23" y="230">甲硫氨酸</text><rect x="188" y="201" width="424" height="42" fill="#1d6d69"/><text x="625" y="230" font-size="23">100%</text>
+<path stroke="#1b455a" stroke-width="2" fill="none" stroke-dasharray="5 6" d="M612 49V263"/><path d="M188 64V265H824" stroke="#47647b" stroke-width="1.6" fill="none"/>
+<text x="612" y="37" text-anchor="middle" font-size="21">恰好够用</text><text x="444" y="348" text-anchor="middle" fill="#40576d" font-size="22">假设仅合成一种蛋白质，其他氨基酸和能量供应充足。</text>
+</g>
+</svg>

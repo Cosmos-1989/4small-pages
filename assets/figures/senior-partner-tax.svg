@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 949 275" width="949" height="275" role="img" aria-labelledby="title desc">
+<title id="title">合伙企业先分后税</title>
+<desc id="desc">根据合伙人身份，个人和法人分别对所得适用个人所得税和企业所得税规则。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="949" height="275" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<rect x="22" y="57" width="269" height="118" rx="6" fill="#244b69"/><g fill="white"><text x="156" y="104">确定应归属于</text><text x="156" y="142">各合伙人的所得</text></g>
+<path d="M291 116H347V64H408" fill="none" stroke="#086e71" stroke-width="3" marker-end="url(#flow)"/>
+<path d="M347 116V168H408" fill="none" stroke="#086e71" stroke-width="3" marker-end="url(#flow)"/>
+<rect x="416" width="241" y="26" height="76" rx="5" fill="#e1f0ef"/><rect x="416" width="241" y="130" height="76" rx="5" fill="#e1f0ef"/>
+<text x="536" y="72">自然人合伙人</text><text x="536" y="160">法人及其他</text><text x="536" y="192">组织合伙人</text>
+<path d="M662 64H718" stroke="#086e71" stroke-width="3" marker-end="url(#flow)"/>
+<path d="M662 168H718" stroke="#086e71" stroke-width="3" marker-end="url(#flow)"/>
+<g fill="#14625c"><rect x="727" width="196" y="26" height="76" rx="5"/><rect x="727" width="196" y="130" height="76" rx="5"/></g>
+<text x="825" y="72" fill="white">个人所得税</text><text x="825" y="176" fill="white">企业所得税</text>
+<text x="475" y="251">留在合伙企业的当年所得，也应按规定划分归属。</text></g>
+</g>
+</svg>

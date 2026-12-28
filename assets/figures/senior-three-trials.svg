@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 972 269" width="972" height="269" role="img" aria-labelledby="title desc">
+<title id="title">三种诉讼中的审理对象</title>
+<desc id="desc">犬只致害的赔偿，没收与罚款的合法性和抢劫指控是否成立。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="972" height="269" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="932" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="140.5" y="49.7" fill="#ffffff" font-weight="600">案例</text>
+<text x="412.5" y="49.7" fill="#ffffff" font-weight="600">请求</text>
+<text x="758" y="49.7" fill="#ffffff" font-weight="600">审理对象</text>
+<path fill="#e8f3f3" d="M20 68h932v51H20Z"/><text x="140.5" y="101.7" fill="#17645e" font-weight="600">犬只咬伤行人</text>
+<text x="412.5" y="101.7" fill="#193952">陈某请求赔偿</text>
+<text x="758" y="101.7" fill="#193952">民事责任及损失范围</text>
+<path fill="#f4f7fa" d="M20 119h932v51H20Z"/><text x="140.5" y="152.7" fill="#17645e" font-weight="600">没收与罚款</text>
+<text x="412.5" y="152.7" fill="#193952">张某请求撤销处罚</text>
+<text x="758" y="152.7" fill="#193952">行政行为是否合法</text>
+<path fill="#e8f3f3" d="M20 170h932v84H20Z"/><text x="140.5" y="220.2" fill="#17645e" font-weight="600">抢劫指控</text>
+<text x="412.5" y="220.2" fill="#193952">检察院提起公诉</text>
+<text x="758" y="203.7" fill="#193952">被告人是否犯抢劫罪</text>
+<text x="758" y="236.7" fill="#193952">如果有罪，如何量刑</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M261 68V254"/><path stroke="#b5cbd0" stroke-width="1.2" d="M564 68V254"/><path stroke="#60838d" stroke-width="1.6" d="M20 254H952"/></g>
+</g>
+</svg>

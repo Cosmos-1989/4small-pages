@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 922 585" width="922" height="585" role="img" aria-labelledby="title desc">
+<title id="title">2013—2021年中欧班列开行数量</title>
+<desc id="desc">2013年80列，2019年8225列，2020年12406列，2021年15183列。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="922" height="585" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="128" y="29" fill="#405669">全年开行数量（列）</text>
+<path d="M128 47V539" stroke="#345564" stroke-width="1.8"/>
+<text x="128" y="569" text-anchor="middle">0</text>
+<path d="M213.75 47V539" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="213.75" y="569" text-anchor="middle">2000</text>
+<path d="M299.5 47V539" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="299.5" y="569" text-anchor="middle">4000</text>
+<path d="M385.25 47V539" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="385.25" y="569" text-anchor="middle">6000</text>
+<path d="M471 47V539" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="471" y="569" text-anchor="middle">8000</text>
+<path d="M556.75 47V539" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="556.75" y="569" text-anchor="middle">10000</text>
+<path d="M642.5 47V539" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="642.5" y="569" text-anchor="middle">12000</text>
+<path d="M728.25 47V539" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="728.25" y="569" text-anchor="middle">14000</text>
+<path d="M814 47V539" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="814" y="569" text-anchor="middle">16000</text>
+<path fill="none" stroke="#455566" stroke-width="1.6" d="M128 539H814"/>
+<text x="108" text-anchor="end" y="80">2013年</text>
+<rect x="128.00" y="56" height="30" width="3.43" fill="#257976"/>
+<text x="141.43" y="80" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">80</text>
+<text x="108" text-anchor="end" y="134">2014年</text>
+<rect x="128.00" y="110" height="30" width="13.21" fill="#257976"/>
+<text x="151.21" y="134" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">308</text>
+<text x="108" text-anchor="end" y="188">2015年</text>
+<rect x="128.00" y="164" height="30" width="34.94" fill="#257976"/>
+<text x="172.94" y="188" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">815</text>
+<text x="108" text-anchor="end" y="242">2016年</text>
+<rect x="128.00" y="218" height="30" width="72.97" fill="#257976"/>
+<text x="210.97" y="242" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">1702</text>
+<text x="108" text-anchor="end" y="296">2017年</text>
+<rect x="128.00" y="272" height="30" width="157.48" fill="#257976"/>
+<text x="295.48" y="296" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">3673</text>
+<text x="108" text-anchor="end" y="350">2018年</text>
+<rect x="128.00" y="326" height="30" width="272.81" fill="#257976"/>
+<text x="410.81" y="350" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">6363</text>
+<text x="108" text-anchor="end" y="404">2019年</text>
+<rect x="128.00" y="380" height="30" width="352.65" fill="#257976"/>
+<text x="490.65" y="404" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">8225</text>
+<text x="108" text-anchor="end" y="458">2020年</text>
+<rect x="128.00" y="434" height="30" width="531.91" fill="#406891"/>
+<text x="669.91" y="458" text-anchor="start" fill="#406891" paint-order="stroke" stroke="white" stroke-width="5">12406</text>
+<text x="108" text-anchor="end" y="512">2021年</text>
+<rect x="128.00" y="488" height="30" width="650.97" fill="#257976"/>
+<text x="788.97" y="512" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">15183</text>
+</g>
+</svg>

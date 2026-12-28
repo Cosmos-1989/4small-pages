@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 907 379" width="907" height="379" role="img" aria-labelledby="title desc">
+<title id="title">定罪依据、证据资格与证明程度</title>
+<desc id="desc">罪刑法定、非法证据排除和疑罪从无所回答的问题各不相同。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="907" height="379" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="867" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="135" y="49.7" fill="#ffffff" font-weight="600">原则或规则</text>
+<text x="391" y="49.7" fill="#ffffff" font-weight="600">要核查的问题</text>
+<text x="709.5" y="49.7" fill="#ffffff" font-weight="600">法律后果举例</text>
+<path fill="#e8f3f3" d="M20 68h867v84H20Z"/><text x="135" y="118.2" fill="#17645e" font-weight="600">罪刑法定</text>
+<text x="391" y="101.7" fill="#193952">法律是否明文规定</text>
+<text x="391" y="134.7" fill="#193952">该行为构成犯罪</text>
+<text x="709.5" y="101.7" fill="#193952">无法律明文规定</text>
+<text x="709.5" y="134.7" fill="#193952">不得定罪处刑</text>
+<path fill="#f4f7fa" d="M20 152h867v84H20Z"/><text x="135" y="202.2" fill="#17645e" font-weight="600">非法证据排除</text>
+<text x="391" y="185.7" fill="#193952">证据如何取得</text>
+<text x="391" y="218.7" fill="#193952">是否触发排除规则</text>
+<text x="709.5" y="185.7" fill="#193952">刑讯逼供所得供述</text>
+<text x="709.5" y="218.7" fill="#193952">应当排除</text>
+<path fill="#e8f3f3" d="M20 236h867v84H20Z"/><text x="135" y="286.2" fill="#17645e" font-weight="600">疑罪从无</text>
+<text x="391" y="269.7" fill="#193952">全案证据能否</text>
+<text x="391" y="302.7" fill="#193952">排除合理怀疑</text>
+<text x="709.5" y="269.7" fill="#193952">审判中证据不足</text>
+<text x="709.5" y="302.7" fill="#193952">不能认定有罪则判无罪</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M250 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M532 68V320"/><path stroke="#60838d" stroke-width="1.6" d="M20 320H887"/><text x="453.5" y="356" fill="#40566e">排除一项证据后，还须评价其余证据的证明力。</text></g>
+</g>
+</svg>

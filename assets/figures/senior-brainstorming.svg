@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 260" width="970" height="260" role="img" aria-labelledby="title desc">
+<title id="title">一次小组构思的安排</title>
+<desc id="desc">准备、热身、明确主题、自由畅想和加工整理。先提出和记录设想，延后筛选。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="970" height="260" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><g transform="translate(110.6 0)"><rect x="-71.6" width="143.2" y="19" height="59" rx="7" fill="#224e70"/><text font-weight="600" y="57" fill="white">准备</text><path d="M76.6 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#224e70" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#224e70"/><text y="138">确定主持人</text><text y="172">安排记录</text></g>
+<g transform="translate(297.79999999999995 0)"><rect x="-71.6" width="143.2" y="19" height="59" rx="7" fill="#224e70"/><text font-weight="600" y="57" fill="white">热身</text><path d="M76.6 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#224e70" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#224e70"/><text y="138">用相近例子</text><text y="172">引出问题</text></g>
+<g transform="translate(485 0)"><rect x="-71.6" width="143.2" y="19" height="59" rx="7" fill="#224e70"/><text font-weight="600" y="57" fill="white">明确主题</text><path d="M76.6 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#224e70" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#224e70"/><text y="138">限定任务</text><text y="172">核对理解</text></g>
+<g transform="translate(672.1999999999999 0)"><rect x="-71.6" width="143.2" y="19" height="59" rx="7" fill="#086864"/><text font-weight="600" y="57" fill="white">自由畅想</text><path d="M76.6 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#086864" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#086864"/><text y="138">补充或组合</text><text y="172">暂缓评价</text></g>
+<g transform="translate(859.4 0)"><rect x="-71.6" width="143.2" y="19" height="59" rx="7" fill="#99482b"/><text font-weight="600" y="57" fill="white">加工整理</text><path stroke="#99482b" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#99482b"/><text y="138">补录与归类</text><text y="172">按标准复核</text></g>
+<path d="M32 199H938" stroke="#acc5cd" stroke-width="1.8"/><text x="485" y="237" fill="#275570">先保存不同想法，再评估可行性。步骤可以随任务调整。</text></g>
+</g>
+</svg>

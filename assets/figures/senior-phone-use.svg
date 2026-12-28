@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 981 360" width="981" height="360" role="img" aria-labelledby="title desc">
+<title id="title">六年内的手机更新和使用</title>
+<desc id="desc">不计期末更换，使用二年、三年或六年才更换时分别需要三部、两部和一部手机。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="981" height="360" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><text x="134" y="49">使用期限</text><text x="263" y="49">第0年</text><path d="M263 66V307" stroke="#c1d2dc" stroke-width="1.6" stroke-dasharray="5 4"/><text x="372" y="49">第1年</text><path d="M372 66V307" stroke="#c1d2dc" stroke-width="1.6" stroke-dasharray="5 4"/><text x="481" y="49">第2年</text><path d="M481 66V307" stroke="#c1d2dc" stroke-width="1.6" stroke-dasharray="5 4"/><text x="590" y="49">第3年</text><path d="M590 66V307" stroke="#c1d2dc" stroke-width="1.6" stroke-dasharray="5 4"/><text x="699" y="49">第4年</text><path d="M699 66V307" stroke="#c1d2dc" stroke-width="1.6" stroke-dasharray="5 4"/><text x="808" y="49">第5年</text><path d="M808 66V307" stroke="#c1d2dc" stroke-width="1.6" stroke-dasharray="5 4"/><text x="917" y="49">第6年</text><path d="M917 66V307" stroke="#c1d2dc" stroke-width="1.6" stroke-dasharray="5 4"/><text x="134" y="118">每部用2年</text><rect x="266" y="85" width="212" height="50" rx="5" fill="#176866"/><text x="372" fill="white" y="118">第1部</text><rect x="484" y="85" width="212" height="50" rx="5" fill="#355d87"/><text x="590" fill="white" y="118">第2部</text><rect x="702" y="85" width="212" height="50" rx="5" fill="#845633"/><text x="808" fill="white" y="118">第3部</text><text x="134" y="198">每部用3年</text><rect x="266" y="165" width="321" height="50" rx="5" fill="#176866"/><text x="426.5" fill="white" y="198">第1部</text><rect x="593" y="165" width="321" height="50" rx="5" fill="#355d87"/><text x="753.5" fill="white" y="198">第2部</text><text x="134" y="278">每部用6年</text><rect x="266" y="245" width="648" height="50" rx="5" fill="#176866"/><text x="590" fill="white" y="278">第1部</text><text x="583" y="338">时间从首次购入开始，条段长度表示该部手机的使用年数。</text></g>
+</g>
+</svg>

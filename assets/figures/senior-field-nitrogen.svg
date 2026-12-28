@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 914 380" width="914" height="380" role="img" aria-labelledby="title desc">
+<title id="title">农田氮收支中的输入、内部循环与输出</title>
+<desc id="desc">以农田为边界，施肥与大气沉降提供外来氮，作物吸收土壤中的氮，秸秆还田后氮可回到土壤。收获移出、淋失和气态损失也会带走氮。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="914" height="380" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<rect x="246" y="43" width="398" height="307" rx="15" fill="#edf7f3" stroke="#648883" stroke-dasharray="8 5" stroke-width="1.8"/>
+<g text-anchor="middle"><text x="445" y="32" font-weight="600">农田边界</text>
+<g fill="#183d55"><text x="127" y="139">外施肥料</text><text x="127" y="177">大气沉降</text>
+<text x="782" y="76">收获物移出</text>
+<text x="774" y="221">气态损失</text><text x="774" y="292">径流与淋失</text></g>
+<g fill="#0d5e58" font-weight="600"><text x="445" y="108">作物中的氮</text><text x="445" y="306">土壤中的氮</text></g>
+<g fill="#174944" font-size="23"><text x="352" y="206">吸收</text><text x="533" y="193">秸秆</text><text x="533" y="225">还田</text></g>
+</g>
+<g fill="none" stroke="#0c6e6a" stroke-width="3.5" marker-end="url(#flow)">
+<path d="M370 294C265 273 265 132 370 103"/><path d="M520 103C625 132 625 273 520 294"/></g>
+<g stroke="#37536b" fill="none" stroke-width="2.8" marker-end="url(#dim)">
+<path d="M127 198V308H336"/><path d="M536 91H855"/>
+<path d="M540 307H852"/><path d="M564 289L688 236H850"/></g>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 943 331" width="943" height="331" role="img" aria-labelledby="title desc">
+<title id="title">四大地区三次产业增加值</title>
+<desc id="desc">2020年四大地区生产总值及构成。东部地区的三次产业增加值合计最高，东北地区的第三产业比重高于西部地区。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="943" height="331" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="903" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="76" y="49.7" fill="#ffffff" font-weight="600">地区</text>
+<text x="205.5" y="49.7" fill="#ffffff" font-weight="600">第一产业</text>
+<text x="355" y="49.7" fill="#ffffff" font-weight="600">第二产业</text>
+<text x="507" y="49.7" fill="#ffffff" font-weight="600">第三产业</text>
+<text x="660.5" y="49.7" fill="#ffffff" font-weight="600">三项合计</text>
+<text x="830.5" y="49.7" fill="#ffffff" font-weight="600">第三产业占比</text>
+<path fill="#e8f3f3" d="M20 68h903v51H20Z"/><text x="76" y="101.7" fill="#17645e" font-weight="600">东部</text>
+<text x="205.5" y="101.7" fill="#193952">25009.5</text>
+<text x="355" y="101.7" fill="#193952">198492.9</text>
+<text x="507" y="101.7" fill="#193952">302249.9</text>
+<text x="660.5" y="101.7" fill="#193952">525752.3</text>
+<text x="830.5" y="101.7" fill="#193952">57.49％</text>
+<path fill="#f4f7fa" d="M20 119h903v51H20Z"/><text x="76" y="152.7" fill="#17645e" font-weight="600">中部</text>
+<text x="205.5" y="152.7" fill="#193952">20099.0</text>
+<text x="355" y="152.7" fill="#193952">90268.9</text>
+<text x="507" y="152.7" fill="#193952">111878.2</text>
+<text x="660.5" y="152.7" fill="#193952">222246.1</text>
+<text x="830.5" y="152.7" fill="#193952">50.34％</text>
+<path fill="#e8f3f3" d="M20 170h903v51H20Z"/><text x="76" y="203.7" fill="#17645e" font-weight="600">西部</text>
+<text x="205.5" y="203.7" fill="#193952">25349.5</text>
+<text x="355" y="203.7" fill="#193952">78548.8</text>
+<text x="507" y="203.7" fill="#193952">109393.5</text>
+<text x="660.5" y="203.7" fill="#193952">213291.8</text>
+<text x="830.5" y="203.7" fill="#193952">51.29％</text>
+<path fill="#f4f7fa" d="M20 221h903v51H20Z"/><text x="76" y="254.7" fill="#17645e" font-weight="600">东北</text>
+<text x="205.5" y="254.7" fill="#193952">7275.9</text>
+<text x="355" y="254.7" fill="#193952">17210.6</text>
+<text x="507" y="254.7" fill="#193952">26638.2</text>
+<text x="660.5" y="254.7" fill="#193952">51124.7</text>
+<text x="830.5" y="254.7" fill="#193952">52.11％</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M132 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M279 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M431 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M583 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M738 68V272"/><path stroke="#60838d" stroke-width="1.6" d="M20 272H923"/><text x="471.5" y="308" fill="#40566e">金额单位为亿元，合计按表内各项相加，受原数值取舍影响。</text></g>
+</g>
+</svg>

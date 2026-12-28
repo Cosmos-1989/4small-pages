@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 317" width="980" height="317" role="img" aria-labelledby="title desc">
+<title id="title">变形宽银幕的横向压缩与还原</title>
+<desc id="desc">同一景物从宽幅到水平方向收窄一半，再恢复原宽。可用画面中太阳是圆还是椭圆来检查比例。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="980" height="317" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<defs><g id="fields">
+<path fill="#dceef6" stroke="#1b4b64" stroke-width="2" d="M0 0h288v144H0Z"/>
+<circle fill="#edac43" stroke="#bb6d1a" stroke-width="1.6" cx="204" cy="49" r="31"/>
+<path d="M1 85L33 53L54 71L109 20L126 45L138 41L181 79L234 68L252 72L287 56V143H1Z" fill="#90b6c5"/>
+<path fill="#5d98a1" d="M1 97L73 57L154 96L189 82L238 78L287 86V143H1Z"/>
+<path fill="#bee0d8" d="M1 100H287V143H1Z"/>
+<path stroke="#739e99" stroke-width="1.8" d="M20 114H106 M71 121H140 M152 131H218 M193 111H277"/>
+<path fill="#fff" stroke="#1d465b" stroke-width="2" d="M119 62V109H89Z M125 80V109H145Z"/><path fill="#1c4e62" d="M81 112H157L142 122H96Z"/></g></defs>
+<g text-anchor="middle">
+<text x="164" y="39" font-weight="bold">宽幅场景</text>
+<use href="#fields" transform="translate(20 75) scale(1 1)"/>
+<text x="164" y="260">宽度为原宽</text><text x="490" y="39" font-weight="bold">记录画面</text>
+<use href="#fields" transform="translate(418 75) scale(0.5 1)"/>
+<text x="490" y="260">宽度为原宽的一半</text><text x="816" y="39" font-weight="bold">还原画面</text>
+<use href="#fields" transform="translate(672 75) scale(1 1)"/>
+<text x="816" y="260">恢复原宽</text>
+<path d="M317 150H409" stroke="#086e71" stroke-width="3.5" marker-end="url(#flow)"/><path d="M571 150H663" stroke="#086e71" stroke-width="3.5" marker-end="url(#flow)"/>
+<text x="363" y="130" fill="#086e71">压缩</text><text x="617" y="130" fill="#086e71">展开</text>
+<text x="490" y="300" font-size="22">三幅画面等高。观察太阳的横径和纵径怎样变化。</text></g>
+</g>
+</svg>

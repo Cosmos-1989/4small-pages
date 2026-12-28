@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 908 236" width="908" height="236" role="img" aria-labelledby="title desc">
+<title id="title">所有制结构与市场规则</title>
+<desc id="desc">全国、企业与具体经济活动采用不同尺度的分析。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="908" height="236" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="868" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="112.5" y="49.7" fill="#ffffff" font-weight="600">考察范围</text>
+<text x="358.5" y="49.7" fill="#ffffff" font-weight="600">问题</text>
+<text x="700" y="49.7" fill="#ffffff" font-weight="600">可用的材料</text>
+<path fill="#e8f3f3" d="M20 68h868v51H20Z"/><text x="112.5" y="101.7" fill="#17645e" font-weight="600">国民经济</text>
+<text x="358.5" y="101.7" fill="#193952">公有资产占多大比重</text>
+<text x="700" y="101.7" fill="#193952">范围一致的资产统计</text>
+<path fill="#f4f7fa" d="M20 119h868v51H20Z"/><text x="112.5" y="152.7" fill="#17645e" font-weight="600">一家企业</text>
+<text x="358.5" y="152.7" fill="#193952">谁有权决定重大事项</text>
+<text x="700" y="152.7" fill="#193952">出资记录、章程与表决约定</text>
+<path fill="#e8f3f3" d="M20 170h868v51H20Z"/><text x="112.5" y="203.7" fill="#17645e" font-weight="600">一次采购</text>
+<text x="358.5" y="203.7" fill="#193952">哪些企业有资格投标</text>
+<text x="700" y="203.7" fill="#193952">采购公告、资格审查记录</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M205 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M512 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H888"/></g>
+</g>
+</svg>

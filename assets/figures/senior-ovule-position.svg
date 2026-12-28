@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 905 428" width="905" height="428" role="img" aria-labelledby="title desc">
+<title id="title">松属和豌豆胚珠着生的位置</title>
+<desc id="desc">松的胚珠位于珠鳞的近轴面，豌豆胚珠在闭合的子房腔内。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+<linearGradient id="sc" x2="0" y2="1"><stop stop-color="#f0dab2"/><stop offset="1" stop-color="#d7a66d"/></linearGradient>
+</defs>
+<rect width="905" height="428" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g text-anchor="middle" font-size="27" font-weight="700" fill="#1a4c5c"><text x="214" y="45">松　珠鳞的近轴面</text><text x="671" y="45">豌豆　子房纵剖面</text></g>
+<path d="M438 25V394" stroke="#c3d2de" stroke-width="1.7"/>
+<path d="M113 104Q174 89 216 68Q256 84 319 104Q319 202 250 256L246 329H187L183 256Q118 201 113 104Z" fill="url(#sc)" stroke="#966239" stroke-width="2.7"/>
+<g fill="none" stroke="#ba8554" stroke-width="2"><path d="M142 104Q140 156 166 198M181 92Q174 130 191 174M216 78L216 316M259 96Q253 135 242 172M294 108Q297 155 276 193"/></g>
+<g stroke="#49764a" stroke-width="2.3" fill="#abd39a">
+<g transform="translate(180 226) rotate(-13)"><path d="M-9 51Q-35 22 -29 -19Q-20 -60 0 -58T29 -14Q34 22 8 51L6 58H-6Z"/><path d="M-5 52L0 41L5 52" fill="#f5ebd4"/></g><g transform="translate(252 226) rotate(13)"><path d="M-9 51Q-35 22 -29 -19Q-20 -60 0 -58T29 -14Q34 22 8 51L6 58H-6Z"/><path d="M-5 52L0 41L5 52" fill="#f5ebd4"/></g>
+</g>
+<path d="M256 150L323 111H347M246 221L319 214H344" stroke="#506f85" stroke-width="1.7" fill="none"/>
+<text x="352" y="119">珠鳞</text><text x="352" y="222">胚珠</text>
+<path d="M486 214C563 109 691 144 762 141Q807 140 813 79L825 79Q827 152 778 184C691 270 565 283 486 226L456 226L456 215Z" stroke="#4e814e" stroke-width="3" fill="#8cb777"/>
+<path d="M511 218Q566 155 756 159Q686 234 610 235Q549 241 511 218Z" fill="#fcf7dc" stroke="#628551" stroke-width="1.7"/>
+<g fill="#c9e2a5" stroke="#537c47" stroke-width="2.3"><path d="M555 181v23" stroke-width="4"/><ellipse cx="555" cy="211" rx="14" ry="16"/><path d="M600 168v26" stroke-width="4"/><ellipse cx="600" cy="201" rx="14" ry="16"/><path d="M644 161v25" stroke-width="4"/><ellipse cx="644" cy="193" rx="14" ry="16"/><path d="M690 158v15" stroke-width="4"/><ellipse cx="690" cy="180" rx="14" ry="16"/></g>
+<ellipse cx="820" cy="79" rx="15" ry="7" fill="#8cbe76" stroke="#567b45" stroke-width="2"/>
+<path d="M634 158L604 97H537M601 211L590 301H543M692 233L727 299H758" stroke="#506f85" stroke-width="1.7" fill="none"/>
+<text x="481" y="105">胎座</text><text x="482" y="309">胚珠</text><text x="766" y="307">子房壁</text>
+<g text-anchor="middle"><text x="214" y="380">胚珠外面没有子房壁</text><text x="670" y="380">胚珠由子房壁包被</text></g>
+</g>
+</svg>

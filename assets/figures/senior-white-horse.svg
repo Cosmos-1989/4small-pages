@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 912 337" width="912" height="337" role="img" aria-labelledby="title desc">
+<title id="title">白马与马的范围</title>
+<desc id="desc">白马必须先是马且毛色为白。白马属于马，存在非白马时，两类外延不同。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="912" height="337" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<ellipse cx="245" cy="168" rx="210" ry="143" fill="#e5f1f3" stroke="#286a83" stroke-width="2.6"/>
+<circle cx="165" cy="186" r="94" fill="white" stroke="#197566" stroke-width="2.6"/><text x="152" y="69" font-weight="bold">马</text><text x="138" y="194">白马</text>
+<circle cx="326" cy="130" r="7" fill="#343635"/><text x="341" y="138">黑马</text>
+<circle cx="326" cy="215" r="7" fill="#ba7428"/><text x="341" y="223">黄马</text>
+<g transform="translate(491 33)"><path d="M0 0v270" stroke="#88a8b0" stroke-width="2"/><g font-weight="bold" fill="#1d645b"><text x="34" y="42">增加毛色条件</text><text x="34" y="179">按条件寻找对象</text></g><text x="34" y="85">既要是马，又要毛色为白。</text><text x="34" y="222">求马可以交付黑马，</text><text x="34" y="257">求白马则不可以。</text></g>
+</g>
+</svg>

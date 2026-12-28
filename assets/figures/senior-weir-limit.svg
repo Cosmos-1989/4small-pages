@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 370" width="910" height="370" role="img" aria-labelledby="title desc">
+<title id="title">不同溢流口高度与容水量</title>
+<desc id="desc">两个长方形容器底面积相同，面向观察者的剖面中标出溢流口，右侧溢流口高于左侧，最大静水深随之改变。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="910" height="370" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<defs><g id="frame">
+<path d="M0 0V196H296V0" fill="none" stroke="#265268" stroke-width="6" stroke-linejoin="round"/>
+<path d="M-13 200H309" stroke="#a0adb0" stroke-width="3"/>
+</g></defs><g text-anchor="middle">
+<g transform="translate(99 70)"><text x="148" y="-31" font-weight="600">甲　较低的溢流口</text>
+<path fill="#c0e1f0" d="M3 105H293V193H3Z"/><path stroke="#136789" stroke-width="2" d="M3 105H296"/>
+<use href="#frame"/><rect x="290" y="80" fill="white" width="15" height="23"/>
+<path d="M296 79h51M296 105h51" stroke="#265268" stroke-width="4"/>
+<path d="M273 95l76 0" stroke="#086e71" stroke-width="2.3" stroke-dasharray="6 5" marker-end="url(#flow)"/>
+<path d="M0 105h-43M0 196h-43" stroke="#445b76" stroke-width="1.4"/>
+<path d="M-30 105V196" stroke="#214762" stroke-width="2.1" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="148" y="160.14" fill="#164869">最大静水深</text>
+<text x="325" y="64" font-size="22">出口</text></g><g transform="translate(533 70)"><text x="148" y="-31" font-weight="600">乙　抬高溢流口</text>
+<path fill="#c0e1f0" d="M3 41H293V193H3Z"/><path stroke="#136789" stroke-width="2" d="M3 41H296"/>
+<use href="#frame"/><rect x="290" y="16" fill="white" width="15" height="23"/>
+<path d="M296 15h51M296 41h51" stroke="#265268" stroke-width="4"/>
+<path d="M273 31l76 0" stroke="#086e71" stroke-width="2.3" stroke-dasharray="6 5" marker-end="url(#flow)"/>
+<path d="M0 41h-43M0 196h-43" stroke="#445b76" stroke-width="1.4"/>
+<path d="M-30 41V196" stroke="#214762" stroke-width="2.1" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="148" y="130.7" fill="#164869">最大静水深</text>
+<text x="325" y="0" font-size="22">出口</text></g>
+<path d="M30 302H880" stroke="#aac2ca"/><text x="455" y="343">底面积相同，侧壁竖直。停止进水后，水面最多与最低出口下缘齐平。</text></g>
+</g>
+</svg>

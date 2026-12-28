@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 463" width="900" height="463" role="img" aria-labelledby="title desc">
+<title id="title">催化剂与反应活化能</title>
+<desc id="desc">有、无催化剂时的两条反应路径起终点一致，催化途径的最高点较低。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="900" height="463" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<path stroke="#214762" stroke-width="2.5" fill="none" d="M88 14V396H871" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<g text-anchor="middle"><text x="38" y="208" transform="rotate(-90 38 208)">吉布斯自由能</text><text x="469" y="442">反应进程</text></g>
+<path d="M113 273H623 M405 54H237 M405 167H623 M702 273H844" fill="none" stroke="#7a909f" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M114 273H191C326 273 291 54 405 54S539 346 684 346H820" stroke="#ac502e" fill="none" stroke-width="5"/>
+<path d="M114 273H191C309 273 323 167 405 167 S553 346 684 346H820" fill="none" stroke="#086862" stroke-width="5"/>
+<path d="M244 269V58" stroke="#214762" stroke-width="2.2" marker-end="url(#dim)"/><path d="M616 269V171" stroke="#214762" stroke-width="2.2" marker-end="url(#dim)"/><path d="M754 277V342" stroke="#214762" stroke-width="2.2" marker-end="url(#dim)"/>
+<text x="109" y="308">反应物</text><text x="768" y="320">ΔG</text><text x="674" y="378">生成物</text><text x="228" y="138" text-anchor="end" fill="#9a4124">无催化时</text><text x="228" y="174" text-anchor="end" fill="#9a4124">的能垒</text>
+<text x="632" y="218" fill="#06665e">催化途径的能垒</text>
+<path d="M614 54h46" stroke="#ac502e" stroke-width="5"/><path d="M614 97h46" stroke="#086862" stroke-width="5"/>
+<text x="676" y="62">无催化剂</text><text x="676" y="105">有催化剂</text>
+</g>
+</svg>

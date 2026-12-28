@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 917 331" width="917" height="331" role="img" aria-labelledby="title desc">
+<title id="title">1815年和1818年的外交代表等级</title>
+<desc id="desc">1815年设三等外交代表，1818年在第二和第三等之间增加常驻公使。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="917" height="331" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="877" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="91" y="49.7" fill="#ffffff" font-weight="600">位次</text>
+<text x="343" y="49.7" fill="#ffffff" font-weight="600">1815年维也纳会议</text>
+<text x="710.5" y="49.7" fill="#ffffff" font-weight="600">1818年后</text>
+<path fill="#e8f3f3" d="M20 68h877v51H20Z"/><text x="91" y="101.7" fill="#17645e" font-weight="600">第一</text>
+<text x="343" y="101.7" fill="#193952">大使、教皇使节等</text>
+<text x="710.5" y="101.7" fill="#193952">大使、教皇使节等</text>
+<path fill="#f4f7fa" d="M20 119h877v51H20Z"/><text x="91" y="152.7" fill="#17645e" font-weight="600">第二</text>
+<text x="343" y="152.7" fill="#193952">特使、公使等</text>
+<text x="710.5" y="152.7" fill="#193952">特使、公使等</text>
+<path fill="#e8f3f3" d="M20 170h877v51H20Z"/><text x="91" y="203.7" fill="#17645e" font-weight="600">第三</text>
+<text x="343" y="203.7" fill="#193952">代办</text>
+<text x="710.5" y="203.7" fill="#193952">常驻公使</text>
+<path fill="#f4f7fa" d="M20 221h877v51H20Z"/><text x="91" y="254.7" fill="#17645e" font-weight="600">第四</text>
+<text x="343" y="254.7" fill="#193952">—</text>
+<text x="710.5" y="254.7" fill="#193952">代办</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M162 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M524 68V272"/><path stroke="#60838d" stroke-width="1.6" d="M20 272H897"/><text x="458.5" y="308" fill="#40566e">这里只比较当时的外交礼仪规则，不表示派遣国主权有等级。</text></g>
+</g>
+</svg>

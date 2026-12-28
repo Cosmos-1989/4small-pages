@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 968 462" width="968" height="462" role="img" aria-labelledby="title desc">
+<title id="title">增设电梯表决的双重比例</title>
+<desc id="desc">总计十二名业主和一千二百平方米。八人、八百平方米参与表决。六人、五百八十平方米同意。人数和面积的参与比例都达标，赞成面积不足。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="968" height="462" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<g transform="translate(0 42)"><text x="207" y="0" fill="#174c65" font-weight="600">一　参与表决占全体的比例</text><text x="722" y="0" fill="#36566a" font-size="22">分母为全体业主或全部专有部分面积</text>
+<g transform="translate(0 39)"><text x="78" y="24">人数</text><rect x="134" y="-3" width="540" height="39" rx="3" fill="#e5ecf1"/><rect x="134" y="-3" width="360" height="39" rx="3" fill="#237573"/><text x="269" y="24" fill="#fff">8 / 12</text><text x="813" y="24" fill="#17645f" font-weight="600">等于 2/3，达到</text></g><g transform="translate(0 94)"><text x="78" y="24">面积</text><rect x="134" y="-3" width="540" height="39" rx="3" fill="#e5ecf1"/><rect x="134" y="-3" width="360" height="39" rx="3" fill="#237573"/><text x="269" y="24" fill="#fff">800 / 1 200</text><text x="813" y="24" fill="#17645f" font-weight="600">等于 2/3，达到</text></g>
+<path d="M494 27v116" stroke="#162b49" stroke-width="2.5" stroke-dasharray="5 3"/><text x="494" y="169" fill="#294966" font-size="22">法定门槛 2/3</text></g><g transform="translate(0 239)"><text x="207" y="0" fill="#174c65" font-weight="600">二　赞成占参与表决的比例</text><text x="722" y="0" fill="#36566a" font-size="22">分母改为参加表决的业主或相应面积</text>
+<g transform="translate(0 39)"><text x="78" y="24">人数</text><rect x="134" y="-3" width="540" height="39" rx="3" fill="#e5ecf1"/><rect x="134" y="-3" width="405" height="39" rx="3" fill="#237573"/><text x="269" y="24" fill="#fff">6 / 8</text><text x="813" y="24" fill="#17645f" font-weight="600">75%，达到</text></g><g transform="translate(0 94)"><text x="78" y="24">面积</text><rect x="134" y="-3" width="540" height="39" rx="3" fill="#e5ecf1"/><rect x="134" y="-3" width="391.5" height="39" rx="3" fill="#a05233"/><text x="269" y="24" fill="#fff">580 / 800</text><text x="813" y="24" fill="#953f22" font-weight="600">72.5%，不足</text></g>
+<path d="M539 27v116" stroke="#162b49" stroke-width="2.5" stroke-dasharray="5 3"/><text x="539" y="169" fill="#294966" font-size="22">法定门槛 3/4</text></g>
+<path d="M32 418H936" stroke="#9dbec6"/><text x="484" y="450" fill="#75412b">赞成人数达标，赞成面积还差 20 平方米，未通过。</text></g>
+</g>
+</svg>

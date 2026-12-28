@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1090 515" width="1090" height="515" role="img" aria-labelledby="title desc">
+<title id="title">1800至2015年世界城镇人口占比</title>
+<desc id="desc">1800、1825、1850、1875、1900、1925、1950年依次为百分之5.10、5.40、6.30、8.80、13.30、20.50、29.60。此后每五年依次为31.63、33.75、35.58、36.59、37.71、39.34、41.19、42.96、44.77、46.67、49.15、51.66、53.92。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="1090" height="515" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="108" y="32">城镇人口占总人口的比重（%）</text><path stroke="#c8d5df" stroke-width="1.6" d="M104 422H1035"/><text text-anchor="end" x="80" y="430">0</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 361.83H1035"/><text text-anchor="end" x="80" y="369.83">10</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 301.67H1035"/><text text-anchor="end" x="80" y="309.67">20</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 241.5H1035"/><text text-anchor="end" x="80" y="249.5">30</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 181.33H1035"/><text text-anchor="end" x="80" y="189.33">40</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 121.17H1035"/><text text-anchor="end" x="80" y="129.17000000000002">50</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 61H1035"/><text text-anchor="end" x="80" y="69">60</text>
+<path stroke="#274663" stroke-width="1.8" d="M108 422v7"/><text text-anchor="middle" x="108" y="457">1800</text>
+<path stroke="#274663" stroke-width="1.8" d="M215.79 422v7"/><text text-anchor="middle" x="215.79" y="457">1825</text>
+<path stroke="#274663" stroke-width="1.8" d="M323.58 422v7"/><text text-anchor="middle" x="323.58" y="457">1850</text>
+<path stroke="#274663" stroke-width="1.8" d="M431.37 422v7"/><text text-anchor="middle" x="431.37" y="457">1875</text>
+<path stroke="#274663" stroke-width="1.8" d="M539.16 422v7"/><text text-anchor="middle" x="539.16" y="457">1900</text>
+<path stroke="#274663" stroke-width="1.8" d="M646.95 422v7"/><text text-anchor="middle" x="646.95" y="457">1925</text>
+<path stroke="#274663" stroke-width="1.8" d="M754.74 422v7"/><text text-anchor="middle" x="754.74" y="457">1950</text>
+<path stroke="#274663" stroke-width="1.8" d="M862.53 422v7"/><text text-anchor="middle" x="862.53" y="457">1975</text>
+<path stroke="#274663" stroke-width="1.8" d="M970.33 422v7"/><text text-anchor="middle" x="970.33" y="457">2000</text>
+<path stroke="#274663" stroke-width="1.8" d="M1035 422v7"/><text text-anchor="middle" x="1035" y="457">2015</text>
+<path d="M108 61V422H1035" fill="none" stroke="#274663" stroke-width="2"/><text text-anchor="middle" x="571.5" y="499">年份</text><path stroke="#086765" stroke-width="3.2" fill="none" stroke-linejoin="round" d="M108 391.32L215.79 389.51L323.58 384.1L431.37 369.05L539.16 341.98L646.95 298.66L754.74 243.91L776.3 231.69L797.86 218.94L819.42 207.93L840.98 201.85L862.53 195.11L884.09 185.3L905.65 174.17L927.21 163.52L948.77 152.63L970.33 141.2L991.88 126.28L1013.44 111.18L1035 97.58"/><circle cx="108" cy="391.32" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="215.79" cy="389.51" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="323.58" cy="384.1" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="431.37" cy="369.05" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="539.16" cy="341.98" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="646.95" cy="298.66" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="754.74" cy="243.91" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="776.3" cy="231.69" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="797.86" cy="218.94" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="819.42" cy="207.93" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="840.98" cy="201.85" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="862.53" cy="195.11" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="884.09" cy="185.3" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="905.65" cy="174.17" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="927.21" cy="163.52" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="948.77" cy="152.63" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="970.33" cy="141.2" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="991.88" cy="126.28" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="1013.44" cy="111.18" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="1035" cy="97.58" r="5" fill="white" stroke="#086765" stroke-width="3"/>
+<g stroke="#fff" stroke-width="4px" paint-order="stroke" font-size="23px" fill="#085f64" text-anchor="middle"><text x="140" y="352">5.10</text><text x="538" y="319">13.30</text><text x="723" y="230">29.60</text><text x="1017" y="83">53.92</text></g>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 917 397" width="917" height="397" role="img" aria-labelledby="title desc">
+<title id="title">以财产担保债权的不同方式</title>
+<desc id="desc">比较房屋抵押、机器抵押、动产质押与依法留置四种情况。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="917" height="397" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="877" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="115.5" y="49.7" fill="#ffffff" font-weight="600">担保方式</text>
+<text x="353" y="49.7" fill="#ffffff" font-weight="600">物由谁占有</text>
+<text x="696" y="49.7" fill="#ffffff" font-weight="600">何时设立或发生效力</text>
+<path fill="#e8f3f3" d="M20 68h877v51H20Z"/><text x="115.5" y="101.7" fill="#17645e" font-weight="600">房屋抵押</text>
+<text x="353" y="101.7" fill="#193952">无需交付房屋</text>
+<text x="696" y="101.7" fill="#193952">抵押登记时设立</text>
+<path fill="#f4f7fa" d="M20 119h877v84H20Z"/><text x="115.5" y="169.2" fill="#17645e" font-weight="600">机器抵押</text>
+<text x="353" y="169.2" fill="#193952">无需移交机器</text>
+<text x="696" y="152.7" fill="#193952">抵押合同生效时设立</text>
+<text x="696" y="185.7" fill="#193952">未登记不得对抗善意第三人</text>
+<path fill="#e8f3f3" d="M20 203h877v51H20Z"/><text x="115.5" y="236.7" fill="#17645e" font-weight="600">动产质押</text>
+<text x="353" y="236.7" fill="#193952">移交给质权人占有</text>
+<text x="696" y="236.7" fill="#193952">交付质押财产时设立</text>
+<path fill="#f4f7fa" d="M20 254h877v84H20Z"/><text x="115.5" y="304.2" fill="#17645e" font-weight="600">修理人留置</text>
+<text x="353" y="304.2" fill="#193952">原已合法占有</text>
+<text x="696" y="287.7" fill="#193952">到期未付修理费等</text>
+<text x="696" y="320.7" fill="#193952">满足法定条件时可以留置</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M211 68V338"/><path stroke="#b5cbd0" stroke-width="1.2" d="M495 68V338"/><path stroke="#60838d" stroke-width="1.6" d="M20 338H897"/><text x="458.5" y="374" fill="#40566e">实现担保物权通常涉及优先受偿，财产不会因逾期自动归债权人。</text></g>
+</g>
+</svg>

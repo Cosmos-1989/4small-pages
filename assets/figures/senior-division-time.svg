@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 824 331" width="824" height="331" role="img" aria-labelledby="title desc">
+<title id="title">四类细胞的间期与分裂期时长</title>
+<desc id="desc">按小时计，四个样本的细胞周期分别为17.3、15.3、22和22小时。两组总时长相同的样本，其分裂期各占1和1.5小时。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="824" height="331" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="784" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="174" y="49.7" fill="#ffffff" font-weight="600">细胞类型</text>
+<text x="409" y="49.7" fill="#ffffff" font-weight="600">分裂间期</text>
+<text x="564" y="49.7" fill="#ffffff" font-weight="600">分裂期</text>
+<text x="721" y="49.7" fill="#ffffff" font-weight="600">整个周期</text>
+<path fill="#e8f3f3" d="M20 68h784v51H20Z"/><text x="174" y="101.7" fill="#17645e" font-weight="600">蚕豆根尖分生区细胞</text>
+<text x="409" y="101.7" fill="#193952">15.3</text>
+<text x="564" y="101.7" fill="#193952">2.0</text>
+<text x="721" y="101.7" fill="#193952">17.3</text>
+<path fill="#f4f7fa" d="M20 119h784v51H20Z"/><text x="174" y="152.7" fill="#17645e" font-weight="600">小鼠十二指肠上皮细胞</text>
+<text x="409" y="152.7" fill="#193952">13.5</text>
+<text x="564" y="152.7" fill="#193952">1.8</text>
+<text x="721" y="152.7" fill="#193952">15.3</text>
+<path fill="#e8f3f3" d="M20 170h784v51H20Z"/><text x="174" y="203.7" fill="#17645e" font-weight="600">人的肝细胞</text>
+<text x="409" y="203.7" fill="#193952">21</text>
+<text x="564" y="203.7" fill="#193952">1</text>
+<text x="721" y="203.7" fill="#193952">22</text>
+<path fill="#f4f7fa" d="M20 221h784v51H20Z"/><text x="174" y="254.7" fill="#17645e" font-weight="600">人的宫颈癌细胞</text>
+<text x="409" y="254.7" fill="#193952">20.5</text>
+<text x="564" y="254.7" fill="#193952">1.5</text>
+<text x="721" y="254.7" fill="#193952">22</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M328 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M490 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M638 68V272"/><path stroke="#60838d" stroke-width="1.6" d="M20 272H804"/><text x="412" y="308" fill="#40566e">时长以小时计，仅比较处于分裂周期中的细胞。</text></g>
+</g>
+</svg>

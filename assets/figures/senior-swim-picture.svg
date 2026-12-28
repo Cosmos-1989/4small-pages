@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 932 379" width="932" height="379" role="img" aria-labelledby="title desc">
+<title id="title">同一张获奖照片的两次使用</title>
+<desc id="desc">对照新闻报道和商店广告，分别考察肖像、姓名、摄影作品的使用依据。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="932" height="379" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="892" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="104" y="49.7" fill="#ffffff" font-weight="600">权利</text>
+<text x="360.5" y="49.7" fill="#ffffff" font-weight="600">当地报纸报道比赛</text>
+<text x="722.5" y="49.7" fill="#ffffff" font-weight="600">商店制作灯箱广告</text>
+<path fill="#e8f3f3" d="M20 68h892v84H20Z"/><text x="104" y="118.2" fill="#17645e" font-weight="600">肖像权</text>
+<text x="360.5" y="101.7" fill="#193952">报道新闻是否不可避免</text>
+<text x="360.5" y="134.7" fill="#193952">地使用了获奖者肖像</text>
+<text x="722.5" y="101.7" fill="#193952">本人有无许可</text>
+<text x="722.5" y="134.7" fill="#193952">许可是否涵盖广告</text>
+<path fill="#f4f7fa" d="M20 152h892v84H20Z"/><text x="104" y="202.2" fill="#17645e" font-weight="600">姓名权</text>
+<text x="360.5" y="185.7" fill="#193952">介绍获奖者的姓名</text>
+<text x="360.5" y="218.7" fill="#193952">是否在合理范围内</text>
+<text x="722.5" y="185.7" fill="#193952">是否擅用姓名</text>
+<text x="722.5" y="218.7" fill="#193952">使顾客误以为本人推荐</text>
+<path fill="#e8f3f3" d="M20 236h892v84H20Z"/><text x="104" y="286.2" fill="#17645e" font-weight="600">著作权</text>
+<text x="360.5" y="269.7" fill="#193952">查摄影作品权属</text>
+<text x="360.5" y="302.7" fill="#193952">和报社的使用依据</text>
+<text x="722.5" y="269.7" fill="#193952">查复制、展示等用途</text>
+<text x="722.5" y="302.7" fill="#193952">是否在许可范围内</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M188 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M533 68V320"/><path stroke="#60838d" stroke-width="1.6" d="M20 320H912"/><text x="466" y="356" fill="#40566e">取得摄影作品的使用许可，不能代替对运动员人格权益的审查。</text></g>
+</g>
+</svg>

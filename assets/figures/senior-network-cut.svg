@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 927 367" width="927" height="367" role="img" aria-labelledby="title desc">
+<title id="title">同一网络增加一条边的两种结果</title>
+<desc id="desc">四个地点形成两对相连的地点，左侧再增加一条平行线路，右侧改接一条跨组线路。右图才使四个地点相通。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="927" height="367" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<g transform="translate(225 187)">
+<text y="-146" font-weight="600">组内增加线路</text>
+<g stroke-width="4" stroke="#315e7e" fill="none"><path d="M-128 -77V77M128 -77V77"/>
+<path d="M-128 -77C-12 -66 -12 66 -128 77" stroke-dasharray="10 5" stroke="#ad4a1d"/></g>
+<circle cx="-128" cy="-77" r="27" fill="#e2f0ed" stroke="#1d6568" stroke-width="2"/><text x="-128" y="-69">甲</text><circle cx="-128" cy="77" r="27" fill="#e2f0ed" stroke="#1d6568" stroke-width="2"/><text x="-128" y="85">乙</text><circle cx="128" cy="-77" r="27" fill="#e2f0ed" stroke="#1d6568" stroke-width="2"/><text x="128" y="-69">丙</text><circle cx="128" cy="77" r="27" fill="#e2f0ed" stroke="#1d6568" stroke-width="2"/><text x="128" y="85">丁</text>
+<text y="151">两组之间仍不通</text></g><g transform="translate(702 187)">
+<text y="-146" font-weight="600">跨组增加线路</text>
+<g stroke-width="4" stroke="#315e7e" fill="none"><path d="M-128 -77V77M128 -77V77"/>
+<path d="M-128 77L128 -77" stroke-dasharray="10 5" stroke="#ad4a1d"/></g>
+<circle cx="-128" cy="-77" r="27" fill="#e2f0ed" stroke="#1d6568" stroke-width="2"/><text x="-128" y="-69">甲</text><circle cx="-128" cy="77" r="27" fill="#e2f0ed" stroke="#1d6568" stroke-width="2"/><text x="-128" y="85">乙</text><circle cx="128" cy="-77" r="27" fill="#e2f0ed" stroke="#1d6568" stroke-width="2"/><text x="128" y="-69">丙</text><circle cx="128" cy="77" r="27" fill="#e2f0ed" stroke="#1d6568" stroke-width="2"/><text x="128" y="85">丁</text>
+<text y="151">四地已可相互到达</text></g>
+<path stroke="#aac2c7" stroke-width="1.7" d="M464 24V345"/>
+</g>
+</g>
+</svg>

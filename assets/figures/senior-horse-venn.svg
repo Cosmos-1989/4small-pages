@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 886 362" width="886" height="362" role="img" aria-labelledby="title desc">
+<title id="title">从白马包含于马到牛和马不相交</title>
+<desc id="desc">左图白马属于马，马属于动物。右图牛和马不相交，但都属于动物。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="886" height="362" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle" stroke-width="2.5">
+<g fill="#eaf2f6" stroke="#3c6a82"><ellipse cx="226" cy="152" rx="201" ry="132"/><ellipse cx="660" cy="152" rx="201" ry="132"/></g>
+<g fill="#cae6df" stroke="#167569"><ellipse cx="226" cy="176" rx="151" ry="91"/><ellipse cx="570" cy="167" rx="73" ry="74"/></g>
+<ellipse cx="226" cy="197" rx="86" ry="49" fill="#fff" stroke="#154d50"/>
+<ellipse cx="748" cy="167" rx="73" ry="74" fill="#f8e3d0" stroke="#a7582d"/>
+<text x="226" y="62">动物</text><text x="660" y="62">动物</text>
+<text x="226" y="121">马</text><text x="226" y="206">白马</text>
+<text x="570" y="176">马</text><text x="748" y="176">牛</text>
+<text x="226" y="330">白马必在动物范围内</text><text x="660" y="330">牛可以在马以外、动物以内</text>
+</g>
+</g>
+</svg>

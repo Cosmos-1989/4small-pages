@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 845 261" width="845" height="261" role="img" aria-labelledby="title desc">
+<title id="title">美国人口增长中移民所占比例</title>
+<desc id="desc">按书中三个十年区间分别为百分之十一、三十三和三十九。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="845" height="261" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="201" y="29" fill="#405669">占同期总人口增量的比例（%）</text>
+<path d="M201 47V215" stroke="#345564" stroke-width="1.8"/>
+<text x="201" y="245" text-anchor="middle">0</text>
+<path d="M335 47V215" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="335" y="245" text-anchor="middle">10</text>
+<path d="M469 47V215" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="469" y="245" text-anchor="middle">20</text>
+<path d="M603 47V215" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="603" y="245" text-anchor="middle">30</text>
+<path d="M737 47V215" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="737" y="245" text-anchor="middle">40</text>
+<path fill="none" stroke="#455566" stroke-width="1.6" d="M201 215H737"/>
+<text x="181" text-anchor="end" y="80">1960—1970年</text>
+<rect x="201.00" y="56" height="30" width="147.40" fill="#257976"/>
+<text x="358.40" y="80" text-anchor="start" fill="#257976">11</text>
+<text x="181" text-anchor="end" y="134">1970—1980年</text>
+<rect x="201.00" y="110" height="30" width="442.20" fill="#257976"/>
+<text x="653.20" y="134" text-anchor="start" fill="#257976">33</text>
+<text x="181" text-anchor="end" y="188">1980—1990年</text>
+<rect x="201.00" y="164" height="30" width="522.60" fill="#257976"/>
+<text x="733.60" y="188" text-anchor="start" fill="#257976">39</text>
+</g>
+</svg>

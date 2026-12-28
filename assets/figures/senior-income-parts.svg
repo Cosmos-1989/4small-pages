@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 315" width="920" height="315" role="img" aria-labelledby="title desc">
+<title id="title">2025年全国居民人均可支配收入的构成</title>
+<desc id="desc">四类人均收入为24555元、7252元、3490元和8080元。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="920" height="315" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="193" y="29" fill="#405669">金额（元／人）</text>
+<path d="M193 47V269" stroke="#345564" stroke-width="1.8"/>
+<text x="193" y="299" text-anchor="middle">0</text>
+<path d="M316.8 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="316.8" y="299" text-anchor="middle">5000</text>
+<path d="M440.6 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="440.6" y="299" text-anchor="middle">10000</text>
+<path d="M564.4 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="564.4" y="299" text-anchor="middle">15000</text>
+<path d="M688.2 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="688.2" y="299" text-anchor="middle">20000</text>
+<path d="M812 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="812" y="299" text-anchor="middle">25000</text>
+<path fill="none" stroke="#455566" stroke-width="1.6" d="M193 269H812"/>
+<text x="173" text-anchor="end" y="80">工资性收入</text>
+<rect x="193.00" y="56" height="30" width="607.98" fill="#257976"/>
+<text x="810.98" y="80" text-anchor="start" fill="#257976">24555</text>
+<text x="173" text-anchor="end" y="134">经营净收入</text>
+<rect x="193.00" y="110" height="30" width="179.56" fill="#257976"/>
+<text x="382.56" y="134" text-anchor="start" fill="#257976">7252</text>
+<text x="173" text-anchor="end" y="188">财产净收入</text>
+<rect x="193.00" y="164" height="30" width="86.41" fill="#257976"/>
+<text x="289.41" y="188" text-anchor="start" fill="#257976">3490</text>
+<text x="173" text-anchor="end" y="242">转移净收入</text>
+<rect x="193.00" y="218" height="30" width="200.06" fill="#257976"/>
+<text x="403.06" y="242" text-anchor="start" fill="#257976">8080</text>
+</g>
+</svg>

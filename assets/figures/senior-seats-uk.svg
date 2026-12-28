@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 956 475" width="956" height="475" role="img" aria-labelledby="title desc">
+<title id="title">2019年英国下院选举的选票与席位</title>
+<desc id="desc">保守党获得过半席位，得票未过半，自由民主党得票份额高于席位份额。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="956" height="475" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="34" y="37">比重（%）</text>
+<rect x="618" y="19" width="28" height="18" fill="#076965"/><text x="656" y="37">得票率</text><rect x="774" y="19" width="28" height="18" fill="#4969a1"/><text x="812" y="37">席位占比</text><path d="M88 407H918" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="415" text-anchor="end">0</text>
+<path d="M88 351.1666666666667H918" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="359.1666666666667" text-anchor="end">10</text>
+<path d="M88 295.3333333333333H918" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="303.3333333333333" text-anchor="end">20</text>
+<path d="M88 239.5H918" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="247.5" text-anchor="end">30</text>
+<path d="M88 183.66666666666666H918" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="191.66666666666666" text-anchor="end">40</text>
+<path d="M88 127.83333333333331H918" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="135.83333333333331" text-anchor="end">50</text>
+<path d="M88 72H918" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="80" text-anchor="end">60</text>
+<g text-anchor="middle"><text x="191.75" y="448">保守党</text><rect x="128.25" y="163.56666666666666" width="60" height="243.43333333333334" fill="#076965"/><text x="158.25" y="154.56666666666666" fill="#076965">43.6</text>
+<rect x="195.25" y="93.21666666666664" width="60" height="313.78333333333336" fill="#4969a1"/><text x="225.25" y="84.21666666666664" fill="#4969a1">56.2</text>
+<text x="399.25" y="448">工党</text><rect x="335.75" y="227.775" width="60" height="179.225" fill="#076965"/><text x="365.75" y="218.775" fill="#076965">32.1</text>
+<rect x="402.75" y="233.35833333333332" width="60" height="173.64166666666668" fill="#4969a1"/><text x="432.75" y="224.35833333333332" fill="#4969a1">31.1</text>
+<text x="606.75" y="448">自由民主党</text><rect x="543.25" y="342.7916666666667" width="60" height="64.20833333333331" fill="#076965"/><text x="573.25" y="333.7916666666667" fill="#076965">11.5</text>
+<rect x="610.25" y="397.5083333333333" width="60" height="9.491666666666674" fill="#4969a1"/><text x="640.25" y="388.5083333333333" fill="#4969a1">1.7</text>
+<text x="814.25" y="448">其余合计</text><rect x="750.75" y="335.5333333333333" width="60" height="71.4666666666667" fill="#076965"/><text x="780.75" y="326.5333333333333" fill="#076965">12.8</text>
+<rect x="817.75" y="345.025" width="60" height="61.97500000000002" fill="#4969a1"/><text x="847.75" y="336.025" fill="#4969a1">11.1</text>
+</g><path stroke="#224362" stroke-width="2" fill="none" d="M88 72V407H918"/>
+</g>
+</svg>

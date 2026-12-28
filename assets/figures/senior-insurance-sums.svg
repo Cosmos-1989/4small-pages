@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 879 280" width="879" height="280" role="img" aria-labelledby="title desc">
+<title id="title">保额、申请额与实际给付额</title>
+<desc id="desc">三项金额回答的是不同问题，题中没有列出其间的计算公式。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="879" height="280" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="839" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="105" y="49.7" fill="#ffffff" font-weight="600">金额</text>
+<text x="353" y="49.7" fill="#ffffff" font-weight="600">来自哪一项记录</text>
+<text x="687.5" y="49.7" fill="#ffffff" font-weight="600">能够说明什么</text>
+<path fill="#e8f3f3" d="M20 68h839v51H20Z"/><text x="105" y="101.7" fill="#17645e" font-weight="600">5 万元</text>
+<text x="353" y="101.7" fill="#193952">保险合同</text>
+<text x="687.5" y="101.7" fill="#193952">约定的保险金额</text>
+<path fill="#f4f7fa" d="M20 119h839v51H20Z"/><text x="105" y="152.7" fill="#17645e" font-weight="600">5 000 元</text>
+<text x="353" y="152.7" fill="#193952">最初申请</text>
+<text x="687.5" y="152.7" fill="#193952">赵某最初提出的金额</text>
+<path fill="#e8f3f3" d="M20 170h839v51H20Z"/><text x="105" y="203.7" fill="#17645e" font-weight="600">4.5 万元</text>
+<text x="353" y="203.7" fill="#193952">材料给出的结果</text>
+<text x="687.5" y="203.7" fill="#193952">核定后的实际给付</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M190 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M516 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H859"/><text x="439.5" y="257" fill="#40566e">缺少具体给付条款和核算明细，不能据此认定扣除了免赔额。</text></g>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 964 410" width="964" height="410" role="img" aria-labelledby="title desc">
+<title id="title">子女先于被继承人死亡时的代位继承</title>
+<desc id="desc">丙先于甲死亡，丙的两个子女代位继承其一支的份额。甲的子女乙在世，取得六万元。两名晚辈各三万元。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="964" height="410" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><path d="M482 85V122H236V162M482 122H730V162M730 236V267H599V298M730 267H849V298" stroke="#497689" stroke-width="3" fill="none"/>
+<g transform="translate(482 46)"><rect x="-170" y="-36" width="340" height="74" rx="6" fill="#dceaf3"/><text y="-5" font-weight="600">被继承人　甲</text><text y="26">遗产 12 万元</text></g><g transform="translate(236 199)"><rect x="-151" y="-36" width="302" height="74" rx="6" fill="#dbf0e7"/><text y="-5" font-weight="600">甲的子女　乙</text><text y="26">继承 6 万元</text></g><g transform="translate(730 199)"><rect x="-167" y="-36" width="334" height="74" rx="6" fill="#f6e7d9"/><text y="-5" font-weight="600">甲的子女　丙</text><text y="26">先于甲死亡</text></g><g transform="translate(599 334)"><rect x="-103" y="-36" width="206" height="74" rx="6" fill="#dbf0e7"/><text y="-5" font-weight="600">丙的子女　丁</text><text y="26">代位得 3 万元</text></g><g transform="translate(849 334)"><rect x="-103" y="-36" width="206" height="74" rx="6" fill="#dbf0e7"/><text y="-5" font-weight="600">丙的子女　戊</text><text y="26">代位得 3 万元</text></g>
+<text x="222" y="301">两支各分一半</text><text x="222" y="341" fill="#34546b">丙这一支再由丁、戊均分</text></g>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 452" width="890" height="452" role="img" aria-labelledby="title desc">
+<title id="title">三酰甘油的结构通式</title>
+<desc id="desc">甘油三个羟基经酯化，三个酯基分别连接脂肪酸的烃链。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="890" height="452" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><rect x="109" y="40" width="105" height="345" rx="18" fill="#e0f0eb"/><rect x="255" y="16" width="177" height="368" rx="15" fill="#fbecdc"/><g font-size="29"><path d="M188 105H275M310 105H363M395 105H466M375 89v-32M382 89v-32" stroke="#233c54" stroke-width="2.7"/>
+<text x="162" y="115">CH₂</text><text x="292" y="115">O</text><text x="379" y="115">C</text><text x="379" y="51">O</text><text x="495" y="115">R₁</text><path d="M188 220H275M310 220H363M395 220H466M375 204v-32M382 204v-32" stroke="#233c54" stroke-width="2.7"/>
+<text x="162" y="230">CH</text><text x="292" y="230">O</text><text x="379" y="230">C</text><text x="379" y="166">O</text><text x="495" y="230">R₂</text><path d="M188 335H275M310 335H363M395 335H466M375 319v-32M382 319v-32" stroke="#233c54" stroke-width="2.7"/>
+<text x="162" y="345">CH₂</text><text x="292" y="345">O</text><text x="379" y="345">C</text><text x="379" y="281">O</text><text x="495" y="345">R₃</text><path d="M162 127V199M162 242V314" stroke="#233c54" stroke-width="2.7"/></g>
+<text x="161" y="419" fill="#0c655b">甘油骨架</text><text x="343" y="419" fill="#8c4826">三个酯基</text>
+<path d="M536 105H558V335H536M536 220H572" stroke="#61798b" stroke-width="2.3" fill="none"/>
+<text x="709" y="181" fill="#054c6a">脂肪酸的烃链</text><text x="709" y="225">链长可以不同</text><text x="709" y="267">双键数也可不同</text></g>
+</g>
+</svg>

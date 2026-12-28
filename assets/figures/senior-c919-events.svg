@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 263" width="960" height="263" role="img" aria-labelledby="title desc">
+<title id="title">C919从试飞到商业运营的四个时间点</title>
+<desc id="desc">2017年5月5日首飞，同年11月10日首次城际飞行。2022年9月29日取得型号合格证，2023年5月28日商业首航。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="960" height="263" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<path d="M42 80H925" stroke="#427d88" stroke-width="3" marker-end="url(#flow)"/><g text-anchor="middle"><g transform="translate(132 0)"><text y="50" font-size="30" fill="#09665d" font-weight="600">2017.05.05</text><circle cy="80" r="10" fill="white" stroke="#09665d" stroke-width="4"/><path d="M0 91v17" stroke="#09665d" stroke-width="2"/><text y="139" font-weight="600">首飞</text><text y="176" fill="#334c64">上海浦东</text></g>
+<g transform="translate(364 0)"><text y="50" font-size="30" fill="#285680" font-weight="600">2017.11.10</text><circle cy="80" r="10" fill="white" stroke="#285680" stroke-width="4"/><path d="M0 91v17" stroke="#285680" stroke-width="2"/><text y="139" font-weight="600">首次城际飞行</text><text y="176" fill="#334c64">浦东至阎良</text></g>
+<g transform="translate(596 0)"><text y="50" font-size="30" fill="#09665d" font-weight="600">2022.09.29</text><circle cy="80" r="10" fill="white" stroke="#09665d" stroke-width="4"/><path d="M0 91v17" stroke="#09665d" stroke-width="2"/><text y="139" font-weight="600">型号合格证</text><text y="176" fill="#334c64">设计获批准</text></g>
+<g transform="translate(828 0)"><text y="50" font-size="30" fill="#285680" font-weight="600">2023.05.28</text><circle cy="80" r="10" fill="white" stroke="#285680" stroke-width="4"/><path d="M0 91v17" stroke="#285680" stroke-width="2"/><text y="139" font-weight="600">商业首航</text><text y="176" fill="#334c64">虹桥至首都机场</text></g>
+<path stroke="#a1bac7" d="M35 201H925"/><text x="480" y="239" fill="#334c64">节点按事件先后排列，间隔不代表实际时长。</text></g>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="968" height="418" viewBox="0 0 968 418" role="img" aria-labelledby="title desc">
+<title id="title">白垩纪末前后的恐龙支系</title>
+<desc id="desc">只列四个代表性支系。角龙类、暴龙类和反鸟类在白垩纪末消失，通向现代鸟类的一条分支穿过界线。横向为从早到晚的次序，不按时间比例绘制。</desc>
+<defs>
+  <marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5L0 10L2.8 5Z" fill="#116b69"/></marker>
+</defs>
+<path d="M32 83H726V398H32Z" fill="#f7f6ee"/>
+<path d="M726 83H944V398H726Z" fill="#eff6f7"/>
+<path d="M726 63V399" stroke="#a26545" stroke-width="2" stroke-dasharray="5 5"/>
+<g stroke-linejoin="round" fill="none">
+  <path d="M42 229H142V141H726M142 229V317H288V220H726" stroke="#43596d" stroke-width="5.6"/>
+  <path d="M288 317H432V300H726M432 317V377H915" stroke="#116b69" stroke-width="5.6"/>
+  <path d="M797 377H915" stroke="#116b69" stroke-width="5.6" marker-end="url(#end)"/>
+</g>
+<g fill="#fff" stroke-width="3.5">
+  <circle cx="142" cy="229" r="6.4" stroke="#43596d"/>
+  <circle cx="288" cy="317" r="6.4" stroke="#43596d"/>
+  <circle cx="432" cy="317" r="6.4" stroke="#116b69"/>
+</g>
+<path d="M726 129V153M726 208V232M726 288V312" fill="none" stroke-linecap="round" stroke="#aa532f" stroke-width="7"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" fill="#253f53" font-size="23">
+  <g font-weight="600" font-size="26">
+    <text x="49" y="64">界线之前</text>
+    <text x="726" y="47" fill="#91441e" text-anchor="end">约 6600 万年前</text>
+    <text x="835" y="64" text-anchor="middle">古近纪</text>
+  </g>
+  <text x="56" y="211">恐龙</text>
+  <text x="167" y="300">兽脚类</text>
+  <text x="360" y="300" fill="#116b69">鸟类</text>
+  <text x="686" y="124" text-anchor="end">角龙类</text>
+  <text x="686" y="203" text-anchor="end">暴龙类</text>
+  <text x="686" y="283" fill="#116b69" text-anchor="end">反鸟类</text>
+  <text x="686" y="360" fill="#116b69" text-anchor="end">通向现生鸟类的一支</text>
+  <text x="833" y="360" text-anchor="middle" font-weight="600" fill="#116b69">延续</text>
+  <text x="751" y="149" fill="#91441e">灭绝</text>
+  <text x="751" y="228" fill="#91441e">灭绝</text>
+  <text x="751" y="308" fill="#91441e">灭绝</text>
+</g>
+</svg>

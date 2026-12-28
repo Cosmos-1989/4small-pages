@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 260" width="970" height="260" role="img" aria-labelledby="title desc">
+<title id="title">冲突影响民生的可能路径</title>
+<desc id="desc">交通中断导致供给不畅，并可能增加食品支出，挤压其他支出。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="970" height="260" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><g transform="translate(134 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#224e70"/><text font-weight="600" y="57" fill="white">交通中断</text><path d="M100 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#224e70" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#224e70"/><text y="138">道路受损</text><text y="172">运输受阻</text></g>
+<g transform="translate(368 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#224e70"/><text font-weight="600" y="57" fill="white">供应减少</text><path d="M100 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#224e70" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#224e70"/><text y="138">粮食调运延误</text><text y="172">当地库存下降</text></g>
+<g transform="translate(602 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#99482b"/><text font-weight="600" y="57" fill="white">价格变化</text><path d="M100 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#99482b" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#99482b"/><text y="138">替代来源有限</text><text y="172">食品价格上涨</text></g>
+<g transform="translate(836 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#99482b"/><text font-weight="600" y="57" fill="white">家庭应对</text><path stroke="#99482b" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#99482b"/><text y="138">增加食品支出</text><text y="172">减少其他消费</text></g>
+<path d="M32 199H938" stroke="#acc5cd" stroke-width="1.8"/><text x="485" y="237" fill="#275570">示意一条可能路径。储备投放、替代路线和救济可改变后续结果。</text></g>
+</g>
+</svg>

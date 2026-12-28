@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 922 487" width="922" height="487" role="img" aria-labelledby="title desc">
+<title id="title">太平洋沃克环流</title>
+<desc id="desc">赤道太平洋西部暖水层厚，东部冷水上涌。近海面信风向西，深对流集中在西部暖池上方。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="922" height="487" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<defs>
+<linearGradient id="air" x2="0%" y2="100%"><stop stop-color="#e0eff4"/><stop offset="1" stop-color="#fbfcfd"/></linearGradient>
+<linearGradient id="warm" x1="0%" x2="100%"><stop stop-color="#ed9570"/><stop offset=".52" stop-color="#f6c274"/><stop offset="1" stop-color="#b8e2e5"/></linearGradient>
+</defs>
+<rect x="23" y="18" width="876" height="245" rx="8" fill="url(#air)"/>
+<path d="M23 252L899 264V427H23Z" fill="#a1d2e1"/>
+<path d="M23 252L899 264V280C518 302 395 392 23 388Z" fill="url(#warm)"/>
+<path d="M23 388C395 392 518 302 899 280" stroke="#386b87" stroke-width="4.5" fill="none"/><path d="M23 252L899 264" stroke="#365972" stroke-width="2"/>
+<g fill="none" stroke="#086e71" stroke-width="4.6" marker-end="url(#flow)">
+<path d="M120 207Q120 62 207 62"/><path d="M242 62H658"/><path d="M696 62Q788 62 788 200"/><path d="M743 232H159"/></g>
+<g fill="none" stroke="#214762" stroke-width="4" marker-end="url(#dim)">
+<path d="M659 286Q404 302 151 292"/><path d="M692 397Q850 392 850 278"/></g>
+<g text-anchor="middle">
+<text x="452" y="47">高空回流</text><text x="452" y="211">近海面偏东风</text>
+<text x="212" y="133">空气上升</text><text x="212" y="168">云雨较多</text>
+<text x="689" y="133">空气下沉</text><text x="689" y="168">降水较少</text>
+<text x="190" y="344">暖水层较厚</text><text x="484" y="390">温跃层</text>
+<path d="M461 366l-10-28" fill="none" stroke="#17324a" stroke-width="2.2"/><text x="699" y="357">冷水上涌</text>
+<text x="131" y="465">西太平洋</text><text x="785" y="465">东太平洋</text>
+</g>
+</g>
+</svg>

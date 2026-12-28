@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 353" width="900" height="353" role="img" aria-labelledby="title desc">
+<title id="title">半保留复制与DNA密度分布</title>
+<desc id="desc">左侧亲代为重带，第一代只有中间带，第二代有等量的轻带与中间带。右侧用实色深浅标出两条链的新旧来源。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="900" height="353" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g fill="#eff6f7" stroke="#618190" stroke-width="1.6"><path d="M201 80v178a35 35 0 0 0 70 0V80Z"/><path d="M344 80v178a35 35 0 0 0 70 0V80Z"/><path d="M487 80v178a35 35 0 0 0 70 0V80Z"/></g>
+<g text-anchor="middle"><text x="236" y="54">亲代</text><text x="379" y="54">第一代</text><text x="522" y="54">第二代</text></g>
+<g stroke="#7a8f9b" stroke-width="1.4" stroke-dasharray="5 6"><path d="M146 118H588M146 187H588M146 256H588"/></g>
+<path d="M36 94V274" stroke="#214762" stroke-width="2.2" marker-end="url(#dim)"/>
+<text x="18" y="65">密度</text><text x="75" y="126">轻</text><text x="75" y="195">中间</text><text x="75" y="264">重</text>
+<g stroke="#235579"><path stroke-width="14" d="M201 256h70M344 187h70"/><path stroke-width="7" d="M487 118h70M487 187h70"/></g>
+<path d="M602 25V290" stroke="#a5bcc4" stroke-width="1.5"/><text x="658" y="54">双链的组成</text>
+<g fill="none" stroke-width="7" stroke-linecap="round"><path d="M633 110h91M633 126h91M633 179h91" stroke="#18a28b"/><path stroke="#944718" d="M633 195h91M633 248h91M633 264h91"/></g>
+<text x="749" y="126">两条轻链</text><text x="749" y="195">一轻一重</text><text x="749" y="264">两条重链</text>
+<text x="450" y="333" text-anchor="middle" fill="#34516a">各代取等量的 DNA，条带的粗细表示相对含量。</text>
+</g>
+</svg>

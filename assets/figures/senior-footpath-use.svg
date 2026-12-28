@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 828 456" width="828" height="456" role="img" aria-labelledby="title desc">
+<title id="title">小区公共空间的三处观察点</title>
+<desc id="desc">小区北侧是住宅，南侧是大门，儿童活动区与花坛之间留有狭窄通道，入户小路与南北步道相交。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="828" height="456" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<rect x="28" y="19" width="772" height="363" rx="5" stroke="#557b70" stroke-width="2.5" fill="#e9f2e6"/>
+<g fill="#cbd8e2" stroke="#6c859a" stroke-width="2"><rect x="56" y="40" width="268" height="72" rx="5"/><rect x="505" y="40" width="268" height="72" rx="5"/></g>
+<g fill="#fff" stroke="#93a295" stroke-width="1.5"><path d="M396 21H435V161H755V199H435V336H456V384H372V336H396V199H82V161H396Z"/><path d="M170 112H204V162H170Z M626 112H659V162H626Z"/></g>
+<rect x="96" y="217" width="279" height="100" rx="20" fill="#f5e2b7" stroke="#ba8c3f" stroke-width="2"/>
+<rect x="455" y="217" width="238" height="100" rx="39" fill="#a5c9ad" stroke="#699475" stroke-width="2"/>
+<g text-anchor="middle"><text x="190" y="85">住宅楼</text><text x="639" y="85">住宅楼</text>
+<text x="236" y="277">儿童活动区</text><text x="575" y="277">花坛</text>
+<text x="281" y="188">入户路</text>
+<text x="414" y="418">小区正门</text></g>
+<g stroke="#164d66" stroke-width="2" fill="none"><path d="M519 144H491L425 176"/><path d="M335 345H364L412 279"/><path d="M425 363H584"/></g>
+<g fill="#164d66"><text x="533" y="151">交叉口</text><text x="327" y="355" text-anchor="end">狭窄通道</text><text x="595" y="371">进出大门处</text></g>
+<g fill="#a74427" stroke="#fff" stroke-width="2"><circle cx="416" cy="181" r="8"/><circle cx="416" cy="270" r="8"/><circle cx="416" cy="363" r="8"/></g>
+<text x="783" y="437" text-anchor="end" font-size="21" fill="#446377">示意平面图，不按比例</text>
+</g>
+</svg>

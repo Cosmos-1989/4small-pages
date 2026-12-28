@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 966 473" width="966" height="473" role="img" aria-labelledby="title desc">
+<title id="title">杯子的材料、部件与功能</title>
+<desc id="desc">三条轴列出搪瓷、陶瓷、玻璃、塑料四种材料，杯体、杯盖、杯耳三个部件，盛液体、盛固体、观赏三种功能。杯盖还可以分为六项。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="966" height="473" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle" font-weight="600"><text x="251" y="33">整杯的设计维度</text><text x="713" y="33">细看杯盖</text></g>
+<path d="M489 48V434" stroke="#d1dfe3" stroke-width="2"/>
+<g fill="none" stroke-width="2.5" stroke="#214762" marker-end="url(#dim)">
+<path d="M190 248V64"/><path d="M190 248H462"/><path d="M190 248L34 409"/>
+<path d="M525 248H932"/><path d="M727 418V63"/></g>
+<text x="37" y="86" fill="#1e5366">功能</text>
+<text x="381" y="325" fill="#1e5366">部件</text><text x="32" y="443" fill="#1e5366">材料</text><text x="856" y="325" fill="#1e5366">部件</text>
+<circle cx="190" cy="169" r="6" fill="#16776a"/><text text-anchor="end" x="170" y="177">z₁</text><text x="208" y="177">盛液体</text><circle cx="190" cy="128" r="6" fill="#16776a"/><text text-anchor="end" x="170" y="136">z₂</text><text x="208" y="136">盛固体</text><circle cx="190" cy="87" r="6" fill="#16776a"/><text text-anchor="end" x="170" y="95">z₃</text><text x="208" y="95">观赏</text>
+<circle cx="156" cy="283" r="6" fill="#16776a"/><text text-anchor="end" x="139" y="283">x₁</text><text x="173" y="298">搪瓷</text><circle cx="122" cy="318" r="6" fill="#16776a"/><text text-anchor="end" x="105" y="318">x₂</text><text x="139" y="333">陶瓷</text><circle cx="88" cy="353" r="6" fill="#16776a"/><text text-anchor="end" x="71" y="353">x₃</text><text x="105" y="368">玻璃</text><circle cx="54" cy="388" r="6" fill="#16776a"/><text text-anchor="end" x="43" y="381">x₄</text><text x="71" y="403">塑料</text>
+<g text-anchor="middle" fill="#163c53"><circle cx="251" cy="248" r="6"/><text x="251" y="228">杯体</text><text x="251" y="279">y₁</text>
+<circle cx="570" cy="248" r="6"/><text x="570" y="227">杯体</text><text x="570" y="280">y₁</text></g><g text-anchor="middle" fill="#953e21"><circle cx="325" cy="248" r="6"/><text x="325" y="228">杯盖</text><text x="325" y="279">y₂</text>
+<circle cx="727" cy="248" r="6"/><text x="681" y="227">杯盖</text><text x="690" y="280">y₂</text></g><g text-anchor="middle" fill="#163c53"><circle cx="399" cy="248" r="6"/><text x="399" y="228">杯耳</text><text x="399" y="279">y₃</text>
+<circle cx="884" cy="248" r="6"/><text x="884" y="227">杯耳</text><text x="884" y="280">y₃</text></g>
+<circle cx="727" cy="101" r="5" fill="#16776a"/><text x="745" y="109">盖冠</text><circle cx="727" cy="149" r="5" fill="#16776a"/><text x="745" y="157">盖外缘</text><circle cx="727" cy="197" r="5" fill="#16776a"/><text x="745" y="205">盖内沿</text><circle cx="727" cy="295" r="5" fill="#16776a"/><text x="745" y="303">卡口</text><circle cx="727" cy="343" r="5" fill="#16776a"/><text x="745" y="351">盖冠凹</text><circle cx="727" cy="391" r="5" fill="#16776a"/><text x="745" y="399">通气孔</text>
+<text x="735" y="454" text-anchor="middle" font-size="21" fill="#355265">纵轴列出杯盖的形态与结构</text>
+</g>
+</svg>

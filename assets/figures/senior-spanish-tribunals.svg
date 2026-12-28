@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 925 275" width="925" height="275" role="img" aria-labelledby="title desc">
+<title id="title">1540—1700年西班牙宗教裁判所审判摘要统计</title>
+<desc id="desc">44674条记录中，826条为本人受死刑判决，778条为针对替身像的象征性判决。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="925" height="275" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="885" height="52" fill="#204c62"/><g text-anchor="middle" font-size="23">
+<text x="120" y="48.8" fill="#ffffff" font-weight="600">档案分类</text>
+<text x="316.5" y="48.8" fill="#ffffff" font-weight="600">审判记录总数</text>
+<text x="529" y="48.8" fill="#ffffff" font-weight="600">针对本人判处死刑</text>
+<text x="775" y="48.8" fill="#ffffff" font-weight="600">针对替身像判处死刑</text>
+<path fill="#e8f3f3" d="M20 67h885v50H20Z"/><text x="120" y="99.8" fill="#17645e" font-weight="600">阿拉贡组</text>
+<text x="316.5" y="99.8" fill="#193952">25 890</text>
+<text x="529" y="99.8" fill="#193952">520</text>
+<text x="775" y="99.8" fill="#193952">291</text>
+<path fill="#f4f7fa" d="M20 117h885v50H20Z"/><text x="120" y="149.8" fill="#17645e" font-weight="600">卡斯蒂利亚组</text>
+<text x="316.5" y="149.8" fill="#193952">18 784</text>
+<text x="529" y="149.8" fill="#193952">306</text>
+<text x="775" y="149.8" fill="#193952">487</text>
+<path fill="#e8f3f3" d="M20 167h885v50H20Z"/><text x="120" y="199.8" fill="#17645e" font-weight="600">合计</text>
+<text x="316.5" y="199.8" fill="#193952">44 674</text>
+<text x="529" y="199.8" fill="#193952">826</text>
+<text x="775" y="199.8" fill="#193952">778</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M220 67V217"/><path stroke="#b5cbd0" stroke-width="1.2" d="M413 67V217"/><path stroke="#b5cbd0" stroke-width="1.2" d="M645 67V217"/><path stroke="#60838d" stroke-width="1.6" d="M20 217H905"/><text x="462.5" y="252" fill="#40566e">后两栏是同批记录的两个分类，均不代表全时期实际处决人数。</text></g>
+</g>
+</svg>

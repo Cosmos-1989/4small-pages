@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 260" width="970" height="260" role="img" aria-labelledby="title desc">
+<title id="title">长日照条件下拟南芥成花信号的传递</title>
+<desc id="desc">叶片感知日长，诱导成花信号，信号经韧皮部转移到茎尖。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="970" height="260" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><g transform="translate(134 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#086864"/><text font-weight="600" y="57" fill="white">叶片感光</text><path d="M100 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#086864" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#086864"/><text y="138">光照与体内节律</text><text y="172">在傍晚相配合</text></g>
+<g transform="translate(368 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#224e70"/><text font-weight="600" y="57" fill="white">信号形成</text><path d="M100 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#224e70" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#224e70"/><text y="138">叶片中成花相关</text><text y="172">基因的表达增强</text></g>
+<g transform="translate(602 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#99482b"/><text font-weight="600" y="57" fill="white">长距离运输</text><path d="M100 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#99482b" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#99482b"/><text y="138">成花信号蛋白</text><text y="172">沿韧皮部转移</text></g>
+<g transform="translate(836 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#086864"/><text font-weight="600" y="57" fill="white">茎尖转变</text><path stroke="#086864" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#086864"/><text y="138">分生组织逐步</text><text y="172">进入生殖发育</text></g>
+<path d="M32 199H938" stroke="#acc5cd" stroke-width="1.8"/><text x="485" y="237" fill="#275570">信号的产生和花的形成分别发生在叶片与茎尖。</text></g>
+</g>
+</svg>

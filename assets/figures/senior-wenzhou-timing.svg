@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 323" width="866" height="323" role="img" aria-labelledby="title desc">
+<title id="title">温州雨量与水位的查询时刻</title>
+<desc id="desc">2015年9月29日上午八时至次日上午八时之间累计降水，二十九日晚九时记录水位。水位观测之后尚有十一小时计入这段累计降水。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="866" height="323" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g text-anchor="middle">
+<rect x="75" y="114" width="390" height="43" fill="#5c92aa"/><rect x="465" y="114" width="330" height="43" fill="#ebc585"/>
+<g font-size="22" fill="#17324a">
+<text x="270" y="143" font-weight="600" fill="#fff">13 小时</text><text x="630" y="143">11 小时</text></g>
+<path d="M75 96V77H795V96" fill="none" stroke="#37536b" stroke-width="2.4"/>
+<path d="M465 110V218" fill="none" stroke="#9f4936" stroke-width="3.3"/>
+<path d="M65 184H805" fill="none" stroke="#37536b" stroke-width="2.2"/>
+<path d="M75 184v11" stroke="#37536b" stroke-width="2"/>
+<path d="M105 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M135 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M165 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M195 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M225 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M255 184v11" stroke="#37536b" stroke-width="2"/>
+<path d="M285 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M315 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M345 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M375 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M405 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M435 184v11" stroke="#37536b" stroke-width="2"/>
+<path d="M465 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M495 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M525 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M555 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M585 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M615 184v11" stroke="#37536b" stroke-width="2"/>
+<path d="M645 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M675 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M705 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M735 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M765 184v6" stroke="#37536b" stroke-width="1.2"/>
+<path d="M795 184v11" stroke="#37536b" stroke-width="2"/>
+<circle cx="465" cy="184" r="7" stroke="white" stroke-width="1.8" fill="#a34326"/>
+<text x="435" y="52" font-weight="600">雨量站累计降水的统计时段</text>
+<text x="87" y="233">9月29日</text><text x="87" y="267">8 时</text>
+<text x="783" y="233">9月30日</text><text x="783" y="267">8 时</text>
+<text x="465" y="250" fill="#8b3e24">9月29日 21 时</text>
+<text x="465" y="287" fill="#8b3e24">水位站的观测时刻</text></g>
+</g>
+</svg>

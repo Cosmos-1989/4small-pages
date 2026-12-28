@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 260" width="970" height="260" role="img" aria-labelledby="title desc">
+<title id="title">问卷调查的对象与分母</title>
+<desc id="desc">示例从全校学生中抽取300人，获得240份有效问卷，其中144人表示过去一周有过节水行为。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="970" height="260" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><g transform="translate(134 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#224e70"/><text font-weight="600" y="57" fill="white">目标总体</text><path d="M100 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#224e70" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#224e70"/><text y="138">全校学生</text><text y="172">共 1 500 人</text></g>
+<g transform="translate(368 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#224e70"/><text font-weight="600" y="57" fill="white">抽取样本</text><path d="M100 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#224e70" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#224e70"/><text y="138">各年级分层</text><text y="172">共 300 人</text></g>
+<g transform="translate(602 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#086864"/><text font-weight="600" y="57" fill="white">有效回答</text><path d="M100 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#086864" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#086864"/><text y="138">未答 60 人</text><text y="172">有效 240 人</text></g>
+<g transform="translate(836 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#086864"/><text font-weight="600" y="57" fill="white">报告节水</text><path stroke="#086864" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#086864"/><text y="138">144 ÷ 240</text><text y="172">占 60%</text></g>
+<path d="M32 199H938" stroke="#acc5cd" stroke-width="1.8"/><text x="485" y="237" fill="#275570">有效回答者占样本的 80%，其余 60 人的行为未知。</text></g>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 919 499" width="919" height="499" role="img" aria-labelledby="title desc">
+<title id="title">国家机关的立法权限举例</title>
+<desc id="desc">根据制定主体、规范形式和事项范围辨别法律、行政法规、地方性法规及规章。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="919" height="499" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="879" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="155" y="49.7" fill="#ffffff" font-weight="600">制定机关</text>
+<text x="382" y="49.7" fill="#ffffff" font-weight="600">规范形式</text>
+<text x="686.5" y="49.7" fill="#ffffff" font-weight="600">权限及程序举例</text>
+<path fill="#e8f3f3" d="M20 68h879v51H20Z"/><text x="155" y="101.7" fill="#17645e" font-weight="600">全国人大</text>
+<text x="382" y="101.7" fill="#193952">法律</text>
+<text x="686.5" y="101.7" fill="#193952">制定、修改基本法律</text>
+<path fill="#f4f7fa" d="M20 119h879v51H20Z"/><text x="155" y="152.7" fill="#17645e" font-weight="600">全国人大常委会</text>
+<text x="382" y="152.7" fill="#193952">法律</text>
+<text x="686.5" y="152.7" fill="#193952">制定、修改其他法律等</text>
+<path fill="#e8f3f3" d="M20 170h879v51H20Z"/><text x="155" y="203.7" fill="#17645e" font-weight="600">国务院</text>
+<text x="382" y="203.7" fill="#193952">行政法规</text>
+<text x="686.5" y="203.7" fill="#193952">根据宪法和法律制定</text>
+<path fill="#f4f7fa" d="M20 221h879v84H20Z"/><text x="155" y="254.7" fill="#17645e" font-weight="600">设区的市人大</text>
+<text x="155" y="287.7" fill="#17645e" font-weight="600">及其常委会</text>
+<text x="382" y="271.2" fill="#193952">地方性法规</text>
+<text x="686.5" y="254.7" fill="#193952">法定事项范围内制定</text>
+<text x="686.5" y="287.7" fill="#193952">报省或自治区人大常委会批准</text>
+<path fill="#e8f3f3" d="M20 305h879v84H20Z"/><text x="155" y="338.7" fill="#17645e" font-weight="600">有规章制定权的</text>
+<text x="155" y="371.7" fill="#17645e" font-weight="600">国务院部门</text>
+<text x="382" y="355.2" fill="#193952">部门规章</text>
+<text x="686.5" y="338.7" fill="#193952">限于执行法律、行政法规</text>
+<text x="686.5" y="371.7" fill="#193952">或国务院决定、命令的事项</text>
+<path fill="#f4f7fa" d="M20 389h879v51H20Z"/><text x="155" y="422.7" fill="#17645e" font-weight="600">设区的市政府</text>
+<text x="382" y="422.7" fill="#193952">地方政府规章</text>
+<text x="686.5" y="422.7" fill="#193952">依法在限定事项范围内制定</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M290 68V440"/><path stroke="#b5cbd0" stroke-width="1.2" d="M474 68V440"/><path stroke="#60838d" stroke-width="1.6" d="M20 440H899"/><text x="459.5" y="476" fill="#40566e">表中仅列部分立法主体。全国人大另有修改宪法的职权。</text></g>
+</g>
+</svg>

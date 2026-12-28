@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 935 421" width="935" height="421" role="img" aria-labelledby="title desc">
+<title id="title">中国货物进出口额的年度变化</title>
+<desc id="desc">以当年美元计，中国货物进出口额从2001年的5097亿美元增至2011年的36419亿美元，2009年曾回落。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="935" height="421" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="108" y="32">货物进出口总额（亿美元）</text><path stroke="#c8d5df" stroke-width="1.6" d="M104 328H880"/><text text-anchor="end" x="80" y="336">0</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 261.25H880"/><text text-anchor="end" x="80" y="269.25">10000</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 194.5H880"/><text text-anchor="end" x="80" y="202.5">20000</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 127.75H880"/><text text-anchor="end" x="80" y="135.75">30000</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 61H880"/><text text-anchor="end" x="80" y="69">40000</text>
+<path stroke="#274663" stroke-width="1.8" d="M108 328v7"/><text text-anchor="middle" x="108" y="363">2001</text>
+<path stroke="#274663" stroke-width="1.8" d="M185.2 328v7"/><text text-anchor="middle" x="185.2" y="363">2002</text>
+<path stroke="#274663" stroke-width="1.8" d="M262.4 328v7"/><text text-anchor="middle" x="262.4" y="363">2003</text>
+<path stroke="#274663" stroke-width="1.8" d="M339.6 328v7"/><text text-anchor="middle" x="339.6" y="363">2004</text>
+<path stroke="#274663" stroke-width="1.8" d="M416.8 328v7"/><text text-anchor="middle" x="416.8" y="363">2005</text>
+<path stroke="#274663" stroke-width="1.8" d="M494 328v7"/><text text-anchor="middle" x="494" y="363">2006</text>
+<path stroke="#274663" stroke-width="1.8" d="M571.2 328v7"/><text text-anchor="middle" x="571.2" y="363">2007</text>
+<path stroke="#274663" stroke-width="1.8" d="M648.4 328v7"/><text text-anchor="middle" x="648.4" y="363">2008</text>
+<path stroke="#274663" stroke-width="1.8" d="M725.6 328v7"/><text text-anchor="middle" x="725.6" y="363">2009</text>
+<path stroke="#274663" stroke-width="1.8" d="M802.8 328v7"/><text text-anchor="middle" x="802.8" y="363">2010</text>
+<path stroke="#274663" stroke-width="1.8" d="M880 328v7"/><text text-anchor="middle" x="880" y="363">2011</text>
+<path d="M108 61V328H880" fill="none" stroke="#274663" stroke-width="2"/><text text-anchor="middle" x="494" y="405">年份</text><path stroke="#086765" stroke-width="3.2" fill="none" stroke-linejoin="round" d="M108 293.98L185.2 286.56L262.4 271.2L339.6 250.93L416.8 233.09L494 210.49L571.2 182.74L648.4 156.9L725.6 180.65L802.8 129.49L880 84.9"/><circle cx="108" cy="293.98" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="185.2" cy="286.56" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="262.4" cy="271.2" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="339.6" cy="250.93" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="416.8" cy="233.09" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="494" cy="210.49" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="571.2" cy="182.74" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="648.4" cy="156.9" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="725.6" cy="180.65" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="802.8" cy="129.49" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="880" cy="84.9" r="5" fill="white" stroke="#086765" stroke-width="3"/>
+</g>
+</svg>

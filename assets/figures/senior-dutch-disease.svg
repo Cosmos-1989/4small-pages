@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 260" width="970" height="260" role="img" aria-labelledby="title desc">
+<title id="title">资源繁荣影响可贸易部门的一条路径</title>
+<desc id="desc">资源出口收入增长，带动本地消费，部分本地服务相对变贵，可能增加出口制造业成本。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="970" height="260" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><g transform="translate(134 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#224e70"/><text font-weight="600" y="57" fill="white">出口收入增加</text><path d="M100 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#224e70" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#224e70"/><text y="138">资源价格上涨</text><text y="172">或产量扩大</text></g>
+<g transform="translate(368 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#086864"/><text font-weight="600" y="57" fill="white">本地需求上升</text><path d="M100 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#086864" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#086864"/><text y="138">部分新增收入</text><text y="172">用于本地消费</text></g>
+<g transform="translate(602 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#086864"/><text font-weight="600" y="57" fill="white">相对价格变化</text><path d="M100 48h34" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path stroke="#086864" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#086864"/><text y="138">住房等本地服务</text><text y="172">相对制成品变贵</text></g>
+<g transform="translate(836 0)"><rect x="-95" width="190" y="19" height="59" rx="7" fill="#99482b"/><text font-weight="600" y="57" fill="white">制造业承压</text><path stroke="#99482b" stroke-width="2" d="M0 78v23"/><circle r="3.5" cy="102" fill="#99482b"/><text y="138">若产品售价给定</text><text y="172">利润空间可能缩小</text></g>
+<path d="M32 199H938" stroke="#acc5cd" stroke-width="1.8"/><text x="485" y="237" fill="#275570">支出效应取决于新增收入的使用方式和本地供给能够增加多少。</text></g>
+</g>
+</svg>

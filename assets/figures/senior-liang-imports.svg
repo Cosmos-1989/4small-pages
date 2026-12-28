@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 280" width="888" height="280" role="img" aria-labelledby="title desc">
+<title id="title">梁启超对近代学习过程的概括</title>
+<desc id="desc">从器物、制度到观念，三种问题可以在同一所学校的历史中交织出现。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="888" height="280" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="848" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="123.5" y="49.7" fill="#ffffff" font-weight="600">考察角度</text>
+<text x="417" y="49.7" fill="#ffffff" font-weight="600">船政学堂可以提出的问题</text>
+<text x="737.5" y="49.7" fill="#ffffff" font-weight="600">可查材料</text>
+<path fill="#e8f3f3" d="M20 68h848v51H20Z"/><text x="123.5" y="101.7" fill="#17645e" font-weight="600">器物与技术</text>
+<text x="417" y="101.7" fill="#193952">如何学习造船与测绘</text>
+<text x="737.5" y="101.7" fill="#193952">设备、译本、图样</text>
+<path fill="#f4f7fa" d="M20 119h848v51H20Z"/><text x="123.5" y="152.7" fill="#17645e" font-weight="600">制度</text>
+<text x="417" y="152.7" fill="#193952">怎样招生、考核和任用</text>
+<text x="737.5" y="152.7" fill="#193952">章程与履历</text>
+<path fill="#e8f3f3" d="M20 170h848v51H20Z"/><text x="123.5" y="203.7" fill="#17645e" font-weight="600">观念</text>
+<text x="417" y="203.7" fill="#193952">如何理解新学的用途</text>
+<text x="737.5" y="203.7" fill="#193952">奏折、日记和书信</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M227 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M607 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H868"/><text x="444" y="257" fill="#40566e">三行是分析角度，各有侧重，时间可以交叠。</text></g>
+</g>
+</svg>

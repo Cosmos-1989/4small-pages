@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 305" width="760" height="305" role="img" aria-labelledby="title desc">
+<title id="title">猎物与捕食者之间的能量和信息传递</title>
+<desc id="desc">若狼捕食兔，能量沿兔到狼的方向转移。兔能察觉狼的气味，狼也能察觉兔的声音，信息可双向传播。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="760" height="305" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g text-anchor="middle" font-weight="600">
+<rect x="36" y="108" width="142" height="90" rx="43" fill="#e0f0ed"/><text x="107" y="161" font-size="29">兔</text>
+<rect x="582" y="108" width="142" height="90" rx="43" fill="#f8ecdc"/><text x="653" y="161" font-size="29">狼</text>
+</g>
+<path d="M182 154H578" fill="none" stroke="#0c6e6a" stroke-width="4.2" marker-end="url(#flow)"/>
+<g fill="none" stroke="#37536b" stroke-width="2.7" stroke-dasharray="8 6" marker-end="url(#dim)"><path d="M120 100Q380 14 640 100"/><path d="M640 206Q380 292 120 206"/></g>
+<g text-anchor="middle">
+<text x="380" y="36" fill="#244d6b">狼听到兔的动静</text>
+<text x="380" y="132" fill="#0c625f">取食时的能量转移</text>
+<text x="380" y="287" fill="#244d6b">兔察觉狼的气味</text>
+</g>
+</g>
+</svg>

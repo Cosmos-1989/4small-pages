@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 772 207" width="772" height="207" role="img" aria-labelledby="title desc">
+<title id="title">同类产品进入国内市场后的税额</title>
+<desc id="desc">进口品每件国内税八元，同类国产品每件五元。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="772" height="207" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="159" y="29" fill="#405669">每件商品承担的国内税（元）</text>
+<path d="M159 47V161" stroke="#345564" stroke-width="1.8"/>
+<text x="159" y="191" text-anchor="middle">0</text>
+<path d="M260 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="260" y="191" text-anchor="middle">2</text>
+<path d="M361 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="361" y="191" text-anchor="middle">4</text>
+<path d="M462 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="462" y="191" text-anchor="middle">6</text>
+<path d="M563 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="563" y="191" text-anchor="middle">8</text>
+<path d="M664 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="664" y="191" text-anchor="middle">10</text>
+<path fill="none" stroke="#455566" stroke-width="1.6" d="M159 161H664"/>
+<text x="139" text-anchor="end" y="80">进口品</text>
+<rect x="159.00" y="56" height="30" width="404.00" fill="#406891"/>
+<text x="573.00" y="80" text-anchor="start" fill="#406891">8</text>
+<text x="139" text-anchor="end" y="134">国产品</text>
+<rect x="159.00" y="110" height="30" width="252.50" fill="#257976"/>
+<text x="421.50" y="134" text-anchor="start" fill="#257976">5</text>
+</g>
+</svg>

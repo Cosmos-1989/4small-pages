@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 403" width="920" height="403" role="img" aria-labelledby="title desc">
+<title id="title">墨西哥湖区奇南帕的横剖面</title>
+<desc id="desc">高出水面的田畦与湖床相连，木桩加固边缘，水渠布置在田畦两侧。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="920" height="403" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<defs><linearGradient id="aqua" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d1f0f5"/><stop offset="1" stop-color="#81bdcf"/></linearGradient><pattern id="silt" width="40" height="19" patternUnits="userSpaceOnUse"><path d="M3 4l11 1m6 9h12" fill="none" stroke="#826143" opacity=".37" stroke-width="1.6"/></pattern><g id="shoot" fill="#579469" stroke="#376e57" stroke-width="1.2"><path d="M0 0Q-3-17-17-28 Q-6-28 0-15Q-2-32 7-42Q10-24 5-15 Q14-29 22-26Q11-20 3 0Z"/><path d="M1 0Q0 13-9 20M2 0Q0 23 7 28M1 1Q8 7 11 14" fill="none" stroke="#9b7248"/></g></defs>
+<path fill="url(#aqua)" d="M20 185H900V307H20Z"/>
+<path d="M20 184H900" stroke="#36859a" stroke-width="2.5"/>
+<path d="M20 265Q95 282 164 269Q207 268 215 198L223 155Q242 137 281 141H671Q704 144 701 169L709 226Q719 270 748 270Q817 277 900 264V343H20Z" fill="#c3a483" stroke="#8c6e51" stroke-width="1.8"/>
+<path d="M20 298Q75 291 180 305T400 303Q519 295 766 309L900 300V343H20Z" fill="#aa8c6c"/>
+<path d="M225 156Q270 130 463 140T700 159L709 223Q626 211 457 217T213 224Z" fill="#f0d5a2"/>
+<path d="M20 275L200 272L225 152H694L725 269L900 275V343H20Z" fill="url(#silt)"/>
+<path d="M222 153Q272 134 445 139T699 155" stroke="#83a555" fill="none" stroke-width="9"/>
+<g stroke="#8b623a" stroke-width="7" stroke-linecap="round"><path d="M221 125l-6 141M697 125l8 145"/></g><use href="#shoot" transform="translate(252 143.64)"/><use href="#shoot" transform="translate(293.5 141.61)"/><use href="#shoot" transform="translate(335 140.16)"/><use href="#shoot" transform="translate(376.5 139.29)"/><use href="#shoot" transform="translate(418 139)"/><use href="#shoot" transform="translate(459.5 139.29)"/><use href="#shoot" transform="translate(501 140.16)"/><use href="#shoot" transform="translate(542.5 141.61)"/><use href="#shoot" transform="translate(584 143.64)"/><use href="#shoot" transform="translate(625.5 146.25)"/><use href="#shoot" transform="translate(667 149.44)"/><g fill="none" stroke="#f0fcff" stroke-width="2.6" stroke-linecap="round"><path d="M28 209h43m46-11h62m-87 51h37m610-36h35m10 25h66m-33-32h44"/></g>
+<g text-anchor="middle"><text x="465" y="48" font-weight="600">高畦上的作物</text><text x="102" y="128">水渠</text><text x="795" y="108">护岸木桩</text>
+<text x="462" y="200" fill="#664421">湖泥和植物材料</text><text x="461" y="282" fill="#483422">与湖床相连的畦基</text>
+<path d="M462 61v35M105 140v69M789 119h-45l-45 34" stroke="#17324a" stroke-width="1.9" fill="none"/>
+<circle cx="462" cy="96" r="3" /><circle cx="105" cy="209" r="3"/><circle cx="699" cy="153" r="3"/>
+<text x="460" y="385" fill="#435f74">示意剖面，畦宽与水深未按比例绘制。</text></g>
+</g>
+</svg>

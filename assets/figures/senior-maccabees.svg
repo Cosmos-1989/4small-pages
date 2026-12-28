@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 263" width="960" height="263" role="img" aria-labelledby="title desc">
+<title id="title">马卡比起义及其后的重要事件</title>
+<desc id="desc">公元前167年起反抗，前164年圣殿重新奉献，前161年与罗马订约，前142年西门宣布犹太地独立。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="960" height="263" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<path d="M42 80H925" stroke="#427d88" stroke-width="3" marker-end="url(#flow)"/><g text-anchor="middle"><g transform="translate(132 0)"><text y="50" font-size="30" fill="#09665d" font-weight="600">前167年</text><circle cy="80" r="10" fill="white" stroke="#09665d" stroke-width="4"/><path d="M0 91v17" stroke="#09665d" stroke-width="2"/><text y="139" font-weight="600">宗教禁令</text><text y="176" fill="#334c64">反抗兴起</text></g>
+<g transform="translate(364 0)"><text y="50" font-size="30" fill="#285680" font-weight="600">前164年</text><circle cy="80" r="10" fill="white" stroke="#285680" stroke-width="4"/><path d="M0 91v17" stroke="#285680" stroke-width="2"/><text y="139" font-weight="600">耶路撒冷圣殿</text><text y="176" fill="#334c64">重新奉献</text></g>
+<g transform="translate(596 0)"><text y="50" font-size="30" fill="#09665d" font-weight="600">前161年</text><circle cy="80" r="10" fill="white" stroke="#09665d" stroke-width="4"/><path d="M0 91v17" stroke="#09665d" stroke-width="2"/><text y="139" font-weight="600">同罗马</text><text y="176" fill="#334c64">订立协定</text></g>
+<g transform="translate(828 0)"><text y="50" font-size="30" fill="#285680" font-weight="600">前142年</text><circle cy="80" r="10" fill="white" stroke="#285680" stroke-width="4"/><path d="M0 91v17" stroke="#285680" stroke-width="2"/><text y="139" font-weight="600">西门宣布</text><text y="176" fill="#334c64">犹太地独立</text></g>
+<path stroke="#a1bac7" d="M35 201H925"/><text x="480" y="239" fill="#334c64">各年均在公元前，按先后顺序排列，间距不代表实际年数。</text></g>
+</g>
+</svg>

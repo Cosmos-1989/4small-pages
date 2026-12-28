@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 922 414" width="922" height="414" role="img" aria-labelledby="title desc">
+<title id="title">竹竿穿过门洞的三种姿态</title>
+<desc id="desc">两幅正视图中的长竹竿分别超过门洞高度和宽度。俯视图显示将竹竿沿门洞的进深方向送入。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="922" height="414" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g stroke="#c9d9e0" stroke-width="1.4"><path d="M311 16V346M610 16V346"/></g><g transform="translate(162 0)" text-anchor="middle"><text y="45" font-weight="600">甲　正视</text><path d="M-122 296V100H122V296H70V148H-70V296Z" fill="#dce9f0" stroke="#44657c" stroke-width="2"/><path d="M-132 296H132" stroke="#597286" stroke-width="2"/><g transform="translate(0 181) rotate(90)"><rect x="-112" y="-6" width="224" height="12" rx="5" stroke="#31664a" stroke-width="2" fill="#88b98b"/><path d="M-72 -7v14M-19 -7v14M33 -7v14M84 -7v14" stroke="#336a46" stroke-width="3"/></g><text y="338">竹竿长于门洞高度</text></g><g transform="translate(460 0)" text-anchor="middle"><text y="45" font-weight="600">乙　正视</text><path d="M-122 296V100H122V296H70V148H-70V296Z" fill="#dce9f0" stroke="#44657c" stroke-width="2"/><path d="M-132 296H132" stroke="#597286" stroke-width="2"/><g transform="translate(0 221) rotate(0)"><rect x="-112" y="-6" width="224" height="12" rx="5" stroke="#31664a" stroke-width="2" fill="#88b98b"/><path d="M-72 -7v14M-19 -7v14M33 -7v14M84 -7v14" stroke="#336a46" stroke-width="3"/></g><text y="338">竹竿长于门洞宽度</text></g><g transform="translate(758 0)" text-anchor="middle"><text y="45" font-weight="600">丙　俯视</text><path d="M-122 146H-70V194H-122ZM70 146H122V194H70Z" fill="#dce9f0" stroke="#44657c" stroke-width="2"/><path d="M39 254V90" stroke="#0c6e6a" stroke-width="3.5" marker-end="url(#flow)"/><g transform="translate(-14 185) rotate(90)"><rect x="-112" y="-6" width="224" height="12" rx="5" stroke="#31664a" stroke-width="2" fill="#88b98b"/><path d="M-72 -7v14M-19 -7v14M33 -7v14M84 -7v14" stroke="#336a46" stroke-width="3"/></g><text y="338">沿通行方向平送</text></g><text text-anchor="middle" x="461" y="390" font-size="23" fill="#486378">三图中竹竿长度相同。俯视图只画门洞两侧的墙体。</text>
+</g>
+</svg>

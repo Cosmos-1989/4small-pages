@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 845 369" width="845" height="369" role="img" aria-labelledby="title desc">
+<title id="title">中国婴儿死亡率</title>
+<desc id="desc">2018、2019、2020、2021和2025年全国婴儿死亡率分别为每千活产6.1、5.6、5.4、5.0和3.8人。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="845" height="369" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="155" y="29" fill="#405669">婴儿死亡率（‰）</text>
+<path d="M155 47V323" stroke="#345564" stroke-width="1.8"/>
+<text x="155" y="353" text-anchor="middle">0</text>
+<path d="M238.14285714285714 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="238.14285714285714" y="353" text-anchor="middle">1</text>
+<path d="M321.2857142857143 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="321.2857142857143" y="353" text-anchor="middle">2</text>
+<path d="M404.42857142857144 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="404.42857142857144" y="353" text-anchor="middle">3</text>
+<path d="M487.57142857142856 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="487.57142857142856" y="353" text-anchor="middle">4</text>
+<path d="M570.7142857142858 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="570.7142857142858" y="353" text-anchor="middle">5</text>
+<path d="M653.8571428571429 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="653.8571428571429" y="353" text-anchor="middle">6</text>
+<path d="M737 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="737" y="353" text-anchor="middle">7</text>
+<path fill="none" stroke="#455566" stroke-width="1.6" d="M155 323H737"/>
+<text x="135" text-anchor="end" y="80">2018 年</text>
+<rect x="155.00" y="56" height="30" width="507.17" fill="#257976"/>
+<text x="672.17" y="80" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">6.1</text>
+<text x="135" text-anchor="end" y="134">2019 年</text>
+<rect x="155.00" y="110" height="30" width="465.60" fill="#257976"/>
+<text x="630.60" y="134" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">5.6</text>
+<text x="135" text-anchor="end" y="188">2020 年</text>
+<rect x="155.00" y="164" height="30" width="448.97" fill="#257976"/>
+<text x="613.97" y="188" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">5.4</text>
+<text x="135" text-anchor="end" y="242">2021 年</text>
+<rect x="155.00" y="218" height="30" width="415.71" fill="#257976"/>
+<text x="580.71" y="242" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">5.0</text>
+<text x="135" text-anchor="end" y="296">2025 年</text>
+<rect x="155.00" y="272" height="30" width="315.94" fill="#257976"/>
+<text x="480.94" y="296" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">3.8</text>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 891 583" width="891" height="583" role="img" aria-labelledby="title desc">
+<title id="title">2020年中国与世界能源消费结构</title>
+<desc id="desc">图示中国煤炭份额超过一半，世界平均石油占比最高。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="891" height="583" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="176" y="38" fill="#405669">能源消费量占比（%）</text>
+<rect x="577" y="19" width="32" height="19" fill="#076965"/><text x="617" y="38">中国</text><rect x="707" y="19" width="32" height="19" fill="#4769a2"/><text x="747" y="38">世界</text><path d="M176 65V537" stroke="#284865" stroke-width="1.6"/>
+<text x="176" y="567" text-anchor="middle">0</text>
+<path d="M278.1666666666667 65V537" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="278.1666666666667" y="567" text-anchor="middle">10</text>
+<path d="M380.33333333333337 65V537" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="380.33333333333337" y="567" text-anchor="middle">20</text>
+<path d="M482.5 65V537" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="482.5" y="567" text-anchor="middle">30</text>
+<path d="M584.6666666666667 65V537" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="584.6666666666667" y="567" text-anchor="middle">40</text>
+<path d="M686.8333333333333 65V537" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="686.8333333333333" y="567" text-anchor="middle">50</text>
+<path d="M789 65V537" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="789" y="567" text-anchor="middle">60</text>
+<path d="M176 537H789" stroke="#284865" stroke-width="2"/>
+<text x="156" text-anchor="end" y="126">煤炭</text>
+<rect x="176" y="80" width="577.2" height="30" fill="#076965"/><text y="103" x="762.2" fill="#076965">56.5</text>
+<rect x="176" y="124" width="277.9" height="30" fill="#4769a2"/><text y="147" x="462.9" fill="#4769a2">27.2</text>
+<text x="156" text-anchor="end" y="242">石油</text>
+<rect x="176" y="196" width="197.2" height="30" fill="#076965"/><text y="219" x="382.2" fill="#076965">19.3</text>
+<rect x="176" y="240" width="318.8" height="30" fill="#4769a2"/><text y="263" x="503.8" fill="#4769a2">31.2</text>
+<text x="156" text-anchor="end" y="358">天然气</text>
+<rect x="176" y="312" width="84.8" height="30" fill="#076965"/><text y="335" x="269.8" fill="#076965">8.3</text>
+<rect x="176" y="356" width="252.4" height="30" fill="#4769a2"/><text y="379" x="437.4" fill="#4769a2">24.7</text>
+<text x="156" text-anchor="end" y="474">非化石能源</text>
+<rect x="176" y="428" width="162.4" height="30" fill="#076965"/><text y="451" x="347.4" fill="#076965">15.9</text>
+<rect x="176" y="472" width="172.7" height="30" fill="#4769a2"/><text y="495" x="357.7" fill="#4769a2">16.9</text>
+</g>
+</svg>

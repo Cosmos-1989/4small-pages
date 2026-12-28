@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 931 335" width="931" height="335" role="img" aria-labelledby="title desc">
+<title id="title">在中国举办的三次多边会议</title>
+<desc id="desc">三次会议的参加机制与议题分别列出。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="931" height="335" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="891" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="140" y="49.7" fill="#ffffff" font-weight="600">时间与城市</text>
+<text x="417.5" y="49.7" fill="#ffffff" font-weight="600">会议</text>
+<text x="743" y="49.7" fill="#ffffff" font-weight="600">议题举例</text>
+<path fill="#e8f3f3" d="M20 68h891v84H20Z"/><text x="140" y="118.2" fill="#17645e" font-weight="600">2014 年　北京</text>
+<text x="417.5" y="101.7" fill="#193952">亚太经合组织</text>
+<text x="417.5" y="134.7" fill="#193952">领导人非正式会议</text>
+<text x="743" y="118.2" fill="#193952">亚太自贸区路线图</text>
+<path fill="#f4f7fa" d="M20 152h891v84H20Z"/><text x="140" y="202.2" fill="#17645e" font-weight="600">2016 年　杭州</text>
+<text x="417.5" y="185.7" fill="#193952">二十国集团</text>
+<text x="417.5" y="218.7" fill="#193952">领导人峰会</text>
+<text x="743" y="202.2" fill="#193952">创新增长蓝图</text>
+<path fill="#e8f3f3" d="M20 236h891v84H20Z"/><text x="140" y="286.2" fill="#17645e" font-weight="600">2017 年　厦门</text>
+<text x="417.5" y="286.2" fill="#193952">金砖国家领导人会晤</text>
+<text x="743" y="269.7" fill="#193952">同新兴市场国家及</text>
+<text x="743" y="302.7" fill="#193952">发展中国家的对话</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M260 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M575 68V320"/><path stroke="#60838d" stroke-width="1.6" d="M20 320H911"/></g>
+</g>
+</svg>

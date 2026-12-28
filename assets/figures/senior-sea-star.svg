@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 495" width="970" height="495" role="img" aria-labelledby="title desc">
+<title id="title">海星的口面与管足的伸缩</title>
+<desc id="desc">口位于口面中央。管足成行分布在腕的步带沟内。壶腹收缩时液体进入足柄，使管足伸长。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+<radialGradient id="star"><stop stop-color="#ffddb3"/><stop offset=".5" stop-color="#f3b279"/><stop offset="1" stop-color="#d97450"/></radialGradient>
+<linearGradient id="tube"><stop stop-color="#88cbce"/><stop offset=".5" stop-color="#eaf8f6"/><stop offset="1" stop-color="#91cdd1"/></linearGradient>
+<g id="arm">
+<path d="M-21 -26 Q-21 -109 -4 -173 Q0 -182 4 -173 Q21 -109 21 -26 Z" fill="#fef1d7" stroke="#be7154" stroke-width="1.8"/>
+<path d="M0 -29L0 -169" stroke="#ad624c" stroke-width="1.5"/>
+<g transform="scale(1 1)"><circle cx="10.3" cy="-39.0" r="6.3" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="10.3" cy="-39.0" r="3.1" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M23.6 -39.0l9 -6 -2 7Z"/>
+<circle cx="10.2" cy="-55.0" r="6" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="10.2" cy="-55.0" r="3.0" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M23.4 -55.0l9 -6 -2 7Z"/>
+<circle cx="10.1" cy="-70.4" r="5.6" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="10.1" cy="-70.4" r="2.8" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M23.2 -70.4l9 -6 -2 7Z"/>
+<circle cx="9.7" cy="-85.0" r="5.3" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="9.7" cy="-85.0" r="2.6" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M22.4 -85.0l9 -6 -2 7Z"/>
+<circle cx="9.3" cy="-99.0" r="5" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="9.3" cy="-99.0" r="2.5" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M21.6 -99.0l9 -6 -2 7Z"/>
+<circle cx="8.8" cy="-112.3" r="4.6" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="8.8" cy="-112.3" r="2.3" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M20.6 -112.3l9 -6 -2 7Z"/>
+<circle cx="8.1" cy="-124.8" r="4.3" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="8.1" cy="-124.8" r="2.1" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M19.2 -124.8l5 -6 -2 7Z"/>
+<circle cx="7.3" cy="-136.6" r="4" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="7.3" cy="-136.6" r="2.0" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M17.6 -136.6l5 -6 -2 7Z"/>
+<circle cx="6.3" cy="-147.8" r="3.7" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="6.3" cy="-147.8" r="1.9" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M15.6 -147.8l5 -6 -2 7Z"/>
+<circle cx="5.3" cy="-158.3" r="3.3" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="5.3" cy="-158.3" r="1.6" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M13.6 -158.3l5 -6 -2 7Z"/></g>
+<g transform="scale(-1 1)"><circle cx="10.3" cy="-39.0" r="6.3" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="10.3" cy="-39.0" r="3.1" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M23.6 -39.0l9 -6 -2 7Z"/>
+<circle cx="10.2" cy="-55.0" r="6" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="10.2" cy="-55.0" r="3.0" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M23.4 -55.0l9 -6 -2 7Z"/>
+<circle cx="10.1" cy="-70.4" r="5.6" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="10.1" cy="-70.4" r="2.8" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M23.2 -70.4l9 -6 -2 7Z"/>
+<circle cx="9.7" cy="-85.0" r="5.3" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="9.7" cy="-85.0" r="2.6" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M22.4 -85.0l9 -6 -2 7Z"/>
+<circle cx="9.3" cy="-99.0" r="5" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="9.3" cy="-99.0" r="2.5" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M21.6 -99.0l9 -6 -2 7Z"/>
+<circle cx="8.8" cy="-112.3" r="4.6" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="8.8" cy="-112.3" r="2.3" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M20.6 -112.3l9 -6 -2 7Z"/>
+<circle cx="8.1" cy="-124.8" r="4.3" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="8.1" cy="-124.8" r="2.1" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M19.2 -124.8l5 -6 -2 7Z"/>
+<circle cx="7.3" cy="-136.6" r="4" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="7.3" cy="-136.6" r="2.0" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M17.6 -136.6l5 -6 -2 7Z"/>
+<circle cx="6.3" cy="-147.8" r="3.7" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="6.3" cy="-147.8" r="1.9" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M15.6 -147.8l5 -6 -2 7Z"/>
+<circle cx="5.3" cy="-158.3" r="3.3" fill="#9cd6d3" stroke="#286666" stroke-width="1.2"/><circle cx="5.3" cy="-158.3" r="1.6" fill="#f9ffff"/><path stroke="#b55e44" fill="#ffdbab" d="M13.6 -158.3l5 -6 -2 7Z"/></g>
+</g>
+</defs>
+<rect width="970" height="495" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g transform="translate(237 243)">
+<path d="M0 -185 C18 -185 34 -75 47 -64.69 C60.82 -55.51 170.38 -74.29 175.95 -57.17 C181.51 -40.05 81.84 9.16 76.05 24.71 C71.59 40.69 123.3 139.09 108.74 149.67 C94.18 160.25 16.58 80.66 0 79.96 C-16.58 80.66 -94.18 160.25 -108.74 149.67 C-123.3 139.09 -71.59 40.69 -76.05 24.71 C-81.84 9.16 -181.51 -40.05 -175.95 -57.17 C-170.38 -74.29 -60.82 -55.51 -47 -64.69 C-34 -75 -18 -185 0 -185Z" fill="url(#star)" stroke="#a55738" stroke-width="2.7"/>
+<use href="#arm" transform="rotate(0)"/>
+<use href="#arm" transform="rotate(72)"/>
+<use href="#arm" transform="rotate(144)"/>
+<use href="#arm" transform="rotate(216)"/>
+<use href="#arm" transform="rotate(288)"/>
+<circle r="30" fill="#fce7cb" stroke="#b36644" stroke-width="1.8"/>
+<path d="M0 -22L7 -10L21 -7L11 4L13 18L0 12L-13 18L-11 4L-21 -7L-7 -10Z" fill="#703f35" stroke="#c08354" stroke-width="3"/>
+</g>
+<g stroke="#37536b" stroke-width="1.8" fill="none">
+<path d="M95 95H155L201 148"/><path d="M374 90H338L303 222"/><path d="M224 256L178 281H98"/><path d="M360 212L387 251H404"/>
+<path d="M471 40V424" stroke="#d4dfe5"/>
+</g>
+<g fill="#37536b"><circle cx="201" cy="148" r="3.2"/><circle cx="303" cy="222" r="3.2"/><circle cx="224" cy="256" r="3.2"/><circle cx="360" cy="212" r="3.2"/></g>
+<text x="64" y="102">腕</text><text x="383" y="98">步带沟</text><text x="64" y="289">口</text><text x="409" y="259">管足</text>
+<path d="M506 184H932V209H506Z" fill="#faeadc"/>
+<path d="M506 185H932M506 209H932" stroke="#b88056" fill="none" stroke-width="2"/>
+<g fill="url(#tube)" stroke="#337c81" stroke-width="3">
+<path d="M588 256Q580 223 587 176C555 167 540 126 558 89C576 49 641 57 651 102C661 141 640 168 619 176Q614 216 620 256Z"/>
+<path d="M820 353C820 298 821 218 819 178C796 166 797 133 820 125C845 115 870 142 854 167Q849 175 846 178Q844 291 850 353Z"/>
+</g>
+<g fill="#6fbbb8" stroke="#266e71" stroke-width="2.6">
+<path d="M588 248Q602 252 619 248L635 261Q639 269 601 270Q571 269 574 262Z"/>
+<path d="M820 346Q838 351 849 346L867 361Q867 369 832 369Q800 368 803 361Z"/>
+</g>
+<path d="M835 155V317" stroke="#0c6e6a" stroke-width="3.5" marker-end="url(#flow)" fill="none"/>
+<g stroke="#37536b" fill="none" stroke-width="1.8">
+<path d="M655 112H697M756 112H783L804 134"/>
+<path d="M623 231H695M758 231H814"/>
+<path d="M605 276V311H686M769 311H785L812 351"/>
+</g>
+<g text-anchor="middle">
+<text x="726" y="119">壶腹</text><text x="726" y="239">足柄</text><text x="728" y="319">端盘</text>
+<text x="601" y="411" font-size="22">管足缩短</text>
+<text x="835" y="411" font-size="22">管足伸长</text>
+<text x="237" y="465" font-weight="bold">海星的口面</text>
+<text x="725" y="465" font-weight="bold">管足的伸缩</text>
+</g>
+</g>
+</svg>

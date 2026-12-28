@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 878 331" width="878" height="331" role="img" aria-labelledby="title desc">
+<title id="title">公共外交的观察指标</title>
+<desc id="desc">区分参与情况、理解程度、态度变化和后续交流的证据。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="878" height="331" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="838" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="146.5" y="49.7" fill="#ffffff" font-weight="600">研究问题</text>
+<text x="423" y="49.7" fill="#ffffff" font-weight="600">观察资料</text>
+<text x="715.5" y="49.7" fill="#ffffff" font-weight="600">可能的局限</text>
+<path fill="#e8f3f3" d="M20 68h838v51H20Z"/><text x="146.5" y="101.7" fill="#17645e" font-weight="600">谁参加了活动</text>
+<text x="423" y="101.7" fill="#193952">签到、访问记录</text>
+<text x="715.5" y="101.7" fill="#193952">重复登记和浏览</text>
+<path fill="#f4f7fa" d="M20 119h838v51H20Z"/><text x="146.5" y="152.7" fill="#17645e" font-weight="600">理解了哪些信息</text>
+<text x="423" y="152.7" fill="#193952">活动后的独立复述</text>
+<text x="715.5" y="152.7" fill="#193952">已有知识的影响</text>
+<path fill="#e8f3f3" d="M20 170h838v51H20Z"/><text x="146.5" y="203.7" fill="#17645e" font-weight="600">态度有无变化</text>
+<text x="423" y="203.7" fill="#193952">前后调查与对照资料</text>
+<text x="715.5" y="203.7" fill="#193952">同期新闻的影响</text>
+<path fill="#f4f7fa" d="M20 221h838v51H20Z"/><text x="146.5" y="254.7" fill="#17645e" font-weight="600">联系能否持续</text>
+<text x="423" y="254.7" fill="#193952">后续互访、共同项目</text>
+<text x="715.5" y="254.7" fill="#193952">中途失去联系</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M273 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M573 68V272"/><path stroke="#60838d" stroke-width="1.6" d="M20 272H858"/><text x="439" y="308" fill="#40566e">同一项活动在不同问题上可能得到不同评价。</text></g>
+</g>
+</svg>

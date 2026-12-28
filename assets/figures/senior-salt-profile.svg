@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 404" width="940" height="404" role="img" aria-labelledby="title desc">
+<title id="title">草原低地的水盐迁移</title>
+<desc id="desc">含盐地下水向低地汇流，浅埋区毛细上升和蒸发使表层盐分积累。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="940" height="404" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<defs>
+<linearGradient id="ground" x2="0%" y2="100%"><stop stop-color="#e1c098"/><stop offset="1" stop-color="#f6ebd5"/></linearGradient>
+<pattern id="sand" width="25" height="19" patternUnits="userSpaceOnUse"><circle cx="12" cy="3" r="1.5" fill="#956e46"/><circle cx="3" cy="14" r="1.2" fill="#956e46"/></pattern>
+<g id="grass" stroke="#487145" fill="none" stroke-linecap="round" stroke-width="3"><path d="M0 0q0-18-8-22M0 0q1-12 12-16M0 0l3-25"/></g>
+<g id="crystal" fill="#fffdf5" stroke="#a97136" stroke-width="1.8"><path d="M0 0l4-9 9 2 2 8Z"/><path d="M12 0l8-12 11 9-2 4Z"/></g>
+</defs>
+<path fill="url(#ground)" d="M20 123Q210 74 356 161C434 204 461 218 544 218C694 217 719 108 920 111L920 371H20Z"/>
+<path fill="url(#sand)" opacity=".45" d="M20 123Q210 74 356 161C434 204 461 218 544 218C694 217 719 108 920 111L920 371H20Z"/>
+<path fill="#b0dce7" d="M20 232Q424 258 524 264Q732 259 920 228V371H20Z"/>
+<path fill="none" stroke="#377b93" stroke-width="2.5" stroke-dasharray="11 5" d="M20 232Q424 258 524 264Q732 259 920 228"/>
+<path fill="none" stroke="#66824a" stroke-width="6" d="M20 123Q210 74 356 161C434 204 461 218 544 218C694 217 719 108 920 111"/>
+<use href="#grass" x="41" y="118"/><use href="#grass" x="58" y="114"/><use href="#grass" x="81" y="111"/><use href="#grass" x="110" y="108"/><use href="#grass" x="137" y="107"/><use href="#grass" x="172" y="109"/><use href="#grass" x="205" y="113"/><use href="#grass" x="259" y="124"/><use href="#grass" x="320" y="146"/><use href="#grass" x="720" y="165"/><use href="#grass" x="755" y="148"/><use href="#grass" x="773" y="139"/><use href="#grass" x="826" y="123"/><use href="#grass" x="846" y="118"/><use href="#grass" x="875" y="114"/><use href="#grass" x="901" y="111"/>
+<use href="#crystal" x="468" y="212"/><use href="#crystal" x="504" y="217"/><use href="#crystal" x="540" y="217"/><use href="#crystal" x="578" y="214"/>
+<g stroke="#214762" stroke-width="3" fill="none" marker-end="url(#dim)">
+<path d="M87 278Q203 279 382 299"/><path d="M861 277Q751 291 658 296"/><path d="M491 304V226"/><path d="M546 304V226"/><path d="M599 304V226"/></g>
+<g stroke="#086e71" stroke-width="3" fill="none" marker-end="url(#flow)"><path d="M491 185q-13-23 0-46t0-62"/><path d="M546 185q-13-23 0-46t0-62"/><path d="M599 185q-13-23 0-46t0-62"/></g>
+<g text-anchor="middle"><text x="173" y="44">草原坡地</text><text x="545" y="46">水分蒸发</text><text x="826" y="42">草原坡地</text>
+<text x="217" y="333">地下水流动</text><text x="545" y="343">毛细上升</text><text x="767" y="333">地下水流动</text>
+<text x="143" y="197">地下水位</text><text x="364" y="99">地表积盐</text></g>
+<path stroke="#424852" stroke-width="1.8" fill="none" d="M143 204v35M365 108l115 98"/>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 331" width="810" height="331" role="img" aria-labelledby="title desc">
+<title id="title">散文评论的四种真值组合</title>
+<desc id="desc">前两列依次列出文笔生动与富有哲理的真值。只有第一行两项全真。第二、三、四行都可否定整句，仅末行两项皆假。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="810" height="331" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="770" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="97" y="49.7" fill="#ffffff" font-weight="600">文笔生动</text>
+<text x="251" y="49.7" fill="#ffffff" font-weight="600">富有哲理</text>
+<text x="405" y="49.7" fill="#ffffff" font-weight="600">两项都真</text>
+<text x="559" y="49.7" fill="#ffffff" font-weight="600">并非都真</text>
+<text x="713" y="49.7" fill="#ffffff" font-weight="600">两项都假</text>
+<path fill="#e8f3f3" d="M20 68h770v51H20Z"/><text x="97" y="101.7" fill="#17645e" font-weight="600">真</text>
+<text x="251" y="101.7" fill="#193952">真</text>
+<text x="405" y="101.7" fill="#193952">真</text>
+<text x="559" y="101.7" fill="#193952">假</text>
+<text x="713" y="101.7" fill="#193952">假</text>
+<path fill="#f4f7fa" d="M20 119h770v51H20Z"/><text x="97" y="152.7" fill="#17645e" font-weight="600">真</text>
+<text x="251" y="152.7" fill="#193952">假</text>
+<text x="405" y="152.7" fill="#193952">假</text>
+<text x="559" y="152.7" fill="#193952">真</text>
+<text x="713" y="152.7" fill="#193952">假</text>
+<path fill="#e8f3f3" d="M20 170h770v51H20Z"/><text x="97" y="203.7" fill="#17645e" font-weight="600">假</text>
+<text x="251" y="203.7" fill="#193952">真</text>
+<text x="405" y="203.7" fill="#193952">假</text>
+<text x="559" y="203.7" fill="#193952">真</text>
+<text x="713" y="203.7" fill="#193952">假</text>
+<path fill="#f4f7fa" d="M20 221h770v51H20Z"/><text x="97" y="254.7" fill="#17645e" font-weight="600">假</text>
+<text x="251" y="254.7" fill="#193952">假</text>
+<text x="405" y="254.7" fill="#193952">假</text>
+<text x="559" y="254.7" fill="#193952">真</text>
+<text x="713" y="254.7" fill="#193952">真</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M174 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M328 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M482 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M636 68V272"/><path stroke="#60838d" stroke-width="1.6" d="M20 272H790"/><text x="405" y="308" fill="#40566e">小浩的评价在第二行。比较最后两列，找出真值不同的两行。</text></g>
+</g>
+</svg>

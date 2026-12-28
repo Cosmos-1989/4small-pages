@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 821 225" width="821" height="225" role="img" aria-labelledby="title desc">
+<title id="title">2023年末亚投行中方认缴股本与投票权</title>
+<desc id="desc">中方认缴29780.4百万美元，认缴总额97027.3百万美元。中方299829票，全行1128472票。前者占30.6928%，后者占26.5695%。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="821" height="225" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="781" height="52" fill="#204c62"/><g text-anchor="middle" font-size="23">
+<text x="155.5" y="48.8" fill="#ffffff" font-weight="600">指标</text>
+<text x="373.5" y="48.8" fill="#ffffff" font-weight="600">中方数额</text>
+<text x="544" y="48.8" fill="#ffffff" font-weight="600">全行合计</text>
+<text x="716.5" y="48.8" fill="#ffffff" font-weight="600">中方占比</text>
+<path fill="#e8f3f3" d="M20 67h781v50H20Z"/><text x="155.5" y="99.8" fill="#17645e" font-weight="600">认缴股本（百万美元）</text>
+<text x="373.5" y="99.8" fill="#193952">29,780.4</text>
+<text x="544" y="99.8" fill="#193952">97,027.3</text>
+<text x="716.5" y="99.8" fill="#193952">30.6928%</text>
+<path fill="#f4f7fa" d="M20 117h781v50H20Z"/><text x="155.5" y="149.8" fill="#17645e" font-weight="600">投票权（票）</text>
+<text x="373.5" y="149.8" fill="#193952">299,829</text>
+<text x="544" y="149.8" fill="#193952">1,128,472</text>
+<text x="716.5" y="149.8" fill="#193952">26.5695%</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M291 67V167"/><path stroke="#b5cbd0" stroke-width="1.2" d="M456 67V167"/><path stroke="#b5cbd0" stroke-width="1.2" d="M632 67V167"/><path stroke="#60838d" stroke-width="1.6" d="M20 167H801"/><text x="410.5" y="202" fill="#40566e">中方的股份票、创始成员票、基本票依次为297,804、600、1,425。</text></g>
+</g>
+</svg>

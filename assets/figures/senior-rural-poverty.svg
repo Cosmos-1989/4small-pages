@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 989 493" width="989" height="493" role="img" aria-labelledby="title desc">
+<title id="title">我国农村贫困人口的变化</title>
+<desc id="desc">2012年至2020年每年末农村贫困人口为9899、8249、7017、5575、4335、3046、1660、551、0万人。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="989" height="493" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="34" y="37">人数（万人）</text>
+<rect x="711" y="19" width="28" height="18" fill="#076965"/><text x="749" y="37">年末农村贫困人口</text><path d="M88 425H951" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="433" text-anchor="end">0</text>
+<path d="M88 354.4H951" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="362.4" text-anchor="end">2000</text>
+<path d="M88 283.8H951" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="291.8" text-anchor="end">4000</text>
+<path d="M88 213.2H951" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="221.2" text-anchor="end">6000</text>
+<path d="M88 142.60000000000002H951" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="150.60000000000002" text-anchor="end">8000</text>
+<path d="M88 72H951" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="80" text-anchor="end">10000</text>
+<g text-anchor="middle"><text x="135.94444444444446" y="466">2012</text><rect x="115.50000000000001" y="75.56529999999998" width="40.888888888888886" height="349.4347" fill="#076965"/><text x="135.94444444444446" y="66.56529999999998" fill="#076965">9899</text>
+<text x="231.83333333333331" y="466">2013</text><rect x="211.38888888888886" y="133.81029999999998" width="40.888888888888886" height="291.1897" fill="#076965"/><text x="231.83333333333331" y="124.81029999999998" fill="#076965">8249</text>
+<text x="327.72222222222223" y="466">2014</text><rect x="307.27777777777777" y="177.2999" width="40.888888888888886" height="247.7001" fill="#076965"/><text x="327.72222222222223" y="168.2999" fill="#076965">7017</text>
+<text x="423.6111111111111" y="466">2015</text><rect x="403.16666666666663" y="228.2025" width="40.888888888888886" height="196.7975" fill="#076965"/><text x="423.6111111111111" y="219.2025" fill="#076965">5575</text>
+<text x="519.5" y="466">2016</text><rect x="499.05555555555554" y="271.97450000000003" width="40.888888888888886" height="153.02549999999997" fill="#076965"/><text x="519.5" y="262.97450000000003" fill="#076965">4335</text>
+<text x="615.3888888888889" y="466">2017</text><rect x="594.9444444444445" y="317.4762" width="40.888888888888886" height="107.5238" fill="#076965"/><text x="615.3888888888889" y="308.4762" fill="#076965">3046</text>
+<text x="711.2777777777777" y="466">2018</text><rect x="690.8333333333333" y="366.402" width="40.888888888888886" height="58.59800000000001" fill="#076965"/><text x="711.2777777777777" y="357.402" fill="#076965">1660</text>
+<text x="807.1666666666666" y="466">2019</text><rect x="786.7222222222222" y="405.54970000000003" width="40.888888888888886" height="19.45029999999997" fill="#076965"/><text x="807.1666666666666" y="396.54970000000003" fill="#076965">551</text>
+<text x="903.0555555555555" y="466">2020</text><rect x="882.6111111111111" y="425" width="40.888888888888886" height="0" fill="#076965"/><text x="903.0555555555555" y="416" fill="#076965">0</text>
+</g><path stroke="#224362" stroke-width="2" fill="none" d="M88 72V425H951"/>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 955 379" width="955" height="379" role="img" aria-labelledby="title desc">
+<title id="title">继承、受遗赠与遗赠扶养协议</title>
+<desc id="desc">对照财产取得的三种依据与接受规则。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="955" height="379" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="915" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="128.5" y="49.7" fill="#ffffff" font-weight="600">情形</text>
+<text x="402.5" y="49.7" fill="#ffffff" font-weight="600">取得依据</text>
+<text x="751.5" y="49.7" fill="#ffffff" font-weight="600">须注意的事项</text>
+<path fill="#e8f3f3" d="M20 68h915v84H20Z"/><text x="128.5" y="118.2" fill="#17645e" font-weight="600">继承</text>
+<text x="402.5" y="101.7" fill="#193952">法律规定或遗嘱指定</text>
+<text x="402.5" y="134.7" fill="#193952">法定继承人继承</text>
+<text x="751.5" y="101.7" fill="#193952">遗产处理前未表示放弃</text>
+<text x="751.5" y="134.7" fill="#193952">视为接受继承</text>
+<path fill="#f4f7fa" d="M20 152h915v84H20Z"/><text x="128.5" y="202.2" fill="#17645e" font-weight="600">受遗赠</text>
+<text x="402.5" y="185.7" fill="#193952">遗嘱处分给法定</text>
+<text x="402.5" y="218.7" fill="#193952">继承人以外的受遗赠人</text>
+<text x="751.5" y="185.7" fill="#193952">知道受遗赠后 60 日内</text>
+<text x="751.5" y="218.7" fill="#193952">未作表示视为放弃</text>
+<path fill="#e8f3f3" d="M20 236h915v84H20Z"/><text x="128.5" y="286.2" fill="#17645e" font-weight="600">遗赠扶养协议</text>
+<text x="402.5" y="286.2" fill="#193952">生前签订的协议</text>
+<text x="751.5" y="269.7" fill="#193952">核实协议效力、约定财产</text>
+<text x="751.5" y="302.7" fill="#193952">和扶养义务履行情况</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M237 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M568 68V320"/><path stroke="#60838d" stroke-width="1.6" d="M20 320H935"/><text x="477.5" y="356" fill="#40566e">遗嘱指定继承人的意思应当与向他人遗赠的意思加以区别。</text></g>
+</g>
+</svg>

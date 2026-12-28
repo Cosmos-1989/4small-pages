@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 588" role="img" aria-labelledby="t d"><title id="t">南极哈雷站十月均值与南半球年内最低值</title><desc id="d">上图是哈雷站一地的月平均值，下图为南半球每日最低值中全年的最低值。两图共用年份和纵轴刻度，分别作图。1995年卫星资料缺测。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="78" y="36" fill="#147463" font-size="24" font-weight="600" text-anchor="start">哈雷站 · 十月平均值</text>
+<text x="895" y="36" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">臭氧总量（多布森单位）</text>
+<text x="60" y="256.5" fill="#527087" font-size="21" font-weight="400" text-anchor="end">0</text>
+<path d="M71 249.5L896 249.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="60" y="201.5" fill="#527087" font-size="21" font-weight="400" text-anchor="end">100</text>
+<path d="M71 194.5L896 194.5" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="60" y="146.5" fill="#527087" font-size="21" font-weight="400" text-anchor="end">200</text>
+<path d="M71 139.5L896 139.5" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="60" y="91.5" fill="#527087" font-size="21" font-weight="400" text-anchor="end">300</text>
+<path d="M71 84.5L896 84.5" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<path d="M76 249.5L76 255.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M182.2 249.5L182.2 255.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M300.2 249.5L300.2 255.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M418.2 249.5L418.2 255.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M536.2 249.5L536.2 255.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M654.2 249.5L654.2 255.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M772.2 249.5L772.2 255.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M890.2 249.5L890.2 255.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M76 57L76 249.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M418.2 57L418.2 249.5" stroke="#527087" stroke-width="1.5" fill="none" stroke-dasharray="4 6"/>
+<ellipse cx="76" cy="77.35" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M76 77.35L87.8 72.4" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="87.8" cy="72.4" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M87.8 72.4L99.6 81.2" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="99.6" cy="81.2" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M99.6 81.2L111.4 82.85" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="111.4" cy="82.85" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M111.4 82.85L123.2 88.35" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="123.2" cy="88.35" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M123.2 88.35L135 79.55" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="135" cy="79.55" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M135 79.55L146.8 71.85" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="146.8" cy="71.85" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M146.8 71.85L158.6 83.95" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="158.6" cy="83.95" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M158.6 83.95L170.4 79" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="170.4" cy="79" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M170.4 79L182.2 98.8" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="182.2" cy="98.8" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M182.2 98.8L194 80.1" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="194" cy="80.1" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M194 80.1L205.8 76.25" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="205.8" cy="76.25" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M205.8 76.25L217.6 88.35" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="217.6" cy="88.35" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M217.6 88.35L229.4 98.25" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="229.4" cy="98.25" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M229.4 98.25L241.2 98.25" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="241.2" cy="98.25" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M241.2 98.25L253 89.45" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="253" cy="89.45" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M253 89.45L264.8 86.7" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="264.8" cy="86.7" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M264.8 86.7L276.6 100.45" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="276.6" cy="100.45" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M276.6 100.45L288.4 99.9" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="288.4" cy="99.9" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M288.4 99.9L300.2 82.85" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="300.2" cy="82.85" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M300.2 82.85L312 93.85" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="312" cy="93.85" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M312 93.85L323.8 111.45" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="323.8" cy="111.45" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M323.8 111.45L335.6 93.3" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="335.6" cy="93.3" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M335.6 93.3L347.4 104.85" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="347.4" cy="104.85" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M347.4 104.85L359.2 125.2" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="359.2" cy="125.2" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M359.2 125.2L371 119.15" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="371" cy="119.15" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M371 119.15L382.8 129.6" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="382.8" cy="129.6" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M382.8 129.6L394.6 142.25" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="394.6" cy="142.25" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M394.6 142.25L406.4 142.8" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="406.4" cy="142.8" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<path d="M406.4 142.8L418.2 147.75" stroke="#147463" stroke-width="2.6" fill="none"/>
+<ellipse cx="418.2" cy="147.75" rx="3.8" ry="3.8" fill="#147463" stroke="none" stroke-width="1"/>
+<ellipse cx="418.2" cy="147.75" rx="6" ry="6" fill="#147463" stroke="white" stroke-width="1.7"/>
+<text x="78" y="294" fill="#a9611e" font-size="24" font-weight="600" text-anchor="start">南半球 · 年内最低值</text>
+<text x="895" y="294" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">臭氧总量（多布森单位）</text>
+<text x="60" y="514.5" fill="#527087" font-size="21" font-weight="400" text-anchor="end">0</text>
+<path d="M71 507.5L896 507.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="60" y="459.5" fill="#527087" font-size="21" font-weight="400" text-anchor="end">100</text>
+<path d="M71 452.5L896 452.5" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="60" y="404.5" fill="#527087" font-size="21" font-weight="400" text-anchor="end">200</text>
+<path d="M71 397.5L896 397.5" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<text x="60" y="349.5" fill="#527087" font-size="21" font-weight="400" text-anchor="end">300</text>
+<path d="M71 342.5L896 342.5" stroke="#dce6ec" stroke-width="1.4" fill="none"/>
+<path d="M76 507.5L76 513.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="76" y="539.5" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">1956</text>
+<path d="M182.2 507.5L182.2 513.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="182.2" y="539.5" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">1965</text>
+<path d="M300.2 507.5L300.2 513.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="300.2" y="539.5" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">1975</text>
+<path d="M418.2 507.5L418.2 513.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="418.2" y="539.5" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">1985</text>
+<path d="M536.2 507.5L536.2 513.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="536.2" y="539.5" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">1995</text>
+<path d="M654.2 507.5L654.2 513.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="654.2" y="539.5" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2005</text>
+<path d="M772.2 507.5L772.2 513.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="772.2" y="539.5" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2015</text>
+<path d="M890.2 507.5L890.2 513.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<text x="890.2" y="539.5" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2025</text>
+<path d="M76 315L76 507.5" stroke="#527087" stroke-width="1.4" fill="none"/>
+<path d="M418.2 315L418.2 507.5" stroke="#527087" stroke-width="1.5" fill="none" stroke-dasharray="4 6"/>
+<ellipse cx="347.4" cy="400.8" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M347.4 400.8L359.2 401.9" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="359.2" cy="401.9" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M359.2 401.9L371 400.25" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="371" cy="400.25" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M371 400.25L382.8 414" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="382.8" cy="414" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M382.8 414L394.6 422.8" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="394.6" cy="422.8" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M394.6 422.8L406.4 428.3" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="406.4" cy="428.3" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M406.4 428.3L418.2 439.3" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="418.2" cy="439.3" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M418.2 439.3L430 430.5" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="430" cy="430.5" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M430 430.5L441.8 447.55" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="441.8" cy="447.55" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M441.8 447.55L453.6 418.4" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="453.6" cy="418.4" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M453.6 418.4L465.4 448.1" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="465.4" cy="448.1" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M465.4 448.1L477.2 446.45" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="477.2" cy="446.45" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M477.2 446.45L489 455.8" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="489" cy="455.8" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M489 455.8L500.8 449.75" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="500.8" cy="449.75" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M500.8 449.75L512.6 450.3" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="512.6" cy="450.3" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M512.6 450.3L524.4 467.35" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="524.4" cy="467.35" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="548" cy="450.85" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M548 450.85L559.8 453.05" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="559.8" cy="453.05" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M559.8 453.05L571.6 460.2" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="571.6" cy="460.2" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M571.6 460.2L583.4 454.15" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="583.4" cy="454.15" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M583.4 454.15L595.2 458.55" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="595.2" cy="458.55" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M595.2 458.55L607 457.45" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="607" cy="457.45" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M607 457.45L618.8 435.45" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="618.8" cy="435.45" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M618.8 435.45L630.6 457.45" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="630.6" cy="457.45" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M630.6 457.45L642.4 451.4" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="642.4" cy="451.4" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M642.4 451.4L654.2 450.85" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="654.2" cy="450.85" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M654.2 450.85L666 461.3" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="666" cy="461.3" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M666 461.3L677.8 448.1" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="677.8" cy="448.1" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M677.8 448.1L689.6 451.95" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="689.6" cy="451.95" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M689.6 451.95L701.4 454.15" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="701.4" cy="454.15" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M701.4 454.15L713.2 442.05" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="713.2" cy="442.05" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M713.2 442.05L725 455.25" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="725" cy="455.25" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M725 455.25L736.8 439.3" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="736.8" cy="439.3" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M736.8 439.3L748.6 443.7" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="748.6" cy="443.7" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M748.6 443.7L760.4 444.8" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="760.4" cy="444.8" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M760.4 444.8L772.2 451.95" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="772.2" cy="451.95" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M772.2 451.95L784 446.45" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="784" cy="446.45" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M784 446.45L795.8 435.45" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="795.8" cy="435.45" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M795.8 435.45L807.6 451.4" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="807.6" cy="451.4" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M807.6 451.4L819.4 429.4" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="819.4" cy="429.4" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M819.4 429.4L831.2 455.8" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="831.2" cy="455.8" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M831.2 455.8L843 456.9" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="843" cy="456.9" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M843 456.9L854.8 454.15" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="854.8" cy="454.15" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M854.8 454.15L866.6 453.05" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="866.6" cy="453.05" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M866.6 453.05L878.4 448.65" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="878.4" cy="448.65" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M878.4 448.65L890.2 437.65" stroke="#a9611e" stroke-width="2.6" fill="none"/>
+<ellipse cx="890.2" cy="437.65" rx="3.8" ry="3.8" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="418.2" cy="439.3" rx="6" ry="6" fill="#a9611e" stroke="white" stroke-width="1.7"/>
+<text x="447" y="125" fill="#147463" font-size="22" font-weight="400" text-anchor="start">1985 年 10 月均值 185</text>
+<text x="292" y="374" fill="#a9611e" font-size="22" font-weight="400" text-anchor="middle">1985 年 10 月 24 日  124</text>
+<path d="M536.2 394L536.2 462" stroke="#527087" stroke-width="1.4" fill="none" stroke-dasharray="3 4"/>
+<text x="546.2" y="384" fill="#527087" font-size="21" font-weight="400" text-anchor="start">1995 年缺测</text>
+<text x="478" y="575" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">年份</text>
+</g>
+</svg>

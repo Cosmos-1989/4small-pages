@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 936 400" width="936" height="400" role="img" aria-labelledby="title desc">
+<title id="title">控制关系与供货合同</title>
+<desc id="desc">甲地集团母公司持有乙地企业多数表决权，丙地供应商独立经营。两者都向甲地总装厂交货。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="936" height="400" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="23" y="19" width="547" height="330" rx="18" fill="#e8f5f1" stroke="#277969" stroke-dasharray="8 5" stroke-width="2"/><text x="44" y="53" font-weight="600">企业集团范围</text><g text-anchor="middle">
+<g stroke="#688f8c" fill="white" stroke-width="1.8"><rect x="79" y="79" width="425" height="80" rx="6"/><rect x="79" y="247" width="425" height="76" rx="6"/></g>
+<rect x="633" y="79" width="283" height="80" rx="6" fill="#e5edf6"/>
+<text x="292" y="128" font-weight="600">甲地母公司（设总装厂）</text><text x="292" y="293">乙地受控生产子公司</text><text x="775" y="128">丙地独立供应商</text>
+<path d="M177 159V243" stroke-width="2.5" stroke="#214762" stroke-dasharray="8 5" marker-end="url(#dim)"/><text x="130" y="207">控制</text>
+<path d="M391 246V162" stroke-width="2.7" stroke="#086e71" marker-end="url(#flow)"/><text x="438" y="207">供货</text>
+<path d="M633 118H507" stroke-width="2.7" stroke="#086e71" marker-end="url(#flow)"/><rect x="539" y="78" width="61" height="32" rx="4" fill="white"/><text x="569" y="103">供货</text>
+<text x="776" y="246">签订供货合同</text><text x="776" y="283">不发生股权控制</text>
+<text x="467" y="384" fill="#385875">虚线箭头表示控制，实线箭头表示交付货物。</text></g>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 988 346" width="988" height="346" role="img" aria-labelledby="title desc">
+<title id="title">东南互保交涉中的要求与回复</title>
+<desc id="desc">1900年夏地方督抚、美国政府和美国驻上海总领事的电报关系。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="988" height="346" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="948" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="142" y="49.7" fill="#ffffff" font-weight="600">发出者</text>
+<text x="384" y="49.7" fill="#ffffff" font-weight="600">收受者</text>
+<text x="736" y="49.7" fill="#ffffff" font-weight="600">所涉事项</text>
+<path fill="#e8f3f3" d="M20 68h948v84H20Z"/><text x="142" y="118.2" fill="#17645e" font-weight="600">中南各省督抚</text>
+<text x="384" y="118.2" fill="#193952">驻沪领事等</text>
+<text x="736" y="101.7" fill="#193952">维持秩序、保护侨民</text>
+<text x="736" y="134.7" fill="#193952">要求列强不进攻各该省</text>
+<path fill="#f4f7fa" d="M20 152h948v84H20Z"/><text x="142" y="202.2" fill="#17645e" font-weight="600">美国政府</text>
+<text x="384" y="202.2" fill="#193952">美国驻沪总领事</text>
+<text x="736" y="185.7" fill="#193952">以地方维持秩序、保护侨民为条件</text>
+<text x="736" y="218.7" fill="#193952">答复美军不进攻相关省份</text>
+<path fill="#e8f3f3" d="M20 236h948v51H20Z"/><text x="142" y="269.7" fill="#17645e" font-weight="600">美国驻沪总领事</text>
+<text x="384" y="269.7" fill="#193952">南京、武昌督抚</text>
+<text x="736" y="269.7" fill="#193952">转达美方的有条件承诺</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M264 68V287"/><path stroke="#b5cbd0" stroke-width="1.2" d="M504 68V287"/><path stroke="#60838d" stroke-width="1.6" d="M20 287H968"/><text x="494" y="323" fill="#40566e">据1900年7月8日美国驻沪总领事报告所载电报绘制。</text></g>
+</g>
+</svg>

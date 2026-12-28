@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="984" height="396" viewBox="0 0 984 396" role="img" aria-labelledby="title desc">
+  <title id="title">换用高倍物镜前的目标定位</title>
+  <desc id="desc">最左的低倍视野中，选定的气孔位于左上方，在高倍物镜的取景圆以外。中图把气孔移到中央，右图呈现中央虚线圆对应的四倍放大像。</desc>
+  <defs>
+    <clipPath id="field"><circle r="132"/></clipPath>
+    <pattern id="skin" x="-33" y="-22" width="128" height="82" patternUnits="userSpaceOnUse">
+      <rect width="128" height="82" fill="#e4f2ed"/>
+      <path d="M0 8Q11 16 17 8T33 7Q48 19 55 9T76 7Q83 15 91 9T108 9T128 8V47Q116 56 106 49T88 48Q80 55 68 46T49 47Q40 54 30 48T13 47L0 48Z" fill="#f2f8eb"/>
+      <g fill="none" stroke="#689882" stroke-width="1" stroke-linecap="round">
+        <path d="M0 8Q11 16 17 8T33 7Q48 19 55 9T76 7Q83 15 91 9T108 9T128 8M0 48L13 47Q20 42 30 48T49 47Q57 38 68 46T88 48Q97 42 106 49T128 47"/>
+        <path d="M30 5Q38 13 30 20T31 34T30 48M91 9Q100 17 93 22T92 36Q100 43 88 48M63 42Q56 48 63 56T62 70T62 82M62 0Q64 7 61 6M8 47Q16 56 8 62T8 76L9 82M9 0L8 11"/>
+      </g>
+    </pattern>
+    <g id="half">
+      <path d="M0 -12C-7.7 -13 -11 -5.9 -10.6 .8C-10.2 8 -6.3 13.4 0 12Q1.2 10.5 -1.1 8C-3.8 4.6 -3.9 -4.6 -1.1 -8Q1.1 -10.4 0 -12Z" fill="#a4cf84" stroke="#38684d" stroke-width=".85"/>
+      <g fill="#347a49">
+        <ellipse cx="-4" cy="-8" rx="1.6" ry="1" transform="rotate(-42 -4 -8)"/>
+        <ellipse cx="-7.3" cy="-3.9" rx="1.3" ry="1.8"/>
+        <ellipse cx="-6" cy="4.7" rx="1.5" ry=".96" transform="rotate(54 -6 4.7)"/>
+        <ellipse cx="-3.7" cy="8.6" rx="1.1" ry="1.5" transform="rotate(-32 -3.7 8.6)"/>
+      </g>
+      <circle cx="-7.3" cy=".5" r="2" fill="#efe7b9" stroke="#8c9f63" stroke-width=".45"/>
+    </g>
+    <g id="pore">
+      <ellipse rx="4" ry="11" fill="#245260"/>
+      <use href="#half"/><use href="#half" transform="scale(-1 1)"/>
+    </g>
+    <g id="leaf">
+      <rect x="-245" y="-215" width="490" height="430" fill="url(#skin)"/>
+      <use href="#pore" transform="rotate(-21)"/>
+      <use href="#pore" transform="translate(125 81) rotate(18)"/>
+      <use href="#pore" transform="translate(-128 80) rotate(-35)"/>
+      <use href="#pore" transform="translate(58 -83) rotate(22)"/>
+      <use href="#pore" transform="translate(-69 -80) rotate(36)"/>
+      <use href="#pore" transform="translate(-97 37) rotate(47)"/>
+      <use href="#pore" transform="translate(30 119) rotate(27)"/>
+      <use href="#pore" transform="translate(159 38) rotate(31)"/>
+    </g>
+    <g id="reticle" fill="none">
+      <circle r="132" stroke="#274855" stroke-width="2"/>
+      <circle r="33" stroke="#175e8a" stroke-dasharray="6 4" stroke-width="2.4"/>
+    </g>
+    <path id="mark" d="M-8 -20H-19V-9M8 -20H19V-9M19 9V20H8M-8 20H-19V9" stroke="#b35128" fill="none" stroke-width="2.9" stroke-linecap="round"/>
+    <path id="arrow" d="M-19 0H15M5 -9L17 0L5 9" stroke="#587486" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <g transform="translate(162 188)">
+    <g clip-path="url(#field)"><use href="#leaf" x="-65" y="-54"/></g>
+    <use href="#reticle"/><use href="#mark" x="-65" y="-54"/>
+  </g>
+  <use href="#arrow" x="327" y="188"/>
+  <g transform="translate(492 188)">
+    <g clip-path="url(#field)"><use href="#leaf"/></g>
+    <use href="#reticle"/><use href="#mark"/>
+  </g>
+  <use href="#arrow" x="657" y="188"/>
+  <g transform="translate(822 188)">
+    <g clip-path="url(#field)"><use href="#leaf" transform="scale(4)"/></g>
+    <circle r="132" fill="none" stroke="#175e8a" stroke-width="2.5"/>
+  </g>
+  <g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" text-anchor="middle" fill="#163545">
+    <g font-size="25" font-weight="600">
+      <text x="162" y="33">低倍镜下选定气孔</text>
+      <text x="492" y="33">移至视野中央</text>
+      <text x="822" y="33">高倍镜下的气孔</text>
+    </g>
+    <g font-size="23">
+      <text x="162" y="366" fill="#a34925">目标在左上方</text>
+      <text x="492" y="366" fill="#a34925">目标在虚线圆内</text>
+      <text x="822" y="366" fill="#175e8a">物镜由 10 倍换为 40 倍</text>
+    </g>
+  </g>
+</svg>

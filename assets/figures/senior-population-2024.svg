@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 928 494" role="img" aria-labelledby="t d"><title id="t">世界人口的年中估计和预测</title><desc id="d">联合国人口司2024年版。1950年约24.9亿，2023年约80.9亿。中方案预测在2084年约为102.9亿，2100年约为101.8亿。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="24" y="36" fill="#20354a" font-size="23" font-weight="400" text-anchor="start">人口（亿人）</text>
+<path d="M73 406L881 406" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="60" y="414" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">0</text>
+<path d="M73 346L881 346" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="354" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">20</text>
+<path d="M73 286L881 286" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="294" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">40</text>
+<path d="M73 226L881 226" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="234" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">60</text>
+<path d="M73 166L881 166" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="174" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">80</text>
+<path d="M73 106L881 106" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="114" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">100</text>
+<path d="M78 76L78 406" stroke="#527087" stroke-width="1.6" fill="none"/>
+<path d="M78 406L78 415" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="78" y="440" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">1950</text>
+<path d="M104.75 406L104.75 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M131.5 406L131.5 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M158.25 406L158.25 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M185 406L185 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M211.75 406L211.75 415" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="211.75" y="440" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">1975</text>
+<path d="M238.5 406L238.5 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M265.25 406L265.25 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M292 406L292 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M318.75 406L318.75 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M345.5 406L345.5 415" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="345.5" y="440" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2000</text>
+<path d="M372.25 406L372.25 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M399 406L399 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M425.75 406L425.75 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M452.5 406L452.5 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M479.25 406L479.25 415" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="479.25" y="440" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2025</text>
+<path d="M506 406L506 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M532.75 406L532.75 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M559.5 406L559.5 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M586.25 406L586.25 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M613 406L613 415" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="613" y="440" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2050</text>
+<path d="M639.75 406L639.75 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M666.5 406L666.5 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M693.25 406L693.25 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M720 406L720 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M746.75 406L746.75 415" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="746.75" y="440" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2075</text>
+<path d="M773.5 406L773.5 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M800.25 406L800.25 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M827 406L827 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M853.75 406L853.75 410" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M880.5 406L880.5 415" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="880.5" y="440" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2100</text>
+<text x="480" y="478" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">年份</text>
+<path d="M468.55 76L468.55 406" stroke="#527087" stroke-width="1.4" fill="none" stroke-dasharray="4 6"/>
+<path d="M78.00 331.207L83.35 329.892L88.70 328.477L94.05 326.977L99.40 325.423L104.75 323.794L110.10 322.138L115.45 320.421L120.80 318.663L126.15 317.021L131.50 315.536L136.85 314.054L142.20 312.299L147.55 310.216L152.90 308.065L158.25 305.964L163.60 303.879L168.95 301.798L174.30 299.644L179.65 297.415L185.00 295.159L190.35 292.905L195.70 290.652L201.05 288.376L206.40 286.108L211.75 283.878L217.10 281.673L222.45 279.464L227.80 277.237L233.15 274.944L238.50 272.572L243.85 270.137L249.20 267.620L254.55 265.080L259.90 262.535L265.25 259.932L270.60 257.258L275.95 254.508L281.30 251.740L286.65 248.967L292.00 246.166L297.35 243.438L302.70 240.820L308.05 238.254L313.40 235.733L318.75 233.234L324.10 230.738L329.45 228.256L334.80 225.788L340.15 223.330L345.50 220.849L350.85 218.352L356.20 215.868L361.55 213.389L366.90 210.899L372.25 208.391L377.60 205.856L382.95 203.281L388.30 200.666L393.65 198.017L399.00 195.348L404.35 192.672L409.70 189.964L415.05 187.246L420.40 184.552L425.75 181.885L431.10 179.243L436.45 176.631L441.80 174.103L447.15 171.661L452.50 169.390L457.85 167.367L463.20 165.358L468.55 163.248" stroke="#147463" stroke-width="3.8" fill="none"/>
+<path d="M205 29L258 29" stroke="#147463" stroke-width="4" fill="none"/>
+<text x="275" y="36" fill="#20354a" font-size="22" font-weight="400" text-anchor="start">1950—2023 年估计</text>
+<path d="M468.55 163.248L473.90 161.141L479.25 159.052L484.60 156.980L489.95 154.927L495.30 152.901L500.65 150.901L506.00 148.926L511.35 146.976L516.70 145.053L522.05 143.157L527.40 141.286L532.75 139.444L538.10 137.629L543.45 135.845L548.80 134.093L554.15 132.372L559.50 130.684L564.85 129.032L570.20 127.417L575.55 125.840L580.90 124.304L586.25 122.811L591.60 121.363L596.95 119.964L602.30 118.614L607.65 117.315L613.00 116.069L618.35 114.874L623.70 113.732L629.05 112.642L634.40 111.602L639.75 110.613L645.10 109.670L650.45 108.771L655.80 107.915L661.15 107.100L666.50 106.323L671.85 105.583L677.20 104.876L682.55 104.201L687.90 103.558L693.25 102.945L698.60 102.360L703.95 101.806L709.30 101.281L714.65 100.787L720.00 100.323L725.35 99.890L730.70 99.488L736.05 99.120L741.40 98.785L746.75 98.485L752.10 98.219L757.45 97.989L762.80 97.793L768.15 97.633L773.50 97.508L778.85 97.415L784.20 97.354L789.55 97.323L794.90 97.321L800.25 97.346L805.60 97.399L810.95 97.477L816.30 97.579L821.65 97.704L827.00 97.853L832.35 98.024L837.70 98.218L843.05 98.434L848.40 98.674L853.75 98.938L859.10 99.224L864.45 99.534L869.80 99.865L875.15 100.219L880.50 100.595" stroke="#a9611e" stroke-width="3.8" fill="none" stroke-dasharray="10 7"/>
+<path d="M520 29L573 29" stroke="#a9611e" stroke-width="4" fill="none" stroke-dasharray="10 7"/>
+<text x="590" y="36" fill="#20354a" font-size="22" font-weight="400" text-anchor="start">2024—2100 年中方案预测</text>
+<ellipse cx="78" cy="331.207" rx="5.8" ry="5.8" fill="#147463" stroke="white" stroke-width="2"/>
+<text x="103" y="368" fill="#147463" font-size="22" font-weight="600" text-anchor="start">1950 年  24.9</text>
+<ellipse cx="468.55" cy="163.248" rx="5.8" ry="5.8" fill="#147463" stroke="white" stroke-width="2"/>
+<text x="450" y="147" fill="#147463" font-size="22" font-weight="600" text-anchor="end">2023 年  80.9</text>
+<ellipse cx="794.9" cy="97.3205" rx="5.8" ry="5.8" fill="#a9611e" stroke="white" stroke-width="2"/>
+<text x="785" y="79" fill="#a9611e" font-size="22" font-weight="600" text-anchor="end">2084 年  102.9</text>
+<ellipse cx="880.5" cy="100.595" rx="5.8" ry="5.8" fill="#a9611e" stroke="white" stroke-width="2"/>
+<text x="878" y="146" fill="#a9611e" font-size="22" font-weight="600" text-anchor="end">2100 年  101.8</text>
+</g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-labelledby="title desc">
+<title id="title">联大重要问题表决的计算</title>
+<desc id="desc">按示例，弃权票不计入参加表决的人数。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="920" height="300" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle" font-size="25">
+<text x="460" y="36" font-weight="600">出席 180 国</text>
+<path stroke="#526d7d" stroke-width="2" d="M55 76V57H865V76" fill="none"/>
+<path d="M55 85h450v67H55Z" fill="#216c68"/><path d="M505 85h225v67H505Z" fill="#3a6089"/><path d="M730 85h135v67H730Z" fill="#e0e7ea"/>
+<g fill="#fff"><text x="280" y="127">赞成 100</text><text x="617" y="127">反对 50</text></g><text x="798" y="127">弃权 30</text>
+<path d="M55 164V181H730V164" fill="none" stroke-width="2.5" stroke="#186764"/>
+<text x="393" y="218" fill="#13615c">出席并参加表决 150 国</text>
+<path stroke="#a3b8bf" d="M55 238H865"/>
+<text x="460" y="277">赞成票占比 ＝ 100 ÷ 150 ＝ 2/3　　达到重要问题所需多数</text></g>
+</g>
+</svg>

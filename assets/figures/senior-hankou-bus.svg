@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 892 586" width="892" height="586" role="img" aria-labelledby="title desc">
+<title id="title">20世纪二三十年代汉口公共汽车时刻表</title>
+<desc id="desc">从三元里发车至硚口到站历时三十六分十五秒。中途各站的停车时间由前两列相减得到。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="892" height="586" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="852" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="102.5" y="49.7" fill="#ffffff" font-weight="600">站名</text>
+<text x="312.5" y="49.7" fill="#ffffff" font-weight="600">到站</text>
+<text x="567.5" y="49.7" fill="#ffffff" font-weight="600">开车</text>
+<text x="783.5" y="49.7" fill="#ffffff" font-weight="600">停站时长</text>
+<path fill="#e8f3f3" d="M20 68h852v51H20Z"/><text x="102.5" y="101.7" fill="#17645e" font-weight="600">三元里</text>
+<text x="312.5" y="101.7" fill="#193952">—</text>
+<text x="567.5" y="101.7" fill="#193952">28分15秒</text>
+<text x="783.5" y="101.7" fill="#193952">—</text>
+<path fill="#f4f7fa" d="M20 119h852v51H20Z"/><text x="102.5" y="152.7" fill="#17645e" font-weight="600">六合路</text>
+<text x="312.5" y="152.7" fill="#193952">31分25秒</text>
+<text x="567.5" y="152.7" fill="#193952">31分55秒</text>
+<text x="783.5" y="152.7" fill="#193952">30秒</text>
+<path fill="#e8f3f3" d="M20 170h852v51H20Z"/><text x="102.5" y="203.7" fill="#17645e" font-weight="600">华清街</text>
+<text x="312.5" y="203.7" fill="#193952">35分50秒</text>
+<text x="567.5" y="203.7" fill="#193952">36分55秒</text>
+<text x="783.5" y="203.7" fill="#193952">1分5秒</text>
+<path fill="#f4f7fa" d="M20 221h852v51H20Z"/><text x="102.5" y="254.7" fill="#17645e" font-weight="600">青年会</text>
+<text x="312.5" y="254.7" fill="#193952">40分5秒</text>
+<text x="567.5" y="254.7" fill="#193952">40分50秒</text>
+<text x="783.5" y="254.7" fill="#193952">45秒</text>
+<path fill="#e8f3f3" d="M20 272h852v51H20Z"/><text x="102.5" y="305.7" fill="#17645e" font-weight="600">怡园</text>
+<text x="312.5" y="305.7" fill="#193952">45分55秒</text>
+<text x="567.5" y="305.7" fill="#193952">46分35秒</text>
+<text x="783.5" y="305.7" fill="#193952">40秒</text>
+<path fill="#f4f7fa" d="M20 323h852v51H20Z"/><text x="102.5" y="356.7" fill="#17645e" font-weight="600">六渡桥</text>
+<text x="312.5" y="356.7" fill="#193952">55分45秒</text>
+<text x="567.5" y="356.7" fill="#193952">56分15秒</text>
+<text x="783.5" y="356.7" fill="#193952">30秒</text>
+<path fill="#e8f3f3" d="M20 374h852v51H20Z"/><text x="102.5" y="407.7" fill="#17645e" font-weight="600">宝善街</text>
+<text x="312.5" y="407.7" fill="#193952">58分5秒</text>
+<text x="567.5" y="407.7" fill="#193952">58分50秒</text>
+<text x="783.5" y="407.7" fill="#193952">45秒</text>
+<path fill="#f4f7fa" d="M20 425h852v51H20Z"/><text x="102.5" y="458.7" fill="#17645e" font-weight="600">居仁门</text>
+<text x="312.5" y="458.7" fill="#193952">1时01分20秒</text>
+<text x="567.5" y="458.7" fill="#193952">1时01分45秒</text>
+<text x="783.5" y="458.7" fill="#193952">25秒</text>
+<path fill="#e8f3f3" d="M20 476h852v51H20Z"/><text x="102.5" y="509.7" fill="#17645e" font-weight="600">硚口</text>
+<text x="312.5" y="509.7" fill="#193952">1时04分30秒</text>
+<text x="567.5" y="509.7" fill="#193952">—</text>
+<text x="783.5" y="509.7" fill="#193952">—</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M185 68V527"/><path stroke="#b5cbd0" stroke-width="1.2" d="M440 68V527"/><path stroke="#b5cbd0" stroke-width="1.2" d="M695 68V527"/><path stroke="#60838d" stroke-width="1.6" d="M20 527H872"/><text x="446" y="563" fill="#40566e">始发站无到站时刻，终点站无开车时刻。</text></g>
+</g>
+</svg>

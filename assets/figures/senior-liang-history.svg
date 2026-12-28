@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 903 313" width="903" height="313" role="img" aria-labelledby="title desc">
+<title id="title">《新史学》里的个人与群体</title>
+<desc id="desc">梁启超先说明人物在历史叙述中的地位，再指出旧史的局限，最后提出群体史的任务。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="903" height="313" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="863" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="114" y="49.7" fill="#ffffff" font-weight="600">行文次序</text>
+<text x="375.5" y="49.7" fill="#ffffff" font-weight="600">论述的重心</text>
+<text x="713" y="49.7" fill="#ffffff" font-weight="600">阅读时要问的问题</text>
+<path fill="#e8f3f3" d="M20 68h863v51H20Z"/><text x="114" y="101.7" fill="#17645e" font-weight="600">先作让步</text>
+<text x="375.5" y="101.7" fill="#193952">史家重视人物</text>
+<text x="713" y="101.7" fill="#193952">这部分承认了什么</text>
+<path fill="#f4f7fa" d="M20 119h863v84H20Z"/><text x="114" y="169.2" fill="#17645e" font-weight="600">转入批评</text>
+<text x="375.5" y="152.7" fill="#193952">以人物为材料</text>
+<text x="375.5" y="185.7" fill="#193952">还是只给人物作传</text>
+<text x="713" y="169.2" fill="#193952">史家的目的是否相同</text>
+<path fill="#e8f3f3" d="M20 203h863v51H20Z"/><text x="114" y="236.7" fill="#17645e" font-weight="600">正面主张</text>
+<text x="375.5" y="236.7" fill="#193952">考察人群的交往与变迁</text>
+<text x="713" y="236.7" fill="#193952">群体如何进入叙事</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M208 68V254"/><path stroke="#b5cbd0" stroke-width="1.2" d="M543 68V254"/><path stroke="#60838d" stroke-width="1.6" d="M20 254H883"/><text x="451.5" y="290" fill="#40566e">据《新史学》论旧史只见个人、少见群体的一段编制。</text></g>
+</g>
+</svg>

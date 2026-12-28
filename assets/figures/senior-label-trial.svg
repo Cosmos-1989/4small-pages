@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 884 380" width="884" height="380" role="img" aria-labelledby="title desc">
+<title id="title">两种展签的阅读比较</title>
+<desc id="desc">两组各十二人，纸质展签组八人、数字展页组九人能说出支持年代判断的一条证据。虚拟数据。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="884" height="380" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g text-anchor="middle"><text x="442" y="35">24 名读者随机分组　同一件展品　阅读 3 分钟</text>
+<g stroke="#37536b" stroke-width="2" fill="none" marker-end="url(#dim)"><path d="M440 51V65H215V90"/><path d="M440 51V65H669V90"/></g><g transform="translate(215 118)">
+<text font-weight="700" y="0">纸质展签组</text><g stroke-width="2"><circle cx="-125" cy="43" r="15" stroke="#166359" fill="#1b786c"/><circle cx="-75" cy="43" r="15" stroke="#166359" fill="#1b786c"/><circle cx="-25" cy="43" r="15" stroke="#166359" fill="#1b786c"/><circle cx="25" cy="43" r="15" stroke="#166359" fill="#1b786c"/><circle cx="75" cy="43" r="15" stroke="#166359" fill="#1b786c"/><circle cx="125" cy="43" r="15" stroke="#166359" fill="#1b786c"/><circle cx="-125" cy="90" r="15" stroke="#166359" fill="#1b786c"/><circle cx="-75" cy="90" r="15" stroke="#166359" fill="#1b786c"/><circle cx="-25" cy="90" r="15" stroke="#466576" fill="white"/><circle cx="25" cy="90" r="15" stroke="#466576" fill="white"/><circle cx="75" cy="90" r="15" stroke="#466576" fill="white"/><circle cx="125" cy="90" r="15" stroke="#466576" fill="white"/></g><text y="146">8 人给出证据，共 12 人</text></g>
+<g transform="translate(669 118)">
+<text font-weight="700" y="0">数字展页组</text><g stroke-width="2"><circle cx="-125" cy="43" r="15" stroke="#166359" fill="#1b786c"/><circle cx="-75" cy="43" r="15" stroke="#166359" fill="#1b786c"/><circle cx="-25" cy="43" r="15" stroke="#166359" fill="#1b786c"/><circle cx="25" cy="43" r="15" stroke="#166359" fill="#1b786c"/><circle cx="75" cy="43" r="15" stroke="#166359" fill="#1b786c"/><circle cx="125" cy="43" r="15" stroke="#166359" fill="#1b786c"/><circle cx="-125" cy="90" r="15" stroke="#166359" fill="#1b786c"/><circle cx="-75" cy="90" r="15" stroke="#166359" fill="#1b786c"/><circle cx="-25" cy="90" r="15" stroke="#166359" fill="#1b786c"/><circle cx="25" cy="90" r="15" stroke="#466576" fill="white"/><circle cx="75" cy="90" r="15" stroke="#466576" fill="white"/><circle cx="125" cy="90" r="15" stroke="#466576" fill="white"/></g><text y="146">9 人给出证据，共 12 人</text></g>
+<path d="M40 290H844" stroke="#bccecf" stroke-width="1.5"/><circle cx="144" cy="319" r="11" fill="#1b786c"/><text x="318" y="327">能说明判断年代的依据</text><circle cx="556" cy="319" r="11" fill="white" stroke="#466576" stroke-width="2"/><text x="660" y="327">未能说明</text>
+<text y="363" x="442" fill="#40566e" font-size="22">每个圆代表一位读者，图中人数为假设。</text></g>
+</g>
+</svg>

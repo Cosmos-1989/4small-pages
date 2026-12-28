@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 263" width="990" height="263" role="img" aria-labelledby="title desc">
+<title id="title">五个自治区的成立年月</title>
+<desc id="desc">1947年5月内蒙古，1955年10月新疆，1958年3月广西、10月宁夏，1965年9月西藏。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="990" height="263" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<path d="M42 80H955" stroke="#427d88" stroke-width="3" marker-end="url(#flow)"/><g text-anchor="middle"><g transform="translate(111.8 0)"><text y="50" font-size="30" fill="#09665d" font-weight="600">1947年5月</text><circle cy="80" r="10" fill="white" stroke="#09665d" stroke-width="4"/><path d="M0 91v17" stroke="#09665d" stroke-width="2"/><text y="139" font-weight="600">内蒙古</text><text y="176" fill="#334c64">自治区</text></g>
+<g transform="translate(303.4 0)"><text y="50" font-size="30" fill="#285680" font-weight="600">1955年10月</text><circle cy="80" r="10" fill="white" stroke="#285680" stroke-width="4"/><path d="M0 91v17" stroke="#285680" stroke-width="2"/><text y="139" font-weight="600">新疆维吾尔</text><text y="176" fill="#334c64">自治区</text></g>
+<g transform="translate(495 0)"><text y="50" font-size="30" fill="#09665d" font-weight="600">1958年3月</text><circle cy="80" r="10" fill="white" stroke="#09665d" stroke-width="4"/><path d="M0 91v17" stroke="#09665d" stroke-width="2"/><text y="139" font-weight="600">广西壮族</text><text y="176" fill="#334c64">自治区</text></g>
+<g transform="translate(686.6 0)"><text y="50" font-size="30" fill="#285680" font-weight="600">1958年10月</text><circle cy="80" r="10" fill="white" stroke="#285680" stroke-width="4"/><path d="M0 91v17" stroke="#285680" stroke-width="2"/><text y="139" font-weight="600">宁夏回族</text><text y="176" fill="#334c64">自治区</text></g>
+<g transform="translate(878.1999999999999 0)"><text y="50" font-size="30" fill="#09665d" font-weight="600">1965年9月</text><circle cy="80" r="10" fill="white" stroke="#09665d" stroke-width="4"/><path d="M0 91v17" stroke="#09665d" stroke-width="2"/><text y="139" font-weight="600">西藏</text><text y="176" fill="#334c64">自治区</text></g>
+<path stroke="#a1bac7" d="M35 201H955"/><text x="495" y="239" fill="#334c64">使用现行名称，横向按成立先后排列，间距不代表时长。</text></g>
+</g>
+</svg>

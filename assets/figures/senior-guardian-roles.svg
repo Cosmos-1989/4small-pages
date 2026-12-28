@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 943 379" width="943" height="379" role="img" aria-labelledby="title desc">
+<title id="title">离婚后子女抚养与探望</title>
+<desc id="desc">离婚不能消灭亲子关系。直接抚养、负担抚养费和行使探望权各有规则。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="943" height="379" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="903" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="113.5" y="49.7" fill="#ffffff" font-weight="600">问题</text>
+<text x="375" y="49.7" fill="#ffffff" font-weight="600">判断依据</text>
+<text x="733" y="49.7" fill="#ffffff" font-weight="600">注意事项</text>
+<path fill="#e8f3f3" d="M20 68h903v84H20Z"/><text x="113.5" y="118.2" fill="#17645e" font-weight="600">直接抚养</text>
+<text x="375" y="101.7" fill="#193952">未成年子女的利益</text>
+<text x="375" y="134.7" fill="#193952">年龄、照护情况等</text>
+<text x="733" y="101.7" fill="#193952">已满八周岁的子女</text>
+<text x="733" y="134.7" fill="#193952">应尊重其真实意愿</text>
+<path fill="#f4f7fa" d="M20 152h903v84H20Z"/><text x="113.5" y="202.2" fill="#17645e" font-weight="600">抚养费</text>
+<text x="375" y="185.7" fill="#193952">子女实际需要</text>
+<text x="375" y="218.7" fill="#193952">父母负担能力等</text>
+<text x="733" y="185.7" fill="#193952">必要时可依法提出</text>
+<text x="733" y="218.7" fill="#193952">超出原数额的合理要求</text>
+<path fill="#e8f3f3" d="M20 236h903v84H20Z"/><text x="113.5" y="286.2" fill="#17645e" font-weight="600">探望</text>
+<text x="375" y="269.7" fill="#193952">方式、时间先协商</text>
+<text x="375" y="302.7" fill="#193952">协议不成由法院判决</text>
+<text x="733" y="269.7" fill="#193952">不利于子女身心健康时</text>
+<text x="733" y="302.7" fill="#193952">由法院依法中止</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M207 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M543 68V320"/><path stroke="#60838d" stroke-width="1.6" d="M20 320H923"/><text x="471.5" y="356" fill="#40566e">不得把支付抚养费与能否探望当作交换条件。</text></g>
+</g>
+</svg>

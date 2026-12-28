@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 954 378" width="954" height="378" role="img" aria-labelledby="title desc">
+<title id="title">英格兰圈地前后的地块与经营者</title>
+<desc id="desc">左侧显示三个经营者交错的地条和共用地，右侧表示重新划界后经营的地块比较集中。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="954" height="378" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle" font-size="26" font-weight="600"><text x="245" y="43">分散地条与共用地</text><text x="710" y="43">重新划界后的地块</text></g><g stroke-width="1.6" stroke="#637666"><rect x="42" y="70" width="40" height="70" fill="#b5d6cb"/><rect x="42" y="150" width="40" height="70" fill="#f0c997"/><rect x="82" y="70" width="40" height="70" fill="#f0c997"/><rect x="82" y="150" width="40" height="70" fill="#c8d8eb"/><rect x="122" y="70" width="40" height="70" fill="#b5d6cb"/><rect x="122" y="150" width="40" height="70" fill="#c8d8eb"/><rect x="162" y="70" width="40" height="70" fill="#c8d8eb"/><rect x="162" y="150" width="40" height="70" fill="#f0c997"/><rect x="202" y="70" width="40" height="70" fill="#c8d8eb"/><rect x="202" y="150" width="40" height="70" fill="#b5d6cb"/><rect x="242" y="70" width="40" height="70" fill="#f0c997"/><rect x="242" y="150" width="40" height="70" fill="#b5d6cb"/><rect x="282" y="70" width="40" height="70" fill="#b5d6cb"/><rect x="282" y="150" width="40" height="70" fill="#f0c997"/><rect x="322" y="70" width="40" height="70" fill="#c8d8eb"/><rect x="322" y="150" width="40" height="70" fill="#c8d8eb"/><rect x="362" y="70" width="40" height="70" fill="#b5d6cb"/><rect x="362" y="150" width="40" height="70" fill="#f0c997"/><rect x="402" y="70" width="40" height="70" fill="#f0c997"/><rect x="402" y="150" width="40" height="70" fill="#b5d6cb"/><path fill="#e6eecd" d="M42 230H442V295H42Z"/><path fill="#b5d6cb" d="M514 70H668V295H514Z"/><path fill="#f0c997" d="M678 70H914V175H678Z"/><path fill="#c8d8eb" d="M678 185H914V295H678Z"/></g><g text-anchor="middle"><text x="242" y="271">共用地</text><text x="590" y="188">甲</text><text x="794" y="131">乙</text><text x="794" y="249">丙</text><text x="477" y="350">同色表示同一经营者。地块数和面积仅供示意。</text></g>
+</g>
+</svg>

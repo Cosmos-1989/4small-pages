@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 984 360" width="984" height="360" role="img" aria-labelledby="title desc">
+<title id="title">丁谓修宫的取土、行舟与复街</title>
+<desc id="desc">同一路面先挖土成沟，继而引水让船运送建材，工程完毕则用碎瓦和土回填。三幅图为同一地点的横断面。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="984" height="360" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<defs><g id="soil"><path fill="#efe1cc" d="M0 157h50l29 90h142l29-90h50v124H0Z"/>
+<path fill="none" d="M0 157h50l29 90h142l29-90h50" stroke="#836043" stroke-width="3"/>
+<path fill="none" d="M0 267H300M0 194H49M252 194H300" stroke="#c69f74" stroke-width="1.8"/>
+<path fill="none" d="M0 155h49M251 155h49" stroke="#687677" stroke-width="7"/></g></defs>
+<g text-anchor="middle">
+<g transform="translate(16 0)"><text x="150" y="41" font-weight="600" fill="#0e6359">取土成沟</text><use href="#soil"/><text x="150" y="329">工地附近取得泥土</text></g><g transform="translate(342 0)"><text x="150" y="41" font-weight="600" fill="#0e6359">引汴水运材</text><use href="#soil"/><text x="150" y="329">建材沿水道抵达工地</text></g><g transform="translate(668 0)"><text x="150" y="41" font-weight="600" fill="#0e6359">回填复街</text><use href="#soil"/><text x="150" y="329">瓦砾、灰土用来填沟</text></g>
+<path d="M65 157H267" stroke="#a36222" stroke-dasharray="5 4" stroke-width="2.3"/>
+<path d="M175 218Q248 173 242 89" fill="none" stroke="#214762" stroke-width="3" marker-end="url(#dim)"/>
+<text x="143" y="116">原路面</text>
+<path fill="#b1d6ec" d="M403 188H581L562 245H422Z"/><path d="M403 188H581" stroke="#32778f" stroke-width="3"/>
+<path d="M430 169L449 204H535L554 169Z" fill="#995537" stroke="#5a3c2c" stroke-width="2.4"/>
+<path d="M451 180H534M460 190H524" stroke="#e0ac68" stroke-width="2"/>
+<g transform="translate(459 157)"><circle cx="0" r="10.8" stroke="#85522e" stroke-width="2" fill="#f6d699"/><circle cx="0" r="5" stroke="#b07d3f" stroke-width="1.6" fill="none"/><circle cx="22" r="10.8" stroke="#85522e" stroke-width="2" fill="#f6d699"/><circle cx="22" r="5" stroke="#b07d3f" stroke-width="1.6" fill="none"/><circle cx="44" r="10.8" stroke="#85522e" stroke-width="2" fill="#f6d699"/><circle cx="44" r="5" stroke="#b07d3f" stroke-width="1.6" fill="none"/><circle cx="66" r="10.8" stroke="#85522e" stroke-width="2" fill="#f6d699"/><circle cx="66" r="5" stroke="#b07d3f" stroke-width="1.6" fill="none"/></g><g transform="translate(470 138)"><circle cx="0" r="10.8" stroke="#85522e" stroke-width="2" fill="#f6d699"/><circle cx="0" r="5" stroke="#b07d3f" stroke-width="1.6" fill="none"/><circle cx="22" r="10.8" stroke="#85522e" stroke-width="2" fill="#f6d699"/><circle cx="22" r="5" stroke="#b07d3f" stroke-width="1.6" fill="none"/><circle cx="44" r="10.8" stroke="#85522e" stroke-width="2" fill="#f6d699"/><circle cx="44" r="5" stroke="#b07d3f" stroke-width="1.6" fill="none"/></g><g transform="translate(481 119)"><circle cx="0" r="10.8" stroke="#85522e" stroke-width="2" fill="#f6d699"/><circle cx="0" r="5" stroke="#b07d3f" stroke-width="1.6" fill="none"/><circle cx="22" r="10.8" stroke="#85522e" stroke-width="2" fill="#f6d699"/><circle cx="22" r="5" stroke="#b07d3f" stroke-width="1.6" fill="none"/></g>
+<text x="492" y="86">木材</text><text x="492" y="233" fill="#0a526d">水</text>
+<path fill="#d4c7b2" d="M720 157H916L888 245H748Z"/>
+<rect x="734" y="169" width="22" height="10" rx="2" fill="#857361" transform="rotate(-33 745 174)"/><rect x="762" y="171" width="22" height="10" rx="2" fill="#9d6247" transform="rotate(-22 773 176)"/><rect x="790" y="169" width="22" height="10" rx="2" fill="#857361" transform="rotate(-11 801 174)"/><rect x="818" y="171" width="22" height="10" rx="2" fill="#9d6247" transform="rotate(0 829 176)"/><rect x="846" y="169" width="22" height="10" rx="2" fill="#857361" transform="rotate(11 857 174)"/><rect x="874" y="171" width="22" height="10" rx="2" fill="#9d6247" transform="rotate(22 885 176)"/><rect x="747" y="195" width="22" height="10" rx="2" fill="#9d6247" transform="rotate(0 758 200)"/><rect x="775" y="197" width="22" height="10" rx="2" fill="#857361" transform="rotate(11 786 202)"/><rect x="803" y="195" width="22" height="10" rx="2" fill="#9d6247" transform="rotate(22 814 200)"/><rect x="831" y="197" width="22" height="10" rx="2" fill="#857361" transform="rotate(-33 842 202)"/><rect x="859" y="195" width="22" height="10" rx="2" fill="#9d6247" transform="rotate(-22 870 200)"/><rect x="760" y="221" width="22" height="10" rx="2" fill="#857361" transform="rotate(-33 771 226)"/><rect x="788" y="223" width="22" height="10" rx="2" fill="#9d6247" transform="rotate(-22 799 228)"/><rect x="816" y="221" width="22" height="10" rx="2" fill="#857361" transform="rotate(-11 827 226)"/><rect x="844" y="223" width="22" height="10" rx="2" fill="#9d6247" transform="rotate(0 855 228)"/>
+<path stroke="#687677" stroke-width="7" d="M711 155H924"/>
+<text x="818" y="116">修复后的路面</text>
+<path stroke="#c2d4da" stroke-width="1.5" d="M328 21V347 M654 21V347"/></g>
+</g>
+</svg>

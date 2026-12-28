@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 889 295" width="889" height="295" role="img" aria-labelledby="title desc">
+<title id="title">主要矛盾和矛盾的主要方面</title>
+<desc id="desc">左列给出比较对象，右列给出区分主次的问题。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="889" height="295" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="849" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="153" y="49.7" fill="#ffffff" font-weight="600">概念</text>
+<text x="418.5" y="49.7" fill="#ffffff" font-weight="600">比较的范围</text>
+<text x="710" y="49.7" fill="#ffffff" font-weight="600">追问</text>
+<path fill="#e8f3f3" d="M20 68h849v84H20Z"/><text x="153" y="118.2" fill="#17645e" font-weight="600">主要矛盾</text>
+<text x="418.5" y="101.7" fill="#193952">同一过程中的</text>
+<text x="418.5" y="134.7" fill="#193952">几种矛盾</text>
+<text x="710" y="101.7" fill="#193952">哪一种对过程发展</text>
+<text x="710" y="134.7" fill="#193952">起决定作用</text>
+<path fill="#f4f7fa" d="M20 152h849v84H20Z"/><text x="153" y="202.2" fill="#17645e" font-weight="600">矛盾的主要方面</text>
+<text x="418.5" y="185.7" fill="#193952">同一矛盾中</text>
+<text x="418.5" y="218.7" fill="#193952">相互对立的双方</text>
+<text x="710" y="185.7" fill="#193952">哪一方居支配地位</text>
+<text x="710" y="218.7" fill="#193952">怎样影响事物性质</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M286 68V236"/><path stroke="#b5cbd0" stroke-width="1.2" d="M551 68V236"/><path stroke="#60838d" stroke-width="1.6" d="M20 236H869"/><text x="444.5" y="272" fill="#40566e">条件变化时，两种主次关系都可能改变。</text></g>
+</g>
+</svg>

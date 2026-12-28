@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 428" width="940" height="428" role="img" aria-labelledby="title desc">
+<title id="title">毛巾和叶轮能否构成永动机</title>
+<desc id="desc">毛巾一端浸入水中，另一端悬在叶轮上方，出水端高于盆中水面。虚线水滴表示设想。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="940" height="428" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<path d="M152 303L188 372Q190 381 210 381H707Q721 381 727 371L760 303Z" fill="#d2ecf4"/><path d="M135 269L183 372Q189 388 207 388H712Q731 388 736 373L783 269" fill="none" stroke="#324f64" stroke-width="9" stroke-linecap="round"/>
+<path d="M152 303H764" stroke="#107bad" stroke-width="2.7"/>
+<path d="M210 290H582V317H210Z M231 290V66H570V290H551V84H250V290Z" stroke="#73503b" stroke-width="2.2" fill="#e5c498"/><path d="M243 237H558" stroke="#685440" stroke-width="9"/>
+<g fill="#73aac0" stroke="#184f64" stroke-width="2.3" transform="translate(408 237)"><path d="M0 1L-1 -43Q9 -45 19 -41L10 -19L6 1Z" transform="rotate(0)"/><path d="M0 1L-1 -43Q9 -45 19 -41L10 -19L6 1Z" transform="rotate(45)"/><path d="M0 1L-1 -43Q9 -45 19 -41L10 -19L6 1Z" transform="rotate(90)"/><path d="M0 1L-1 -43Q9 -45 19 -41L10 -19L6 1Z" transform="rotate(135)"/><path d="M0 1L-1 -43Q9 -45 19 -41L10 -19L6 1Z" transform="rotate(180)"/><path d="M0 1L-1 -43Q9 -45 19 -41L10 -19L6 1Z" transform="rotate(225)"/><path d="M0 1L-1 -43Q9 -45 19 -41L10 -19L6 1Z" transform="rotate(270)"/><path d="M0 1L-1 -43Q9 -45 19 -41L10 -19L6 1Z" transform="rotate(315)"/>
+<circle r="11" fill="#fafafa"/><circle r="4" fill="#304c5b"/></g>
+<path d="M375 134V83 Q375 55 412 55H590Q618 55 630 86C657 140 637 298 678 333" fill="none" stroke="#285c54" stroke-width="28"/><path d="M375 134V83 Q375 55 412 55H590Q618 55 630 86C657 140 637 298 678 333" fill="none" stroke="#c4e7dc" stroke-width="23"/><path d="M375 134V83 Q375 55 412 55H590Q618 55 630 86C657 140 637 298 678 333" fill="none" stroke="#699e92" stroke-dasharray="2 9" stroke-width="23"/>
+<g fill="#fff" stroke="#27749b" stroke-width="2.5" stroke-dasharray="3 2"><path d="M375 145q-15 22 0 21q15 0 0 -21Z"/><path d="M375 175q-15 22 0 21q15 0 0 -21Z"/></g>
+<g stroke="#334e62" stroke-width="1.7" fill="none"><path d="M167 150H304L361 155 M153 222H211L211 204H342L368 224 M144 331H194L228 311 M553 34H729 M561 34L542 54 M688 334L774 358H799 M706 303H786"/><path d="M691 135V302" marker-start="url(#dim)" marker-end="url(#dim)"/><path d="M392 134H707" stroke-dasharray="5 5"/></g>
+<g><text x="44" y="157">假想的水滴</text><text x="58" y="230">叶轮</text><text x="56" y="337">浮架</text><text x="746" y="42">毛巾</text><text x="707" y="201">出水端</text><text x="707" y="233">高于水面</text><text x="797" y="311">水面</text><text x="816" y="367">浸水端</text></g>
+</g>
+</svg>

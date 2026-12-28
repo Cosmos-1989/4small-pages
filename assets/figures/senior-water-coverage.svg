@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 207" width="810" height="207" role="img" aria-labelledby="title desc">
+<title id="title">使用改善型饮用水源的全球人口比例</title>
+<desc id="desc">一九九〇年百分之七十六，二〇一五年百分之九十一。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="810" height="207" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="168" y="29" fill="#405669">占全球人口的比例（%）</text>
+<path d="M168 47V161" stroke="#345564" stroke-width="1.8"/>
+<text x="168" y="191" text-anchor="middle">0</text>
+<path d="M274.8 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="274.8" y="191" text-anchor="middle">20</text>
+<path d="M381.6 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="381.6" y="191" text-anchor="middle">40</text>
+<path d="M488.4 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="488.4" y="191" text-anchor="middle">60</text>
+<path d="M595.2 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="595.2" y="191" text-anchor="middle">80</text>
+<path d="M702 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="702" y="191" text-anchor="middle">100</text>
+<path fill="none" stroke="#455566" stroke-width="1.6" d="M168 161H702"/>
+<text x="148" text-anchor="end" y="80">1990 年</text>
+<rect x="168.00" y="56" height="30" width="405.84" fill="#406891"/>
+<text x="583.84" y="80" text-anchor="start" fill="#406891">76</text>
+<text x="148" text-anchor="end" y="134">2015 年</text>
+<rect x="168.00" y="110" height="30" width="485.94" fill="#257976"/>
+<text x="663.94" y="134" text-anchor="start" fill="#257976">91</text>
+</g>
+</svg>

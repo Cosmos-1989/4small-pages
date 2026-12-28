@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="364" viewBox="0 0 940 364" role="img" aria-labelledby="title desc">
+<title id="title">常年河湖和时令河湖的地图符号</title>
+<desc id="desc">两列的线色和湖面填色相同。左列河道、湖岸用实线，右列的相应线条用虚线。</desc>
+<defs>
+  <path id="main" d="M-136 3C-102 -14 -81 29 -36 8S13 -3 38 13S96 -10 136 -6"/>
+  <path id="trib" d="M-79 -32C-39 -37 -39 -3 -9 -2"/>
+  <path id="lake" d="M-87 14C-93 -11 -51 -10 -47 -28C-42 -45 -20 -35 1 -31C20 -27 35 -44 43 -19C47 -4 91 -9 86 16S46 25 32 20C20 13 7 41 -10 33C-36 20 -75 46 -87 14Z"/>
+  <g id="waters" stroke="#0675a5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <use href="#trib" stroke-width="3.5" transform="translate(0 119)"/>
+    <use href="#main" stroke-width="4" transform="translate(0 119)"/>
+    <use href="#lake" fill="#b7e5f6" stroke-width="3.5" transform="translate(0 255)"/>
+  </g>
+</defs>
+<rect width="940" height="364" fill="white"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="26" text-anchor="middle" fill="#15344c">
+  <path d="M30 64H910M30 194H910M470 12V350" stroke="#ccdae0" stroke-width="1.6"/>
+  <text x="235" y="41" font-weight="600">常年有水</text>
+  <text x="705" y="41" font-weight="600">季节性有水</text>
+  <use href="#waters" transform="translate(235)"/>
+  <use href="#waters" transform="translate(705)" stroke-dasharray="11 8"/>
+  <text x="235" y="175">常年河</text><text x="705" y="175">时令河</text>
+  <text x="235" y="334">常年湖</text><text x="705" y="334">时令湖</text>
+</g>
+</svg>

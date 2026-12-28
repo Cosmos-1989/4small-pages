@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 449" width="940" height="449" role="img" aria-labelledby="title desc">
+<title id="title">有氧呼吸中碳和电子的去向</title>
+<desc id="desc">按一分子葡萄糖净收支，两分子丙酮酸氧化脱羧产生两分子二氧化碳。两个乙酰基进入三羧酸循环，两轮循环合计释放四分子二氧化碳。还原当量提供的电子最终传给氧。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="940" height="449" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<path fill="#ecf6f4" d="M15 15H345V306H15Z"/><path fill="#f2f5fa" d="M351 15H925V306H351Z"/>
+<path fill="#edf3fa" d="M15 312H925V430H15Z"/>
+<g text-anchor="middle">
+<g fill="#386078" font-weight="600"><text x="180" y="52">细胞质基质</text><text x="638" y="52">线粒体基质</text><text x="122" y="385">线粒体内膜</text></g>
+<text x="89" y="112">葡萄糖</text><text x="262" y="112">2 丙酮酸</text><text x="527" y="112">2 乙酰辅酶A</text>
+<circle cx="44" cy="160" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="62" cy="160" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="80" cy="160" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="98" cy="160" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="116" cy="160" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="134" cy="160" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="244" cy="147" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="262" cy="147" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="280" cy="147" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="244" cy="173" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="262" cy="173" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="280" cy="173" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="518" cy="147" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="536" cy="147" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="518" cy="173" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/><circle cx="536" cy="173" r="8" fill="#13756f" stroke="#095a55" stroke-width="1.3"/>
+<g stroke="#0c6e6a" stroke-width="3.2" fill="none" marker-end="url(#flow)">
+<path d="M151 160H224"/><path d="M299 160H494"/>
+<path d="M411 160Q411 214 451 214"/>
+<path d="M553 160H652"/>
+<path d="M667 139A70 70 0 0 1 799 136"/><path d="M799 177A70 70 0 0 1 667 180"/>
+<path d="M806 155H858"/>
+</g>
+<text x="186" y="140" font-size="21">糖酵解</text>
+<text x="409" y="138" font-size="21">氧化脱羧</text>
+<text x="500" y="222" fill="#0c625e">2 CO₂</text>
+<text x="733" y="152" font-size="22">三羧酸</text><text x="733" y="178" font-size="21">循环</text>
+<text x="865" y="136" fill="#0c625e">4 CO₂</text>
+<g fill="none" stroke="#37536b" stroke-width="2.4" stroke-dasharray="7 5">
+<path d="M187 171V274H734V234"/><path d="M378 171V274"/>
+<path d="M378 274V349" marker-end="url(#dim)"/></g>
+<text x="108" y="256" fill="#37536b" font-size="21">经穿梭途径</text>
+<text x="565" y="301" fill="#37536b" font-size="21">还原当量传递</text>
+<rect x="275" y="352" width="206" height="52" rx="26" fill="#325976"/><text x="378" y="387" fill="#fff">呼吸链</text>
+<path d="M490 378H644" fill="none" stroke="#37536b" stroke-width="2.6" marker-end="url(#dim)"/>
+<text x="567" y="364" font-size="22">电子</text>
+<text x="684" y="387">O₂</text>
+<path d="M713 378H825" fill="none" stroke="#37536b" stroke-width="2.6" marker-end="url(#dim)"/>
+<text x="769" y="364" font-size="22">被还原</text>
+<text x="869" y="387">H₂O</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 949 379" width="949" height="379" role="img" aria-labelledby="title desc">
+<title id="title">三份文献中的理论概括</title>
+<desc id="desc">2017年十九大报告提出八个明确和十四个坚持，2021年历史决议把前者扩展到十个明确，二十大报告还并列十三个方面成就。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="949" height="379" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="909" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="134.5" y="49.7" fill="#ffffff" font-weight="600">文献</text>
+<text x="343" y="49.7" fill="#ffffff" font-weight="600">理论内容</text>
+<text x="555" y="49.7" fill="#ffffff" font-weight="600">基本方略</text>
+<text x="801" y="49.7" fill="#ffffff" font-weight="600">实践成就</text>
+<path fill="#e8f3f3" d="M20 68h909v84H20Z"/><text x="134.5" y="101.7" fill="#17645e" font-weight="600">2017 年 10 月</text>
+<text x="134.5" y="134.7" fill="#17645e" font-weight="600">十九大报告</text>
+<text x="343" y="118.2" fill="#193952">八个明确</text>
+<text x="555" y="118.2" fill="#193952">十四个坚持</text>
+<text x="801" y="101.7" fill="#193952">另述五年工作</text>
+<text x="801" y="134.7" fill="#193952">和历史性变革</text>
+<path fill="#f4f7fa" d="M20 152h909v84H20Z"/><text x="134.5" y="185.7" fill="#17645e" font-weight="600">2021 年 11 月</text>
+<text x="134.5" y="218.7" fill="#17645e" font-weight="600">第三个历史决议</text>
+<text x="343" y="202.2" fill="#193952">十个明确</text>
+<text x="555" y="185.7" fill="#193952">回顾十九大提出</text>
+<text x="555" y="218.7" fill="#193952">的基本方略</text>
+<text x="801" y="185.7" fill="#193952">分十三个方面</text>
+<text x="801" y="218.7" fill="#193952">总结新时代成就</text>
+<path fill="#e8f3f3" d="M20 236h909v84H20Z"/><text x="134.5" y="269.7" fill="#17645e" font-weight="600">2022 年 10 月</text>
+<text x="134.5" y="302.7" fill="#17645e" font-weight="600">二十大报告</text>
+<text x="343" y="286.2" fill="#193952">十个明确</text>
+<text x="555" y="286.2" fill="#193952">十四个坚持</text>
+<text x="801" y="286.2" fill="#193952">十三个方面成就</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M249 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M437 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M673 68V320"/><path stroke="#60838d" stroke-width="1.6" d="M20 320H929"/><text x="474.5" y="356" fill="#40566e">横向分辨用途，纵向核对同一类表述的变化。</text></g>
+</g>
+</svg>

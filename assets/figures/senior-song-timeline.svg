@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1064 537" width="1064" height="537" role="img" aria-labelledby="title desc">
+<title id="title">辽、两宋、西夏和金的并立时期</title>
+<desc id="desc">同一横轴列出契丹、北宋、西夏、金与南宋的起止时间，1120年纵线穿过前四个政权的色条。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="1064" height="537" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g font-size="24" text-anchor="middle"><text x="73" y="62">公元（年）</text><text x="172" y="62">900</text><path d="M172 74V459" stroke="#bdccd1" stroke-width="1.5" />
+<text x="277" y="62">950</text><path d="M277 74V459" stroke="#bdccd1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="382" y="62">1000</text><path d="M382 74V459" stroke="#bdccd1" stroke-width="1.5" />
+<text x="487" y="62">1050</text><path d="M487 74V459" stroke="#bdccd1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="592" y="62">1100</text><path d="M592 74V459" stroke="#bdccd1" stroke-width="1.5" />
+<text x="697" y="62">1150</text><path d="M697 74V459" stroke="#bdccd1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="802" y="62">1200</text><path d="M802 74V459" stroke="#bdccd1" stroke-width="1.5" />
+<text x="907" y="62">1250</text><path d="M907 74V459" stroke="#bdccd1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1012" y="62">1300</text><path d="M1012 74V459" stroke="#bdccd1" stroke-width="1.5" />
+<path d="M172 74H1012" stroke="#516c7a" stroke-width="2"/>
+<text x="80" y="127" font-size="26">契丹（辽）</text><rect x="205.6" y="92" width="438.90000000000003" height="52" fill="#25635b" rx="3"/><text x="425.05" y="127" fill="#fff" font-size="25">916—1125</text>
+<text x="80" y="201" font-size="26">北宋</text><rect x="298" y="166" width="350.7" height="52" fill="#2e537e" rx="3"/><text x="473.35" y="201" fill="#fff" font-size="25">960—1127</text>
+<text x="80" y="275" font-size="26">西夏</text><rect x="461.8" y="240" width="396.90000000000003" height="52" fill="#86472e" rx="3"/><text x="548" y="275" fill="#fff" font-size="25">1038—1227</text>
+<text x="80" y="349" font-size="26">金</text><rect x="623.5" y="314" width="249.9" height="52" fill="#64557c" rx="3"/><text x="763.92" y="349" fill="#fff" font-size="25">1115—1234</text>
+<text x="80" y="423" font-size="26">南宋</text><rect x="648.7" y="388" width="319.2" height="52" fill="#2e537e" rx="3"/><text x="808.3000000000001" y="423" fill="#fff" font-size="25">1127—1279</text>
+<path d="M634 15V459" stroke="#fff" stroke-width="6"/><path d="M634 15V459" stroke="#c74b23" stroke-width="3.5"/><circle cx="634" cy="18" r="6" fill="#c74b23"/><text x="655" y="28" fill="#a1351a" text-anchor="start">1120 年</text></g>
+<path d="M172 459H1012" stroke="#516c7a" stroke-width="1.5"/>
+<text x="34" y="507">契丹自耶律阿保机称帝起算，南宋以崖山战败为止年。</text>
+</g>
+</svg>

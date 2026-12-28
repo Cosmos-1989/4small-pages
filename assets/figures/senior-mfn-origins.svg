@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 865 229" width="865" height="229" role="img" aria-labelledby="title desc">
+<title id="title">最惠国待遇与货物来源地</title>
+<desc id="desc">两个出口成员供应同类商品，进口成员甲的优惠应在无例外时同样适用。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="865" height="229" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="825" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="125" y="49.7" fill="#ffffff" font-weight="600">商品来源</text>
+<text x="381" y="49.7" fill="#ffffff" font-weight="600">甲原拟征收关税</text>
+<text x="688.5" y="49.7" fill="#ffffff" font-weight="600">适用最惠国待遇后</text>
+<path fill="#e8f3f3" d="M20 68h825v51H20Z"/><text x="125" y="101.7" fill="#17645e" font-weight="600">成员乙</text>
+<text x="381" y="101.7" fill="#193952">5%</text>
+<text x="688.5" y="101.7" fill="#193952">5%</text>
+<path fill="#f4f7fa" d="M20 119h825v51H20Z"/><text x="125" y="152.7" fill="#17645e" font-weight="600">成员丙</text>
+<text x="381" y="152.7" fill="#193952">9%</text>
+<text x="688.5" y="152.7" fill="#193952">5%</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M230 68V170"/><path stroke="#b5cbd0" stroke-width="1.2" d="M532 68V170"/><path stroke="#60838d" stroke-width="1.6" d="M20 170H845"/><text x="432.5" y="206" fill="#40566e">假设商品同类，甲对乙的税率不变，且不适用任何例外。</text></g>
+</g>
+</svg>

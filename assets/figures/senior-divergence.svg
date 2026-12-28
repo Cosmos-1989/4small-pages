@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-labelledby="title desc">
+<title id="title">从同一个问题到多个方案，再按要求选择</title>
+<desc id="desc">从中心问题发散到四项备选方案，再依据效果、限制与成本作比较，收敛到可供验证的候选方案。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="920" height="350" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<text x="211" y="40" font-weight="600">发散 · 生成不同思路</text><text x="702" y="40" font-weight="600">聚合 · 依条件筛选</text>
+<g transform="translate(460 89)"><rect x="-85" y="-24" width="170" height="48" rx="5" stroke="#5f8f98" stroke-width="1.7" fill="#e9f1f6"/><text y="9">改变形状</text></g>
+<path d="M205 182C275 182 305 89 365 89" fill="none" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/>
+<path d="M555 89C614 89 649 143.87 726 143.87" fill="none" stroke="#214762" stroke-width="2.7" marker-end="url(#dim)"/><g transform="translate(460 151)"><rect x="-85" y="-24" width="170" height="48" rx="5" stroke="#5f8f98" stroke-width="1.7" fill="#e9f1f6"/><text y="9">改变材料</text></g>
+<path d="M205 182C275 182 305 151 365 151" fill="none" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/>
+<path d="M555 151C614 151 649 169.29 726 169.29" fill="none" stroke="#214762" stroke-width="2.7" marker-end="url(#dim)"/><g transform="translate(460 213)"><rect x="-85" y="-24" width="170" height="48" rx="5" stroke="#5f8f98" stroke-width="1.7" fill="#e9f1f6"/><text y="9">调整次序</text></g>
+<path d="M205 182C275 182 305 213 365 213" fill="none" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/>
+<path d="M555 213C614 213 649 194.71 726 194.71" fill="none" stroke="#214762" stroke-width="2.7" marker-end="url(#dim)"/><g transform="translate(460 275)"><rect x="-85" y="-24" width="170" height="48" rx="5" stroke="#5f8f98" stroke-width="1.7" fill="#e9f1f6"/><text y="9">另找用途</text></g>
+<path d="M205 182C275 182 305 275 365 275" fill="none" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/>
+<path d="M555 275C614 275 649 220.13 726 220.13" fill="none" stroke="#214762" stroke-width="2.7" marker-end="url(#dim)"/>
+<rect x="21" y="138" width="176" height="88" rx="7" fill="#d6ede7" stroke="#62968a" stroke-width="1.5"/>
+<text x="109" y="174">一个有待</text><text x="109" y="205">解决的问题</text>
+<rect x="733" y="123" width="167" height="119" rx="7" fill="#e1ecf1" stroke="#638ca0" stroke-width="1.6"/>
+<text x="817" y="176">待检验的</text><text x="817" y="207">候选方案</text>
+<text x="460" y="338" fill="#426075" font-size="22">筛选时若没有合适的方案，还可以回到问题本身重新构思。</text></g>
+</g>
+</svg>

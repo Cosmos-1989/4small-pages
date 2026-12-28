@@ -235,6 +235,27 @@
     article.addEventListener('load',schedule,true);
     schedule();
   }
+  // Return to the specific passage even if several texts refer to the same plate.
+  let returnLink;
+  for (const link of article.querySelectorAll('.compare-plate')) {
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      const passage = link.closest('.book-passage');
+      const image = document.getElementById(link.hash.slice(1));
+      const caption = image?.closest('.fig')?.querySelector('figcaption');
+      if (!passage || !caption) return;
+      returnLink?.remove();
+      returnLink = document.createElement('a');
+      returnLink.className = 'plate-return';
+      returnLink.href = '#' + passage.id;
+      returnLink.textContent = '返回' + passage.closest('.reading-stage').querySelector('h2').textContent + '讲解';
+      returnLink.setAttribute('aria-label', '返回' + passage.querySelector('h3').textContent);
+      // A side-by-side specimen has three caption rows. An extra grid item
+      // would cover the zoom button in the bottom row.
+      const note = caption.closest('.specimen-series') && caption.querySelector('.fig-caption-note');
+      (note || caption).append(returnLink);
+    });
+  }
   const figures = article.querySelectorAll('.fig');
   if (!figures.length || !window.HTMLDialogElement?.prototype.showModal) return;
   const dialog = document.createElement('dialog');
@@ -269,7 +290,15 @@
   dialog.querySelector('[data-fit]').addEventListener('click',() => zoom(1));
   dialog.querySelector('[data-exit]').addEventListener('click',() => dialog.close());
   dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
-  dialog.addEventListener('close',() => { frame.replaceChildren(); origin?.focus({preventScroll:true}); });
+  dialog.addEventListener('close',() => {
+    // close is queued. Do not steal focus from a return link or clear a
+    // newly opened image if the reader has already moved on.
+    if (dialog.open) return;
+    frame.replaceChildren();
+    if (document.activeElement === document.body || dialog.contains(document.activeElement))
+      origin?.focus({preventScroll:true});
+    origin = null;
+  });
   for (const figure of figures) {
     const picture = figure.querySelector('img');
     const title = figure.querySelector('.fig-caption-title').textContent;
@@ -308,6 +337,8 @@
       const element = (field || picture).cloneNode(true);
       element.classList.remove('hide-key');
       const image = field ? element.querySelector('img') : element;
+      image.removeAttribute('id');
+      image.removeAttribute('tabindex');
       image.loading = 'eager';
       frame.replaceChildren(element);
       dialog.querySelector('h2').textContent = title;

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 348" width="670" height="348" role="img" aria-labelledby="title desc">
+<title id="title">三种体色的蟹的相对数量</title>
+<desc id="desc">三组柱形的共同基线为零。中间体色的蟹多于浅体色和深体色的蟹。教材图未给出样本量。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="670" height="348" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<path d="M94 274V63" stroke="#37536b" stroke-width="2.3" marker-end="url(#dim)"/><text x="40" y="179" transform="rotate(-90 40 179)" text-anchor="middle">蟹的数量</text>
+<path d="M158 274V194H254V274" fill="#f3d392" stroke="#a96f21" stroke-width="2"/>
+<path d="M318 274V68H414V274" fill="#c58358" stroke="#a86642" stroke-width="2"/>
+<path d="M478 274V194H574V274" fill="#82452e" stroke="#80422c" stroke-width="2"/>
+<path d="M94 274H628" stroke="#37536b" stroke-width="2.3"/>
+<g text-anchor="middle"><text x="74" y="282">0</text><text x="206" y="314">浅体色</text><text x="366" y="314">中间体色</text><text x="526" y="314">深体色</text></g>
+</g>
+</svg>

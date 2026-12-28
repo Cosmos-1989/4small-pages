@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 932 328" width="932" height="328" role="img" aria-labelledby="title desc">
+<title id="title">劳动仲裁裁决后的救济途径</title>
+<desc id="desc">先核对裁决类型，再辨明当事人身份、途径和期间。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="932" height="328" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="892" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="128.5" y="49.7" fill="#ffffff" font-weight="600">裁决类型</text>
+<text x="367.5" y="49.7" fill="#ffffff" font-weight="600">劳动者</text>
+<text x="705" y="49.7" fill="#ffffff" font-weight="600">用人单位</text>
+<path fill="#e8f3f3" d="M20 68h892v84H20Z"/><text x="128.5" y="118.2" fill="#17645e" font-weight="600">非终局裁决</text>
+<text x="367.5" y="101.7" fill="#193952">十五日内</text>
+<text x="367.5" y="134.7" fill="#193952">向法院起诉</text>
+<text x="705" y="101.7" fill="#193952">十五日内</text>
+<text x="705" y="134.7" fill="#193952">向法院起诉</text>
+<path fill="#f4f7fa" d="M20 152h892v117H20Z"/><text x="128.5" y="218.7" fill="#17645e" font-weight="600">终局裁决</text>
+<text x="367.5" y="202.2" fill="#193952">十五日内</text>
+<text x="367.5" y="235.2" fill="#193952">向法院起诉</text>
+<text x="705" y="185.7" fill="#193952">有法定撤销事由并有证据</text>
+<text x="705" y="218.7" fill="#193952">三十日内向仲裁委员会</text>
+<text x="705" y="251.7" fill="#193952">所在地的中级法院申请撤销</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M237 68V269"/><path stroke="#b5cbd0" stroke-width="1.2" d="M498 68V269"/><path stroke="#60838d" stroke-width="1.6" d="M20 269H912"/><text x="466" y="305" fill="#40566e">起算依据为各自收到裁决书的日期。</text></g>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 986 344" width="986" height="344" role="img" aria-labelledby="title desc">
+<title id="title">1919年日食的星光偏折测量</title>
+<desc id="desc">索布腊尔十厘米望远镜的测量值为1.98角秒，普林西比岛为1.61角秒，误差线分别为0.18和0.45角秒。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="986" height="344" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="229" y="38">折算至日缘的偏折角（角秒）</text><text x="760" y="38">估计值 ± 标准差</text><g stroke-width="1.5"><path d="M258 61V232" stroke="#cbdde3"/><text x="258" y="266" text-anchor="middle">1.0</text><path d="M330 61V232" stroke="#cbdde3"/><text x="330" y="266" text-anchor="middle">1.2</text><path d="M402 61V232" stroke="#cbdde3"/><text x="402" y="266" text-anchor="middle">1.4</text><path d="M474 61V232" stroke="#cbdde3"/><text x="474" y="266" text-anchor="middle">1.6</text><path d="M546 61V232" stroke="#cbdde3"/><text x="546" y="266" text-anchor="middle">1.8</text><path d="M618 61V232" stroke="#cbdde3"/><text x="618" y="266" text-anchor="middle">2.0</text><path d="M690 61V232" stroke="#cbdde3"/><text x="690" y="266" text-anchor="middle">2.2</text><path d="M258 232H690" stroke="#24485c"/><path d="M528 55V234" stroke="#ad4e29" stroke-dasharray="8 5" stroke-width="3"/><text x="224" y="113" text-anchor="end">索布腊尔（小镜）</text><g transform="translate(0 105)" stroke-width="3.2" stroke="#156d7d"><path d="M546 -11V11 M675.6 -11V11 M546 0H675.6"/><circle cx="610.8" r="7" fill="#146668"/></g><text x="850" y="114" text-anchor="middle">1.98 ± 0.18</text><text x="224" y="198" text-anchor="end">普林西比岛</text><g transform="translate(0 190)" stroke-width="3.2" stroke="#156d7d"><path d="M315.6 -11V11 M639.6 -11V11 M315.6 0H639.6"/><circle cx="477.6" r="7" fill="#146668"/></g><text x="850" y="199" text-anchor="middle">1.61 ± 0.45</text><path d="M168 306h64" stroke="#ad4e29" stroke-width="3" stroke-dasharray="8 5"/><text x="251" y="314">广义相对论预言值约 1.75 角秒</text></g>
+</g>
+</svg>

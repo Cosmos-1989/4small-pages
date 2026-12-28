@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 875 315" width="875" height="315" role="img" aria-labelledby="title desc">
+<title id="title">2025年全国纪检监察机关运用“四种形态”情况</title>
+<desc id="desc">第一至第四种形态的批评教育和处理人次分别为98.7万、81.7万、9.4万、8.6万。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="875" height="315" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="182" y="29" fill="#405669">批评教育和处理量（万人次）</text>
+<path d="M182 47V269" stroke="#345564" stroke-width="1.8"/>
+<text x="182" y="299" text-anchor="middle">0</text>
+<path d="M299 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="299" y="299" text-anchor="middle">20</text>
+<path d="M416 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="416" y="299" text-anchor="middle">40</text>
+<path d="M533 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="533" y="299" text-anchor="middle">60</text>
+<path d="M650 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="650" y="299" text-anchor="middle">80</text>
+<path d="M767 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="767" y="299" text-anchor="middle">100</text>
+<path fill="none" stroke="#455566" stroke-width="1.6" d="M182 269H767"/>
+<text x="162" text-anchor="end" y="80">第一种形态</text>
+<rect x="182.00" y="56" height="30" width="577.39" fill="#257976"/>
+<text x="769.39" y="80" text-anchor="start" fill="#257976">98.7</text>
+<text x="162" text-anchor="end" y="134">第二种形态</text>
+<rect x="182.00" y="110" height="30" width="477.94" fill="#257976"/>
+<text x="669.94" y="134" text-anchor="start" fill="#257976">81.7</text>
+<text x="162" text-anchor="end" y="188">第三种形态</text>
+<rect x="182.00" y="164" height="30" width="54.99" fill="#257976"/>
+<text x="246.99" y="188" text-anchor="start" fill="#257976">9.4</text>
+<text x="162" text-anchor="end" y="242">第四种形态</text>
+<rect x="182.00" y="218" height="30" width="50.31" fill="#257976"/>
+<text x="242.31" y="242" text-anchor="start" fill="#257976">8.6</text>
+</g>
+</svg>

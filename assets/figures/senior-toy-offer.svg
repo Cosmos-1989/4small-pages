@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 968 454" width="968" height="454" role="img" aria-labelledby="title desc">
+<title id="title">两家公司洽购陀螺的四封邮件</title>
+<desc id="desc">单价先从59元改成65元，再到62元。最后两封邮件中价款相同但数量不同，甲公司没有继续回复。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="968" height="454" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<rect x="138" y="15" width="152" height="51" rx="5" fill="#135b5b"/><text x="214" y="50" fill="white" font-weight="600">甲公司</text><path d="M214 66V385" stroke="#a0b9be" stroke-dasharray="5 4" stroke-width="2"/><rect x="753" y="15" width="152" height="51" rx="5" fill="#24516f"/><text x="829" y="50" fill="white" font-weight="600">乙公司</text><path d="M829 66V385" stroke="#a0b9be" stroke-dasharray="5 4" stroke-width="2"/>
+<g transform="translate(0 122)"><text x="91" y="-3" font-size="23">3月1日</text><text x="520" y="-12" fill="#0b5c58">59 元／件　　10 000 件</text><circle cx="214" r="5" fill="#086e71"/><path d="M214 0H823" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/></g><g transform="translate(0 199)"><text x="91" y="-3" font-size="23">3月3日</text><text x="520" y="-12" fill="#244761">65 元／件　　10 000 件</text><circle cx="829" r="5" fill="#214762"/><path d="M829 0H220" stroke="#214762" stroke-width="2.7" marker-end="url(#dim)"/></g><g transform="translate(0 276)"><text x="91" y="-3" font-size="23">同日再复</text><text x="520" y="-12" fill="#0b5c58">62 元／件　　 8 000 件</text><circle cx="214" r="5" fill="#086e71"/><path d="M214 0H823" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/></g><g transform="translate(0 353)"><text x="91" y="-3" font-size="23">3月5日</text><text x="520" y="-12" fill="#244761">62 元／件　　10 000 件</text><circle cx="829" r="5" fill="#214762"/><path d="M829 0H220" stroke="#214762" stroke-width="2.7" marker-end="url(#dim)"/></g>
+<rect x="53" y="388" width="862" height="51" rx="5" fill="#f8ecdd"/><text x="484" y="422" fill="#86462a">甲未再答复。末两封邮件虽已同价，订购数量仍相差 2 000 件。</text></g>
+</g>
+</svg>

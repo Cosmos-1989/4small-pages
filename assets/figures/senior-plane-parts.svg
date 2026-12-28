@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 972 383" width="972" height="383" role="img" aria-labelledby="title desc">
+<title id="title">飞机制造中的供应关系</title>
+<desc id="desc">三类生产部门向总装厂交货，后者把配合检验和试验结果反馈给各供应方。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="972" height="383" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<g transform="translate(0 0)"><rect x="22" y="12" rx="7" width="222" height="78" fill="#e2f1ec" stroke="#80b8ae"/><text x="133" y="60">机体结构供应商</text><path d="M245 41H553" stroke="#086e71" stroke-width="2.6" marker-end="url(#flow)"/><path d="M556 67H249" stroke="#214762" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#dim)"/></g><g transform="translate(0 108)"><rect x="22" y="12" rx="7" width="222" height="78" fill="#e2f1ec" stroke="#80b8ae"/><text x="133" y="60">发动机供应商</text><path d="M245 41H553" stroke="#086e71" stroke-width="2.6" marker-end="url(#flow)"/><path d="M556 67H249" stroke="#214762" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#dim)"/></g><g transform="translate(0 216)"><rect x="22" y="12" rx="7" width="222" height="78" fill="#e2f1ec" stroke="#80b8ae"/><text x="133" y="60">航电设备供应商</text><path d="M245 41H553" stroke="#086e71" stroke-width="2.6" marker-end="url(#flow)"/><path d="M556 67H249" stroke="#214762" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#dim)"/></g>
+<rect x="557" y="10" rx="7" width="391" height="302" fill="#e9f1f8"/><text x="752" y="53" font-weight="600">总装与检验</text>
+<g transform="translate(752,175)"><path d="M-158 -6L-144 -10L-112 -12L-9 -16L-83 -97L-59 -98L53 -17L124 -14Q156 -10 160 0Q156 10 124 14L53 17L-59 98L-83 97L-9 16L-112 12L-144 10L-158 6Z" fill="white" stroke="#2b5573" stroke-width="2.5"/>
+<path d="M-142 0L-159 -42L-145 -42L-99 0L-145 42L-159 42Z" fill="#8cbacc" stroke="#2b5573" stroke-width="2"/>
+<path d="M124 -10Q136 0 124 10L134 9Q145 0 134 -9Z" fill="#245777"/>
+<g fill="#398578" stroke="#205b64" stroke-width="2"><rect x="-13" y="-58" width="42" height="18" rx="6"/><rect x="-13" y="40" width="42" height="18" rx="6"/></g>
+<path d="M-94 -6H95M-94 6H95" stroke="#4e7884" stroke-width="3" stroke-dasharray="4 6"/></g>
+<path d="M100 353h90" stroke="#086e71" stroke-width="2.6" marker-end="url(#flow)"/><text x="271" y="361">部件交付</text><path d="M611 353H521" stroke="#214762" stroke-width="2.3" stroke-dasharray="7 5" marker-end="url(#dim)"/><text x="742" y="361">技术信息反馈</text></g>
+</g>
+</svg>

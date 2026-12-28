@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 875 442" width="875" height="442" role="img" aria-labelledby="title desc">
+<title id="title">假设气温递减率下的垂直温差</title>
+<desc id="desc">山麓海拔五百米、气温二十摄氏度。山顶海拔两千米。按每升高一百米降低零点六摄氏度估计，山顶气温约十一摄氏度。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+<linearGradient id="land" x2="0" y2="1"><stop stop-color="#edf2f7"/><stop offset="0.5" stop-color="#dfebd8"/><stop offset="1" stop-color="#c2ded0"/></linearGradient>
+</defs>
+<rect width="875" height="442" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<text x="25" y="37">海拔（米）</text>
+<path d="M124 380L218 349L302 297L357 278L420 202L465 231L506 178L586 76L622 153L661 145L722 301L797 333V381H124Z" fill="url(#land)" stroke="#718d8a" stroke-width="1.8"/>
+<path d="M124 76H586 M124 304H290" stroke="#89a6b6" stroke-dasharray="7 6" stroke-width="1.5"/>
+<path d="M124 58V380H797" stroke="#466074" stroke-width="2" fill="none"/>
+<g text-anchor="end"><path d="M115 380h9" stroke="#466074" stroke-width="1.6"/><text x="106" y="389">0</text><path d="M115 304h9" stroke="#466074" stroke-width="1.6"/><text x="106" y="313">500</text><path d="M115 228h9" stroke="#466074" stroke-width="1.6"/><text x="106" y="237">1000</text><path d="M115 152h9" stroke="#466074" stroke-width="1.6"/><text x="106" y="161">1500</text><path d="M115 76h9" stroke="#466074" stroke-width="1.6"/><text x="106" y="85">2000</text></g>
+<path d="M218 79V301" stroke="#37536b" stroke-width="2.2" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<circle cx="290.7" cy="304" r="6" fill="#166e6c"/><circle cx="586" cy="76" r="6" fill="#166e6c"/>
+<text x="235" y="201" fill="#31526a">1500 米</text>
+<g fill="#0a605a" font-weight="700"><text x="603" y="69">山顶　约 11 ℃</text><text x="311" y="338">山脚　20 ℃</text></g><text x="450" y="425" text-anchor="middle" fill="#425870" font-size="22">按每上升 100 米降温 0.6 ℃ 估算。水平距离不按比例。</text>
+</g>
+</svg>

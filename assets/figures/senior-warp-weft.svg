@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 470" width="940" height="470" role="img" aria-labelledby="title desc">
+<title id="title">经纬交织与简化纹样</title>
+<desc id="desc">左侧经纬逐根交替上下，右侧改变每次提起的经线组合，呈现菱形纹样。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="940" height="470" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle" font-size="26" font-weight="600"><text x="229" y="44">交替起落</text><text x="711" y="44">改变提起的经线组合</text></g>
+<g transform="translate(61 74)">
+<rect width="29" height="317" x="27" y="0" rx="4" fill="#2d7784"/>
+<rect width="29" height="317" x="63" y="0" rx="4" fill="#2d7784"/>
+<rect width="29" height="317" x="99" y="0" rx="4" fill="#2d7784"/>
+<rect width="29" height="317" x="135" y="0" rx="4" fill="#2d7784"/>
+<rect width="29" height="317" x="171" y="0" rx="4" fill="#2d7784"/>
+<rect width="29" height="317" x="207" y="0" rx="4" fill="#2d7784"/>
+<rect width="29" height="317" x="243" y="0" rx="4" fill="#2d7784"/>
+<rect width="29" height="317" x="279" y="0" rx="4" fill="#2d7784"/>
+<rect width="336" height="29" y="18" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M41.5 16v33"/><path d="M27 18v29M56 18v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M113.5 16v33"/><path d="M99 18v29M128 18v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M185.5 16v33"/><path d="M171 18v29M200 18v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M257.5 16v33"/><path d="M243 18v29M272 18v29" stroke="#184e62" stroke-width="1.7"/>
+<rect width="336" height="29" y="54" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M77.5 52v33"/><path d="M63 54v29M92 54v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M149.5 52v33"/><path d="M135 54v29M164 54v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M221.5 52v33"/><path d="M207 54v29M236 54v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M293.5 52v33"/><path d="M279 54v29M308 54v29" stroke="#184e62" stroke-width="1.7"/>
+<rect width="336" height="29" y="90" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M41.5 88v33"/><path d="M27 90v29M56 90v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M113.5 88v33"/><path d="M99 90v29M128 90v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M185.5 88v33"/><path d="M171 90v29M200 90v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M257.5 88v33"/><path d="M243 90v29M272 90v29" stroke="#184e62" stroke-width="1.7"/>
+<rect width="336" height="29" y="126" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M77.5 124v33"/><path d="M63 126v29M92 126v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M149.5 124v33"/><path d="M135 126v29M164 126v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M221.5 124v33"/><path d="M207 126v29M236 126v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M293.5 124v33"/><path d="M279 126v29M308 126v29" stroke="#184e62" stroke-width="1.7"/>
+<rect width="336" height="29" y="162" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M41.5 160v33"/><path d="M27 162v29M56 162v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M113.5 160v33"/><path d="M99 162v29M128 162v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M185.5 160v33"/><path d="M171 162v29M200 162v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M257.5 160v33"/><path d="M243 162v29M272 162v29" stroke="#184e62" stroke-width="1.7"/>
+<rect width="336" height="29" y="198" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M77.5 196v33"/><path d="M63 198v29M92 198v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M149.5 196v33"/><path d="M135 198v29M164 198v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M221.5 196v33"/><path d="M207 198v29M236 198v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M293.5 196v33"/><path d="M279 198v29M308 198v29" stroke="#184e62" stroke-width="1.7"/>
+<rect width="336" height="29" y="234" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M41.5 232v33"/><path d="M27 234v29M56 234v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M113.5 232v33"/><path d="M99 234v29M128 234v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M185.5 232v33"/><path d="M171 234v29M200 234v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M257.5 232v33"/><path d="M243 234v29M272 234v29" stroke="#184e62" stroke-width="1.7"/>
+<rect width="336" height="29" y="270" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M77.5 268v33"/><path d="M63 270v29M92 270v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M149.5 268v33"/><path d="M135 270v29M164 270v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M221.5 268v33"/><path d="M207 270v29M236 270v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M293.5 268v33"/><path d="M279 270v29M308 270v29" stroke="#184e62" stroke-width="1.7"/>
+</g>
+<g transform="translate(543 74)">
+<rect width="29" height="317" x="27" y="0" rx="4" fill="#2d7784"/>
+<rect width="29" height="317" x="63" y="0" rx="4" fill="#2d7784"/>
+<rect width="29" height="317" x="99" y="0" rx="4" fill="#2d7784"/>
+<rect width="29" height="317" x="135" y="0" rx="4" fill="#2d7784"/>
+<rect width="29" height="317" x="171" y="0" rx="4" fill="#2d7784"/>
+<rect width="29" height="317" x="207" y="0" rx="4" fill="#2d7784"/>
+<rect width="29" height="317" x="243" y="0" rx="4" fill="#2d7784"/>
+<rect width="29" height="317" x="279" y="0" rx="4" fill="#2d7784"/>
+<rect width="336" height="29" y="18" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M149.5 16v33"/><path d="M135 18v29M164 18v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M185.5 16v33"/><path d="M171 18v29M200 18v29" stroke="#184e62" stroke-width="1.7"/>
+<rect width="336" height="29" y="54" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M113.5 52v33"/><path d="M99 54v29M128 54v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M221.5 52v33"/><path d="M207 54v29M236 54v29" stroke="#184e62" stroke-width="1.7"/>
+<rect width="336" height="29" y="90" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M77.5 88v33"/><path d="M63 90v29M92 90v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M149.5 88v33"/><path d="M135 90v29M164 90v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M185.5 88v33"/><path d="M171 90v29M200 90v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M257.5 88v33"/><path d="M243 90v29M272 90v29" stroke="#184e62" stroke-width="1.7"/>
+<rect width="336" height="29" y="126" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M41.5 124v33"/><path d="M27 126v29M56 126v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M113.5 124v33"/><path d="M99 126v29M128 126v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M221.5 124v33"/><path d="M207 126v29M236 126v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M293.5 124v33"/><path d="M279 126v29M308 126v29" stroke="#184e62" stroke-width="1.7"/>
+<rect width="336" height="29" y="162" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M41.5 160v33"/><path d="M27 162v29M56 162v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M113.5 160v33"/><path d="M99 162v29M128 162v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M221.5 160v33"/><path d="M207 162v29M236 162v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M293.5 160v33"/><path d="M279 162v29M308 162v29" stroke="#184e62" stroke-width="1.7"/>
+<rect width="336" height="29" y="198" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M77.5 196v33"/><path d="M63 198v29M92 198v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M149.5 196v33"/><path d="M135 198v29M164 198v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M185.5 196v33"/><path d="M171 198v29M200 198v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M257.5 196v33"/><path d="M243 198v29M272 198v29" stroke="#184e62" stroke-width="1.7"/>
+<rect width="336" height="29" y="234" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M113.5 232v33"/><path d="M99 234v29M128 234v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M221.5 232v33"/><path d="M207 234v29M236 234v29" stroke="#184e62" stroke-width="1.7"/>
+<rect width="336" height="29" y="270" x="0" rx="4" fill="#e5a052"/>
+<path stroke-width="29" stroke="#2d7784" d="M149.5 268v33"/><path d="M135 270v29M164 270v29" stroke="#184e62" stroke-width="1.7"/>
+<path stroke-width="29" stroke="#2d7784" d="M185.5 268v33"/><path d="M171 270v29M200 270v29" stroke="#184e62" stroke-width="1.7"/>
+</g>
+<path d="M470 57V408" stroke="#9fb2c1" stroke-width="1.5"/><g><rect x="122" y="417" width="15" height="33" rx="3" fill="#2d7784"/><text x="152" y="443">经线　纵向</text><rect x="357" y="426" width="35" height="15" rx="3" fill="#e5a052"/><text x="406" y="443">纬线　横向</text><text x="609" y="443">交点处显示在上的线</text></g>
+</g>
+</svg>

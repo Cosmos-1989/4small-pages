@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 892 365" width="892" height="365" role="img" aria-labelledby="title desc">
+<title id="title">固定六个二氧化碳分子时的水收支</title>
+<desc id="desc">在按六碳糖当量表示的总式中，左边有十二个水分子，右边有六个。两边扣除相同数目后，净消耗六个水分子。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+<g id="dropA" stroke="#1a746c" fill="#389388" stroke-width="1.5"><path d="M-14 10L0 0L14 10" stroke-width="4.2" fill="none"/><circle r="11"/><g fill="#fff"><circle cx="-13" cy="10" r="6.5"/><circle cx="13" cy="10" r="6.5"/></g></g>
+<g id="dropB" stroke="#a4592c" fill="#d28a51" stroke-width="1.5"><path d="M-14 10L0 0L14 10" stroke-width="4.2" fill="none"/><circle r="11"/><g fill="#fff"><circle cx="-13" cy="10" r="6.5"/><circle cx="13" cy="10" r="6.5"/></g></g>
+</defs>
+<rect width="892" height="365" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<text x="26" y="36" font-size="25" font-weight="700">固定六个二氧化碳分子，按一个六碳糖当量计算</text>
+<path d="M28 55H863 M28 251H863" stroke="#9fb9c7" stroke-width="1.7"/>
+<g fill="#1b5265" text-anchor="middle" font-size="23">
+<text x="96" y="115">反应物中的水</text><text x="96" y="207">生成物中的水</text><text x="96" y="310" font-weight="700">净消耗的水</text>
+</g>
+<rect x="469" y="68" width="275" height="169" rx="12" fill="#fff7ec" stroke="#bf7940" stroke-dasharray="6 5" stroke-width="1.7"/>
+<g transform="translate(214 109)"><use href="#dropA" x="0"/><use href="#dropA" x="46"/><use href="#dropA" x="92"/><use href="#dropA" x="138"/><use href="#dropA" x="184"/><use href="#dropA" x="230"/><use href="#dropB" x="276"/><use href="#dropB" x="322"/><use href="#dropB" x="368"/><use href="#dropB" x="414"/><use href="#dropB" x="460"/><use href="#dropB" x="506"/></g>
+<g transform="translate(214 201)"><use href="#dropB" x="276"/><use href="#dropB" x="322"/><use href="#dropB" x="368"/><use href="#dropB" x="414"/><use href="#dropB" x="460"/><use href="#dropB" x="506"/></g>
+<g transform="translate(214 303)"><use href="#dropA" x="0"/><use href="#dropA" x="46"/><use href="#dropA" x="92"/><use href="#dropA" x="138"/><use href="#dropA" x="184"/><use href="#dropA" x="230"/></g>
+<g text-anchor="middle" font-size="23" font-weight="700">
+<text x="607" y="162" fill="#80461e">两边各减去六个</text>
+<text x="812" y="117">12 个</text><text x="812" y="209">6 个</text><text x="812" y="311" fill="#11625b">6 个</text></g>
+<text x="480" y="311" fill="#405873" font-size="20">虚框内的分子只在数量上抵消。</text>
+
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 912 368" width="912" height="368" role="img" aria-labelledby="title desc">
+<title id="title">三方合作中的任务分配</title>
+<desc id="desc">伙伴共同确定需求，支持方提供资金或协调，合作方案由受影响的双方共同调整。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="912" height="368" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><rect x="281" y="16" width="350" height="87" rx="6" fill="#ebe8f2"/>
+<text x="456" y="50" font-weight="600">支持方</text><text x="456" y="83">提供资金、知识或协调</text>
+<rect x="20" y="228" width="292" height="120" rx="8" fill="#dff2f0"/><rect x="600" y="228" width="292" height="120" rx="8" fill="#e2eef6"/>
+<text x="166" y="264" font-weight="600">发展中伙伴甲</text><text x="166" y="300">说明需求与当地条件</text><text x="166" y="332">检验方法是否适用</text>
+<text x="746" y="264" font-weight="600">发展中伙伴乙</text><text x="746" y="300">分享经验和技术</text><text x="746" y="332">根据反馈修改方案</text>
+<g stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)" fill="none"><path d="M322 103L170 222"/><path d="M590 103L742 222"/><path d="M325 278H587"/><path d="M587 302H325"/></g>
+<text x="456" y="263">共同商定任务</text><text x="456" y="338">双向交流经验</text></g>
+</g>
+</svg>

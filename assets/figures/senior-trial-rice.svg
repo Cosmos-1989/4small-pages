@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 919 280" width="919" height="280" role="img" aria-labelledby="title desc">
+<title id="title">溆浦县水稻示范片抽样测产</title>
+<desc id="desc">抽中三块田，折合亩产按算术平均为每亩1026.7千克。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="919" height="280" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="879" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="113.5" y="49.7" fill="#ffffff" font-weight="600">田块编号</text>
+<text x="367" y="49.7" fill="#ffffff" font-weight="600">实收面积（平方米）</text>
+<text x="713" y="49.7" fill="#ffffff" font-weight="600">折算亩产（千克／亩）</text>
+<path fill="#e8f3f3" d="M20 68h879v51H20Z"/><text x="113.5" y="101.7" fill="#17645e" font-weight="600">8 号</text>
+<text x="367" y="101.7" fill="#193952">491.17</text>
+<text x="713" y="101.7" fill="#193952">958.61</text>
+<path fill="#f4f7fa" d="M20 119h879v51H20Z"/><text x="113.5" y="152.7" fill="#17645e" font-weight="600">20 号</text>
+<text x="367" y="152.7" fill="#193952">418.20</text>
+<text x="713" y="152.7" fill="#193952">1 074.67</text>
+<path fill="#e8f3f3" d="M20 170h879v51H20Z"/><text x="113.5" y="203.7" fill="#17645e" font-weight="600">35 号</text>
+<text x="367" y="203.7" fill="#193952">418.54</text>
+<text x="713" y="203.7" fill="#193952">1 046.83</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M207 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M527 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H899"/><text x="459.5" y="257" fill="#40566e">按标准含水量折算，三块田亩产的算术平均约为 1 026.7 千克／亩。</text></g>
+</g>
+</svg>

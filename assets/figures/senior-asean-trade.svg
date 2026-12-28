@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 777 207" width="777" height="207" role="img" aria-labelledby="title desc">
+<title id="title">东盟内部贸易份额</title>
+<desc id="desc">区域内出口和进口的分母分别为各成员全部货物出口和进口之和。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="777" height="207" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="130" y="29" fill="#405669">区域内部货物贸易份额（%）</text>
+<path d="M130 47V161" stroke="#345564" stroke-width="1.8"/>
+<text x="130" y="191" text-anchor="middle">0</text>
+<path d="M237.8 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="237.8" y="191" text-anchor="middle">5</text>
+<path d="M345.6 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="345.6" y="191" text-anchor="middle">10</text>
+<path d="M453.4 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="453.4" y="191" text-anchor="middle">15</text>
+<path d="M561.2 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="561.2" y="191" text-anchor="middle">20</text>
+<path d="M669 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="669" y="191" text-anchor="middle">25</text>
+<path fill="none" stroke="#455566" stroke-width="1.6" d="M130 161H669"/>
+<text x="110" text-anchor="end" y="80">出口</text>
+<rect x="130.00" y="56" height="30" width="476.48" fill="#406891"/>
+<text x="616.48" y="80" text-anchor="start" fill="#406891">22.1</text>
+<text x="110" text-anchor="end" y="134">进口</text>
+<rect x="130.00" y="110" height="30" width="450.60" fill="#257976"/>
+<text x="590.60" y="134" text-anchor="start" fill="#257976">20.9</text>
+</g>
+</svg>

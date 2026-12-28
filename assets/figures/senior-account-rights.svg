@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 355" width="960" height="355" role="img" aria-labelledby="title desc">
+<title id="title">游戏账号中的不同法律关系</title>
+<desc id="desc">用户与平台有服务合同关系，账号关联可识别资料，也可能记录具有经济价值的装备和权益。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="960" height="355" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<rect x="360" y="123" width="240" height="105" fill="#1b5060" rx="10"/><text x="480" y="167" fill="white" font-size="27" font-weight="600">一个游戏账号</text><text x="480" y="202" fill="#d6f4ee">账号及关联记录</text>
+<path d="M480 120V88M360 176H294M600 176H666M480 229V262" stroke="#457885" stroke-width="2.5"/>
+<g transform="translate(480 50)"><rect x="-136" y="-39" width="272" height="81" rx="8" fill="#e5eff6"/><text y="-6" font-weight="600" fill="#185564">账号注册与服务条款</text><text y="27">查使用资格和服务范围</text></g>
+<g transform="translate(158 176)"><rect x="-136" y="-39" width="272" height="81" rx="8" fill="#e5f4ef"/><text y="-6" font-weight="600" fill="#185564">身份与联系方式</text><text y="27">查个人信息处理依据</text></g>
+<g transform="translate(802 176)"><rect x="-136" y="-39" width="272" height="81" rx="8" fill="#e5eff6"/><text y="-6" font-weight="600" fill="#185564">装备与余额</text><text y="27">查来源、数量和价值</text></g>
+<g transform="translate(480 298)"><rect x="-136" y="-39" width="272" height="81" rx="8" fill="#f8ebdc"/><text y="-6" font-weight="600" fill="#87421f">账号或道具交易</text><text y="27">查能否转让和交付结果</text></g></g>
+</g>
+</svg>

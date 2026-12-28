@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 943 373" width="943" height="373" role="img" aria-labelledby="title desc">
+<title id="title">回波测距中保留的往返关系</title>
+<desc id="desc">蝙蝠的声波在空气中传播，雷达的无线电波也能由目标反射返回。发射、反射、接收的次序可以对应。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="943" height="373" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<text x="151" y="42" font-weight="600">发射并接收</text><text x="484" y="42" font-weight="600">信号往返</text><text x="807" y="42" font-weight="600">反射目标</text>
+<g transform="translate(0 111)">
+<rect x="59" y="-38" width="184" height="76" rx="6" fill="#e3f1ef" stroke="#509189" stroke-width="2"/>
+<rect x="726" y="-38" width="162" height="76" rx="6" fill="#ebeff7" stroke="#5a7797" stroke-width="2"/>
+<text x="151" y="8">蝙蝠</text><text x="807" y="8">飞虫</text>
+<path d="M253 -11H715" marker-end="url(#flow)" stroke="#086e71" stroke-width="3.4"/>
+<path d="M715 18H253" marker-end="url(#dim)" stroke="#214762" stroke-width="2.8" stroke-dasharray="10 5"/>
+<text x="484" y="-24" fill="#06615d">超声波</text><text x="484" y="48">回波</text></g><g transform="translate(0 246)">
+<rect x="59" y="-38" width="184" height="76" rx="6" fill="#e3f1ef" stroke="#509189" stroke-width="2"/>
+<rect x="726" y="-38" width="162" height="76" rx="6" fill="#ebeff7" stroke="#5a7797" stroke-width="2"/>
+<text x="151" y="8">雷达</text><text x="807" y="8">飞机</text>
+<path d="M253 -11H715" marker-end="url(#flow)" stroke="#086e71" stroke-width="3.4"/>
+<path d="M715 18H253" marker-end="url(#dim)" stroke="#214762" stroke-width="2.8" stroke-dasharray="10 5"/>
+<text x="484" y="-24" fill="#06615d">无线电波</text><text x="484" y="48">回波</text></g>
+<text x="471" y="351">发射器与接收器在同一位置，目标近似静止，单程距离为总路程的一半。</text></g>
+</g>
+</svg>

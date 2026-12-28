@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 968 358" width="968" height="358" role="img" aria-labelledby="title desc">
+<title id="title">按份共有的表决份额</title>
+<desc id="desc">甲、乙、丙共有同一物，分别占二分之一、三分之一和六分之一。甲丙同意时占三分之二，乙丙只有二分之一。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="968" height="358" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle" font-weight="600">
+<text x="97" y="92">共有份额</text><text x="97" y="181">甲、丙同意</text><text x="97" y="270">乙、丙同意</text>
+<rect x="186" y="52" width="300" height="60" stroke="white" stroke-width="2" fill="#276575"/><text x="336" y="91" fill="white">甲　1/2</text><rect x="486" y="52" width="200" height="60" stroke="white" stroke-width="2" fill="#48778e"/><text x="586" y="91" fill="white">乙　1/3</text><rect x="686" y="52" width="100" height="60" stroke="white" stroke-width="2" fill="#485e83"/><text x="736" y="91" fill="white">丙 1/6</text>
+<rect x="186" y="141" width="300" height="60" stroke="white" stroke-width="2" fill="#11736b"/><text x="336" y="180" fill="white">同意</text><rect x="486" y="141" width="200" height="60" stroke="white" stroke-width="2" fill="#e3ebf2"/><text x="586" y="180" fill="#4b6479">未同意</text><rect x="686" y="141" width="100" height="60" stroke="white" stroke-width="2" fill="#11736b"/><text x="736" y="180" fill="white">同意</text>
+<rect x="186" y="230" width="300" height="60" stroke="white" stroke-width="2" fill="#e3ebf2"/><text x="336" y="269" fill="#4b6479">未同意</text><rect x="486" y="230" width="200" height="60" stroke="white" stroke-width="2" fill="#11736b"/><text x="586" y="269" fill="white">同意</text><rect x="686" y="230" width="100" height="60" stroke="white" stroke-width="2" fill="#11736b"/><text x="736" y="269" fill="white">同意</text>
+<text x="873" y="91">合计 1</text><text x="873" y="180" fill="#086864">2/3　达到</text><text x="873" y="269" fill="#9a492a">1/2　未达</text></g>
+<g text-anchor="middle"><text x="484" y="33">处分整件共有物时，按同意者的份额合计</text><text x="484" y="335" fill="#37556b">每条色带都代表全部份额，分段不对应实物的特定部分。</text></g>
+</g>
+</svg>

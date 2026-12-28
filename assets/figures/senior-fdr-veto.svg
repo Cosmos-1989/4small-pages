@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 207" width="854" height="207" role="img" aria-labelledby="title desc">
+<title id="title">富兰克林·罗斯福任内的总统否决</title>
+<desc id="desc">美国参议院统计，1933年至1945年常规否决372次，口袋否决263次。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="854" height="207" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="150" y="29" fill="#405669">否决法案数（件）</text>
+<path d="M150 47V161" stroke="#345564" stroke-width="1.8"/>
+<text x="150" y="191" text-anchor="middle">0</text>
+<path d="M299 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="299" y="191" text-anchor="middle">100</text>
+<path d="M448 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="448" y="191" text-anchor="middle">200</text>
+<path d="M597 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="597" y="191" text-anchor="middle">300</text>
+<path d="M746 47V161" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="746" y="191" text-anchor="middle">400</text>
+<path fill="none" stroke="#455566" stroke-width="1.6" d="M150 161H746"/>
+<text x="130" text-anchor="end" y="80">常规否决</text>
+<rect x="150.00" y="56" height="30" width="554.28" fill="#257976"/>
+<text x="714.28" y="80" text-anchor="start" fill="#257976">372</text>
+<text x="130" text-anchor="end" y="134">口袋否决</text>
+<rect x="150.00" y="110" height="30" width="391.87" fill="#406891"/>
+<text x="551.87" y="134" text-anchor="start" fill="#406891">263</text>
+</g>
+</svg>

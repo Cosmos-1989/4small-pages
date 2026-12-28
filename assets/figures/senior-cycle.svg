@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 833 382" width="833" height="382" role="img" aria-labelledby="title desc">
+<title id="title">产出水平与增速</title>
+<desc id="desc">第一期产出指数为106，第二期109.18，第三期107，第四期108。产出水平与增长率的变化方向可能不同。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="833" height="382" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="793" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="103" y="49.7" fill="#ffffff" font-weight="600">时期</text>
+<text x="303.5" y="49.7" fill="#ffffff" font-weight="600">实际产出指数</text>
+<text x="532" y="49.7" fill="#ffffff" font-weight="600">较上期增长</text>
+<text x="728" y="49.7" fill="#ffffff" font-weight="600">产出水平</text>
+<path fill="#e8f3f3" d="M20 68h793v51H20Z"/><text x="103" y="101.7" fill="#17645e" font-weight="600">基期</text>
+<text x="303.5" y="101.7" fill="#193952">100.00</text>
+<text x="532" y="101.7" fill="#193952">—</text>
+<text x="728" y="101.7" fill="#193952">基准</text>
+<path fill="#f4f7fa" d="M20 119h793v51H20Z"/><text x="103" y="152.7" fill="#17645e" font-weight="600">第一期</text>
+<text x="303.5" y="152.7" fill="#193952">106.00</text>
+<text x="532" y="152.7" fill="#193952">6.00%</text>
+<text x="728" y="152.7" fill="#193952">上升</text>
+<path fill="#e8f3f3" d="M20 170h793v51H20Z"/><text x="103" y="203.7" fill="#17645e" font-weight="600">第二期</text>
+<text x="303.5" y="203.7" fill="#193952">109.18</text>
+<text x="532" y="203.7" fill="#193952">3.00%</text>
+<text x="728" y="203.7" fill="#193952">上升</text>
+<path fill="#f4f7fa" d="M20 221h793v51H20Z"/><text x="103" y="254.7" fill="#17645e" font-weight="600">第三期</text>
+<text x="303.5" y="254.7" fill="#193952">107.00</text>
+<text x="532" y="254.7" fill="#193952">−2.00%</text>
+<text x="728" y="254.7" fill="#193952">下降</text>
+<path fill="#e8f3f3" d="M20 272h793v51H20Z"/><text x="103" y="305.7" fill="#17645e" font-weight="600">第四期</text>
+<text x="303.5" y="305.7" fill="#193952">108.00</text>
+<text x="532" y="305.7" fill="#193952">0.93%</text>
+<text x="728" y="305.7" fill="#193952">上升</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M186 68V323"/><path stroke="#b5cbd0" stroke-width="1.2" d="M421 68V323"/><path stroke="#b5cbd0" stroke-width="1.2" d="M643 68V323"/><path stroke="#60838d" stroke-width="1.6" d="M20 323H813"/><text x="416.5" y="359" fill="#40566e">相邻两期的增长率按产出指数计算，保留两位小数。</text></g>
+</g>
+</svg>

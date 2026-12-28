@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 893 475" width="893" height="475" role="img" aria-labelledby="title desc">
+<title id="title">1914年部分欧洲列强所占殖民地与人口</title>
+<desc id="desc">教材口径下的七国殖民地数和人口，人数统一换算为万人。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="893" height="475" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="853" height="52" fill="#204c62"/><g text-anchor="middle" font-size="23">
+<text x="129.5" y="48.8" fill="#ffffff" font-weight="600">国家</text>
+<text x="387.5" y="48.8" fill="#ffffff" font-weight="600">殖民地数（个）</text>
+<text x="704.5" y="48.8" fill="#ffffff" font-weight="600">殖民地人口（万人）</text>
+<path fill="#e8f3f3" d="M20 67h853v50H20Z"/><text x="129.5" y="99.8" fill="#17645e" font-weight="600">英国</text>
+<text x="387.5" y="99.8" fill="#193952">55</text>
+<text x="704.5" y="99.8" fill="#193952">39 000</text>
+<path fill="#f4f7fa" d="M20 117h853v50H20Z"/><text x="129.5" y="149.8" fill="#17645e" font-weight="600">法国</text>
+<text x="387.5" y="149.8" fill="#193952">29</text>
+<text x="704.5" y="149.8" fill="#193952">6 235</text>
+<path fill="#e8f3f3" d="M20 167h853v50H20Z"/><text x="129.5" y="199.8" fill="#17645e" font-weight="600">德国</text>
+<text x="387.5" y="199.8" fill="#193952">10</text>
+<text x="704.5" y="199.8" fill="#193952">1 307</text>
+<path fill="#f4f7fa" d="M20 217h853v50H20Z"/><text x="129.5" y="249.8" fill="#17645e" font-weight="600">比利时</text>
+<text x="387.5" y="249.8" fill="#193952">1</text>
+<text x="704.5" y="249.8" fill="#193952">1 500</text>
+<path fill="#e8f3f3" d="M20 267h853v50H20Z"/><text x="129.5" y="299.8" fill="#17645e" font-weight="600">葡萄牙</text>
+<text x="387.5" y="299.8" fill="#193952">8</text>
+<text x="704.5" y="299.8" fill="#193952">968</text>
+<path fill="#f4f7fa" d="M20 317h853v50H20Z"/><text x="129.5" y="349.8" fill="#17645e" font-weight="600">荷兰</text>
+<text x="387.5" y="349.8" fill="#193952">8</text>
+<text x="704.5" y="349.8" fill="#193952">3 741</text>
+<path fill="#e8f3f3" d="M20 367h853v50H20Z"/><text x="129.5" y="399.8" fill="#17645e" font-weight="600">意大利</text>
+<text x="387.5" y="399.8" fill="#193952">4</text>
+<text x="704.5" y="399.8" fill="#193952">139</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M239 67V417"/><path stroke="#b5cbd0" stroke-width="1.2" d="M536 67V417"/><path stroke="#60838d" stroke-width="1.6" d="M20 417H873"/><text x="446.5" y="452" fill="#40566e">据教材第74页换算。英国原列3.9亿人，换算后仍为约数。</text></g>
+</g>
+</svg>

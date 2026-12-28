@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 639" width="850" height="639" role="img" aria-labelledby="title desc">
+<title id="title">2017年转基因作物种植面积居前的十个国家</title>
+<desc id="desc">美国为7500万公顷，巴西为5020万公顷，阿根廷为2360万公顷。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="850" height="639" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="153" y="29" fill="#405669">种植面积（百万公顷）</text>
+<path d="M153 47V593" stroke="#345564" stroke-width="1.8"/>
+<text x="153" y="623" text-anchor="middle">0</text>
+<path d="M226.625 47V593" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="226.625" y="623" text-anchor="middle">10</text>
+<path d="M300.25 47V593" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="300.25" y="623" text-anchor="middle">20</text>
+<path d="M373.875 47V593" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="373.875" y="623" text-anchor="middle">30</text>
+<path d="M447.5 47V593" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="447.5" y="623" text-anchor="middle">40</text>
+<path d="M521.125 47V593" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="521.125" y="623" text-anchor="middle">50</text>
+<path d="M594.75 47V593" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="594.75" y="623" text-anchor="middle">60</text>
+<path d="M668.375 47V593" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="668.375" y="623" text-anchor="middle">70</text>
+<path d="M742 47V593" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="742" y="623" text-anchor="middle">80</text>
+<path fill="none" stroke="#455566" stroke-width="1.6" d="M153 593H742"/>
+<text x="133" text-anchor="end" y="80">美国</text>
+<rect x="153.00" y="56" height="30" width="552.19" fill="#257976"/>
+<text x="715.19" y="80" text-anchor="start" fill="#257976">75</text>
+<text x="133" text-anchor="end" y="134">巴西</text>
+<rect x="153.00" y="110" height="30" width="369.60" fill="#257976"/>
+<text x="532.60" y="134" text-anchor="start" fill="#257976">50.2</text>
+<text x="133" text-anchor="end" y="188">阿根廷</text>
+<rect x="153.00" y="164" height="30" width="173.75" fill="#257976"/>
+<text x="336.75" y="188" text-anchor="start" fill="#257976">23.6</text>
+<text x="133" text-anchor="end" y="242">加拿大</text>
+<rect x="153.00" y="218" height="30" width="96.45" fill="#257976"/>
+<text x="259.45" y="242" text-anchor="start" fill="#257976">13.1</text>
+<text x="133" text-anchor="end" y="296">印度</text>
+<rect x="153.00" y="272" height="30" width="83.93" fill="#257976"/>
+<text x="246.93" y="296" text-anchor="start" fill="#257976">11.4</text>
+<text x="133" text-anchor="end" y="350">巴拉圭</text>
+<rect x="153.00" y="326" height="30" width="22.09" fill="#257976"/>
+<text x="185.09" y="350" text-anchor="start" fill="#257976">3</text>
+<text x="133" text-anchor="end" y="404">巴基斯坦</text>
+<rect x="153.00" y="380" height="30" width="22.09" fill="#257976"/>
+<text x="185.09" y="404" text-anchor="start" fill="#257976">3</text>
+<text x="133" text-anchor="end" y="458">中国</text>
+<rect x="153.00" y="434" height="30" width="20.62" fill="#257976"/>
+<text x="183.62" y="458" text-anchor="start" fill="#257976">2.8</text>
+<text x="133" text-anchor="end" y="512">南非</text>
+<rect x="153.00" y="488" height="30" width="19.88" fill="#257976"/>
+<text x="182.88" y="512" text-anchor="start" fill="#257976">2.7</text>
+<text x="133" text-anchor="end" y="566">玻利维亚</text>
+<rect x="153.00" y="542" height="30" width="9.57" fill="#257976"/>
+<text x="172.57" y="566" text-anchor="start" fill="#257976">1.3</text>
+</g>
+</svg>

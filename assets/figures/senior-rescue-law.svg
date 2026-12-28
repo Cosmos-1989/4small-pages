@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 295" width="920" height="295" role="img" aria-labelledby="title desc">
+<title id="title">保护他人民事权益与自愿紧急救助</title>
+<desc id="desc">民法典第一百八十三条处理保护他人时自己受损，第一百八十四条处理自愿紧急救助造成受助人损害。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="920" height="295" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="880" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="174.5" y="49.7" fill="#ffffff" font-weight="600">情形</text>
+<text x="403.5" y="49.7" fill="#ffffff" font-weight="600">受损者</text>
+<text x="689" y="49.7" fill="#ffffff" font-weight="600">民法典所处理的问题</text>
+<path fill="#e8f3f3" d="M20 68h880v84H20Z"/><text x="174.5" y="101.7" fill="#17645e" font-weight="600">保护他人民事权益</text>
+<text x="174.5" y="134.7" fill="#17645e" font-weight="600">自己受到损害</text>
+<text x="403.5" y="118.2" fill="#193952">保护者</text>
+<text x="689" y="101.7" fill="#193952">侵权人承担责任，受益人在何种</text>
+<text x="689" y="134.7" fill="#193952">情形下可以或应当适当补偿</text>
+<path fill="#f4f7fa" d="M20 152h880v84H20Z"/><text x="174.5" y="185.7" fill="#17645e" font-weight="600">自愿实施紧急救助</text>
+<text x="174.5" y="218.7" fill="#17645e" font-weight="600">造成受助人损害</text>
+<text x="403.5" y="202.2" fill="#193952">受助人</text>
+<text x="689" y="185.7" fill="#193952">符合第一百八十四条的救助人</text>
+<text x="689" y="218.7" fill="#193952">不承担民事责任</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M329 68V236"/><path stroke="#b5cbd0" stroke-width="1.2" d="M478 68V236"/><path stroke="#60838d" stroke-width="1.6" d="M20 236H900"/><text x="460" y="272" fill="#40566e">两类损害可能发生在同一事件中，应按具体事实分别判断。</text></g>
+</g>
+</svg>

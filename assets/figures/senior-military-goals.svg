@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 986 289" width="986" height="289" role="img" aria-labelledby="title desc">
+<title id="title">国防和军队现代化的两次阶段安排</title>
+<desc id="desc">前一安排中的近期节点为2020年，后一安排的近期节点为2027年。两次安排都包括2035年和本世纪中叶的规划目标。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="986" height="289" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="946" height="52" fill="#204c62"/><g text-anchor="middle" font-size="23">
+<text x="165" y="48.8" fill="#ffffff" font-weight="600">目标提出时的背景</text>
+<text x="435" y="48.8" fill="#ffffff" font-weight="600">近期节点</text>
+<text x="666.5" y="48.8" fill="#ffffff" font-weight="600">2035年</text>
+<text x="869.5" y="48.8" fill="#ffffff" font-weight="600">本世纪中叶</text>
+<path fill="#e8f3f3" d="M20 67h946v82H20Z"/><text x="165" y="115.8" fill="#17645e" font-weight="600">党的十九大报告</text>
+<text x="435" y="99.8" fill="#193952">2020年</text>
+<text x="435" y="131.8" fill="#193952">基本实现机械化</text>
+<text x="666.5" y="99.8" fill="#193952">基本实现国防和</text>
+<text x="666.5" y="131.8" fill="#193952">军队现代化</text>
+<text x="869.5" y="99.8" fill="#193952">全面建成</text>
+<text x="869.5" y="131.8" fill="#193952">世界一流军队</text>
+<path fill="#f4f7fa" d="M20 149h946v82H20Z"/><text x="165" y="197.8" fill="#17645e" font-weight="600">党的十九届五中全会后</text>
+<text x="435" y="181.8" fill="#193952">2027年</text>
+<text x="435" y="213.8" fill="#193952">建军一百年奋斗目标</text>
+<text x="666.5" y="181.8" fill="#193952">基本实现国防和</text>
+<text x="666.5" y="213.8" fill="#193952">军队现代化</text>
+<text x="869.5" y="181.8" fill="#193952">全面建成</text>
+<text x="869.5" y="213.8" fill="#193952">世界一流军队</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M310 67V231"/><path stroke="#b5cbd0" stroke-width="1.2" d="M560 67V231"/><path stroke="#b5cbd0" stroke-width="1.2" d="M773 67V231"/><path stroke="#60838d" stroke-width="1.6" d="M20 231H966"/><text x="493" y="266" fill="#40566e">各栏摘列规划目标，是否实现需另查相应时期的资料。</text></g>
+</g>
+</svg>

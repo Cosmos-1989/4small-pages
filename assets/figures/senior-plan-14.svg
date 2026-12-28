@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 263" width="960" height="263" role="img" aria-labelledby="title desc">
+<title id="title">“十四五”规划纲要的形成</title>
+<desc id="desc">从2020年8月征集建言到2021年3月全国人大批准规划纲要。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="960" height="263" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<path d="M42 80H925" stroke="#427d88" stroke-width="3" marker-end="url(#flow)"/><g text-anchor="middle"><g transform="translate(132 0)"><text y="50" font-size="30" fill="#09665d" font-weight="600">2020年8月</text><circle cy="80" r="10" fill="white" stroke="#09665d" stroke-width="4"/><path d="M0 91v17" stroke="#09665d" stroke-width="2"/><text y="139" font-weight="600">网上征求意见</text><text y="176" fill="#334c64">公众提出建言</text></g>
+<g transform="translate(364 0)"><text y="50" font-size="30" fill="#285680" font-weight="600">2020年10月</text><circle cy="80" r="10" fill="white" stroke="#285680" stroke-width="4"/><path d="M0 91v17" stroke="#285680" stroke-width="2"/><text y="139" font-weight="600">中共十九届</text><text y="176" fill="#334c64">五中全会通过建议</text></g>
+<g transform="translate(596 0)"><text y="50" font-size="30" fill="#09665d" font-weight="600">2021年1月</text><circle cy="80" r="10" fill="white" stroke="#09665d" stroke-width="4"/><path d="M0 91v17" stroke="#09665d" stroke-width="2"/><text y="139" font-weight="600">国务院讨论草案</text><text y="176" fill="#334c64">征求各方意见</text></g>
+<g transform="translate(828 0)"><text y="50" font-size="30" fill="#285680" font-weight="600">2021年3月</text><circle cy="80" r="10" fill="white" stroke="#285680" stroke-width="4"/><path d="M0 91v17" stroke="#285680" stroke-width="2"/><text y="139" font-weight="600">全国人大</text><text y="176" fill="#334c64">审查批准纲要</text></g>
+<path stroke="#a1bac7" d="M35 201H925"/><text x="480" y="239" fill="#334c64">各节点按先后排列。建议、纲要草案与正式纲要是不同的文本。</text></g>
+</g>
+</svg>

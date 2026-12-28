@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="title desc">
+<title id="title">植物体内硝态氮的还原和同化</title>
+<desc id="desc">硝酸根中的氮在硝酸还原酶参与下得到两个电子，再经亚硝酸还原酶参与的反应得到六个电子，形成铵。铵可进一步被同化为氨基酸中的有机氮。</desc>
+<defs>
+  <marker id="a" markerWidth="9" markerHeight="9" viewBox="0 0 10 10" refX="8.8" refY="5" orient="auto"><path d="M0 0L10 5L0 10L2.7 5Z" fill="#236570"/></marker>
+  <marker id="b" markerWidth="9" markerHeight="9" viewBox="0 0 10 10" refX="8.8" refY="5" orient="auto"><path d="M0 0L10 5L0 10L2.7 5Z" fill="#4c774d"/></marker>
+</defs>
+<g text-anchor="middle" font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" fill="#142f46">
+  <g font-size="25" font-weight="600">
+    <text x="86" y="98">硝酸根</text>
+    <text x="406" y="98">亚硝酸根</text>
+    <text x="726" y="98">铵</text>
+  </g>
+  <g fill="#e6f2f3" stroke="#45949a" stroke-width="2">
+    <circle cx="86" cy="182" r="59"/><circle cx="406" cy="182" r="59"/><circle cx="726" cy="182" r="59"/>
+  </g>
+  <g font-size="36" fill="#144e5b">
+    <text x="86" y="193">NO<tspan dy="8" font-size="23">3</tspan><tspan dx="-11" dy="-26" font-size="21">−</tspan></text>
+    <text x="406" y="193">NO<tspan dy="8" font-size="23">2</tspan><tspan dx="-11" dy="-26" font-size="21">−</tspan></text>
+    <text x="726" y="193">NH<tspan dy="8" font-size="23">4</tspan><tspan dx="-11" dy="-26" font-size="21">+</tspan></text>
+  </g>
+  <g fill="none" stroke="#236570" stroke-width="2.9" marker-end="url(#a)">
+    <path d="M152 182H337"/><path d="M472 182H657"/>
+  </g>
+  <path d="M793 182H898V266" fill="none" stroke="#4c774d" stroke-width="2.9" marker-end="url(#b)"/>
+  <g font-size="22.5">
+    <text x="246" y="150">硝酸还原酶</text>
+    <text x="566" y="150">亚硝酸还原酶</text>
+    <text x="246" y="223" fill="#8a5220">得到 2 个电子</text>
+    <text x="566" y="223" fill="#8a5220">得到 6 个电子</text>
+    <text x="847" y="149" fill="#406941">同化</text>
+    <text x="898" y="302" fill="#365f3a" font-weight="600">氨基酸</text>
+    <text x="86" y="300" fill="#8a5220">氮为 +5 价</text>
+    <text x="406" y="300" fill="#8a5220">氮为 +3 价</text>
+    <text x="726" y="300" fill="#8a5220">氮为 −3 价</text>
+  </g>
+  <g fill="none" stroke="#78989f" stroke-width="1.6">
+    <path d="M20 65V52H356V65M460 65V52H790V65"/>
+    <path d="M86 251V270M406 251V270M726 251V270"/>
+  </g>
+  <g font-size="22.5" fill="#31566a">
+    <text x="188" y="36">细胞质基质中的还原</text>
+    <text x="625" y="36">质体中的还原</text>
+    <text x="406" y="359">从硝态氮到铵态氮，每个氮原子共得到 8 个电子</text>
+  </g>
+</g>
+</svg>

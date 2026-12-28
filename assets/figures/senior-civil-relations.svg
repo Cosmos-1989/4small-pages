@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 280" width="866" height="280" role="img" aria-labelledby="title desc">
+<title id="title">图书买卖中的相互给付</title>
+<desc id="desc">书店向右交付图书并转移所有权，读者向左支付价款。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="866" height="280" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<rect x="24" y="65" width="147" height="143" rx="12" fill="#205470"/><rect x="695" y="65" width="147" height="143" rx="12" fill="#0d6b63"/>
+<g fill="white" font-weight="600"><text x="98" y="123">书店</text><text x="98" y="162">出卖人</text><text x="768" y="123">读者</text><text x="768" y="162">买受人</text></g>
+<path d="M184 94H680" marker-end="url(#flow)" stroke="#086e71" stroke-width="3"/><text x="433" y="70">交付图书并转移所有权</text>
+<path d="M682 179H185" marker-end="url(#dim)" stroke="#214762" stroke-width="3"/><text x="433" y="162">支付约定的价款</text>
+<path stroke="#acbac7" d="M31 226H835"/><text x="433" y="262" fill="#364f6b">每一项给付，都有一方可以请求，另一方应当履行。</text>
+</g>
+</g>
+</svg>

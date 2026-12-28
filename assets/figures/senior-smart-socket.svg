@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 957 428" width="957" height="428" role="img" aria-labelledby="title desc">
+<title id="title">同一件产品上不同的知识产权</title>
+<desc id="desc">一只带定时功能的插座上，技术方案、产品外形、说明图、来源标志涉及不同的知识产权。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="957" height="428" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g stroke="#285368" stroke-width="2.6" stroke-linejoin="round">
+<path d="M343 68Q343 36 375 36H541Q559 36 573 51L595 72Q613 87 613 117V328Q613 368 576 368H411Q389 368 375 349L354 327Q343 316 343 299Z" fill="#c0d3dc"/>
+<rect x="343" y="36" width="235" height="296" rx="36" fill="#f4f7fa"/>
+<rect x="365" y="59" width="191" height="47" rx="12" fill="#d7edea" stroke="#9ebfc1"/>
+<circle cx="459" cy="200" r="72" fill="#fff" stroke="#89a4ad"/>
+<g stroke="#18394e" stroke-width="13" stroke-linecap="round"><path d="M459 154v26M407 212l19 25M511 212l-19 25"/></g>
+<path d="M419 91l10 -19 10 19 10 -19 10 19" stroke="#0c695f" stroke-width="4.6" fill="none"/>
+<text x="494" y="91" font-size="20" fill="#1b5a62" stroke="none">时晷</text>
+<rect x="419" y="286" width="82" height="25" rx="13" fill="#ccece7" stroke="#5e8c93"/><circle cx="482" cy="298" r="9" fill="#126e64" stroke="none"/>
+<path d="M815 283H723V157H815L841 183V283H815M815 157V183H841" fill="#fbf6ea"/>
+<path d="M742 249H817M742 265H804" stroke-width="2"/><path d="M746 205h31v28h-31ZM790 205h24v28h-24Z" fill="#b5d8d6"/>
+<g fill="none" stroke="#62848c" stroke-width="2"><path d="M74 122H276L370 83H409M74 270H282L381 297H407M860 103H660L584 58M783 308V284"/></g>
+<g fill="#116968" stroke="none"><circle cx="409" cy="83" r="5"/><circle cx="407" cy="297" r="5"/><circle cx="584" cy="58" r="5"/><circle cx="783" cy="284" r="5"/></g></g>
+<g text-anchor="middle"><g font-weight="600" fill="#125867"><text x="174" y="70">商标</text><text x="174" y="220">技术方案</text><text x="780" y="52">外观设计</text><text x="783" y="337">说明书中的插图</text></g><text x="174" y="106">指示产品来源的标志</text><text x="174" y="254">定时控制功能怎样实现</text><text x="780" y="87">产品形状与图案</text><text x="783" y="372">具体图形表达</text>
+<text x="469" y="409" fill="#43606e">图中产品和标志为举例。各项权利是否成立，应分别判断。</text></g>
+</g>
+</svg>

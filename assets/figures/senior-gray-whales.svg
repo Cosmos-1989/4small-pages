@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 476" role="img" aria-labelledby="t d"><title id="t">北太平洋东部灰鲸的南迁季种群估计</title><desc id="d">2006至2025年间有12个南迁季的记录。2015年开始的南迁季估计有27270头，2024年和2025年开始的两季分别为12890头和17750头。空位表示没有同法估计。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="28" y="38" fill="#20354a" font-size="24" font-weight="600" text-anchor="start">灰鲸数量（头）</text>
+<ellipse cx="523" cy="30" rx="6" ry="6" fill="#147463" stroke="none" stroke-width="1"/>
+<text x="540" y="38" fill="#20354a" font-size="22" font-weight="400" text-anchor="start">种群数量估计值</text>
+<path d="M744 16H760M752 16V44M744 44H760" stroke="#527087" stroke-width="2" fill="none"/>
+<text x="772" y="38" fill="#20354a" font-size="22" font-weight="400" text-anchor="start">95% 后验可信区间</text>
+<path d="M88 376L986 376" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="76" y="383" fill="#527087" font-size="20" font-weight="400" text-anchor="end">0</text>
+<path d="M88 326L986 326" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="76" y="333" fill="#527087" font-size="20" font-weight="400" text-anchor="end">5000</text>
+<path d="M88 276L986 276" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="76" y="283" fill="#527087" font-size="20" font-weight="400" text-anchor="end">10000</text>
+<path d="M88 226L986 226" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="76" y="233" fill="#527087" font-size="20" font-weight="400" text-anchor="end">15000</text>
+<path d="M88 176L986 176" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="76" y="183" fill="#527087" font-size="20" font-weight="400" text-anchor="end">20000</text>
+<path d="M88 126L986 126" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="76" y="133" fill="#527087" font-size="20" font-weight="400" text-anchor="end">25000</text>
+<path d="M88 76L986 76" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="76" y="83" fill="#527087" font-size="20" font-weight="400" text-anchor="end">30000</text>
+<path d="M88 76L88 376" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M106 376L106 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<text x="106" y="407" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">2006</text>
+<path d="M151 376L151 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M196 376L196 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<text x="196" y="407" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">2008</text>
+<path d="M241 376L241 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M286 376L286 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<text x="286" y="407" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">2010</text>
+<path d="M331 376L331 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M376 376L376 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<text x="376" y="407" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">2012</text>
+<path d="M421 376L421 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M466 376L466 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<text x="466" y="407" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">2014</text>
+<path d="M511 376L511 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M556 376L556 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<text x="556" y="407" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">2016</text>
+<path d="M601 376L601 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M646 376L646 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<text x="646" y="407" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">2018</text>
+<path d="M691 376L691 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M736 376L736 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<text x="736" y="407" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">2020</text>
+<path d="M781 376L781 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M826 376L826 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<text x="826" y="407" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">2022</text>
+<path d="M871 376L871 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M916 376L916 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<text x="916" y="407" fill="#20354a" font-size="21" font-weight="400" text-anchor="middle">2024</text>
+<path d="M961 376L961 382" stroke="#527087" stroke-width="1.2" fill="none"/>
+<path d="M106 133.398L106 188.702" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M98 188.702L114 188.702" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M98 133.398L114 133.398" stroke="#527087" stroke-width="2.4" fill="none"/>
+<ellipse cx="106" cy="168.9" rx="7.2" ry="7.2" fill="#147463" stroke="white" stroke-width="1.5"/>
+<path d="M151 156.285L151 209.8" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M143 209.8L159 209.8" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M143 156.285L159 156.285" stroke="#527087" stroke-width="2.4" fill="none"/>
+<ellipse cx="151" cy="190.8" rx="7.2" ry="7.2" fill="#147463" stroke="white" stroke-width="1.5"/>
+<path d="M241 154.798L241 190.2" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M233 190.2L249 190.2" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M233 154.798L249 154.798" stroke="#527087" stroke-width="2.4" fill="none"/>
+<ellipse cx="241" cy="173.3" rx="7.2" ry="7.2" fill="#147463" stroke="white" stroke-width="1.5"/>
+<path d="M286 142.698L286 179.9" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M278 179.9L294 179.9" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M278 142.698L294 142.698" stroke="#527087" stroke-width="2.4" fill="none"/>
+<ellipse cx="286" cy="162.4" rx="7.2" ry="7.2" fill="#147463" stroke="white" stroke-width="1.5"/>
+<path d="M466 105.1L466 160.6" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M458 160.6L474 160.6" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M458 105.1L474 105.1" stroke="#527087" stroke-width="2.4" fill="none"/>
+<ellipse cx="466" cy="137.4" rx="7.2" ry="7.2" fill="#147463" stroke="white" stroke-width="1.5"/>
+<path d="M511 78.398L511 127.102" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M503 127.102L519 127.102" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M503 78.398L519 78.398" stroke="#527087" stroke-width="2.4" fill="none"/>
+<ellipse cx="511" cy="103.3" rx="7.2" ry="7.2" fill="#147463" stroke="white" stroke-width="1.5"/>
+<path d="M691 156.6L691 192.502" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M683 192.502L699 192.502" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M683 156.6L699 156.6" stroke="#527087" stroke-width="2.4" fill="none"/>
+<ellipse cx="691" cy="175" rx="7.2" ry="7.2" fill="#147463" stroke="white" stroke-width="1.5"/>
+<path d="M781 184.2L781 217.5" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M773 217.5L789 217.5" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M773 184.2L789 184.2" stroke="#527087" stroke-width="2.4" fill="none"/>
+<ellipse cx="781" cy="201.65" rx="7.2" ry="7.2" fill="#147463" stroke="white" stroke-width="1.5"/>
+<path d="M826 215.8L826 243" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M818 243L834 243" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M818 215.8L834 215.8" stroke="#527087" stroke-width="2.4" fill="none"/>
+<ellipse cx="826" cy="230.1" rx="7.2" ry="7.2" fill="#147463" stroke="white" stroke-width="1.5"/>
+<path d="M871 160.9L871 198.3" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M863 198.3L879 198.3" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M863 160.9L879 160.9" stroke="#527087" stroke-width="2.4" fill="none"/>
+<ellipse cx="871" cy="180" rx="7.2" ry="7.2" fill="#147463" stroke="white" stroke-width="1.5"/>
+<path d="M916 234.098L916 259.1" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M908 259.1L924 259.1" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M908 234.098L924 234.098" stroke="#527087" stroke-width="2.4" fill="none"/>
+<ellipse cx="916" cy="247.1" rx="7.2" ry="7.2" fill="#147463" stroke="white" stroke-width="1.5"/>
+<path d="M961 170.7L961 216.7" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M953 216.7L969 216.7" stroke="#527087" stroke-width="2.4" fill="none"/>
+<path d="M953 170.7L969 170.7" stroke="#527087" stroke-width="2.4" fill="none"/>
+<ellipse cx="961" cy="198.5" rx="7.2" ry="7.2" fill="#147463" stroke="white" stroke-width="1.5"/>
+<text x="530" y="453" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">南迁季起始年份（例如 2024 表示 2024 至 2025 年南迁季）</text>
+</g>
+</svg>

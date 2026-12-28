@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 937 379" width="937" height="379" role="img" aria-labelledby="title desc">
+<title id="title">引用和教科书法定许可的区别</title>
+<desc id="desc">对照为评论引用作品和教科书法定许可的目的、对象、报酬与限制。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="937" height="379" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="897" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="102" y="49.7" fill="#ffffff" font-weight="600">条件</text>
+<text x="355" y="49.7" fill="#ffffff" font-weight="600">为说明问题适当引用</text>
+<text x="721.5" y="49.7" fill="#ffffff" font-weight="600">教科书法定许可</text>
+<path fill="#e8f3f3" d="M20 68h897v84H20Z"/><text x="102" y="118.2" fill="#17645e" font-weight="600">目的</text>
+<text x="355" y="101.7" fill="#193952">介绍、评论作品</text>
+<text x="355" y="134.7" fill="#193952">或说明某一问题</text>
+<text x="721.5" y="101.7" fill="#193952">为实施义务教育和</text>
+<text x="721.5" y="134.7" fill="#193952">国家教育规划编写出版</text>
+<path fill="#f4f7fa" d="M20 152h897v84H20Z"/><text x="102" y="202.2" fill="#17645e" font-weight="600">所用材料</text>
+<text x="355" y="185.7" fill="#193952">他人已发表作品</text>
+<text x="355" y="218.7" fill="#193952">限于适当范围</text>
+<text x="721.5" y="185.7" fill="#193952">已发表作品片段或</text>
+<text x="721.5" y="218.7" fill="#193952">法定种类的短小、单幅作品</text>
+<path fill="#e8f3f3" d="M20 236h897v84H20Z"/><text x="102" y="286.2" fill="#17645e" font-weight="600">许可和报酬</text>
+<text x="355" y="269.7" fill="#193952">符合条件时</text>
+<text x="355" y="302.7" fill="#193952">无需许可和支付报酬</text>
+<text x="721.5" y="269.7" fill="#193952">符合条件时无需许可</text>
+<text x="721.5" y="302.7" fill="#193952">须依规定付酬</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M184 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M526 68V320"/><path stroke="#60838d" stroke-width="1.6" d="M20 320H917"/><text x="468.5" y="356" fill="#40566e">两者都须标明作者和作品名称，尊重权利人依法享有的相关权利。</text></g>
+</g>
+</svg>

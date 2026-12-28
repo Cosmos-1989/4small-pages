@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 954 425" width="954" height="425" role="img" aria-labelledby="title desc">
+<title id="title">跨国公司海外分支机构的三项比率</title>
+<desc id="desc">1985至2010年按教材六次观测值列出，三个指标的分母和含义不同。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="954" height="425" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="914" height="52" fill="#204c62"/><g text-anchor="middle" font-size="23">
+<text x="72" y="48.8" fill="#ffffff" font-weight="600">年份</text>
+<text x="257.5" y="48.8" fill="#ffffff" font-weight="600">总产值与全球GDP之比</text>
+<text x="524.5" y="48.8" fill="#ffffff" font-weight="600">销售额与全球GDP之比</text>
+<text x="796" y="48.8" fill="#ffffff" font-weight="600">出口额占全球出口比重</text>
+<path fill="#e8f3f3" d="M20 67h914v50H20Z"/><text x="72" y="99.8" fill="#17645e" font-weight="600">1985</text>
+<text x="257.5" y="99.8" fill="#193952">4.77</text>
+<text x="524.5" y="99.8" fill="#193952">20.02</text>
+<text x="796" y="99.8" fill="#193952">30.30</text>
+<path fill="#f4f7fa" d="M20 117h914v50H20Z"/><text x="72" y="149.8" fill="#17645e" font-weight="600">1990</text>
+<text x="257.5" y="149.8" fill="#193952">6.27</text>
+<text x="524.5" y="149.8" fill="#193952">23.56</text>
+<text x="796" y="149.8" fill="#193952">26.41</text>
+<path fill="#e8f3f3" d="M20 167h914v50H20Z"/><text x="72" y="199.8" fill="#17645e" font-weight="600">1995</text>
+<text x="257.5" y="199.8" fill="#193952">5.99</text>
+<text x="524.5" y="199.8" fill="#193952">27.63</text>
+<text x="796" y="199.8" fill="#193952">14.86</text>
+<path fill="#f4f7fa" d="M20 217h914v50H20Z"/><text x="72" y="249.8" fill="#17645e" font-weight="600">2000</text>
+<text x="257.5" y="249.8" fill="#193952">9.63</text>
+<text x="524.5" y="249.8" fill="#193952">47.70</text>
+<text x="796" y="249.8" fill="#193952">44.67</text>
+<path fill="#e8f3f3" d="M20 267h914v50H20Z"/><text x="72" y="299.8" fill="#17645e" font-weight="600">2005</text>
+<text x="257.5" y="299.8" fill="#193952">9.03</text>
+<text x="524.5" y="299.8" fill="#193952">46.18</text>
+<text x="796" y="299.8" fill="#193952">32.31</text>
+<path fill="#f4f7fa" d="M20 317h914v50H20Z"/><text x="72" y="349.8" fill="#17645e" font-weight="600">2010</text>
+<text x="257.5" y="349.8" fill="#193952">10.24</text>
+<text x="524.5" y="349.8" fill="#193952">39.98</text>
+<text x="796" y="349.8" fill="#193952">33.04</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M124 67V367"/><path stroke="#b5cbd0" stroke-width="1.2" d="M391 67V367"/><path stroke="#b5cbd0" stroke-width="1.2" d="M658 67V367"/><path stroke="#60838d" stroke-width="1.6" d="M20 367H934"/><text x="477" y="402" fill="#40566e">数值单位为百分比，同一行的三项不能相加。</text></g>
+</g>
+</svg>

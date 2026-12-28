@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 925 280" width="925" height="280" role="img" aria-labelledby="title desc">
+<title id="title">证言的来源与限度</title>
+<desc id="desc">目击者看到转账画面、听见一方承诺与推断已经还清，证明价值不同。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="925" height="280" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="885" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="180.5" y="49.7" fill="#ffffff" font-weight="600">证人陈述举例</text>
+<text x="429" y="49.7" fill="#ffffff" font-weight="600">来源</text>
+<text x="711" y="49.7" fill="#ffffff" font-weight="600">可以继续询问</text>
+<path fill="#e8f3f3" d="M20 68h885v51H20Z"/><text x="180.5" y="101.7" fill="#17645e" font-weight="600">我看见了付款页面</text>
+<text x="429" y="101.7" fill="#193952">亲眼所见</text>
+<text x="711" y="101.7" fill="#193952">画面显示提交还是到账？</text>
+<path fill="#f4f7fa" d="M20 119h885v51H20Z"/><text x="180.5" y="152.7" fill="#17645e" font-weight="600">我听见他说钱付清了</text>
+<text x="429" y="152.7" fill="#193952">亲耳所闻</text>
+<text x="711" y="152.7" fill="#193952">说话人是谁，指哪一笔？</text>
+<path fill="#e8f3f3" d="M20 170h885v51H20Z"/><text x="180.5" y="203.7" fill="#17645e" font-weight="600">所以他一定不欠钱了</text>
+<text x="429" y="203.7" fill="#193952">证人推断</text>
+<text x="711" y="203.7" fill="#193952">有无亲见对账或收款？</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M341 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M517 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H905"/><text x="462.5" y="257" fill="#40566e">前两项也须接受质证。听到某人说话，与所说内容属实是两回事。</text></g>
+</g>
+</svg>

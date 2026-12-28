@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 448" width="910" height="448" role="img" aria-labelledby="title desc">
+<title id="title">两种采购方案的预计年成本</title>
+<desc id="desc">相较单一供应商，备用供应商每年多花五万元认证等费用。若每次断供减少五十万元损失，年发生概率超过百分之十时选择后者的期望成本较低。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="910" height="448" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g fill="none" stroke="#c5d5df" stroke-dasharray="5 4"><path d="M117 350H823"/><path d="M117 258H823"/><path d="M117 166H823"/><path d="M117 74H823"/></g>
+<g fill="none" stroke="#355571" stroke-width="2"><path d="M117 59V350H823"/><path d="M117 350v8"/><path d="M293.5 350v8"/><path d="M470 350v8"/><path d="M646.5 350v8"/><path d="M823 350v8"/></g>
+<g text-anchor="end"><text x="99" y="358">0</text><text x="99" y="266">5</text><text x="99" y="174">10</text><text x="99" y="82">15</text></g>
+<g text-anchor="middle"><text x="117" y="389">0%</text><text x="293.5" y="389">5%</text><text x="470" y="389">10%</text><text x="646.5" y="389">15%</text><text x="823" y="389">20%</text><text x="470" y="432">一年内发生一次断供的概率</text></g>
+<text x="28" y="35">预计年度附加成本（万元）</text>
+<path d="M117 350L823 129.2" stroke="#0a7268" stroke-width="4" fill="none"/>
+<path d="M117 258L823 221.2" stroke="#b35d32" stroke-width="4" stroke-dasharray="11 6" fill="none"/>
+<text x="570" y="115" fill="#07675f">单一供应商</text><path d="M690 122V168" stroke="#0a7268"/>
+<text x="620" y="292" fill="#903f1c">增加备用供应商</text><path d="M717 263V227" stroke="#b35d32"/>
+<path d="M470 349V239.6" stroke="#485d73" stroke-width="1.5" stroke-dasharray="5 4"/><circle cx="470" cy="239.6" r="7" fill="#283d53" stroke="white" stroke-width="2"/>
+<text x="212" y="141">两方案均为 6 万元</text><path d="M376 151L462 231" stroke="#435973" stroke-width="1.5"/>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 986 315" width="986" height="315" role="img" aria-labelledby="title desc">
+<title id="title">黑猩猩传递工具前后的行为频次变化</title>
+<desc id="desc">以传递后与传递前各三十秒内的次数之差作图，传出方的两项平均次数下降，接收方上升。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="986" height="315" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="238" y="29" fill="#405669">平均次数差（后 30 秒减前 30 秒）</text>
+<path d="M238 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="238" y="299" text-anchor="middle">-4</text>
+<path d="M318 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="318" y="299" text-anchor="middle">-3</text>
+<path d="M398 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="398" y="299" text-anchor="middle">-2</text>
+<path d="M478 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="478" y="299" text-anchor="middle">-1</text>
+<path d="M558 47V269" stroke="#345564" stroke-width="1.8"/>
+<text x="558" y="299" text-anchor="middle">0</text>
+<path d="M638 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="638" y="299" text-anchor="middle">1</text>
+<path d="M718 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="718" y="299" text-anchor="middle">2</text>
+<path d="M798 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="798" y="299" text-anchor="middle">3</text>
+<path d="M878 47V269" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="878" y="299" text-anchor="middle">4</text>
+<path fill="none" stroke="#455566" stroke-width="1.6" d="M238 269H878"/>
+<text x="218" text-anchor="end" y="80">插入探杆　传出方</text>
+<rect x="414.00" y="56" height="30" width="144.00" fill="#406891"/>
+<text x="404.00" y="80" text-anchor="end" fill="#406891">-1.8</text>
+<text x="218" text-anchor="end" y="134">插入探杆　接收方</text>
+<rect x="558.00" y="110" height="30" width="224.00" fill="#257976"/>
+<text x="792.00" y="134" text-anchor="start" fill="#257976">2.8</text>
+<text x="218" text-anchor="end" y="188">取食　　　传出方</text>
+<rect x="342.00" y="164" height="30" width="216.00" fill="#406891"/>
+<text x="332.00" y="188" text-anchor="end" fill="#406891">-2.7</text>
+<text x="218" text-anchor="end" y="242">取食　　　接收方</text>
+<rect x="558.00" y="218" height="30" width="224.00" fill="#257976"/>
+<text x="792.00" y="242" text-anchor="start" fill="#257976">2.8</text>
+</g>
+</svg>

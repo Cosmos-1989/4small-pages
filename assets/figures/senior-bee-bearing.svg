@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 948 420" width="948" height="420" role="img" aria-labelledby="title desc">
+<title id="title">采集蜂的飞行方位与巢脾上的摆尾方向</title>
+<desc id="desc">飞向蜜源的方向在太阳方位右侧四十五度时，竖直巢脾上的摆尾直段朝右上方，与竖直向上方向也成四十五度。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="948" height="420" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<defs>
+<pattern id="wax" patternUnits="userSpaceOnUse" width="45" height="25.98"><path d="M0 12.99L7.5 0H22.5L30 12.99L22.5 25.98H7.5L0 12.99M30 12.99H45" fill="none" stroke="#dfcaa0" stroke-width="1"/></pattern>
+</defs>
+<g text-anchor="middle" font-weight="bold"><text x="227" y="36">野外方位（俯视）</text><text x="708" y="36">竖直巢脾（正视）</text></g>
+<path d="M466 18V390" stroke="#b2c7ce" stroke-width="1.7"/>
+<path d="M21 347Q95 253 146 313T289 324T446 305V362H21Z" fill="#eff6f1"/>
+<rect x="493" y="58" width="427" height="302" rx="8" fill="#fffdf7"/>
+<rect x="493" y="58" width="427" height="302" rx="8" fill="url(#wax)" opacity=".55"/>
+<g stroke="#c67c13" stroke-width="3" fill="none" transform="translate(131 92)">
+<circle r="16" fill="#ffcf6d"/><path d="M0 -30V-21M0 21V30M-30 0H-21M21 0H30M-21 -21L-15 -15M-21 21L-15 15M15 -15L21 -21M15 15L21 21"/></g>
+<g text-anchor="middle"><text x="224" y="99">太阳方位</text><text x="113" y="351">蜂巢</text><text x="357" y="99">蜜源</text><text x="602" y="86">竖直向上</text></g>
+<g transform="translate(325 117)"><ellipse transform="rotate(0)" cx="0" cy="-12" rx="7" ry="11" fill="#975562"/><ellipse transform="rotate(72)" cx="0" cy="-12" rx="7" ry="11" fill="#975562"/><ellipse transform="rotate(144)" cx="0" cy="-12" rx="7" ry="11" fill="#975562"/><ellipse transform="rotate(216)" cx="0" cy="-12" rx="7" ry="11" fill="#975562"/><ellipse transform="rotate(288)" cx="0" cy="-12" rx="7" ry="11" fill="#975562"/><circle r="6.5" fill="#f7c46c"/></g>
+<g fill="none" stroke="#214762" stroke-width="2.7" stroke-dasharray="7 5" marker-end="url(#dim)">
+<path d="M131 311V126"/><path d="M602 311V99"/></g>
+<g fill="#dcf2ed" stroke="#086e71" stroke-width="2.6"><path d="M131 311v-71a71 71 0 0 1 50.204 20.796Z"/><path d="M602 311v-71a71 71 0 0 1 50.204 20.796Z"/></g>
+<g fill="#086664" text-anchor="middle" font-weight="600"><text x="170" y="227">45°</text><text x="641" y="227">45°</text></g>
+<g transform="translate(602 311) rotate(45)"><path d="M0 -252C-112 -269 -110 -12 0 0M0 -252C110 -269 112 -12 0 0" fill="none" stroke="#996039" stroke-width="3.5" stroke-dasharray="7 4"/><path d="M-10 -8Q-2 -19 -11 -30T-10 -52T-10 -74T-10 -96T-10 -118T-10 -140T-10 -162T-10 -184T-10 -206T-10 -228" fill="none" stroke="#086e71" stroke-width="2.8"/></g>
+<g stroke="#086e71" stroke-width="4.5" fill="none" marker-end="url(#flow)"><path d="M131 311L305 137"/><path d="M602 311L781 132"/></g>
+<g fill="#214762"><circle cx="131" cy="311" r="6"/><circle cx="602" cy="311" r="6"/></g>
+<text x="256" y="238">飞行方向</text><text x="803" y="260">摆尾段</text><path d="M793 251H757L694 224" stroke="#214762" stroke-width="1.8" fill="none"/>
+<g text-anchor="middle"><text x="232" y="397">以太阳方位为参照</text><text x="706" y="397">以竖直向上为参照</text></g>
+</g>
+</svg>

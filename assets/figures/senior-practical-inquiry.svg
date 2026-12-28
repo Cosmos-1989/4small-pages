@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 938 331" width="938" height="331" role="img" aria-labelledby="title desc">
+<title id="title">调查乡村饮水条件的四个问题</title>
+<desc id="desc">按旧印象、实际取水状况、条件变化和改进效果分析饮水服务。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="938" height="331" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="898" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="115" y="49.7" fill="#ffffff" font-weight="600">思想方法</text>
+<text x="402.5" y="49.7" fill="#ffffff" font-weight="600">待查的问题</text>
+<text x="756.5" y="49.7" fill="#ffffff" font-weight="600">可以核实的材料</text>
+<path fill="#e8f3f3" d="M20 68h898v51H20Z"/><text x="115" y="101.7" fill="#17645e" font-weight="600">解放思想</text>
+<text x="402.5" y="101.7" fill="#193952">有管道就一定用得上水吗</text>
+<text x="756.5" y="101.7" fill="#193952">入户走访、停水记录</text>
+<path fill="#f4f7fa" d="M20 119h898v51H20Z"/><text x="115" y="152.7" fill="#17645e" font-weight="600">实事求是</text>
+<text x="402.5" y="152.7" fill="#193952">供水不足发生在哪里</text>
+<text x="756.5" y="152.7" fill="#193952">不同时段的末端水压</text>
+<path fill="#e8f3f3" d="M20 170h898v51H20Z"/><text x="115" y="203.7" fill="#17645e" font-weight="600">与时俱进</text>
+<text x="402.5" y="203.7" fill="#193952">用水高峰是否已经改变</text>
+<text x="756.5" y="203.7" fill="#193952">历年各月供水量和户数</text>
+<path fill="#f4f7fa" d="M20 221h898v51H20Z"/><text x="115" y="254.7" fill="#17645e" font-weight="600">求真务实</text>
+<text x="402.5" y="254.7" fill="#193952">改造后还会断水吗</text>
+<text x="756.5" y="254.7" fill="#193952">复测水压、回访住户</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M210 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M595 68V272"/><path stroke="#60838d" stroke-width="1.6" d="M20 272H918"/><text x="469" y="308" fill="#40566e">各行展示分析角度，同一项调查可以同时回答几个问题。</text></g>
+</g>
+</svg>

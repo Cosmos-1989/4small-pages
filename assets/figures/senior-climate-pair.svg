@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 944 598" role="img" aria-labelledby="t d"><title id="t">全球地表温度距平与二氧化碳浓度</title><desc id="d">1979至2025年。全球年均地表温度相对1951至1980年平均值有波动，总体上升。海洋上空近地面空气中二氧化碳干空气摩尔分数的全球年均值逐年升高。</desc><defs><marker id="a20354a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#20354a"/></marker><marker id="a527087" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#527087"/></marker><marker id="a186599" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#186599"/></marker><marker id="a147463" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#147463"/></marker><marker id="aa9611e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a9611e"/></marker><marker id="aa43f3e" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#a43f3e"/></marker><marker id="a735188" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#735188"/></marker><marker id="adce6ec" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9L2 4.5Z" fill="#dce6ec"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><g font-family="'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="27" y="36" fill="#20354a" font-size="24" font-weight="600" text-anchor="start">全球地表温度距平（℃）</text>
+<text x="913" y="36" fill="#527087" font-size="22" font-weight="400" text-anchor="end">相对 1951—1980 年平均值</text>
+<path d="M73 252L914 252" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="60" y="260" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">0.0</text>
+<path d="M73 214.8L914 214.8" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="222.8" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">0.3</text>
+<path d="M73 177.6L914 177.6" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="185.6" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">0.6</text>
+<path d="M73 140.4L914 140.4" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="148.4" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">0.9</text>
+<path d="M73 103.2L914 103.2" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="111.2" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">1.2</text>
+<path d="M73 66L914 66" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="74" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">1.5</text>
+<path d="M80 252L80 66" stroke="#527087" stroke-width="1.6" fill="none"/>
+<path d="M80 252L80 259" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M188 66L188 252" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M188 252L188 259" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M278 66L278 252" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M278 252L278 259" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M368 66L368 252" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M368 252L368 259" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M458 66L458 252" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M458 252L458 259" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M548 66L548 252" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M548 252L548 259" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M638 66L638 252" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M638 252L638 259" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M728 66L728 252" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M728 252L728 259" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M818 66L818 252" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M818 252L818 259" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M908 66L908 252" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M908 252L908 259" stroke="#527087" stroke-width="1.5" fill="none"/>
+<path d="M80 232.16L98 219.76L116 212.32L134 234.64L152 213.56L170 232.16L188 237.12L206 229.68L224 212.32L242 203.64L260 218.52L278 196.20L296 201.16L314 224.72L332 223.48L350 213.56L368 196.20L386 211.08L404 193.72L422 176.36L440 204.88L458 203.64L476 185.04L494 173.88L512 175.12L530 185.04L548 167.68L566 172.64L584 168.92L602 183.80L620 170.16L638 161.48L656 176.36L674 171.40L692 167.68L710 159.00L728 140.40L746 126.76L764 137.92L782 146.60L800 130.48L818 126.76L836 146.60L854 141.64L872 106.92L890 93.28L908 104.44" stroke="#a9611e" stroke-width="3" fill="none"/>
+<ellipse cx="80" cy="232.16" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="98" cy="219.76" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="116" cy="212.32" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="134" cy="234.64" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="152" cy="213.56" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="170" cy="232.16" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="188" cy="237.12" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="206" cy="229.68" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="224" cy="212.32" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="242" cy="203.64" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="260" cy="218.52" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="278" cy="196.2" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="296" cy="201.16" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="314" cy="224.72" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="332" cy="223.48" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="350" cy="213.56" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="368" cy="196.2" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="386" cy="211.08" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="404" cy="193.72" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="422" cy="176.36" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="440" cy="204.88" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="458" cy="203.64" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="476" cy="185.04" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="494" cy="173.88" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="512" cy="175.12" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="530" cy="185.04" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="548" cy="167.68" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="566" cy="172.64" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="584" cy="168.92" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="602" cy="183.8" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="620" cy="170.16" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="638" cy="161.48" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="656" cy="176.36" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="674" cy="171.4" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="692" cy="167.68" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="710" cy="159" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="728" cy="140.4" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="746" cy="126.76" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="764" cy="137.92" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="782" cy="146.6" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="800" cy="130.48" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="818" cy="126.76" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="836" cy="146.6" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="854" cy="141.64" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="872" cy="106.92" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="890" cy="93.28" rx="3" ry="3" fill="#a9611e" stroke="none" stroke-width="1"/>
+<ellipse cx="908" cy="104.44" rx="5.4" ry="5.4" fill="#a9611e" stroke="none" stroke-width="1"/>
+<path d="M908 113.44V196H890" stroke="#a9611e" stroke-width="1.6" fill="none"/>
+<rect x="728" y="182" width="156" height="28" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="878" y="203" fill="#a9611e" font-size="22" font-weight="600" text-anchor="end">2025 年  1.19</text>
+<text x="27" y="302" fill="#20354a" font-size="24" font-weight="600" text-anchor="start">大气二氧化碳年均摩尔分数（百万分之一）</text>
+<text x="913" y="302" fill="#527087" font-size="22" font-weight="400" text-anchor="end">海洋上空近地面空气</text>
+<path d="M73 518L914 518" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="60" y="526" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">320</text>
+<path d="M73 487L914 487" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="495" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">340</text>
+<path d="M73 456L914 456" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="464" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">360</text>
+<path d="M73 425L914 425" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="433" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">380</text>
+<path d="M73 394L914 394" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="402" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">400</text>
+<path d="M73 363L914 363" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="371" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">420</text>
+<path d="M73 332L914 332" stroke="#dce6ec" stroke-width="1.5" fill="none"/>
+<text x="60" y="340" fill="#20354a" font-size="22" font-weight="400" text-anchor="end">440</text>
+<path d="M80 518L80 332" stroke="#527087" stroke-width="1.6" fill="none"/>
+<path d="M80 518L80 525" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="80" y="551" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">1979</text>
+<path d="M188 332L188 518" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M188 518L188 525" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="188" y="551" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">1985</text>
+<path d="M278 332L278 518" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M278 518L278 525" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="278" y="551" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">1990</text>
+<path d="M368 332L368 518" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M368 518L368 525" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="368" y="551" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">1995</text>
+<path d="M458 332L458 518" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M458 518L458 525" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="458" y="551" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2000</text>
+<path d="M548 332L548 518" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M548 518L548 525" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="548" y="551" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2005</text>
+<path d="M638 332L638 518" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M638 518L638 525" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="638" y="551" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2010</text>
+<path d="M728 332L728 518" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M728 518L728 525" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="728" y="551" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2015</text>
+<path d="M818 332L818 518" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M818 518L818 525" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="818" y="551" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2020</text>
+<path d="M908 332L908 518" stroke="#dce6ec" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M908 518L908 525" stroke="#527087" stroke-width="1.5" fill="none"/>
+<text x="908" y="551" fill="#20354a" font-size="22" font-weight="400" text-anchor="middle">2025</text>
+<path d="M80 491.87L98 488.69L116 486.83L134 485.68L152 483.08L170 480.69L188 478.41L206 476.20L224 473.55L242 469.70L260 467.18L278 465.21L296 463.13L314 462.06L332 460.91L350 458.59L368 455.72L386 453.01L404 451.29L422 447.17L440 443.93L458 442.11L476 439.62L494 436.50L512 432.53L530 429.74L548 426.58L566 423.22L584 420.51L602 417.22L620 414.93L638 411.44L656 408.54L674 405.39L692 401.13L710 398.12L728 394.54L746 389.24L764 385.91L782 382.20L800 378.38L818 374.72L836 371.22L854 367.53L872 364.01L890 358.68L908 354.27" stroke="#186599" stroke-width="3" fill="none"/>
+<ellipse cx="80" cy="491.867" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="98" cy="488.689" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="116" cy="486.829" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="134" cy="485.682" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="152" cy="483.079" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="170" cy="480.692" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="188" cy="478.413" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="206" cy="476.196" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="224" cy="473.546" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="242" cy="469.702" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="260" cy="467.175" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="278" cy="465.207" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="296" cy="463.13" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="314" cy="462.061" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="332" cy="460.913" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="350" cy="458.589" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="368" cy="455.721" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="386" cy="453.008" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="404" cy="451.288" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="422" cy="447.165" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="440" cy="443.925" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="458" cy="442.112" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="476" cy="439.617" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="494" cy="436.501" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="512" cy="432.533" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="530" cy="429.743" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="548" cy="426.581" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="566" cy="423.218" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="584" cy="420.505" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="602" cy="417.219" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="620" cy="414.925" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="638" cy="411.438" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="656" cy="408.539" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="674" cy="405.393" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="692" cy="401.13" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="710" cy="398.123" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="728" cy="394.543" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="746" cy="389.241" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="764" cy="385.909" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="782" cy="382.204" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="800" cy="378.376" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="818" cy="374.718" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="836" cy="371.215" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="854" cy="367.526" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="872" cy="364.007" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="890" cy="358.675" rx="3" ry="3" fill="#186599" stroke="none" stroke-width="1"/>
+<ellipse cx="908" cy="354.274" rx="5.4" ry="5.4" fill="#186599" stroke="none" stroke-width="1"/>
+<path d="M908 363.27V472H890" stroke="#186599" stroke-width="1.6" fill="none"/>
+<rect x="728" y="458" width="156" height="28" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="878" y="479" fill="#186599" font-size="22" font-weight="600" text-anchor="end">2025 年  425.63</text>
+<text x="491" y="584" fill="#20354a" font-size="23" font-weight="400" text-anchor="middle">年份</text>
+</g>
+</svg>

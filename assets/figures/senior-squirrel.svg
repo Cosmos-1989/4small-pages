@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 932 473" width="932" height="473" role="img" aria-labelledby="title desc">
+<title id="title">怎样算绕松鼠一周</title>
+<desc id="desc">在地面坐标下，观察者绕松鼠走了一圈。以始终转向观察者的松鼠为参照，观察者一直在前方。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="932" height="473" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><text x="228" y="42" font-weight="bold">以地面方位为准</text><text x="700" y="42" font-weight="bold">以松鼠的朝向为准</text><path d="M463 29V435" stroke="#abc0c2" stroke-width="2"/>
+<circle cx="228" cy="230" r="120" fill="#f0f6f8" stroke="#237172" stroke-width="2.5" stroke-dasharray="5 4"/>
+<g fill="none" stroke="#086e71" stroke-width="2.8"><path d="M248.8 111.8A120 120 0 0 1 346.2 209.2" transform="rotate(0 228 230)" marker-end="url(#flow)"/><path d="M248.8 111.8A120 120 0 0 1 346.2 209.2" transform="rotate(90 228 230)" marker-end="url(#flow)"/><path d="M248.8 111.8A120 120 0 0 1 346.2 209.2" transform="rotate(180 228 230)" marker-end="url(#flow)"/><path d="M248.8 111.8A120 120 0 0 1 346.2 209.2" transform="rotate(270 228 230)" marker-end="url(#flow)"/></g><g fill="#a95631"><circle cx="228" cy="110" r="9"/><circle cx="348" cy="230" r="9"/><circle cx="228" cy="350" r="9"/><circle cx="108" cy="230" r="9"/><circle cx="700" cy="110" r="9"/></g>
+<text x="228" y="89">北</text><text x="387" y="238">东</text><text x="228" y="392">南</text><text x="68" y="238">西</text>
+<g fill="#dae8dd" stroke="#517963" stroke-width="2.2"><circle cx="228" cy="230" r="47"/><circle cx="700" cy="230" r="47"/></g><text x="228" y="239">松鼠</text><text x="700" y="239">松鼠</text>
+<path d="M650 230H556 M749 230H840 M700 280V365" stroke="#87a7b3" stroke-width="1.6" stroke-dasharray="5 5"/>
+<path d="M700 183V128" fill="none" stroke="#086e71" stroke-width="2.5" marker-end="url(#flow)"/>
+<text x="700" y="88">人始终在前方</text><text x="546" y="216">左</text><text x="854" y="216">右</text><text x="700" y="396">后</text>
+<text x="228" y="445">观察者经过四个方位</text><text x="700" y="445">观察者未到松鼠背后</text></g>
+</g>
+</svg>

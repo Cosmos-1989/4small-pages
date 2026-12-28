@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 937 606" width="937" height="606" role="img" aria-labelledby="title desc">
+<title id="title">粮和肉的生产可能性边界与交换结果</title>
+<desc id="desc">乙的生产可能性边界在甲以外，甲生产粮食的相对机会成本较低。按一比一交换二百八十千克后，两国均可在各自生产可能性边界之外消费。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="937" height="606" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g fill="none" stroke="#c9dce2" stroke-width="1.4"><path d="M85 78V498"/><path d="M239 78V498"/><path d="M393 78V498"/><path d="M547 78V498"/><path d="M701 78V498"/><path d="M855 78V498"/><path d="M85 498H855"/><path d="M85 428H855"/><path d="M85 358H855"/><path d="M85 288H855"/><path d="M85 218H855"/><path d="M85 148H855"/><path d="M85 78H855"/></g><g text-anchor="middle"><text x="85" y="532">0</text><text x="239" y="532">200</text><text x="393" y="532">400</text><text x="547" y="532">600</text><text x="701" y="532">800</text><text x="855" y="532">1000</text><text text-anchor="end" x="71" y="436">200</text><text text-anchor="end" x="71" y="366">400</text><text text-anchor="end" x="71" y="296">600</text><text text-anchor="end" x="71" y="226">800</text><text text-anchor="end" x="71" y="156">1000</text><text text-anchor="end" x="71" y="86">1200</text><path fill="none" d="M85 60V498H880" stroke="#214762" stroke-width="2.5"/><text x="102" y="39">肉（千克）</text><text x="484" y="578">粮（千克）</text>
+<path d="M85 288L701 498" stroke="#096961" stroke-width="4"/>
+<path d="M85 78L855 498" stroke="#375c96" stroke-width="4" stroke-dasharray="13 6"/>
+<g font-size="25" font-weight="600" stroke="#fff" stroke-width="9" paint-order="stroke"><text x="651" y="126" fill="#375c96">乙国　每千克粮放弃 1.2 千克肉</text><text x="651" y="192" fill="#096961">甲国　每千克粮放弃 0.75 千克肉</text></g>
+<path d="M405 116H453" fill="none" stroke="#375c96" stroke-width="4" stroke-dasharray="13 6"/>
+<path d="M405 182H453" fill="none" stroke="#096961" stroke-width="4"/>
+<path d="M300.6 176l-8 13h16Z" fill="#fff" stroke="#375c96" stroke-width="2.4" transform="translate(0 -7)"/>
+<circle cx="485.40000000000003" cy="400" r="7" fill="white" stroke="#096961" stroke-width="2.8"/>
+<text x="292" y="117" fill="#25407c" stroke="#fff" stroke-width="7" paint-order="stroke">乙（280，920）</text>
+<text x="496" y="387" fill="#0c6356" stroke="#fff" stroke-width="7" paint-order="stroke">甲（520，280）</text>
+</g>
+</g>
+</svg>

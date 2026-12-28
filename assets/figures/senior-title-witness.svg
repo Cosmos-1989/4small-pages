@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 326" width="846" height="326" role="img" aria-labelledby="title desc">
+<title id="title">歌曲创作地与题名沿革</title>
+<desc id="desc">据房山区人民政府对创作地旧址的记载，1943年曹火星在堂上村创作歌曲，后来的题名多了一个新字。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="846" height="326" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<path d="M126 60V255" stroke="#72899a" stroke-width="2"/>
+<g fill="#1b7169" stroke="#fff" stroke-width="2"><circle cx="126" cy="67" r="9"/><circle cx="126" cy="183" r="9"/></g>
+<text x="28" y="75">1943年</text><text x="28" y="191">后来</text>
+<g font-size="29" font-weight="600">
+<text x="168" y="76">没有共产党就没有中国</text>
+<text x="168" y="192">没有共产党就没有<tspan fill="#a33e26" font-weight="800">新</tspan>中国</text>
+</g>
+<g font-size="23" fill="#405970">
+<text x="168" y="117">考察平西抗日根据地的文艺活动，须查当时的传唱材料。</text>
+<text x="168" y="233">辨认后来题名的使用场合，可查有日期的节目单和报刊。</text>
+</g>
+<path d="M25 263H821" stroke="#cadae2" stroke-width="1.5"/>
+<text x="423" y="305" text-anchor="middle" fill="#205952">题名的变化与作品创作的时间要分别考证。</text>
+</g>
+</svg>

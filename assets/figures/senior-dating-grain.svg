@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 821 335" width="821" height="335" role="img" aria-labelledby="title desc">
+<title id="title">同一张年表中的三种时间精度</title>
+<desc id="desc">距今约一万年是概数，公元前八世纪是百年尺度，公元前221年标记具体年份。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="821" height="335" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="781" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="132.5" y="49.7" fill="#ffffff" font-weight="600">年表的纪时方式</text>
+<text x="372.5" y="49.7" fill="#ffffff" font-weight="600">所记事件或过程</text>
+<text x="650.5" y="49.7" fill="#ffffff" font-weight="600">比较时应注意什么</text>
+<path fill="#e8f3f3" d="M20 68h781v84H20Z"/><text x="132.5" y="118.2" fill="#17645e" font-weight="600">距今约一万年</text>
+<text x="372.5" y="118.2" fill="#193952">早期农业的出现</text>
+<text x="650.5" y="101.7" fill="#193952">作物和地区不同，</text>
+<text x="650.5" y="134.7" fill="#193952">年代也有先后</text>
+<path fill="#f4f7fa" d="M20 152h781v84H20Z"/><text x="132.5" y="202.2" fill="#17645e" font-weight="600">公元前八世纪</text>
+<text x="372.5" y="202.2" fill="#193952">希腊城邦兴起</text>
+<text x="650.5" y="185.7" fill="#193952">不能由世纪直接推定</text>
+<text x="650.5" y="218.7" fill="#193952">各城邦建立的年份</text>
+<path fill="#e8f3f3" d="M20 236h781v84H20Z"/><text x="132.5" y="286.2" fill="#17645e" font-weight="600">公元前221年</text>
+<text x="372.5" y="286.2" fill="#193952">秦完成统一</text>
+<text x="650.5" y="269.7" fill="#193952">统一之年可以确定，</text>
+<text x="650.5" y="302.7" fill="#193952">兼并过程跨越多年</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M245 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M500 68V320"/><path stroke="#60838d" stroke-width="1.6" d="M20 320H801"/></g>
+</g>
+</svg>

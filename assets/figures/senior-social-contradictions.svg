@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 878 295" width="878" height="295" role="img" aria-labelledby="title desc">
+<title id="title">两组社会基本矛盾</title>
+<desc id="desc">区别物质生产能力与社会关系、经济基础与上层建筑。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="878" height="295" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="838" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="144" y="49.7" fill="#ffffff" font-weight="600">比较关系</text>
+<text x="419" y="49.7" fill="#ffffff" font-weight="600">在工厂史中考察</text>
+<text x="714" y="49.7" fill="#ffffff" font-weight="600">还需要什么材料</text>
+<path fill="#e8f3f3" d="M20 68h838v84H20Z"/><text x="144" y="118.2" fill="#17645e" font-weight="600">生产力与生产关系</text>
+<text x="419" y="101.7" fill="#193952">机器协作怎样改变</text>
+<text x="419" y="134.7" fill="#193952">劳动的组织方式</text>
+<text x="714" y="101.7" fill="#193952">工场设备清单</text>
+<text x="714" y="134.7" fill="#193952">雇佣合同与工资簿</text>
+<path fill="#f4f7fa" d="M20 152h838v84H20Z"/><text x="144" y="202.2" fill="#17645e" font-weight="600">经济基础与上层建筑</text>
+<text x="419" y="185.7" fill="#193952">工厂制度如何影响立法</text>
+<text x="419" y="218.7" fill="#193952">法律怎样调整雇佣关系</text>
+<text x="714" y="185.7" fill="#193952">议会调查和法律条文</text>
+<text x="714" y="218.7" fill="#193952">工厂检查记录</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M268 68V236"/><path stroke="#b5cbd0" stroke-width="1.2" d="M570 68V236"/><path stroke="#60838d" stroke-width="1.6" d="M20 236H858"/><text x="439" y="272" fill="#40566e">组织生产的方式与规定它的法律条文可以相互影响。</text></g>
+</g>
+</svg>

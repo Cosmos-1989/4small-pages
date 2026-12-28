@@ -9,7 +9,7 @@
   panel.setAttribute('aria-label','按教材页码查找');
   panel.innerHTML =
     '<form role="search" aria-label="按书面页码查找">' +
-      '<label>卷册<select name="book"></select></label>' +
+      '<label>卷册<span class="volume-choice"><select name="book"></select><span aria-hidden="true"></span></span></label>' +
       '<label>书面页码<input name="page" type="number" inputmode="numeric" step="1" required></label>' +
       '<button type="submit">查找条目</button>' +
       '<button type="button" data-appendix>书末附图</button>' +
@@ -21,24 +21,47 @@
   const appendix = get('[data-appendix]'), clear = get('[data-clear]');
   const pages = get('.folio-pages'), previous = get('[data-prev]'), next = get('[data-next]');
   const message = get('[role=status]'), list = get('ul');
-  for (const link of navigation.querySelectorAll('a[href^="#"]')) {
-    const book = document.getElementById(link.hash.slice(1));
-    if (!book || !book.matches('section.book-volume')) continue;
-    books.set(book.id, book);
-    select.add(new Option(link.textContent.trim(), book.id));
+  for (const group of navigation.querySelectorAll('.volume-group')) {
+    const options = document.createElement('optgroup');
+    options.label = group.dataset.level;
+    for (const link of group.querySelectorAll('a[href^="#"]')) {
+      const book = document.getElementById(link.hash.slice(1));
+      if (!book || !book.matches('section.book-volume')) continue;
+      books.set(book.id, book);
+      options.append(new Option(link.dataset.name, book.id));
+      const lookup = document.createElement('button');
+      lookup.className = 'book-find';
+      lookup.type = 'button';
+      lookup.textContent = '按页查找';
+      lookup.addEventListener('click',()=>{
+        if (select.value!==book.id) {
+          select.value=book.id;
+          reset();
+          remember('');
+        }
+        panel.scrollIntoView({block:'start'});
+        input.focus({preventScroll:true});
+      });
+      book.querySelector('header').append(lookup);
+    }
+    select.append(options);
   }
   if (!books.size) return;
   navigation.after(panel);
   const params = new URLSearchParams(location.search);
   const initial = params.get('book');
-  const linkedBook = () => document.getElementById(location.hash.slice(1))?.closest('.book-volume')?.id;
+  function linkedBook() {
+    const el = document.getElementById(location.hash.slice(1));
+    if (el?.matches('.volume-group')) return el.querySelector('a')?.hash.slice(1);
+    return el?.closest('.book-volume')?.id;
+  }
   const linked = linkedBook();
   if (books.has(linked)) select.value = linked;
   else if (books.has(initial)) select.value = initial;
 
-  function remember(value) {
+  function remember(value, keepHash = false) {
     const url = new URL(location.href);
-    url.hash = '';
+    if (!keepHash) url.hash = '';
     if (value) {
       url.searchParams.set('book',select.value);
       url.searchParams.set('page', value);
@@ -52,12 +75,18 @@
 
   function reset() {
     const book = books.get(select.value);
+    for (const chip of navigation.querySelectorAll('a')) {
+      if (chip.hash.slice(1) === select.value) chip.setAttribute('aria-current','true');
+      else chip.removeAttribute('aria-current');
+    }
+    panel.dataset.grade = book.dataset.grade;
+    get('.volume-choice span').textContent = select.selectedOptions[0].text;
     input.min = book.dataset.first;
     input.max = book.dataset.last;
     input.placeholder = input.min+'–'+input.max;
     input.value = '';
     appendix.hidden = !book.querySelector('[data-insert]');
-    appendix.textContent = book.querySelector('[id$="-insert"] h3')?.textContent || '';
+    appendix.textContent = book.dataset.appendixLabel || book.querySelector('[id$="-insert"] h3')?.textContent || '';
     message.textContent = '依书上印出的页码查找。本册可查第 '+input.min+'–'+input.max+' 页。';
     list.replaceChildren();
     pages.hidden = list.parentElement.hidden = clear.hidden = true;
@@ -101,16 +130,21 @@
     if (key && books.has(key) && key !== select.value) {
       select.value = key;
       reset();
+      if (new URLSearchParams(location.search).has('book')) remember('', true);
     }
   });
   clear.addEventListener('click',()=>{reset();remember('');input.focus();});
   reset();
   const value = params.get('page') || '';
   if (books.has(initial) && initial === select.value) {
-    if (value === 'insert' && !appendix.hidden) find(true, false);
+    if ((value === 'insert' || value === books.get(initial).dataset.appendixKey) && !appendix.hidden) find(true, false);
     else if (/^\d+$/.test(value) && +value >= +input.min && +value <= +input.max) {
       input.value = value;
       find(false, false);
+    }
+    // On a narrow screen the volume picker can fill the first viewport.
+    if (!location.hash && !clear.hidden && panel.getBoundingClientRect().bottom > innerHeight) {
+      panel.scrollIntoView({block:'start', behavior:'instant'});
     }
   }
 })();

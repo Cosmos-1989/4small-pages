@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 944 382" width="944" height="382" role="img" aria-labelledby="title desc">
+<title id="title">1835年自治市改革后的市议会和市长</title>
+<desc id="desc">合资格的选民选普通议员，普通议员选参事，两者组成议会。议会每年从成员中选出市长。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="944" height="382" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="315" y="24" width="333" height="280" fill="#eff5f7" stroke="#457087" stroke-width="2" stroke-dasharray="8 5" rx="12"/>
+<g text-anchor="middle"><text x="481" y="62" font-weight="600">市议会</text>
+<rect x="14" y="82" width="196" height="78" fill="#e6f2eb" rx="10"/><text x="112" y="114">合资格的</text><text x="112" y="144">男性纳税选民</text>
+<rect x="348" y="80" width="266" height="81" fill="#1d526f" rx="8"/><text fill="#fff" x="481" y="113">普通议员</text><text fill="#fff" x="481" y="144">任期三年</text>
+<rect x="348" y="217" width="266" height="72" fill="#1d526f" rx="8"/><text fill="#fff" x="481" y="246">市参事</text><text fill="#fff" x="481" y="276">任期六年</text>
+<rect x="757" y="126" width="168" height="84" fill="#09665d" rx="10"/><text x="841" y="161" fill="white">市长</text><text x="841" y="193" fill="white">每年选举</text>
+<g stroke="#086e71" stroke-width="3" marker-end="url(#flow)" fill="none"><path d="M210 122H340"/><path d="M481 161V209"/><path d="M648 167H750"/></g><text x="267" y="104">选出</text><text x="525" y="198">选出</text><text x="700" y="150">选出</text>
+<text x="472" y="351">市长由市议会在普通议员和市参事中选出。</text></g>
+</g>
+</svg>

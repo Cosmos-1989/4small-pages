@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 944 435" width="944" height="435" role="img" aria-labelledby="title desc">
+<title id="title">积糖和失水对含糖比例的影响</title>
+<desc id="desc">每粒初重1000毫克，其中糖150毫克。甲的糖量增到200毫克，鲜重不变。乙的鲜重降到750毫克，糖量不变。两者的糖质量分数都为百分之二十。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="944" height="435" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<rect x="185" y="24" width="30" height="21" fill="#5e467c"/><text x="228" y="43">糖的质量</text><rect x="428" y="24" width="30" height="21" fill="#c9dfed"/><text x="471" y="43">水和其他成分的质量</text>
+<text x="852" y="90" text-anchor="middle" font-size="22">糖的质量分数</text>
+<g stroke="#d0dde1" stroke-width="1.3" stroke-dasharray="5 4"><path d="M219 85V342"/><path d="M351 85V342"/><path d="M483 85V342"/><path d="M615 85V342"/><path d="M747 85V342"/></g><text x="25" y="135">起始状态</text><rect x="219" y="102" width="528" height="50" rx="2" fill="#c9dfed"/><rect x="219" y="102" width="79.2" height="50" fill="#5e467c"/><g text-anchor="middle"><text x="258.6" y="136" fill="#fff">150</text><text x="522.6" y="136">850</text><text x="852" y="136" fill="#5e467c" font-weight="700">15%</text></g><text x="25" y="219">甲　净积糖</text><rect x="219" y="186" width="528" height="50" rx="2" fill="#c9dfed"/><rect x="219" y="186" width="105.60000000000001" height="50" fill="#5e467c"/><g text-anchor="middle"><text x="271.8" y="220" fill="#fff">200</text><text x="535.8" y="220">800</text><text x="852" y="220" fill="#5e467c" font-weight="700">20%</text></g><text x="25" y="303">乙　只失水</text><rect x="219" y="270" width="396" height="50" rx="2" fill="#c9dfed"/><rect x="219" y="270" width="79.2" height="50" fill="#5e467c"/><g text-anchor="middle"><text x="258.6" y="304" fill="#fff">150</text><text x="456.6" y="304">600</text><text x="852" y="304" fill="#5e467c" font-weight="700">20%</text></g><path d="M219 342H747" stroke="#527187" stroke-width="1.6"/><g text-anchor="middle"><text x="219" y="376">0</text><text x="351" y="376">250</text><text x="483" y="376">500</text><text x="615" y="376">750</text><text x="747" y="376">1000</text><text x="483" y="418">单粒鲜重（毫克）</text></g>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 904 472" width="904" height="472" role="img" aria-labelledby="title desc">
+<title id="title">从同一领海基线量起的海域外界</title>
+<desc id="desc">按领海和毗连区均取宽度上限的例子，近岸图标出领海基线、十二海里和二十四海里。下图另按二百海里范围比较专属经济区和大陆架。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="904" height="472" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<text x="28" y="39" font-weight="600">近岸范围</text><text x="875" y="39" text-anchor="end" fill="#38576d">距领海基线的海里数</text>
+<g fill="#36566d" text-anchor="middle">
+<text x="167" y="80">0</text><text x="515" y="80">12</text><text x="863" y="80">24</text>
+</g>
+<path d="M167 92H515V199H167Z" fill="#d6e6ef"/><path d="M515 92H863V143H515Z" fill="#f6e7c7"/><path d="M515 148H863V199H515Z" fill="#dcefe8"/>
+<path d="M167 86V205M515 86V205M863 86V205" fill="none" stroke="#5a7381" stroke-width="1.8"/>
+<g text-anchor="middle"><text x="341" y="153" font-weight="600">领海</text>
+<text x="689" y="125" fill="#7a4b15">毗连区</text><text x="689" y="181" fill="#14594a">专属经济区近岸部分</text></g>
+<text x="28" y="153">领海基线</text><path d="M133 145H164" stroke="#37536b" stroke-width="2" marker-end="url(#dim)"/>
+<path d="M27 226H876" stroke="#b3c4ce" stroke-width="1.4"/>
+<text x="28" y="266" font-weight="600">扩大观察范围</text><text x="875" y="266" text-anchor="end" fill="#38576d">距领海基线的海里数</text>
+<g text-anchor="middle"><text x="167" y="308">0</text><path d="M167 316v7" stroke="#5a7381" stroke-width="1.8"/><text x="208.76" y="308">12</text><path d="M208.76 316v7" stroke="#5a7381" stroke-width="1.8"/><text x="341" y="308">50</text><path d="M341 316v7" stroke="#5a7381" stroke-width="1.8"/><text x="515" y="308">100</text><path d="M515 316v7" stroke="#5a7381" stroke-width="1.8"/><text x="689" y="308">150</text><path d="M689 316v7" stroke="#5a7381" stroke-width="1.8"/><text x="863" y="308">200</text><path d="M863 316v7" stroke="#5a7381" stroke-width="1.8"/></g>
+<rect x="167" y="323" width="41.76" height="54" fill="#d6e6ef"/><rect x="208.76" y="323" width="654.24" height="54" fill="#dcefe8"/>
+<rect x="208.76" y="383" width="654.24" height="54" fill="#ede2d9"/>
+<path d="M167 323H863V377H167ZM208.76 323V437H863M208.76 383H863" fill="none" stroke="#627e87" stroke-width="1.5"/>
+<g text-anchor="end" fill="#37536b"><text x="148" y="358">海域</text><text x="148" y="418">海床与底土</text></g>
+<g text-anchor="middle"><text x="535" y="359" fill="#14594a">专属经济区</text><text x="535" y="418" fill="#76502f">大陆架在 200 海里以内的部分</text></g>
+</g>
+</svg>

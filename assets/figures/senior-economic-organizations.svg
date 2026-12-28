@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 922 379" width="922" height="379" role="img" aria-labelledby="title desc">
+<title id="title">国际经济机构的职能</title>
+<desc id="desc">三类问题分别对应贸易规则、发展融资和国际收支。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="922" height="379" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="882" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="143" y="49.7" fill="#ffffff" font-weight="600">所涉机构</text>
+<text x="427.5" y="49.7" fill="#ffffff" font-weight="600">主要问题</text>
+<text x="745.5" y="49.7" fill="#ffffff" font-weight="600">常用机制</text>
+<path fill="#e8f3f3" d="M20 68h882v84H20Z"/><text x="143" y="118.2" fill="#17645e" font-weight="600">世界贸易组织</text>
+<text x="427.5" y="118.2" fill="#193952">成员如何适用贸易规则</text>
+<text x="745.5" y="101.7" fill="#193952">多边谈判、政策审议</text>
+<text x="745.5" y="134.7" fill="#193952">争端解决</text>
+<path fill="#f4f7fa" d="M20 152h882v84H20Z"/><text x="143" y="202.2" fill="#17645e" font-weight="600">世界银行</text>
+<text x="427.5" y="202.2" fill="#193952">怎样改善长期发展条件</text>
+<text x="745.5" y="185.7" fill="#193952">贷款、优惠信贷</text>
+<text x="745.5" y="218.7" fill="#193952">赠款及知识服务</text>
+<path fill="#e8f3f3" d="M20 236h882v84H20Z"/><text x="143" y="286.2" fill="#17645e" font-weight="600">国际货币基金组织</text>
+<text x="427.5" y="286.2" fill="#193952">怎样应对国际收支困难</text>
+<text x="745.5" y="269.7" fill="#193952">经济监督、融资支持</text>
+<text x="745.5" y="302.7" fill="#193952">能力建设</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M266 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M589 68V320"/><path stroke="#60838d" stroke-width="1.6" d="M20 320H902"/><text x="461" y="356" fill="#40566e">按职能举例。一个国家可以同时参加这三类机构。</text></g>
+</g>
+</svg>

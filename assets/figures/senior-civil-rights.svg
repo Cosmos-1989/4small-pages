@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 963 338" width="963" height="338" role="img" aria-labelledby="title desc">
+<title id="title">民事权益的对象与行使</title>
+<desc id="desc">不同权利联系不同对象，著作权包含人身和财产权。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="963" height="338" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="923" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="113" y="49.7" fill="#ffffff" font-weight="600">权利举例</text>
+<text x="378.5" y="49.7" fill="#ffffff" font-weight="600">所涉利益或对象</text>
+<text x="747" y="49.7" fill="#ffffff" font-weight="600">具体活动</text>
+<path fill="#e8f3f3" d="M20 68h923v51H20Z"/><text x="113" y="101.7" fill="#17645e" font-weight="600">肖像权</text>
+<text x="378.5" y="101.7" fill="#193952">可以识别本人的外部形象</text>
+<text x="747" y="101.7" fill="#193952">许可使用个人照片</text>
+<path fill="#f4f7fa" d="M20 119h923v51H20Z"/><text x="113" y="152.7" fill="#17645e" font-weight="600">身份权</text>
+<text x="378.5" y="152.7" fill="#193952">婚姻家庭等身份关系</text>
+<text x="747" y="152.7" fill="#193952">在亲子关系中履行监护职责</text>
+<path fill="#e8f3f3" d="M20 170h923v51H20Z"/><text x="113" y="203.7" fill="#17645e" font-weight="600">所有权</text>
+<text x="378.5" y="203.7" fill="#193952">特定的物</text>
+<text x="747" y="203.7" fill="#193952">依法转让自己的自行车</text>
+<path fill="#f4f7fa" d="M20 221h923v51H20Z"/><text x="113" y="254.7" fill="#17645e" font-weight="600">债权</text>
+<text x="378.5" y="254.7" fill="#193952">特定人应为的给付</text>
+<text x="747" y="254.7" fill="#193952">向借款人请求还款</text>
+<path fill="#e8f3f3" d="M20 272h923v51H20Z"/><text x="113" y="305.7" fill="#17645e" font-weight="600">著作权</text>
+<text x="378.5" y="305.7" fill="#193952">有独创性的作品</text>
+<text x="747" y="305.7" fill="#193952">在作品上署名、许可复制</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M206 68V323"/><path stroke="#b5cbd0" stroke-width="1.2" d="M551 68V323"/><path stroke="#60838d" stroke-width="1.6" d="M20 323H943"/></g>
+</g>
+</svg>

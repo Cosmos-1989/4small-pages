@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 945 280" width="945" height="280" role="img" aria-labelledby="title desc">
+<title id="title">凯巴布鹿群的三类证据</title>
+<desc id="desc">以鹿群历史估计、山杨年龄结构和捕食者记录分别检验能解释的结论和不能单独确定的结论。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="945" height="280" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="905" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="137.5" y="49.7" fill="#ffffff" font-weight="600">材料</text>
+<text x="427.5" y="49.7" fill="#ffffff" font-weight="600">可以考察</text>
+<text x="762.5" y="49.7" fill="#ffffff" font-weight="600">仍须另证</text>
+<path fill="#e8f3f3" d="M20 68h905v51H20Z"/><text x="137.5" y="101.7" fill="#17645e" font-weight="600">历年鹿群估计</text>
+<text x="427.5" y="101.7" fill="#193952">数量变化的大致时期</text>
+<text x="762.5" y="101.7" fill="#193952">某一年的准确峰值</text>
+<path fill="#f4f7fa" d="M20 119h905v51H20Z"/><text x="137.5" y="152.7" fill="#17645e" font-weight="600">山杨年龄结构</text>
+<text x="427.5" y="152.7" fill="#193952">幼树更新是否受阻</text>
+<text x="762.5" y="152.7" fill="#193952">当时鹿群的准确数量</text>
+<path fill="#e8f3f3" d="M20 170h905v51H20Z"/><text x="137.5" y="203.7" fill="#17645e" font-weight="600">捕食者清除记录</text>
+<text x="427.5" y="203.7" fill="#193952">捕食压力可能怎样变化</text>
+<text x="762.5" y="203.7" fill="#193952">鹿群波动的唯一原因</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M255 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M600 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H925"/><text x="472.5" y="257" fill="#40566e">树龄和动物数量采用不同的测量方法，不能直接互换。</text></g>
+</g>
+</svg>

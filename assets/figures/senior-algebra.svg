@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 881 463" width="881" height="463" role="img" aria-labelledby="title desc">
+<title id="title">花拉子米的几何配方</title>
+<desc id="desc">正方形外接四块宽2.5的矩形，在四角各补面积为6.25的正方形，总面积由39变为64。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="881" height="463" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g transform="translate(74 109)" text-anchor="middle"><text x="144" y="-65" fill="#214762">正方形与四条矩形</text>
+<g stroke="#28475b" stroke-width="1.6"><path d="M90 0h108v90h90v108h-90v90H90v-90H0V90h90Z" fill="#cee8eb"/><rect x="90" y="90" width="108" height="108" fill="#edf2f7"/><rect x="0" y="0" width="90" height="90" fill="none" stroke="#829da8" stroke-dasharray="5 6"/><rect x="0" y="198" width="90" height="90" fill="none" stroke="#829da8" stroke-dasharray="5 6"/><rect x="198" y="0" width="90" height="90" fill="none" stroke="#829da8" stroke-dasharray="5 6"/><rect x="198" y="198" width="90" height="90" fill="none" stroke="#829da8" stroke-dasharray="5 6"/></g><text x="144" y="152" font-size="28" font-style="italic">x²</text>
+<text x="144" y="52">2.5<tspan font-style="italic">x</tspan></text><text x="144" y="250">2.5<tspan font-style="italic">x</tspan></text>
+<text x="45" y="152">2.5<tspan font-style="italic">x</tspan></text><text x="243" y="152">2.5<tspan font-style="italic">x</tspan></text><path d="M0 -8V-21M90 -8V-21M0 -14H90" stroke="#35586d" stroke-width="1.6"/><text x="45" y="-23">2.5</text><path d="M90 -8V-21M198 -8V-21M90 -14H198" stroke="#35586d" stroke-width="1.6"/><text x="144" y="-23">x</text><path d="M198 -8V-21M288 -8V-21M198 -14H288" stroke="#35586d" stroke-width="1.6"/><text x="243" y="-23">2.5</text><text x="144" y="330">原面积 39</text></g><g transform="translate(519 109)" text-anchor="middle"><text x="144" y="-65" fill="#214762">补齐四角后的正方形</text>
+<g stroke="#28475b" stroke-width="1.6"><path d="M90 0h108v90h90v108h-90v90H90v-90H0V90h90Z" fill="#cee8eb"/><rect x="90" y="90" width="108" height="108" fill="#edf2f7"/><rect x="0" y="0" width="90" height="90" fill="#f7dfb4" stroke="#ad661a"/><rect x="0" y="198" width="90" height="90" fill="#f7dfb4" stroke="#ad661a"/><rect x="198" y="0" width="90" height="90" fill="#f7dfb4" stroke="#ad661a"/><rect x="198" y="198" width="90" height="90" fill="#f7dfb4" stroke="#ad661a"/></g><text x="45" y="52" fill="#794512">6.25</text><text x="45" y="250" fill="#794512">6.25</text><text x="243" y="52" fill="#794512">6.25</text><text x="243" y="250" fill="#794512">6.25</text><text x="144" y="152" font-size="28" font-style="italic">x²</text>
+<text x="144" y="52">2.5<tspan font-style="italic">x</tspan></text><text x="144" y="250">2.5<tspan font-style="italic">x</tspan></text>
+<text x="45" y="152">2.5<tspan font-style="italic">x</tspan></text><text x="243" y="152">2.5<tspan font-style="italic">x</tspan></text><path d="M0 -8V-21M288 -8V-21M0 -14H288" stroke="#35586d" stroke-width="1.6"/><text x="144" y="-23">8</text><text x="144" y="330">总面积 64</text></g><path d="M390 253H494" stroke-width="2.8" stroke="#086e71" marker-end="url(#flow)"/><text x="442" y="235" text-anchor="middle">补 25</text>
+</g>
+</svg>

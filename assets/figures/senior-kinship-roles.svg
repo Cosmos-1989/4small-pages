@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 385" width="940" height="385" role="img" aria-labelledby="title desc">
+<title id="title">四个人的亲属关系</title>
+<desc id="desc">甲是乙和丙的父亲，乙是丙的哥哥，又是丁的父亲。丙是丁的叔叔。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="940" height="385" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g stroke="#33596a" stroke-width="2.5" fill="none"><path d="M260 94V130H125V167M260 130H395V167M125 235V282"/><path d="M196 201H325" stroke="#9c4d2a" stroke-dasharray="6 5"/></g><g font-size="26" text-anchor="middle">
+<rect x="189" y="26" width="142" height="67" fill="#134e62" rx="6"/><text x="260" y="67" fill="white">甲</text><rect x="54" y="168" width="142" height="67" fill="#dfedf3" rx="6"/><text x="125" y="209" fill="#174d65">乙</text><rect x="324" y="168" width="142" height="67" fill="#dfedf3" rx="6"/><text x="395" y="209" fill="#174d65">丙</text><rect x="54" y="283" width="142" height="67" fill="#d8ece1" rx="6"/><text x="125" y="324" fill="#174d65">丁</text>
+<text x="260" y="187" font-size="22">兄、弟</text></g><g transform="translate(530 72)">
+<text>甲是丁的祖父。</text><text y="56">甲、乙都是父亲。</text><text y="112">乙、丙、丁都是儿子。</text><text y="168">乙是丙的哥哥。</text><text y="224">丙是丁的叔叔，丁是丙的侄子。</text></g>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 467" width="890" height="467" role="img" aria-labelledby="title desc">
+<title id="title">美国和日本在三个年份的钢产量</title>
+<desc id="desc">美国在1950和1970年的钢产量高于日本，1990年日本高于美国。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="890" height="467" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="145" y="38" fill="#405669">钢产量（百万吨）</text>
+<rect x="576" y="19" width="32" height="19" fill="#076965"/><text x="616" y="38">美国</text><rect x="706" y="19" width="32" height="19" fill="#4769a2"/><text x="746" y="38">日本</text><path d="M145 65V421" stroke="#284865" stroke-width="1.6"/>
+<text x="145" y="451" text-anchor="middle">0</text>
+<path d="M252.16666666666669 65V421" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="252.16666666666669" y="451" text-anchor="middle">20</text>
+<path d="M359.33333333333337 65V421" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="359.33333333333337" y="451" text-anchor="middle">40</text>
+<path d="M466.5 65V421" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="466.5" y="451" text-anchor="middle">60</text>
+<path d="M573.6666666666667 65V421" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="573.6666666666667" y="451" text-anchor="middle">80</text>
+<path d="M680.8333333333334 65V421" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="680.8333333333334" y="451" text-anchor="middle">100</text>
+<path d="M788 65V421" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="788" y="451" text-anchor="middle">120</text>
+<path d="M145 421H788" stroke="#284865" stroke-width="2"/>
+<text x="125" text-anchor="end" y="126">1950年</text>
+<rect x="145" y="80" width="470.5" height="30" fill="#076965"/><text stroke="white" stroke-width="4" paint-order="stroke" y="103" x="624.5" fill="#076965">87.8</text>
+<rect x="145" y="124" width="25.7" height="30" fill="#4769a2"/><text stroke="white" stroke-width="4" paint-order="stroke" y="147" x="179.7" fill="#4769a2">4.8</text>
+<text x="125" text-anchor="end" y="242">1970年</text>
+<rect x="145" y="196" width="639.2" height="30" fill="#076965"/><text stroke="white" stroke-width="4" paint-order="stroke" y="219" x="793.2" fill="#076965">119.3</text>
+<rect x="145" y="240" width="499.9" height="30" fill="#4769a2"/><text stroke="white" stroke-width="4" paint-order="stroke" y="263" x="653.9" fill="#4769a2">93.3</text>
+<text x="125" text-anchor="end" y="358">1990年</text>
+<rect x="145" y="312" width="480.6" height="30" fill="#076965"/><text stroke="white" stroke-width="4" paint-order="stroke" y="335" x="634.6" fill="#076965">89.7</text>
+<rect x="145" y="356" width="591.0" height="30" fill="#4769a2"/><text stroke="white" stroke-width="4" paint-order="stroke" y="379" x="745.0" fill="#4769a2">110.3</text>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 962 229" width="962" height="229" role="img" aria-labelledby="title desc">
+<title id="title">农商部注册工业公司数和注册资本</title>
+<desc id="desc">1914年8月前登记146家，1914年8月至1920年新增272家，分别列注册资本及平均额。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="962" height="229" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="922" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="156" y="49.7" fill="#ffffff" font-weight="600">登记时段</text>
+<text x="388" y="49.7" fill="#ffffff" font-weight="600">公司数（家）</text>
+<text x="595" y="49.7" fill="#ffffff" font-weight="600">资本总额（元）</text>
+<text x="824" y="49.7" fill="#ffffff" font-weight="600">平均每家（万元）</text>
+<path fill="#e8f3f3" d="M20 68h922v51H20Z"/><text x="156" y="101.7" fill="#17645e" font-weight="600">1914年8月前</text>
+<text x="388" y="101.7" fill="#193952">146</text>
+<text x="595" y="101.7" fill="#193952">41 148 205</text>
+<text x="824" y="101.7" fill="#193952">28.18</text>
+<path fill="#f4f7fa" d="M20 119h922v51H20Z"/><text x="156" y="152.7" fill="#17645e" font-weight="600">1914年8月至1920年</text>
+<text x="388" y="152.7" fill="#193952">272</text>
+<text x="595" y="152.7" fill="#193952">117 434 500</text>
+<text x="824" y="152.7" fill="#193952">43.17</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M292 68V170"/><path stroke="#b5cbd0" stroke-width="1.2" d="M484 68V170"/><path stroke="#b5cbd0" stroke-width="1.2" d="M706 68V170"/><path stroke="#60838d" stroke-width="1.6" d="M20 170H942"/><text x="481" y="206" fill="#40566e">平均每家注册资本按组内总额除以公司数计算，保留两位小数。</text></g>
+</g>
+</svg>

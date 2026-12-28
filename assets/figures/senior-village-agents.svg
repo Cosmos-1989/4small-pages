@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 944 280" width="944" height="280" role="img" aria-labelledby="title desc">
+<title id="title">村内公共事务、集体资产与合作业务</title>
+<desc id="desc">村民、集体经济组织成员和合作社社员的议事资格不同。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="944" height="280" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="904" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="137.5" y="49.7" fill="#ffffff" font-weight="600">事项举例</text>
+<text x="420" y="49.7" fill="#ffffff" font-weight="600">议事主体举例</text>
+<text x="754.5" y="49.7" fill="#ffffff" font-weight="600">判断资格的材料</text>
+<path fill="#e8f3f3" d="M20 68h904v51H20Z"/><text x="137.5" y="101.7" fill="#17645e" font-weight="600">村内公益事业</text>
+<text x="420" y="101.7" fill="#193952">村民会议</text>
+<text x="754.5" y="101.7" fill="#193952">村民资格与会议规则</text>
+<path fill="#f4f7fa" d="M20 119h904v51H20Z"/><text x="137.5" y="152.7" fill="#17645e" font-weight="600">集体仓库出租</text>
+<text x="420" y="152.7" fill="#193952">集体经济组织成员大会</text>
+<text x="754.5" y="152.7" fill="#193952">成员名册与集体资产登记</text>
+<path fill="#e8f3f3" d="M20 170h904v51H20Z"/><text x="137.5" y="203.7" fill="#17645e" font-weight="600">合作社盈余分配</text>
+<text x="420" y="203.7" fill="#193952">合作社成员大会</text>
+<text x="754.5" y="203.7" fill="#193952">入社记录与章程</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M255 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M585 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H924"/><text x="472" y="257" fill="#40566e">同一人可以参加不同会议，依各自的规则行使表决权。</text></g>
+</g>
+</svg>

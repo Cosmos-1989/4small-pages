@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 935 931" width="935" height="931" role="img" aria-labelledby="title desc">
+<title id="title">2025年城乡居民使用互联网的比例</title>
+<desc id="desc">全球城市居民中使用互联网的人占85%，农村居民中占58%。比较国际电信联盟六个统计区域。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="935" height="931" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="171" y="38" fill="#405669">使用互联网的人口比例（%）</text>
+<rect x="621" y="19" width="32" height="19" fill="#076965"/><text x="661" y="38">城市</text><rect x="751" y="19" width="32" height="19" fill="#4769a2"/><text x="791" y="38">农村</text><path d="M171 65V885" stroke="#284865" stroke-width="1.6"/>
+<text x="171" y="915" text-anchor="middle">0</text>
+<path d="M303.4 65V885" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="303.4" y="915" text-anchor="middle">20</text>
+<path d="M435.8 65V885" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="435.8" y="915" text-anchor="middle">40</text>
+<path d="M568.2 65V885" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="568.2" y="915" text-anchor="middle">60</text>
+<path d="M700.6 65V885" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="700.6" y="915" text-anchor="middle">80</text>
+<path d="M833 65V885" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="833" y="915" text-anchor="middle">100</text>
+<path d="M171 885H833" stroke="#284865" stroke-width="2"/>
+<text x="151" text-anchor="end" y="126">全球</text>
+<rect x="171" y="80" width="562.7" height="30" fill="#076965"/><text stroke="white" stroke-width="4" paint-order="stroke" y="103" x="742.7" fill="#076965">85</text>
+<rect x="171" y="124" width="384.0" height="30" fill="#4769a2"/><text stroke="white" stroke-width="4" paint-order="stroke" y="147" x="564.0" fill="#4769a2">58</text>
+<text x="151" text-anchor="end" y="242">非洲</text>
+<rect x="171" y="196" width="364.1" height="30" fill="#076965"/><text stroke="white" stroke-width="4" paint-order="stroke" y="219" x="544.1" fill="#076965">55</text>
+<rect x="171" y="240" width="139.0" height="30" fill="#4769a2"/><text stroke="white" stroke-width="4" paint-order="stroke" y="263" x="319.0" fill="#4769a2">21</text>
+<text x="151" text-anchor="end" y="358">美洲</text>
+<rect x="171" y="312" width="602.4" height="30" fill="#076965"/><text stroke="white" stroke-width="4" paint-order="stroke" y="335" x="782.4" fill="#076965">91</text>
+<rect x="171" y="356" width="496.5" height="30" fill="#4769a2"/><text stroke="white" stroke-width="4" paint-order="stroke" y="379" x="676.5" fill="#4769a2">75</text>
+<text x="151" text-anchor="end" y="474">阿拉伯国家</text>
+<rect x="171" y="428" width="542.8" height="30" fill="#076965"/><text stroke="white" stroke-width="4" paint-order="stroke" y="451" x="722.8" fill="#076965">82</text>
+<rect x="171" y="472" width="337.6" height="30" fill="#4769a2"/><text stroke="white" stroke-width="4" paint-order="stroke" y="495" x="517.6" fill="#4769a2">51</text>
+<text x="151" text-anchor="end" y="590">亚太地区</text>
+<rect x="171" y="544" width="582.6" height="30" fill="#076965"/><text stroke="white" stroke-width="4" paint-order="stroke" y="567" x="762.6" fill="#076965">88</text>
+<rect x="171" y="588" width="436.9" height="30" fill="#4769a2"/><text stroke="white" stroke-width="4" paint-order="stroke" y="611" x="616.9" fill="#4769a2">66</text>
+<text x="151" text-anchor="end" y="706">独联体</text>
+<rect x="171" y="660" width="635.5" height="30" fill="#076965"/><text stroke="white" stroke-width="4" paint-order="stroke" y="683" x="815.5" fill="#076965">96</text>
+<rect x="171" y="704" width="582.6" height="30" fill="#4769a2"/><text stroke="white" stroke-width="4" paint-order="stroke" y="727" x="762.6" fill="#4769a2">88</text>
+<text x="151" text-anchor="end" y="822">欧洲</text>
+<rect x="171" y="776" width="622.3" height="30" fill="#076965"/><text stroke="white" stroke-width="4" paint-order="stroke" y="799" x="802.3" fill="#076965">94</text>
+<rect x="171" y="820" width="575.9" height="30" fill="#4769a2"/><text stroke="white" stroke-width="4" paint-order="stroke" y="843" x="755.9" fill="#4769a2">87</text>
+</g>
+</svg>

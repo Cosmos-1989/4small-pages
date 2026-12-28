@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 452" width="900" height="452" role="img" aria-labelledby="title desc">
+<title id="title">休眠与胚根的突破</title>
+<desc id="desc">示意种子内的胚在休眠时和休眠解除且条件适宜时的形态。右图中的胚根已从包被组织中伸出。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+<radialGradient id="seed" cx=".5" cy=".4" r=".7"><stop stop-color="#fff5d7"/><stop offset="1" stop-color="#ebc88d"/></radialGradient>
+</defs>
+<rect width="900" height="452" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<text x="221" y="46" font-size="27" fill="#714d2d" text-anchor="middle">休眠得以维持</text><text x="678" y="46" font-size="27" fill="#196957" text-anchor="middle">胚根突破包被组织</text>
+<g transform="translate(220 156) rotate(-24)"><path d="M-97 -8C-115 -80 -17 -100 65 -68C158 -32 105 81 1 90C-66 92 -109 62 -97 -8Z" fill="url(#seed)" stroke="#996236" stroke-width="9"/><path d="M36 -60C68 -20 45 50 13 73" stroke="#c18e58" stroke-width="3" fill="none"/>
+<path d="M30 -42C-5 -88 -57 -62 -64 -21Q-70 30 -28 55C-19 56 -14 44 -27 34C-47 11 -50 -25 -16 -34Q6 -35 15 -30Z" fill="#a3bf73" stroke="#658658" stroke-width="2.3"/></g>
+<g transform="translate(677 156) rotate(-24)">
+<path d="M-94 49C-103 34 -111 -10 -95 -45C-72 -93 3 -105 66 -70C145 -25 112 79 0 92Q-14 91 -33 87" fill="url(#seed)" stroke="#996236" stroke-width="9"/>
+<path d="M36 -60C68 -20 45 50 13 73" stroke="#c18e58" stroke-width="3" fill="none"/>
+<path d="M31 -42C-16 -87 -67 -68 -77 -22Q-86 31 -81 68Q-89 109 -123 128Q-77 126 -57 92Q-46 63 -51 12Q-53 -34 -16 -34Q6 -35 15 -30Z" fill="#a3bf73" stroke="#658658" stroke-width="2.3"/></g>
+<path d="M617 305L562 318H505" stroke="#48657d" fill="none" stroke-width="1.65"/>
+<text x="440" y="327">胚根</text>
+<g text-anchor="middle"><text x="204" y="290">脱落酸等信号有助于</text><text x="204" y="325">建立并维持休眠</text>
+<text x="678" y="376">赤霉素等信号有助于胚的生长</text></g>
+<path d="M334 153H545" fill="none" stroke="#37536b" stroke-width="2.7" marker-end="url(#dim)"/>
+<g text-anchor="middle" font-size="21"><text x="441" y="105">休眠解除</text><text x="441" y="133">外界条件适宜</text><text x="452" y="432" fill="#3b536b">发育阶段示意。不同植物对温度、光照和水分的要求不同。</text></g>
+</g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 946 390" width="946" height="390" role="img" aria-labelledby="title desc">
+<title id="title">四人寿命与生存人年</title>
+<desc id="desc">假设四人分别生存二十、六十、八十和一百年。生存曲线下总面积二百六十人年，四人平均寿命为六十五年。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="946" height="390" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g fill="#28475b" text-anchor="middle" font-size="23"><text x="278" y="39">累计生存人年</text><text x="688" y="39">同一组人的寿命</text></g>
+<g fill="#e5f5f2" stroke="#086e71" stroke-width="2.3"><path d="M114 301V85H182V139H318V193H386V247H454V301Z"/></g>
+<path d="M114 85V301" stroke="#98aeb4" stroke-dasharray="4 5"/><text text-anchor="middle" x="114" y="331" font-size="22">0</text>
+<path d="M182 85V301" stroke="#98aeb4" stroke-dasharray="4 5"/><text text-anchor="middle" x="182" y="331" font-size="22">20</text>
+<path d="M250 85V301" stroke="#98aeb4" stroke-dasharray="4 5"/><text text-anchor="middle" x="250" y="331" font-size="22">40</text>
+<path d="M318 85V301" stroke="#98aeb4" stroke-dasharray="4 5"/><text text-anchor="middle" x="318" y="331" font-size="22">60</text>
+<path d="M386 85V301" stroke="#98aeb4" stroke-dasharray="4 5"/><text text-anchor="middle" x="386" y="331" font-size="22">80</text>
+<path d="M454 85V301" stroke="#98aeb4" stroke-dasharray="4 5"/><text text-anchor="middle" x="454" y="331" font-size="22">100</text>
+<text x="95" y="254" text-anchor="end">1</text><path d="M114 247H454" stroke="#086e71" stroke-width="1.85"/><rect x="592" y="257" width="49.6" height="32" fill="#245c72" rx="3"/><text x="578" y="281" text-anchor="end">甲</text><text x="657.6" y="281">20 岁</text>
+<text x="95" y="200" text-anchor="end">2</text><path d="M114 193H386" stroke="#086e71" stroke-width="1.85"/><rect x="592" y="203" width="148.8" height="32" fill="#286c7c" rx="3"/><text x="578" y="227" text-anchor="end">乙</text><text x="756.8" y="227">60 岁</text>
+<text x="95" y="146" text-anchor="end">3</text><path d="M114 139H318" stroke="#086e71" stroke-width="1.85"/><rect x="592" y="149" width="198.4" height="32" fill="#217d7a" rx="3"/><text x="578" y="173" text-anchor="end">丙</text><text x="806.4" y="173">80 岁</text>
+<text x="95" y="92" text-anchor="end">4</text><path d="M114 85H182" stroke="#086e71" stroke-width="1.85"/><rect x="592" y="95" width="248" height="32" fill="#086b64" rx="3"/><text x="578" y="119" text-anchor="end">丁</text><text x="856" y="119">100 岁</text>
+<path d="M114 66V301H472M592 75V301" stroke="#28475b" stroke-width="2" fill="none"/>
+<text transform="translate(48 192) rotate(-90)" text-anchor="middle">生存人数（人）</text><text text-anchor="middle" x="283" y="368">年龄（岁）</text>
+<text x="695" y="352" text-anchor="middle">260 人年 ÷ 4 人 ＝ 65 年</text>
+</g>
+</svg>

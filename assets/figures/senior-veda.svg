@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 905 291" width="905" height="291" role="img" aria-labelledby="title desc">
+<title id="title">吠陀口传中的相邻词连读</title>
+<desc id="desc">用甲乙丙丁表示顺次相连的四个词，连读时依次读甲乙、乙丙、丙丁。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="905" height="291" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="47" y="80">逐词诵读</text><text x="47" y="231">相邻词连读</text><g stroke="#205071" fill="none" stroke-width="2"><path d="M266 108 Q266 143 322 181"/></g><rect x="220" y="38" width="92" height="69" rx="6" fill="#205071"/><text x="266" y="81" fill="white" text-anchor="middle">甲</text><g stroke="#156965" fill="none" stroke-width="2"><path d="M440 108 Q440 143 384 181"/><path d="M440 108 Q440 143 496 181"/></g><rect x="394" y="38" width="92" height="69" rx="6" fill="#156965"/><text x="440" y="81" fill="white" text-anchor="middle">乙</text><g stroke="#99521b" fill="none" stroke-width="2"><path d="M614 108 Q614 143 558 181"/><path d="M614 108 Q614 143 670 181"/></g><rect x="568" y="38" width="92" height="69" rx="6" fill="#99521b"/><text x="614" y="81" fill="white" text-anchor="middle">丙</text><g stroke="#5c5484" fill="none" stroke-width="2"><path d="M788 108 Q788 143 732 181"/></g><rect x="742" y="38" width="92" height="69" rx="6" fill="#5c5484"/><text x="788" y="81" fill="white" text-anchor="middle">丁</text><rect x="283" y="181" width="140" height="75" fill="#e5f0f4" rx="8"/><text x="322" y="230" fill="#205071" text-anchor="middle">甲</text><text x="384" y="230" fill="#156965" text-anchor="middle">乙</text><rect x="457" y="181" width="140" height="75" fill="#e5f0f4" rx="8"/><text x="496" y="230" fill="#156965" text-anchor="middle">乙</text><text x="558" y="230" fill="#99521b" text-anchor="middle">丙</text><rect x="631" y="181" width="140" height="75" fill="#e5f0f4" rx="8"/><text x="670" y="230" fill="#99521b" text-anchor="middle">丙</text><text x="732" y="230" fill="#5c5484" text-anchor="middle">丁</text>
+</g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 941 430" width="941" height="430" role="img" aria-labelledby="title desc">
+<title id="title">口头、文字、行为与沉默</title>
+<desc id="desc">比较购物、租房、广告和不回复询问四类表示。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="941" height="430" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="901" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="124.5" y="49.7" fill="#ffffff" font-weight="600">场景</text>
+<text x="385" y="49.7" fill="#ffffff" font-weight="600">可以观察的事实</text>
+<text x="731" y="49.7" fill="#ffffff" font-weight="600">需要判断</text>
+<path fill="#e8f3f3" d="M20 68h901v51H20Z"/><text x="124.5" y="101.7" fill="#17645e" font-weight="600">柜台购物</text>
+<text x="385" y="101.7" fill="#193952">交给收银员并付款</text>
+<text x="731" y="101.7" fill="#193952">行为是否表明购买意愿</text>
+<path fill="#f4f7fa" d="M20 119h901v84H20Z"/><text x="124.5" y="169.2" fill="#17645e" font-weight="600">租房磋商</text>
+<text x="385" y="169.2" fill="#193952">双方互发租房短信</text>
+<text x="731" y="152.7" fill="#193952">是否已就具体房屋</text>
+<text x="731" y="185.7" fill="#193952">和租期等达成合意</text>
+<path fill="#e8f3f3" d="M20 203h901v84H20Z"/><text x="124.5" y="253.2" fill="#17645e" font-weight="600">商家宣传</text>
+<text x="385" y="253.2" fill="#193952">「快来尝尝」</text>
+<text x="731" y="236.7" fill="#193952">是否表明愿意立即</text>
+<text x="731" y="269.7" fill="#193952">受具体条件约束</text>
+<path fill="#f4f7fa" d="M20 287h901v84H20Z"/><text x="124.5" y="337.2" fill="#17645e" font-weight="600">收到新报价</text>
+<text x="385" y="337.2" fill="#193952">没有回复</text>
+<text x="731" y="320.7" fill="#193952">是否有法律、约定</text>
+<text x="731" y="353.7" fill="#193952">或交易习惯上的依据</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M229 68V371"/><path stroke="#b5cbd0" stroke-width="1.2" d="M541 68V371"/><path stroke="#60838d" stroke-width="1.6" d="M20 371H921"/><text x="470.5" y="407" fill="#40566e">解释意思表示应结合用语、行为、交易目的和双方的往来情况。</text></g>
+</g>
+</svg>

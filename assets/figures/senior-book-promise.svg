@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 923 331" width="923" height="331" role="img" aria-labelledby="title desc">
+<title id="title">不下雨就去买书的四种推论</title>
+<desc id="desc">不下雨和没去买书分别可推出去买书和下雨。下雨和去买书不能反推。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="923" height="331" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="883" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="129.5" y="49.7" fill="#ffffff" font-weight="600">补充事实</text>
+<text x="348.5" y="49.7" fill="#ffffff" font-weight="600">待判结论</text>
+<text x="571" y="49.7" fill="#ffffff" font-weight="600">可否必然推出</text>
+<text x="793.5" y="49.7" fill="#ffffff" font-weight="600">推理形式</text>
+<path fill="#e8f3f3" d="M20 68h883v51H20Z"/><text x="129.5" y="101.7" fill="#17645e" font-weight="600">没下雨</text>
+<text x="348.5" y="101.7" fill="#193952">去买书了</text>
+<text x="571" y="101.7" fill="#193952">可以</text>
+<text x="793.5" y="101.7" fill="#193952">肯定前件</text>
+<path fill="#f4f7fa" d="M20 119h883v51H20Z"/><text x="129.5" y="152.7" fill="#17645e" font-weight="600">没去买书</text>
+<text x="348.5" y="152.7" fill="#193952">下雨了</text>
+<text x="571" y="152.7" fill="#193952">可以</text>
+<text x="793.5" y="152.7" fill="#193952">否定后件</text>
+<path fill="#e8f3f3" d="M20 170h883v51H20Z"/><text x="129.5" y="203.7" fill="#17645e" font-weight="600">下雨了</text>
+<text x="348.5" y="203.7" fill="#193952">没去买书</text>
+<text x="571" y="203.7" fill="#193952">不可以</text>
+<text x="793.5" y="203.7" fill="#193952">否定前件</text>
+<path fill="#f4f7fa" d="M20 221h883v51H20Z"/><text x="129.5" y="254.7" fill="#17645e" font-weight="600">去买书了</text>
+<text x="348.5" y="254.7" fill="#193952">没下雨</text>
+<text x="571" y="254.7" fill="#193952">不可以</text>
+<text x="793.5" y="254.7" fill="#193952">肯定后件</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M239 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M458 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M684 68V272"/><path stroke="#60838d" stroke-width="1.6" d="M20 272H903"/><text x="461.5" y="308" fill="#40566e">前提为约定已得到遵守，且“不下雨”指约定的时段和地点。</text></g>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 964 311" width="964" height="311" role="img" aria-labelledby="title desc">
+<title id="title">美国联邦层级的选举与任期</title>
+<desc id="desc">总统由选举人选举，与国会分开。国会两院的选举随各州分别进行。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="964" height="311" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g fill="#e6f3ef" stroke="#66a999" stroke-width="1.8"><rect x="20" y="25" width="288" height="78" rx="7"/><rect x="20" y="135" width="288" height="154" rx="7"/><rect x="392" y="25" width="144" height="78" rx="7"/></g>
+<g fill="#eaf1f7" stroke="#85a5bb" stroke-width="1.8"><rect x="634" y="25" width="310" height="78" rx="7"/><rect x="634" y="135" width="310" height="65" rx="7"/><rect x="634" y="224" width="310" height="65" rx="7"/></g>
+<g stroke-width="2.8" stroke="#086e71" fill="none" marker-end="url(#flow)"><path d="M309 64H388"/><path d="M537 64H630"/><path d="M309 167H630"/><path d="M309 256H630"/></g>
+<g text-anchor="middle"><text x="164" y="57">各州及哥伦比亚特区</text><text x="164" y="87">符合条件的选民</text><text x="464" y="72">选举人</text><text x="789" y="72">总统、副总统　四年</text>
+<text x="164" y="220">各州符合条件的选民</text><text x="466" y="157">按选区选举</text><text x="466" y="245">每州两席，分期改选</text><text x="789" y="176">众议员　两年</text><text x="789" y="265">参议员　六年</text></g>
+</g>
+</svg>

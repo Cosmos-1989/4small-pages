@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 453" width="980" height="453" role="img" aria-labelledby="title desc">
+<title id="title">柳林郁闭度与三种草本植物的种群密度</title>
+<desc id="desc">一年蓬和加拿大一枝黄花的平均密度随郁闭度增加而降低。刺儿菜的最高记录出现在郁闭度零点四处。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="980" height="453" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="108" y="32">平均密度（株/平方米）</text><path stroke="#c8d5df" stroke-width="1.6" d="M104 360H925"/><text text-anchor="end" x="94" y="368">0</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 285.25H925"/><text text-anchor="end" x="94" y="293.25">4</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 210.5H925"/><text text-anchor="end" x="94" y="218.5">8</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 135.75H925"/><text text-anchor="end" x="94" y="143.75">12</text>
+<path stroke="#c8d5df" stroke-width="1.6" d="M104 61H925"/><text text-anchor="end" x="94" y="69">16</text>
+<path stroke="#274663" stroke-width="1.8" d="M108 360v7"/><text text-anchor="middle" x="108" y="395">0</text>
+<path stroke="#274663" stroke-width="1.8" d="M271.4 360v7"/><text text-anchor="middle" x="271.4" y="395">0.2</text>
+<path stroke="#274663" stroke-width="1.8" d="M434.8 360v7"/><text text-anchor="middle" x="434.8" y="395">0.4</text>
+<path stroke="#274663" stroke-width="1.8" d="M598.2 360v7"/><text text-anchor="middle" x="598.2" y="395">0.6</text>
+<path stroke="#274663" stroke-width="1.8" d="M761.6 360v7"/><text text-anchor="middle" x="761.6" y="395">0.8</text>
+<path stroke="#274663" stroke-width="1.8" d="M925 360v7"/><text text-anchor="middle" x="925" y="395">1</text>
+<path d="M108 61V360H925" fill="none" stroke="#274663" stroke-width="2"/><text text-anchor="middle" x="516.5" y="437">郁闭度</text><path stroke="#086765" stroke-width="3" d="M386 25h44"/><circle cx="408" cy="25" r="5" fill="white" stroke="#086765" stroke-width="3"/><text x="441" y="32">一年蓬</text><path stroke="#086765" stroke-width="3.2" fill="none" stroke-linejoin="round" d="M108 74.08L271.4 107.72L434.8 158.17L598.2 221.71L761.6 279.64L925 315.15"/><circle cx="108" cy="74.08" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="271.4" cy="107.72" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="434.8" cy="158.17" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="598.2" cy="221.71" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="761.6" cy="279.64" r="5" fill="white" stroke="#086765" stroke-width="3"/><circle cx="925" cy="315.15" r="5" fill="white" stroke="#086765" stroke-width="3"/><path stroke="#974434" stroke-width="3" d="M537 25h44"/><rect x="554" y="20" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><text x="592" y="32">加拿大一枝黄花</text><path stroke="#974434" stroke-width="3.2" fill="none" stroke-linejoin="round" d="M108 165.65L271.4 182.47L434.8 246.01L598.2 255.35L761.6 303.94L925 337.58"/><rect x="103" y="160.65" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><rect x="266.4" y="177.47" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><rect x="429.8" y="241.01" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><rect x="593.2" y="250.35" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><rect x="756.6" y="298.94" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><rect x="920" y="332.58" width="10" height="10" fill="white" stroke="#974434" stroke-width="3"/><path stroke="#2b5b89" stroke-width="3" d="M784 25h44"/><path d="M806 19l6 10h-12Z" fill="white" stroke="#2b5b89" stroke-width="3"/><text x="839" y="32">刺儿菜</text><path stroke="#2b5b89" stroke-width="3.2" fill="none" stroke-linejoin="round" d="M108 290.86L271.4 279.64L434.8 201.16L598.2 277.77L761.6 318.89L925 341.31"/><path d="M108 284.86l6 10h-12Z" fill="white" stroke="#2b5b89" stroke-width="3"/><path d="M271.4 273.64l6 10h-12Z" fill="white" stroke="#2b5b89" stroke-width="3"/><path d="M434.8 195.16l6 10h-12Z" fill="white" stroke="#2b5b89" stroke-width="3"/><path d="M598.2 271.77l6 10h-12Z" fill="white" stroke="#2b5b89" stroke-width="3"/><path d="M761.6 312.89l6 10h-12Z" fill="white" stroke="#2b5b89" stroke-width="3"/><path d="M925 335.31l6 10h-12Z" fill="white" stroke="#2b5b89" stroke-width="3"/>
+</g>
+</svg>

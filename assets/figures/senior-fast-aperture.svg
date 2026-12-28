@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 399" width="896" height="399" role="img" aria-labelledby="title desc">
+<title id="title">射电望远镜的反射面与照明口径</title>
+<desc id="desc">从天顶俯看，口径五百米的反射面中央用实色标出观测天顶时直径约三百米的照明区域。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="896" height="399" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g transform="translate(218 198)">
+<circle r="167" fill="#dbe8f3" stroke="#366179" stroke-width="2.5"/>
+<circle r="100.2" fill="#a2d9c8" stroke="#087368" stroke-width="2.5"/>
+<path d="M-167,-8V12M167,-8V12M-100.2,-8V12M100.2,-8V12" fill="none" stroke="#214762" stroke-width="1.6"/>
+<path d="M-100.2,0H100.2" stroke="#214762" stroke-width="2.3" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<path d="M-167,36V181M167,36V181" stroke="#587082" stroke-dasharray="5 5" stroke-width="1.4"/>
+<path d="M-167,176H167" stroke="#214762" stroke-width="2.3" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<g text-anchor="middle"><text y="-12" font-size="26">约 300 米</text><text y="42" fill="#145451">照明区域</text><rect x="-57" y="151" width="114" height="42" rx="3" fill="white"/><text y="184" font-size="26">500 米</text></g></g>
+<path fill="none" stroke="#245d70" stroke-width="1.9" d="M332 109H430M297 254H430"/>
+<circle cx="332" cy="109" r="4.5" fill="#245d70"/><circle cx="297" cy="254" r="4.5" fill="#245d70"/>
+<text x="446" y="101" fill="#215672" font-weight="600" font-size="27">反射面口径</text>
+<text x="446" y="143">口沿所在圆的直径为 500 米。</text>
+<text x="446" y="246" font-weight="600" fill="#145451" font-size="27">有效照明口径</text>
+<text x="446" y="286">观测天顶时，参与聚焦的区域</text>
+<text x="446" y="324">在水平面上投影为较小的圆。</text>
+</g>
+</svg>

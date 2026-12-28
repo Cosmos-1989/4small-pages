@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 958 329" width="958" height="329" role="img" aria-labelledby="title desc">
+<title id="title">杨某通勤事故的时间和地点</title>
+<desc id="desc">从住所乘地铁，八时四十五分出站后租用共享电动自行车。八时五十分许途中与汽车碰撞，原定九时上班。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="958" height="329" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<path d="M79 109H323" stroke="#224c6a" stroke-width="6" marker-end="url(#dim)"/>
+<path d="M356 109H565" stroke="#086e71" stroke-width="6" marker-end="url(#flow)"/>
+<path d="M617 109H861" stroke="#96acba" stroke-width="4" stroke-dasharray="10 9"/>
+<g font-weight="bold"><text x="79" y="44">居住地</text><text x="339" y="44">地铁站</text><text x="590" y="44" fill="#984326">碰撞地点</text><text x="858" y="44">工作单位</text></g>
+<text x="200" y="88">地铁 2 号线</text><text x="458" y="88">电动自行车</text><text x="738" y="88" fill="#5b6a76">原定路线</text>
+<circle cx="79" cy="109" r="11" fill="#224c6a"/><circle cx="339" cy="109" r="12" fill="white" stroke="#086e71" stroke-width="4"/>
+<path d="M590 89l20 20-20 20-20-20Z" fill="#a34b2e"/><circle cx="858" cy="109" r="10" fill="white" stroke="#819baa" stroke-width="4"/>
+<text x="79" y="165">出发</text><text x="339" y="165">8 时 45 分租车</text><text x="590" y="165" fill="#984326">8 时 50 分许</text><text x="858" y="165">9 时上班</text>
+<rect x="23" y="193" width="912" height="118" rx="8" fill="#ebf3f4"/>
+<path d="M315 207v89M631 207v89" stroke="#a5bec6"/>
+<g fill="#10645f" font-weight="bold"><text x="171" y="233">时间</text><text x="475" y="233">路线</text><text x="781" y="233">责任</text></g>
+<text x="171" y="276">租车记录与上班时间</text><text x="475" y="276">住址、站点与工作地</text><text x="781" y="276">交警认定杨某无责</text></g>
+</g>
+</svg>

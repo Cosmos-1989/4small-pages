@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 876 339" width="876" height="339" role="img" aria-labelledby="title desc">
+<title id="title">2015年山西省非煤产业的两种比重</title>
+<desc id="desc">非煤产业投资占工业投资的百分之八十点二，非煤产业增加值占工业增加值的百分之五十三点二。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="876" height="339" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<text x="28" y="38" font-weight="700">2015 年山西非煤产业的两项比重</text><text x="29" y="108">占工业投资</text><rect x="231" y="76" width="590" height="46" fill="#e8f0f4"/><rect x="231" y="76" width="473.18000000000006" height="46" fill="#226f75"/><text x="690.1800000000001" y="108" text-anchor="end" fill="#fff" font-weight="700">80.2%</text><text x="29" y="192">占工业增加值</text><rect x="231" y="160" width="590" height="46" fill="#e8f0f4"/><rect x="231" y="160" width="313.88000000000005" height="46" fill="#345b87"/><text x="530.8800000000001" y="192" text-anchor="end" fill="#fff" font-weight="700">53.2%</text><path d="M231 225H821" stroke="#567383" stroke-width="1.6"/><g text-anchor="middle"><path d="M231 225v7" stroke="#567383" stroke-width="1.6"/><text x="231" y="261">0%</text><path d="M378.5 225v7" stroke="#567383" stroke-width="1.6"/><text x="378.5" y="261">25%</text><path d="M526 225v7" stroke="#567383" stroke-width="1.6"/><text x="526" y="261">50%</text><path d="M673.5 225v7" stroke="#567383" stroke-width="1.6"/><text x="673.5" y="261">75%</text><path d="M821 225v7" stroke="#567383" stroke-width="1.6"/><text x="821" y="261">100%</text><text x="438" y="312" font-size="22" fill="#345470">投资额与增加值衡量的经济活动不同，两项比重不能相加。</text></g>
+</g>
+</svg>

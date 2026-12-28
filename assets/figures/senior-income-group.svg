@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 825 331" width="825" height="331" role="img" aria-labelledby="title desc">
+<title id="title">世界银行2027财年收入分组</title>
+<desc id="desc">2025年按图表集法计算的人均国民总收入以美元计，分组的三个上限为1175、4635、14375。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="825" height="331" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="785" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="165" y="49.7" fill="#ffffff" font-weight="600">收入组别</text>
+<text x="557.5" y="49.7" fill="#ffffff" font-weight="600">2025 年人均国民总收入（美元）</text>
+<path fill="#e8f3f3" d="M20 68h785v51H20Z"/><text x="165" y="101.7" fill="#17645e" font-weight="600">低收入</text>
+<text x="557.5" y="101.7" fill="#193952">不超过 1 175</text>
+<path fill="#f4f7fa" d="M20 119h785v51H20Z"/><text x="165" y="152.7" fill="#17645e" font-weight="600">中等偏下收入</text>
+<text x="557.5" y="152.7" fill="#193952">1 176 至 4 635</text>
+<path fill="#e8f3f3" d="M20 170h785v51H20Z"/><text x="165" y="203.7" fill="#17645e" font-weight="600">中等偏上收入</text>
+<text x="557.5" y="203.7" fill="#193952">4 636 至 14 375</text>
+<path fill="#f4f7fa" d="M20 221h785v51H20Z"/><text x="165" y="254.7" fill="#17645e" font-weight="600">高收入</text>
+<text x="557.5" y="254.7" fill="#193952">超过 14 375</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M310 68V272"/><path stroke="#60838d" stroke-width="1.6" d="M20 272H805"/><text x="412.5" y="308" fill="#40566e">世界银行图表集法。门槛随财年调整，不用于倒推往年分组。</text></g>
+</g>
+</svg>

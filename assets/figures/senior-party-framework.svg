@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 939 331" width="939" height="331" role="img" aria-labelledby="title desc">
+<title id="title">理论概括、基本方略和实践成就</title>
+<desc id="desc">以生态文明建设为例，对照十个明确、十四个坚持、十三个方面成就和六个必须坚持。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="939" height="331" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="899" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="123" y="49.7" fill="#ffffff" font-weight="600">概括</text>
+<text x="363" y="49.7" fill="#ffffff" font-weight="600">关注的问题</text>
+<text x="709.5" y="49.7" fill="#ffffff" font-weight="600">以生态文明建设为例</text>
+<path fill="#e8f3f3" d="M20 68h899v51H20Z"/><text x="123" y="101.7" fill="#17645e" font-weight="600">十个明确</text>
+<text x="363" y="101.7" fill="#193952">怎样理解总体布局</text>
+<text x="709.5" y="101.7" fill="#193952">把生态文明建设列入五位一体</text>
+<path fill="#f4f7fa" d="M20 119h899v51H20Z"/><text x="123" y="152.7" fill="#17645e" font-weight="600">十四个坚持</text>
+<text x="363" y="152.7" fill="#193952">行动遵循什么原则</text>
+<text x="709.5" y="152.7" fill="#193952">坚持人与自然和谐共生</text>
+<path fill="#e8f3f3" d="M20 170h899v51H20Z"/><text x="123" y="203.7" fill="#17645e" font-weight="600">十三个方面成就</text>
+<text x="363" y="203.7" fill="#193952">实践取得哪些进展</text>
+<text x="709.5" y="203.7" fill="#193952">考察污染防治与生态保护的进展</text>
+<path fill="#f4f7fa" d="M20 221h899v51H20Z"/><text x="123" y="254.7" fill="#17645e" font-weight="600">六个必须坚持</text>
+<text x="363" y="254.7" fill="#193952">怎样认识和解决问题</text>
+<text x="709.5" y="254.7" fill="#193952">用系统观念分析流域上下游关系</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M226 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M500 68V272"/><path stroke="#60838d" stroke-width="1.6" d="M20 272H919"/><text x="469.5" y="308" fill="#40566e">同一问题可以从多个角度分析，各组条目没有逐项对应关系。</text></g>
+</g>
+</svg>

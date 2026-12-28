@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 944 375" width="944" height="375" role="img" aria-labelledby="title desc">
+<title id="title">试用期的法定上限</title>
+<desc id="desc">固定期限劳动合同按期限分为四档。无固定期限合同试用期上限为六个月。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="944" height="375" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="36" y="41" font-weight="bold">劳动合同期限</text><text x="612" y="41" text-anchor="middle" font-weight="bold">试用期上限（月）</text><path d="M347 96V284" stroke="#b7c8d2" stroke-width="1.4"/><text x="347" y="83" text-anchor="middle">0</text><path d="M437 96V284" stroke="#b7c8d2" stroke-width="1.4"/><text x="437" y="83" text-anchor="middle">1</text><path d="M527 96V284" stroke="#b7c8d2" stroke-width="1.4"/><text x="527" y="83" text-anchor="middle">2</text><path d="M617 96V284" stroke="#b7c8d2" stroke-width="1.4"/><text x="617" y="83" text-anchor="middle">3</text><path d="M707 96V284" stroke="#b7c8d2" stroke-width="1.4"/><text x="707" y="83" text-anchor="middle">4</text><path d="M797 96V284" stroke="#b7c8d2" stroke-width="1.4"/><text x="797" y="83" text-anchor="middle">5</text><path d="M887 96V284" stroke="#b7c8d2" stroke-width="1.4"/><text x="887" y="83" text-anchor="middle">6</text><text x="36" y="125">不满三个月</text><circle cx="347" cy="117" r="6" fill="#9c432b"/><text x="372" y="125" fill="#8f392b">不得约定</text><text x="36" y="173">三个月以上，不满一年</text><rect x="347" y="150" width="90" height="30" rx="2" fill="#325779"/><text x="421" y="173" text-anchor="end" fill="white" font-weight="bold">1</text><text x="36" y="221">一年以上，不满三年</text><rect x="347" y="198" width="180" height="30" rx="2" fill="#176866"/><text x="511" y="221" text-anchor="end" fill="white" font-weight="bold">2</text><text x="36" y="269">三年以上或无固定期限</text><rect x="347" y="246" width="540" height="30" rx="2" fill="#325779"/><text x="871" y="269" text-anchor="end" fill="white" font-weight="bold">6</text><path d="M28 300H914" stroke="#a5c0cd"/><text x="472" y="337" text-anchor="middle">以完成一定工作任务为期限的劳动合同、非全日制用工不得约定试用期。</text>
+</g>
+</svg>

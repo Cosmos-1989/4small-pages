@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 937 637" width="937" height="637" role="img" aria-labelledby="title desc">
+<title id="title">改革开放以来历届三中全会的相关议题</title>
+<desc id="desc">从1978年到2024年，中共十一届至二十届三中全会讨论的改革议题。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="937" height="637" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="897" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="123.5" y="49.7" fill="#ffffff" font-weight="600">会议</text>
+<text x="325.5" y="49.7" fill="#ffffff" font-weight="600">召开时间</text>
+<text x="670.5" y="49.7" fill="#ffffff" font-weight="600">与改革有关的议题</text>
+<path fill="#e8f3f3" d="M20 68h897v51H20Z"/><text x="123.5" y="101.7" fill="#17645e" font-weight="600">十一届三中全会</text>
+<text x="325.5" y="101.7" fill="#193952">1978年12月</text>
+<text x="670.5" y="101.7" fill="#193952">工作重点转向社会主义现代化建设</text>
+<path fill="#f4f7fa" d="M20 119h897v51H20Z"/><text x="123.5" y="152.7" fill="#17645e" font-weight="600">十二届三中全会</text>
+<text x="325.5" y="152.7" fill="#193952">1984年10月</text>
+<text x="670.5" y="152.7" fill="#193952">经济体制改革</text>
+<path fill="#e8f3f3" d="M20 170h897v51H20Z"/><text x="123.5" y="203.7" fill="#17645e" font-weight="600">十三届三中全会</text>
+<text x="325.5" y="203.7" fill="#193952">1988年9月</text>
+<text x="670.5" y="203.7" fill="#193952">治理经济环境，整顿经济秩序</text>
+<path fill="#f4f7fa" d="M20 221h897v51H20Z"/><text x="123.5" y="254.7" fill="#17645e" font-weight="600">十四届三中全会</text>
+<text x="325.5" y="254.7" fill="#193952">1993年11月</text>
+<text x="670.5" y="254.7" fill="#193952">建立社会主义市场经济体制</text>
+<path fill="#e8f3f3" d="M20 272h897v51H20Z"/><text x="123.5" y="305.7" fill="#17645e" font-weight="600">十五届三中全会</text>
+<text x="325.5" y="305.7" fill="#193952">1998年10月</text>
+<text x="670.5" y="305.7" fill="#193952">农业和农村工作</text>
+<path fill="#f4f7fa" d="M20 323h897v51H20Z"/><text x="123.5" y="356.7" fill="#17645e" font-weight="600">十六届三中全会</text>
+<text x="325.5" y="356.7" fill="#193952">2003年10月</text>
+<text x="670.5" y="356.7" fill="#193952">完善社会主义市场经济体制</text>
+<path fill="#e8f3f3" d="M20 374h897v51H20Z"/><text x="123.5" y="407.7" fill="#17645e" font-weight="600">十七届三中全会</text>
+<text x="325.5" y="407.7" fill="#193952">2008年10月</text>
+<text x="670.5" y="407.7" fill="#193952">新形势下的农村改革发展</text>
+<path fill="#f4f7fa" d="M20 425h897v51H20Z"/><text x="123.5" y="458.7" fill="#17645e" font-weight="600">十八届三中全会</text>
+<text x="325.5" y="458.7" fill="#193952">2013年11月</text>
+<text x="670.5" y="458.7" fill="#193952">全面深化改革</text>
+<path fill="#e8f3f3" d="M20 476h897v51H20Z"/><text x="123.5" y="509.7" fill="#17645e" font-weight="600">十九届三中全会</text>
+<text x="325.5" y="509.7" fill="#193952">2018年2月</text>
+<text x="670.5" y="509.7" fill="#193952">深化党和国家机构改革</text>
+<path fill="#f4f7fa" d="M20 527h897v51H20Z"/><text x="123.5" y="560.7" fill="#17645e" font-weight="600">二十届三中全会</text>
+<text x="325.5" y="560.7" fill="#193952">2024年7月</text>
+<text x="670.5" y="560.7" fill="#193952">进一步全面深化改革，推进中国式现代化</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M227 68V578"/><path stroke="#b5cbd0" stroke-width="1.2" d="M424 68V578"/><path stroke="#60838d" stroke-width="1.6" d="M20 578H917"/><text x="468.5" y="614" fill="#40566e">各行概括有关议题，会议决定的具体适用范围须查原文。</text></g>
+</g>
+</svg>

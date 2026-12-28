@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 933 379" width="933" height="379" role="img" aria-labelledby="title desc">
+<title id="title">跨时期查读继承法</title>
+<desc id="desc">比较1985年继承法第十七条、第二十条和民法典继承编的相应条文。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="933" height="379" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="893" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="116" y="49.7" fill="#ffffff" font-weight="600">问题</text>
+<text x="382.5" y="49.7" fill="#ffffff" font-weight="600">原《继承法》</text>
+<text x="733" y="49.7" fill="#ffffff" font-weight="600">《民法典》继承编</text>
+<path fill="#e8f3f3" d="M20 68h893v84H20Z"/><text x="116" y="118.2" fill="#17645e" font-weight="600">打印遗嘱</text>
+<text x="382.5" y="118.2" fill="#193952">没有单列</text>
+<text x="733" y="101.7" fill="#193952">第 1136 条规定见证</text>
+<text x="733" y="134.7" fill="#193952">逐页签名和日期</text>
+<path fill="#f4f7fa" d="M20 152h893v84H20Z"/><text x="116" y="202.2" fill="#17645e" font-weight="600">公证遗嘱</text>
+<text x="382.5" y="185.7" fill="#193952">其他法定形式不能</text>
+<text x="382.5" y="218.7" fill="#193952">撤销、变更公证遗嘱</text>
+<text x="733" y="185.7" fill="#193952">现行规则未赋予</text>
+<text x="733" y="218.7" fill="#193952">公证遗嘱优先效力</text>
+<path fill="#e8f3f3" d="M20 236h893v84H20Z"/><text x="116" y="286.2" fill="#17645e" font-weight="600">数份遗嘱</text>
+<text x="382.5" y="286.2" fill="#193952">注意公证形式的特别规定</text>
+<text x="733" y="269.7" fill="#193952">内容抵触处</text>
+<text x="733" y="302.7" fill="#193952">以最后的有效遗嘱为准</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M212 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M553 68V320"/><path stroke="#60838d" stroke-width="1.6" d="M20 320H913"/><text x="466.5" y="356" fill="#40566e">跨越 2021 年 1 月 1 日的个案，还须查明遗产处理情况和时间效力规则。</text></g>
+</g>
+</svg>

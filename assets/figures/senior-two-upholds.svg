@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 974 295" width="974" height="295" role="img" aria-labelledby="title desc">
+<title id="title">两个维护所指的对象</title>
+<desc id="desc">区分领导核心的地位和党中央权威、集中统一领导。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="974" height="295" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="934" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="127.5" y="49.7" fill="#ffffff" font-weight="600">所指对象</text>
+<text x="407.5" y="49.7" fill="#ffffff" font-weight="600">具体内容</text>
+<text x="767" y="49.7" fill="#ffffff" font-weight="600">可查的文献</text>
+<path fill="#e8f3f3" d="M20 68h934v84H20Z"/><text x="127.5" y="118.2" fill="#17645e" font-weight="600">党的领导核心</text>
+<text x="407.5" y="101.7" fill="#193952">习近平总书记党中央的</text>
+<text x="407.5" y="134.7" fill="#193952">核心、全党的核心地位</text>
+<text x="767" y="101.7" fill="#193952">《中共中央关于加强党的</text>
+<text x="767" y="134.7" fill="#193952">政治建设的意见》</text>
+<path fill="#f4f7fa" d="M20 152h934v84H20Z"/><text x="127.5" y="202.2" fill="#17645e" font-weight="600">党中央</text>
+<text x="407.5" y="185.7" fill="#193952">党中央权威和</text>
+<text x="407.5" y="218.7" fill="#193952">集中统一领导</text>
+<text x="767" y="185.7" fill="#193952">《中国共产党中央委员会</text>
+<text x="767" y="218.7" fill="#193952">工作条例》</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M235 68V236"/><path stroke="#b5cbd0" stroke-width="1.2" d="M580 68V236"/><path stroke="#60838d" stroke-width="1.6" d="M20 236H954"/><text x="487" y="272" fill="#40566e">两份文献均涉及两项要求，右列各举一例。</text></g>
+</g>
+</svg>

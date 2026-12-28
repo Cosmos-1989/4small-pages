@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 934 379" width="934" height="379" role="img" aria-labelledby="title desc">
+<title id="title">全国人大会议中的议案、询问与质询案</title>
+<desc id="desc">就代表提出事项，分列法定形式和讨论对象。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="934" height="379" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="894" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="91" y="49.7" fill="#ffffff" font-weight="600">事项</text>
+<text x="333" y="49.7" fill="#ffffff" font-weight="600">代表如何提出</text>
+<text x="709" y="49.7" fill="#ffffff" font-weight="600">对象或事项</text>
+<path fill="#e8f3f3" d="M20 68h894v84H20Z"/><text x="91" y="118.2" fill="#17645e" font-weight="600">议案</text>
+<text x="333" y="101.7" fill="#193952">一个代表团或</text>
+<text x="333" y="134.7" fill="#193952">三十名以上代表联名</text>
+<text x="709" y="118.2" fill="#193952">全国人大职权范围内的事项</text>
+<path fill="#f4f7fa" d="M20 152h894v84H20Z"/><text x="91" y="202.2" fill="#17645e" font-weight="600">询问</text>
+<text x="333" y="185.7" fill="#193952">代表审议议案和报告时</text>
+<text x="333" y="218.7" fill="#193952">可以提出</text>
+<text x="709" y="202.2" fill="#193952">有关国家机关就问题作答</text>
+<path fill="#e8f3f3" d="M20 236h894v84H20Z"/><text x="91" y="286.2" fill="#17645e" font-weight="600">质询案</text>
+<text x="333" y="269.7" fill="#193952">一个代表团或三十名以上</text>
+<text x="333" y="302.7" fill="#193952">代表联名，以书面提出</text>
+<text x="709" y="269.7" fill="#193952">国务院及其各部门、国家监委、</text>
+<text x="709" y="302.7" fill="#193952">最高人民法院、最高人民检察院</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M162 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M504 68V320"/><path stroke="#60838d" stroke-width="1.6" d="M20 320H914"/><text x="467" y="356" fill="#40566e">列举全国人大会议中的代表履职方式，地方各级人大须另查相应规定。</text></g>
+</g>
+</svg>

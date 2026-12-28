@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 929 328" width="929" height="328" role="img" aria-labelledby="title desc">
+<title id="title">居民个人的九类所得</title>
+<desc id="desc">综合所得由四项组成，另有经营所得等五项。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="929" height="328" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="889" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="97.5" y="49.7" fill="#ffffff" font-weight="600">分类</text>
+<text x="406" y="49.7" fill="#ffffff" font-weight="600">所得项目</text>
+<text x="773" y="49.7" fill="#ffffff" font-weight="600">一般计算方式</text>
+<path fill="#e8f3f3" d="M20 68h889v84H20Z"/><text x="97.5" y="118.2" fill="#17645e" font-weight="600">综合所得</text>
+<text x="406" y="101.7" fill="#193952">工资、薪金所得　　劳务报酬所得</text>
+<text x="406" y="134.7" fill="#193952">稿酬所得　　特许权使用费所得</text>
+<text x="773" y="118.2" fill="#193952">按纳税年度合并计算</text>
+<path fill="#f4f7fa" d="M20 152h889v117H20Z"/><text x="97.5" y="218.7" fill="#17645e" font-weight="600">其余五项</text>
+<text x="406" y="185.7" fill="#193952">经营所得　　利息、股息、红利所得</text>
+<text x="406" y="218.7" fill="#193952">财产租赁所得　　财产转让所得</text>
+<text x="406" y="251.7" fill="#193952">偶然所得</text>
+<text x="773" y="218.7" fill="#193952">依照规定分别计算</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M175 68V269"/><path stroke="#b5cbd0" stroke-width="1.2" d="M637 68V269"/><path stroke="#60838d" stroke-width="1.6" d="M20 269H909"/><text x="464.5" y="305" fill="#40566e">所得的分类与应纳税所得额的计算是两步。</text></g>
+</g>
+</svg>

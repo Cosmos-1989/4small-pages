@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 952 346" width="952" height="346" role="img" aria-labelledby="title desc">
+<title id="title">作品原件与权利的分属</title>
+<desc id="desc">作品原件物权、署名等权利和复制等权利可能由不同主体享有。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="952" height="346" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="912" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="138" y="49.7" fill="#ffffff" font-weight="600">对象</text>
+<text x="421" y="49.7" fill="#ffffff" font-weight="600">校名书法举例</text>
+<text x="759" y="49.7" fill="#ffffff" font-weight="600">需要查明的事实</text>
+<path fill="#e8f3f3" d="M20 68h912v51H20Z"/><text x="138" y="101.7" fill="#17645e" font-weight="600">作品原件</text>
+<text x="421" y="101.7" fill="#193952">保存题写校名的原稿</text>
+<text x="759" y="101.7" fill="#193952">原稿是否赠与学校</text>
+<path fill="#f4f7fa" d="M20 119h912v84H20Z"/><text x="138" y="169.2" fill="#17645e" font-weight="600">作者人身利益</text>
+<text x="421" y="152.7" fill="#193952">在题字旁标出作者</text>
+<text x="421" y="185.7" fill="#193952">是否同意改动字形</text>
+<text x="759" y="152.7" fill="#193952">谁创作了作品</text>
+<text x="759" y="185.7" fill="#193952">怎样标明作者身份</text>
+<path fill="#e8f3f3" d="M20 203h912v84H20Z"/><text x="138" y="253.2" fill="#17645e" font-weight="600">利用作品的权利</text>
+<text x="421" y="236.7" fill="#193952">把题字用于门匾</text>
+<text x="421" y="269.7" fill="#193952">或复制到商品上</text>
+<text x="759" y="236.7" fill="#193952">许可约定了哪些用途</text>
+<text x="759" y="269.7" fill="#193952">有无其他法定依据</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M256 68V287"/><path stroke="#b5cbd0" stroke-width="1.2" d="M586 68V287"/><path stroke="#60838d" stroke-width="1.6" d="M20 287H932"/><text x="476" y="323" fill="#40566e">同一幅题字上，纸张的归属和文字造型的使用许可可以分开。</text></g>
+</g>
+</svg>

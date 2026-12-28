@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 431" width="930" height="431" role="img" aria-labelledby="title desc">
+<title id="title">小武和小美的亲属关系</title>
+<desc id="desc">小武的父亲和小美的母亲为表兄妹，两位当事人从自身向上计至最近共同祖先均为四代。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="930" height="431" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<path d="M434 73V95H220V128M434 95H648V128M220 188V228M648 188V228M220 288V328M648 288V328" stroke="#34707a" stroke-width="2.5" fill="none"/>
+<rect x="268" y="13" width="332" height="60" rx="6" fill="#1f536c"/><text x="434" y="52" fill="white">最近的共同祖先</text>
+<text x="833" y="52" fill="#24465f" font-weight="600">四代</text><text x="833" y="166" fill="#24465f" font-weight="600">三代</text><text x="833" y="266" fill="#24465f" font-weight="600">二代</text><text x="833" y="366" fill="#24465f" font-weight="600">一代</text>
+<g transform="translate(0 128)"><g transform="translate(220 0)"><rect x="-118" width="236" height="60" rx="5" fill="#e5edf4"/><text y="39" font-weight="600" fill="#23516a">小武的一位祖辈</text></g><g transform="translate(648 0)"><rect x="-118" width="236" height="60" rx="5" fill="#e5edf4"/><text y="39" font-weight="600" fill="#23516a">小美的一位祖辈</text></g><text x="434" y="39" fill="#8e442a">兄弟姐妹</text></g><g transform="translate(0 228)"><g transform="translate(220 0)"><rect x="-118" width="236" height="60" rx="5" fill="#e5edf4"/><text y="39" font-weight="600" fill="#23516a">小武的父亲</text></g><g transform="translate(648 0)"><rect x="-118" width="236" height="60" rx="5" fill="#e5edf4"/><text y="39" font-weight="600" fill="#23516a">小美的母亲</text></g><text x="434" y="39" fill="#8e442a">表兄妹</text></g><g transform="translate(0 328)"><g transform="translate(220 0)"><rect x="-118" width="236" height="60" rx="5" fill="#daf2e7"/><text y="39" font-weight="600" fill="#126553">小武</text></g><g transform="translate(648 0)"><rect x="-118" width="236" height="60" rx="5" fill="#daf2e7"/><text y="39" font-weight="600" fill="#126553">小美</text></g><text x="434" y="39" fill="#8e442a">四代旁系血亲</text></g>
+<text x="461" y="421" font-size="22" fill="#42586d">连线表示亲子关系。假定除此以外没有更近的血缘联系。</text></g>
+</g>
+</svg>

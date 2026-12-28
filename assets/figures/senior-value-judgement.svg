@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 898 302" width="898" height="302" role="img" aria-labelledby="title desc">
+<title id="title">事实、评价与方案</title>
+<desc id="desc">比较临时渡口与永久桥梁的选择。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="898" height="302" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="858" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="123" y="49.7" fill="#ffffff" font-weight="600">环节</text>
+<text x="372" y="49.7" fill="#ffffff" font-weight="600">例子</text>
+<text x="698" y="49.7" fill="#ffffff" font-weight="600">需要交代的理由</text>
+<path fill="#e8f3f3" d="M20 68h858v51H20Z"/><text x="123" y="101.7" fill="#17645e" font-weight="600">事实判断</text>
+<text x="372" y="101.7" fill="#193952">汛期渡口常停航</text>
+<text x="698" y="101.7" fill="#193952">查停航日期和天数</text>
+<path fill="#f4f7fa" d="M20 119h858v84H20Z"/><text x="123" y="169.2" fill="#17645e" font-weight="600">价值判断</text>
+<text x="372" y="152.7" fill="#193952">学生通学需要</text>
+<text x="372" y="185.7" fill="#193952">稳定的过河方式</text>
+<text x="698" y="152.7" fill="#193952">说明哪些人受到影响</text>
+<text x="698" y="185.7" fill="#193952">延误带来什么后果</text>
+<path fill="#e8f3f3" d="M20 203h858v84H20Z"/><text x="123" y="253.2" fill="#17645e" font-weight="600">行动选择</text>
+<text x="372" y="236.7" fill="#193952">修桥、改线</text>
+<text x="372" y="269.7" fill="#193952">或调整校车安排</text>
+<text x="698" y="236.7" fill="#193952">比较安全、时间和成本</text>
+<text x="698" y="269.7" fill="#193952">以及方案能否实行</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M226 68V287"/><path stroke="#b5cbd0" stroke-width="1.2" d="M518 68V287"/><path stroke="#60838d" stroke-width="1.6" d="M20 287H878"/></g>
+</g>
+</svg>

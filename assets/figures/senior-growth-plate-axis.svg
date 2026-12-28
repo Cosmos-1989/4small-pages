@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 813 412" width="813" height="412" role="img" aria-labelledby="title desc">
+<title id="title">生长激素与生长板</title>
+<desc id="desc">垂体前叶的生长激素可以直接作用于生长板，也可影响肝脏及生长板局部的胰岛素样生长因子1。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="813" height="412" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<text x="34" y="38" font-size="24" font-weight="700">生长激素的直接和间接作用</text>
+<g fill="none" stroke="#0c6e6a" stroke-width="2.8" marker-end="url(#flow)">
+<path d="M116 143V306H685V275"/><path d="M222 101H393"/><path d="M270 101V169H350V187"/><path d="M435 224H575"/><path d="M539 101H638V170"/>
+</g>
+<rect x="22" y="65" width="199" height="78" rx="10" fill="#e8eff7" stroke="#93b1c9" stroke-width="1.8"/>
+<g text-anchor="middle"><text x="121" y="98">垂体前叶分泌</text><text x="121" y="128" fill="#165d6c" font-weight="700">生长激素</text>
+<text x="464" y="89">肝脏产生</text><text x="464" y="124" fill="#155b60" font-weight="700">循环中的</text><text x="464" y="155" fill="#155b60">生长因子</text>
+<text x="346" y="219">生长板局部</text><text x="346" y="254">产生生长因子</text>
+<rect x="581" y="178" width="204" height="89" rx="9" fill="#e2f1ed" stroke="#69998b" stroke-width="1.8"/>
+<text x="683" y="214">软骨细胞</text><text x="683" y="249">增殖和分化</text></g><rect x="284" y="284" width="194" height="43" fill="white"/><text x="381" y="314" text-anchor="middle" fill="#155b60">直接作用</text>
+<path d="M25 352H784" stroke="#b0c4d1" stroke-width="1.8"/><text x="404" y="392" text-anchor="middle" fill="#455e72" font-size="21">图中生长因子指胰岛素样生长因子 1，箭头仅示作用方向。</text>
+</g>
+</svg>

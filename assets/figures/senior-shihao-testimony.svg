@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 819 280" width="819" height="280" role="img" aria-labelledby="title desc">
+<title id="title">石壕吏的叙述层次</title>
+<desc id="desc">把叙述者的见闻与老妇的陈述分开，可辨别诗中不同信息的来源。估计人口变动还需对照户籍等史料。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="819" height="280" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="779" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="113" y="49.7" fill="#ffffff" font-weight="600">诗句</text>
+<text x="341.5" y="49.7" fill="#ffffff" font-weight="600">谁在叙述</text>
+<text x="638" y="49.7" fill="#ffffff" font-weight="600">据此可以讨论什么</text>
+<path fill="#e8f3f3" d="M20 68h779v51H20Z"/><text x="113" y="101.7" fill="#17645e" font-weight="600">有吏夜捉人</text>
+<text x="341.5" y="101.7" fill="#193952">投宿石壕村的叙述者</text>
+<text x="638" y="101.7" fill="#193952">夜间征发的场景</text>
+<path fill="#f4f7fa" d="M20 119h779v51H20Z"/><text x="113" y="152.7" fill="#17645e" font-weight="600">三男邺城戍</text>
+<text x="341.5" y="152.7" fill="#193952">老妇向官吏陈述</text>
+<text x="638" y="152.7" fill="#193952">兵役怎样影响一个家庭</text>
+<path fill="#e8f3f3" d="M20 170h779v51H20Z"/><text x="113" y="203.7" fill="#17645e" font-weight="600">独与老翁别</text>
+<text x="341.5" y="203.7" fill="#193952">天明离村的叙述者</text>
+<text x="638" y="203.7" fill="#193952">离别场景同前夜的联系</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M206 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M477 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H799"/><text x="409.5" y="257" fill="#40566e">诗中人物的陈述须同作者的叙事安排一起考察。</text></g>
+</g>
+</svg>

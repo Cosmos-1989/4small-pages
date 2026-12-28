@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 547" width="960" height="547" role="img" aria-labelledby="title desc">
+<title id="title">概念间的外延关系</title>
+<desc id="desc">上排依次为全同、真包含和交叉。下排为矛盾关系与反对关系，两种情况下甲乙均不相交，后者未穷尽论域。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="960" height="547" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><g stroke="#17685f" stroke-width="2.6" fill="#d9efea"><circle cx="163" cy="105" r="79"/><circle cx="480" cy="105" r="79"/><circle cx="749" cy="105" r="74"/></g>
+<g stroke="#2e5e87" stroke-width="2.6" fill="#c0d8ee" fill-opacity=".7"><circle cx="481" cy="129" r="42"/><circle cx="834" cy="105" r="74"/></g>
+<text x="163" y="113">甲、乙</text><text x="482" y="67">甲</text><text x="481" y="136">乙</text><text x="720" y="112">甲</text><text x="866" y="112">乙</text>
+<text x="163" y="224">全同</text><text x="480" y="224">甲真包含乙</text><text x="791" y="224">交叉</text>
+<path d="M24 252H930" stroke="#9bbdc2"/>
+<g stroke="#205b78" stroke-width="2.6" fill="#f5f8fa"><rect x="57" y="283" width="372" height="140" rx="3"/><rect x="531" y="283" width="372" height="140" rx="3"/></g>
+<path d="M58 284H242V422H58Z" fill="#cfe7e1"/><path d="M244 284H428V422H244Z" fill="#c5dced"/><path d="M243 283V423" stroke="#205b78" stroke-width="2.6"/>
+<circle cx="628" cy="353" r="56" fill="#cfe7e1" stroke="#17685f" stroke-width="2.3"/>
+<circle cx="805" cy="353" r="56" fill="#c5dced" stroke="#205b78" stroke-width="2.3"/>
+<text x="150" y="362">甲</text><text x="337" y="362">乙</text><text x="628" y="362">甲</text><text x="805" y="362">乙</text>
+<text x="243" y="470">矛盾关系</text><text x="717" y="470">反对关系</text>
+<text x="480" y="521" fill="#385669">下排矩形代表共同属概念的外延。右图仍有对象落在甲、乙之外。</text></g>
+</g>
+</svg>

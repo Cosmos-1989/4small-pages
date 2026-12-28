@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 985 248" width="985" height="248" role="img" aria-labelledby="title desc">
+<title id="title">六幅内外图形的对比</title>
+<desc id="desc">A为青色圆内竖椭圆，B为粉色长方形内蓝色长方形。C为青色长方形内横椭圆，D为青色圆内偏上的长方形，E为青色长方形内居中小长方形，F为粉色圆内小圆。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="985" height="248" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<g transform="translate(96 100)">
+<g stroke="#509d92" fill="#d8eeeb" stroke-width="1.8"><circle r="57"/></g>
+<g fill="#fff0bb" stroke="#d8981c" stroke-width="1.65"><ellipse rx="13" ry="26"/></g>
+<text y="105" font-size="30">A</text></g><g transform="translate(255 100)">
+<g stroke="#cf7548" fill="#fbe7db" stroke-width="1.8"><rect x="-72" y="-57" width="144" height="114"/></g>
+<g fill="#d5effb" stroke="#4b99ba" stroke-width="1.65"><rect x="-44" y="-27" width="88" height="54"/></g>
+<text y="105" font-size="30">B</text></g><g transform="translate(414 100)">
+<g stroke="#509d92" fill="#d8eeeb" stroke-width="1.8"><rect x="-72" y="-57" width="144" height="114"/></g>
+<g fill="#fff0bb" stroke="#d8981c" stroke-width="1.65"><ellipse rx="26" ry="13"/></g>
+<text y="105" font-size="30">C</text></g><g transform="translate(573 100)">
+<g stroke="#509d92" fill="#d8eeeb" stroke-width="1.8"><circle r="57"/></g>
+<g fill="#fff0bb" stroke="#d8981c" stroke-width="1.65"><rect x="-22" y="-31" width="44" height="33"/></g>
+<text y="105" font-size="30">D</text></g><g transform="translate(732 100)">
+<g stroke="#509d92" fill="#d8eeeb" stroke-width="1.8"><rect x="-72" y="-57" width="144" height="114"/></g>
+<g fill="#fff0bb" stroke="#d8981c" stroke-width="1.65"><rect x="-22" y="-16.5" width="44" height="33"/></g>
+<text y="105" font-size="30">E</text></g><g transform="translate(891 100)">
+<g stroke="#cf7548" fill="#fbe7db" stroke-width="1.8"><circle r="57"/></g>
+<g fill="#fff0bb" stroke="#d8981c" stroke-width="1.65"><circle r="23.5"/></g>
+<text y="105" font-size="30">F</text></g></g>
+</g>
+</svg>

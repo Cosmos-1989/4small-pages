@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 236" width="930" height="236" role="img" aria-labelledby="title desc">
+<title id="title">计算工具和计算性能</title>
+<desc id="desc">算筹、算盘、电子计算机和超级计算机的比较需要控制任务。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="930" height="236" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="890" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="137" y="49.7" fill="#ffffff" font-weight="600">工具或系统</text>
+<text x="425" y="49.7" fill="#ffffff" font-weight="600">怎样表示和处理数据</text>
+<text x="753" y="49.7" fill="#ffffff" font-weight="600">适合比较的指标</text>
+<path fill="#e8f3f3" d="M20 68h890v51H20Z"/><text x="137" y="101.7" fill="#17645e" font-weight="600">算筹、算盘</text>
+<text x="425" y="101.7" fill="#193952">人按规则摆筹或拨珠</text>
+<text x="753" y="101.7" fill="#193952">同类算题的用时和差错</text>
+<path fill="#f4f7fa" d="M20 119h890v51H20Z"/><text x="137" y="152.7" fill="#17645e" font-weight="600">电子数字计算机</text>
+<text x="425" y="152.7" fill="#193952">电路执行预先安排的运算</text>
+<text x="753" y="152.7" fill="#193952">完成规定任务的用时</text>
+<path fill="#e8f3f3" d="M20 170h890v51H20Z"/><text x="137" y="203.7" fill="#17645e" font-weight="600">并行超级计算机</text>
+<text x="425" y="203.7" fill="#193952">多个计算单元协同求解</text>
+<text x="753" y="203.7" fill="#193952">同一测试下每秒运算次数</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M254 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M596 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H910"/></g>
+</g>
+</svg>

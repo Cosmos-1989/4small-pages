@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 465" width="960" height="465" role="img" aria-labelledby="name desc">
+<title id="name">北半球平直等压线附近的两种定常风</title>
+<desc id="desc">上方为北。低气压在北，高气压在南。自由大气中风向东，向北的气压梯度力与向南的地转偏向力平衡。近地面风偏向东北，地转偏向力向东南，摩擦力向西南，两力之和向南，与气压梯度力平衡。</desc>
+<defs>
+  <linearGradient id="air" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e2f2fc"/><stop offset=".52" stop-color="#f6faf9"/><stop offset="1" stop-color="#f5eee0"/></linearGradient>
+  <marker id="p" viewBox="0 0 16 12" markerWidth="5" markerHeight="4" refX="11.4" refY="6" orient="auto"><path d="M0 0L16 6L0 12L4 6Z" fill="#c5532b"/></marker>
+  <marker id="c" viewBox="0 0 16 12" markerWidth="5" markerHeight="4" refX="11.4" refY="6" orient="auto"><path d="M0 0L16 6L0 12L4 6Z" fill="#305b9a"/></marker>
+  <marker id="f" viewBox="0 0 16 12" markerWidth="4.4" markerHeight="4" refX="11.4" refY="6" orient="auto"><path d="M0 0L16 6L0 12L4 6Z" fill="#93588f"/></marker>
+  <marker id="v" viewBox="0 0 16 12" markerWidth="4" markerHeight="3.6" refX="11.4" refY="6" orient="auto"><path d="M0 0L16 6L0 12L4 6Z" fill="#00766e"/></marker>
+  <g id="field">
+    <rect width="448" height="320" y="54" fill="url(#air)" rx="7"/>
+    <path d="M12 86H436M12 150H436M12 214H436M12 278H436M12 342H436" stroke="#9bb6c1" stroke-width="1.4"/>
+    <g fill="#36576a" font-size="20">
+      <text x="21" y="112">低压侧</text><text x="21" y="330">高压侧</text>
+      <text x="366" y="139">等压线</text>
+      <text x="30" y="200">北</text>
+    </g>
+    <path d="M40 153L32 181L40 175L48 181Z" fill="#36576a"/>
+    <path d="M218 214V80.6" stroke="#c5532b" stroke-width="4.6" marker-end="url(#p)"/>
+  </g>
+</defs>
+<rect fill="#fff" width="960" height="465"/>
+<g fill="#173749" font-family="'Songti SC',STSong,SimSun,serif">
+  <g font-weight="bold" text-anchor="middle" font-size="25">
+    <text x="242" y="35">自由大气中的地转平衡</text>
+    <text x="718" y="35">近地面的三力平衡</text>
+  </g>
+  <g transform="translate(18)">
+    <use href="#field"/>
+    <path d="M218 214V347.4" stroke="#305b9a" stroke-width="4.6" marker-end="url(#c)"/>
+    <path d="M218 214H350.18" stroke="#00766e" stroke-width="6.8" marker-end="url(#v)"/>
+    <circle cx="218" cy="214" r="5" fill="#173749"/>
+  </g>
+  <g transform="translate(494)">
+    <use href="#field"/>
+    <path d="M157.38 249L218 354L278.62 319" stroke="#728494" stroke-dasharray="6 4" stroke-width="1.8" fill="none"/>
+    <path d="M218 214L275.32 313.28" stroke="#305b9a" stroke-width="4.6" marker-end="url(#c)"/>
+    <path d="M218 214L162.42 246.09" stroke="#93588f" stroke-width="4.6" marker-end="url(#f)"/>
+    <path d="M218 214L316.23 157.29" stroke="#00766e" stroke-width="6.8" marker-end="url(#v)"/>
+    <path d="M263 214A45 45 0 0 0 256.97 191.5" fill="none" stroke="#00766e" stroke-width="2"/>
+    <text x="274" y="205" fill="#006b62" font-size="20">30°</text>
+    <circle cx="218" cy="214" r="5" fill="#173749"/>
+  </g>
+  <g font-size="22">
+    <path d="M59 419H115" stroke="#00766e" stroke-width="6.8" marker-end="url(#v)"/><text x="128" y="427">风速</text>
+    <path d="M207 419H263" stroke="#c5532b" stroke-width="4.6" marker-end="url(#p)"/><text x="275" y="427">水平气压梯度力</text>
+    <path d="M482 419H538" stroke="#305b9a" stroke-width="4.6" marker-end="url(#c)"/><text x="549" y="427">地转偏向力</text>
+    <path d="M721 419H777" stroke="#93588f" stroke-width="4.6" marker-end="url(#f)"/><text x="790" y="427">摩擦力</text>
+  </g>
+</g>
+</svg>

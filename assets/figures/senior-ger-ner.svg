@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 356" width="940" height="356" role="img" aria-labelledby="title desc">
+<title id="title">同一学段毛入学率和净入学率的分子</title>
+<desc id="desc">假设适龄人口100人，其中95人就读该学段，在本学段就读的其他年龄学生8人。净入学率95%，毛入学率103%。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="940" height="356" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<path d="M143 64V51H793V64" stroke="#285368" stroke-width="2" fill="none"/><text x="468" y="36">规定学龄人口 100 人</text>
+<rect x="143" y="81" width="617.5" height="51" rx="2" fill="#0b6e65"/><rect x="760.5" y="81" width="32.5" height="51" fill="#dbe3e6"/>
+<text x="451" y="115" fill="#fff">其中在读该学段 95 人</text>
+<path d="M777 105H825" fill="none" stroke="#455872" stroke-width="2"/><text x="863" y="113">5 人</text>
+<text x="79" y="115" fill="#0b645e">净入学率</text>
+<rect x="143" y="186" width="617.5" height="51" rx="2" fill="#0b6e65"/><rect x="760.5" y="186" width="52" height="51" fill="#aa5229"/>
+<text x="451" y="221" fill="#fff">同一批 95 人</text>
+<text x="79" y="220" fill="#97421c">毛入学率</text>
+<path d="M786 205L828 167H851" fill="none" stroke="#9a421e" stroke-width="2.3"/><text x="883" y="175" fill="#883713">8 人</text>
+<path d="M143 249V261H812.5V249" stroke="#285368" stroke-width="2" fill="none"/><text x="478" y="296">该学段学生总数 103 人</text>
+<text x="470" y="338" font-size="22">灰色为未在这一学段就读的适龄人口，棕色为在读的其他年龄学生。</text>
+</g>
+</g>
+</svg>

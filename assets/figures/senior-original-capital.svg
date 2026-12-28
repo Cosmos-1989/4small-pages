@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 313" width="960" height="313" role="img" aria-labelledby="title desc">
+<title id="title">原始积累与资本积累</title>
+<desc id="desc">对比生产资料同劳动者的分离及剩余价值再转化为资本所依赖的条件。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="960" height="313" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="920" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="129" y="49.7" fill="#ffffff" font-weight="600">问题</text>
+<text x="396" y="49.7" fill="#ffffff" font-weight="600">资本原始积累</text>
+<text x="747" y="49.7" fill="#ffffff" font-weight="600">资本积累</text>
+<path fill="#e8f3f3" d="M20 68h920v51H20Z"/><text x="129" y="101.7" fill="#17645e" font-weight="600">分析的起点</text>
+<text x="396" y="101.7" fill="#193952">原能独立生产的劳动者</text>
+<text x="747" y="101.7" fill="#193952">已有雇佣劳动的企业</text>
+<path fill="#f4f7fa" d="M20 119h920v84H20Z"/><text x="129" y="169.2" fill="#17645e" font-weight="600">发生的变化</text>
+<text x="396" y="152.7" fill="#193952">生产者丧失部分或全部</text>
+<text x="396" y="185.7" fill="#193952">独立谋生的生产资料</text>
+<text x="747" y="152.7" fill="#193952">一部分剩余价值</text>
+<text x="747" y="185.7" fill="#193952">重新转化为资本</text>
+<path fill="#e8f3f3" d="M20 203h920v51H20Z"/><text x="129" y="236.7" fill="#17645e" font-weight="600">可以核查的记录</text>
+<text x="396" y="236.7" fill="#193952">公地使用权、圈地分配册</text>
+<text x="747" y="236.7" fill="#193952">利润分配、追加投资和雇工账簿</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M238 68V254"/><path stroke="#b5cbd0" stroke-width="1.2" d="M554 68V254"/><path stroke="#60838d" stroke-width="1.6" d="M20 254H940"/><text x="480" y="290" fill="#40566e">据马克思《资本论》第一卷。两种过程在历史上可以同时发生。</text></g>
+</g>
+</svg>

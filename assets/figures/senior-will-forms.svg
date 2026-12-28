@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 532" width="960" height="532" role="img" aria-labelledby="title desc">
+<title id="title">遗嘱形式和见证条件</title>
+<desc id="desc">核对六种遗嘱形式中的签名、见证与危急情形等要求。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="960" height="532" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="920" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="107" y="49.7" fill="#ffffff" font-weight="600">遗嘱形式</text>
+<text x="318" y="49.7" fill="#ffffff" font-weight="600">在场见证人</text>
+<text x="691" y="49.7" fill="#ffffff" font-weight="600">法定形式要点</text>
+<path fill="#e8f3f3" d="M20 68h920v51H20Z"/><text x="107" y="101.7" fill="#17645e" font-weight="600">自书</text>
+<text x="318" y="101.7" fill="#193952">未要求</text>
+<text x="691" y="101.7" fill="#193952">本人亲笔书写、签名，注明年月日</text>
+<path fill="#f4f7fa" d="M20 119h920v84H20Z"/><text x="107" y="169.2" fill="#17645e" font-weight="600">代书</text>
+<text x="318" y="169.2" fill="#193952">二人以上</text>
+<text x="691" y="152.7" fill="#193952">一人代书，注明年月日</text>
+<text x="691" y="185.7" fill="#193952">遗嘱人、代书人和其他见证人签名</text>
+<path fill="#e8f3f3" d="M20 203h920v84H20Z"/><text x="107" y="253.2" fill="#17645e" font-weight="600">打印</text>
+<text x="318" y="253.2" fill="#193952">二人以上</text>
+<text x="691" y="236.7" fill="#193952">遗嘱人与见证人每页签名</text>
+<text x="691" y="269.7" fill="#193952">注明年月日</text>
+<path fill="#f4f7fa" d="M20 287h920v84H20Z"/><text x="107" y="337.2" fill="#17645e" font-weight="600">录音录像</text>
+<text x="318" y="337.2" fill="#193952">二人以上</text>
+<text x="691" y="320.7" fill="#193952">记录遗嘱人、见证人姓名或肖像</text>
+<text x="691" y="353.7" fill="#193952">以及年月日</text>
+<path fill="#e8f3f3" d="M20 371h920v51H20Z"/><text x="107" y="404.7" fill="#17645e" font-weight="600">口头</text>
+<text x="318" y="404.7" fill="#193952">二人以上</text>
+<text x="691" y="404.7" fill="#193952">限危急情形，危急解除后另查效力</text>
+<path fill="#f4f7fa" d="M20 422h920v51H20Z"/><text x="107" y="455.7" fill="#17645e" font-weight="600">公证</text>
+<text x="318" y="455.7" fill="#193952">由公证机构办理</text>
+<text x="691" y="455.7" fill="#193952">遗嘱人经公证机构办理</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M194 68V473"/><path stroke="#b5cbd0" stroke-width="1.2" d="M442 68V473"/><path stroke="#60838d" stroke-width="1.6" d="M20 473H940"/><text x="480" y="509" fill="#40566e">需见证的遗嘱均须另行核对见证人的资格。</text></g>
+</g>
+</svg>

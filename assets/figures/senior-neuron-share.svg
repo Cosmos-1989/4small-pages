@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 903 305" width="903" height="305" role="img" aria-labelledby="title desc">
+<title id="title">人脑大脑皮层的质量和神经元数占比</title>
+<desc id="desc">研究样本中，大脑皮层约占全脑质量的82%，约占全脑神经元数的19%。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="903" height="305" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="start"><rect x="245" y="15" width="29" height="21" fill="#08796d"/><text x="287" y="35">大脑皮层</text><rect x="464" y="15" width="29" height="21" fill="#d1dfef"/><text x="506" y="35">脑的其余部分</text></g>
+<g text-anchor="end"><text x="171" y="103">质量占比</text><text x="171" y="176">神经元数占比</text></g>
+<g transform="translate(195 65)" text-anchor="middle">
+<path fill="#d1dfef" d="M0 0h650v57H0ZM0 73h650v57H0Z"/>
+<path fill="#08796d" d="M0 0h533v57H0ZM0 73h123.5v57H0Z"/>
+<g font-weight="600" fill="white"><text x="266" y="38">82%</text><text x="62" y="111">19%</text></g>
+<text x="592" y="38">18%</text><text x="387" y="111">81%</text>
+<path d="M0 144H650M0 144v8M162.5 144v8M325 144v8M487.5 144v8M650 144v8" stroke="#47637b" stroke-width="1.6"/>
+<g font-size="22"><text y="179">0</text><text x="162.5" y="179">25</text><text x="325" y="179">50</text><text x="487.5" y="179">75</text><text x="650" y="179">100</text></g>
+<text x="325" y="220">各部分占全脑相应总量的比例（%）</text></g>
+</g>
+</svg>

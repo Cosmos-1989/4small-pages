@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 891 262" width="891" height="262" role="img" aria-labelledby="title desc">
+<title id="title">人民陪审员的表决范围</title>
+<desc id="desc">参审的人民陪审员在三人合议庭和七人合议庭对不同事项的表决权限。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="891" height="262" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="851" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="101.5" y="49.7" fill="#ffffff" font-weight="600">合议庭</text>
+<text x="355" y="49.7" fill="#ffffff" font-weight="600">事实认定</text>
+<text x="699" y="49.7" fill="#ffffff" font-weight="600">法律适用</text>
+<path fill="#e8f3f3" d="M20 68h851v51H20Z"/><text x="101.5" y="101.7" fill="#17645e" font-weight="600">三人</text>
+<text x="355" y="101.7" fill="#193952">独立发表意见并表决</text>
+<text x="699" y="101.7" fill="#193952">独立发表意见并表决</text>
+<path fill="#f4f7fa" d="M20 119h851v84H20Z"/><text x="101.5" y="169.2" fill="#17645e" font-weight="600">七人</text>
+<text x="355" y="152.7" fill="#193952">独立发表意见</text>
+<text x="355" y="185.7" fill="#193952">与法官共同表决</text>
+<text x="699" y="152.7" fill="#193952">可以发表意见</text>
+<text x="699" y="185.7" fill="#193952">不参加表决</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M183 68V203"/><path stroke="#b5cbd0" stroke-width="1.2" d="M527 68V203"/><path stroke="#60838d" stroke-width="1.6" d="M20 203H871"/><text x="445.5" y="239" fill="#40566e">七人合议庭由三名法官和四名人民陪审员组成。</text></g>
+</g>
+</svg>

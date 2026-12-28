@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 947 477" width="947" height="477" role="img" aria-labelledby="title desc">
+<title id="title">首届进博会各展区意向成交额</title>
+<desc id="desc">2018年首届进博会七个展区按一年计的意向成交额，最大的一项是智能及高端装备展区的164.6亿美元，七项合计578.3亿美元。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="947" height="477" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="288" y="29" fill="#405669">意向成交额（亿美元）</text>
+<path d="M288 47V431" stroke="#345564" stroke-width="1.8"/>
+<text x="288" y="461" text-anchor="middle">0</text>
+<path d="M398.2 47V431" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="398.2" y="461" text-anchor="middle">40</text>
+<path d="M508.4 47V431" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="508.4" y="461" text-anchor="middle">80</text>
+<path d="M618.6 47V431" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="618.6" y="461" text-anchor="middle">120</text>
+<path d="M728.8 47V431" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="728.8" y="461" text-anchor="middle">160</text>
+<path d="M839 47V431" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="839" y="461" text-anchor="middle">200</text>
+<path fill="none" stroke="#455566" stroke-width="1.6" d="M288 431H839"/>
+<text x="268" text-anchor="end" y="80">智能及高端装备</text>
+<rect x="288.00" y="56" height="30" width="453.47" fill="#257976"/>
+<text x="751.47" y="80" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">164.6</text>
+<text x="268" text-anchor="end" y="134">食品及农产品</text>
+<rect x="288.00" y="110" height="30" width="349.33" fill="#257976"/>
+<text x="647.33" y="134" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">126.8</text>
+<text x="268" text-anchor="end" y="188">汽车</text>
+<rect x="288.00" y="164" height="30" width="330.32" fill="#257976"/>
+<text x="628.32" y="188" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">119.9</text>
+<text x="268" text-anchor="end" y="242">医疗器械及医药保健</text>
+<rect x="288.00" y="218" height="30" width="158.69" fill="#257976"/>
+<text x="456.69" y="242" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">57.6</text>
+<text x="268" text-anchor="end" y="296">消费电子及家电</text>
+<rect x="288.00" y="272" height="30" width="119.29" fill="#257976"/>
+<text x="417.29" y="296" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">43.3</text>
+<text x="268" text-anchor="end" y="350">服装服饰及日用消费品</text>
+<rect x="288.00" y="326" height="30" width="92.84" fill="#257976"/>
+<text x="390.84" y="350" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">33.7</text>
+<text x="268" text-anchor="end" y="404">服务贸易</text>
+<rect x="288.00" y="380" height="30" width="89.26" fill="#406891"/>
+<text x="387.26" y="404" text-anchor="start" fill="#406891" paint-order="stroke" stroke="white" stroke-width="5">32.4</text>
+</g>
+</svg>

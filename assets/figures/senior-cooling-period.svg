@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 978 332" width="978" height="332" role="img" aria-labelledby="title desc">
+<title id="title">协议离婚登记的两个三十日</title>
+<desc id="desc">登记机关收到申请后的三十日内一方可撤回。期限届满后三十日内双方须亲自申领离婚证，未申请视为撤回。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="978" height="332" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<text x="116" y="44" font-weight="600">收到申请</text><text x="489" y="44" font-weight="600">冷静期届满</text><text x="863" y="44" font-weight="600">申领期届满</text>
+<rect x="116" y="72" width="373" height="52" rx="2" fill="#17675f"/><rect x="489" y="72" width="374" height="52" rx="2" fill="#234e6d"/>
+<text x="302" y="106" fill="white">第一个 30 日</text><text x="676" y="106" fill="white">届满后的 30 日</text>
+<path d="M116 61V134M489 61V140M863 61V134" stroke="#193d54" stroke-width="2.3"/>
+<text x="302" y="171">任何一方不愿离婚</text><text x="302" y="208">可撤回申请</text>
+<text x="676" y="171">双方亲自申请发给离婚证</text><text x="676" y="208">未申请的，视为撤回</text>
+<rect x="42" y="249" width="894" height="56" rx="5" fill="#faecdf"/><text x="489" y="285" fill="#86452a">冷静期届满不会自动解除婚姻关系。诉讼离婚不适用这一登记程序。</text></g>
+</g>
+</svg>

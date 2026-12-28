@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 894 359" width="894" height="359" role="img" aria-labelledby="title desc">
+<title id="title">中项在两个前提中都不周延</title>
+<desc id="desc">两图都让优秀干部属于廉洁者。小丽在左图是优秀干部，在右图廉洁却不属于优秀干部。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="894" height="359" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<g transform="translate(223 155)"><ellipse rx="197" ry="134" fill="#eff6fa" stroke="#285e7d" stroke-width="2.5"/>
+<text y="-86" font-weight="600">廉洁者</text>
+<ellipse cx="-37" cy="19" rx="121" ry="82" fill="#d0ebe6" stroke="#177366" stroke-width="2.5"/>
+<text x="-37" y="5">优秀干部</text>
+<circle cx="-37" cy="32" r="7" fill="#b04b29"/><text x="-37" y="69" fill="#8b361a">小丽</text>
+<text y="177">前提都真，结论为真</text></g><g transform="translate(671 155)"><ellipse rx="197" ry="134" fill="#eff6fa" stroke="#285e7d" stroke-width="2.5"/>
+<text y="-86" font-weight="600">廉洁者</text>
+<ellipse cx="-37" cy="19" rx="121" ry="82" fill="#d0ebe6" stroke="#177366" stroke-width="2.5"/>
+<text x="-37" y="5">优秀干部</text>
+<circle cx="132" cy="-7" r="7" fill="#b04b29"/><text x="132" y="29" fill="#8b361a">小丽</text>
+<text y="177">前提都真，结论为假</text></g></g>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 952 324" width="952" height="324" role="img" aria-labelledby="title desc">
+<title id="title">劝阻吸烟与死亡后果的证明问题</title>
+<desc id="desc">两件事先后发生，不能单凭这一点认定过错或法律上的因果关系。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="952" height="324" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<rect x="34" y="21" width="312" height="61" rx="5" fill="#1b5266"/><rect x="606" y="21" width="312" height="61" rx="5" fill="#1b5266"/>
+<text x="190" y="60" fill="white">劝阻与言语争执</text><text x="762" y="60" fill="white">离开电梯后猝死</text>
+<text x="476" y="43">先后顺序</text><path d="M357 60H594" stroke="#214762" stroke-width="2.5" marker-end="url(#dim)"/>
+<path d="M190 83V120M762 83V120" stroke="#488589" stroke-width="2" stroke-dasharray="5 4"/>
+<g transform="translate(236 0)"><rect x="-202" y="121" width="404" height="131" rx="8" fill="#e8f4f2"/><text y="156" fill="#125f5e" font-weight="600">行为是否有过错</text><text y="196">劝阻目的及方式</text><text y="231">有无威胁、推搡等行为</text></g><g transform="translate(716 0)"><rect x="-202" y="121" width="404" height="131" rx="8" fill="#e8f4f2"/><text y="156" fill="#125f5e" font-weight="600">损害能否归因于该行为</text><text y="196">发病经过和医学证据</text><text y="231">其他可能原因及其作用</text></g>
+<text x="476" y="298" fill="#81472c">先发生的行为，未必是后果发生的原因。两项判断都需要证据。</text></g>
+</g>
+</svg>

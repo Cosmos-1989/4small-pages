@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 992 463" width="992" height="463" role="img" aria-labelledby="title desc">
+<title id="title">一个标准大气压下熔冰、升温和沸腾所需的热量</title>
+<desc id="desc">一千克冰从零摄氏度开始熔化，到常压下全部变为约一百摄氏度的水蒸气。熔化吸热334千焦，升温约419千焦，汽化吸热2256千焦。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="992" height="463" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="28" y="33">温度（摄氏度）</text>
+<path d="M100 358H189.85V96H100Z M302.56 358H909.42V96H302.56Z" fill="#f4f7fa"/>
+<g stroke="#b8c9d3" stroke-width="1.3" stroke-dasharray="6 5"><path d="M100 358H909.42"/><path d="M100 292.5H909.42"/><path d="M100 227H909.42"/><path d="M100 161.5H909.42"/><path d="M100 96H909.42"/>
+<path d="M302.56 96V358M909.42 96V358"/></g>
+<g stroke="#214762" stroke-width="2.1" marker-end="url(#dim)"><path d="M100 376V54"/><path d="M100 358H962"/></g>
+<g text-anchor="end"><text x="83" y="366">0</text><text x="83" y="300.5">25</text><text x="83" y="235">50</text><text x="83" y="169.5">75</text><text x="83" y="104">100</text></g>
+<g text-anchor="middle"><path d="M100 358v15" stroke="#214762" stroke-width="2.2"/><text x="100" y="402">0</text><path d="M189.85 358v15" stroke="#214762" stroke-width="2.2"/><text x="189.85" y="402">334</text><path d="M302.56 358v15" stroke="#214762" stroke-width="2.2"/><text x="302.56" y="402">753</text><path d="M503.5 358v15" stroke="#214762" stroke-width="2.2"/><text x="503.5" y="402">1500</text><path d="M705.25 358v15" stroke="#214762" stroke-width="2.2"/><text x="705.25" y="402">2250</text><path d="M909.42 358v15" stroke="#214762" stroke-width="2.2"/><text x="909.42" y="402">3009</text>
+<text x="527" y="447">累计吸热量（千焦）</text></g>
+<path d="M100 358H189.85" stroke="#246480" stroke-width="6"/><path d="M189.85 358L302.56 96" stroke-width="5" stroke="#ac4e22"/><path d="M302.56 96H909.42" stroke-width="6" stroke="#0a7772"/>
+<g fill="#214762"><circle cx="100" cy="358" r="5"/><circle cx="189.85" cy="358" r="5"/><circle cx="302.56" cy="96" r="5"/><circle cx="909.42" cy="96" r="5"/></g>
+<g text-anchor="middle"><text x="148" y="284" fill="#1d5470">冰、水</text><text x="148" y="316" fill="#1d5470">共存</text>
+<text x="393" y="206" fill="#8a3612">水温升高</text><path d="M328 212H274L253 222" fill="none" stroke="#8a3612" stroke-width="1.8"/>
+<text x="603" y="72" fill="#14585c">液态水与水蒸气共存</text><text x="668" y="198">继续吸热，液体减少</text>
+<text x="668" y="264">温度约为 100 摄氏度</text></g>
+</g>
+</svg>

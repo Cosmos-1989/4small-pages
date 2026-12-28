@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 948 416" width="948" height="416" role="img" aria-labelledby="title desc">
+<title id="title">自行车生产中的内外联系</title>
+<desc id="desc">国内和进口零件供给整车厂，内销与出口由装配厂分流。职工用工资购买商品，国内顾客向工厂反馈信息。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="948" height="416" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<defs><marker id="den" markerWidth="8" markerHeight="7" refX="7.5" refY="3.5" orient="auto"><path fill="#a34a24" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker></defs>
+<g text-anchor="middle">
+<rect x="24" y="37" width="196" height="64" rx="8" fill="#edf5f3" stroke="#528980" stroke-width="1.6"/><text x="122" y="77" font-weight="600">国内零件</text>
+<rect x="24" y="171" width="196" height="64" rx="8" fill="#e5ecf7" stroke="#466ba2" stroke-width="1.6"/><text x="122" y="211" font-weight="600">进口零件</text>
+<rect x="327" y="105" width="196" height="64" rx="8" fill="#d5ebe5" stroke="#528980" stroke-width="1.6"/><text x="425" y="145" font-weight="600">整车装配</text>
+<rect x="657" y="37" width="196" height="64" rx="8" fill="#edf5f3" stroke="#528980" stroke-width="1.6"/><text x="755" y="77" font-weight="600">国内销售</text>
+<rect x="657" y="171" width="196" height="64" rx="8" fill="#e5ecf7" stroke="#466ba2" stroke-width="1.6"/><text x="755" y="211" font-weight="600">出口销售</text>
+<rect x="327" y="272" width="196" height="64" rx="8" fill="#edf5f3" stroke="#528980" stroke-width="1.6"/><text x="425" y="312" font-weight="600">职工家庭</text>
+<g stroke-width="3" fill="none" stroke="#086e71" marker-end="url(#flow)">
+<path d="M220 69H272V122H324"/><path d="M220 203H272V150H324"/>
+<path d="M523 122H579V69H654"/><path d="M523 150H579V203H654"/></g>
+<path d="M425 169V270" stroke="#a34a24" stroke-width="3" marker-end="url(#den)"/><text x="359" y="229" fill="#964422">工资</text>
+<path d="M523 304H897V69H856" stroke="#a34a24" stroke-width="3" marker-end="url(#den)" fill="none"/><text x="716" y="285" fill="#964422">消费支出</text>
+<path d="M655 53H425V102" stroke="#214762" stroke-width="2.6" stroke-dasharray="7 5" fill="none" marker-end="url(#dim)"/><text x="533" y="37">订单与反馈</text>
+<path d="M183 377h54" stroke="#086e71" stroke-width="3" marker-end="url(#flow)"/><text x="306" y="385">实物</text>
+<path d="M412 377h54" stroke="#a34a24" stroke-width="3" marker-end="url(#den)"/><text x="535" y="385">资金</text>
+<path d="M641 377h54" stroke="#214762" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#dim)"/><text x="764" y="385">信息</text></g>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 962 351" width="962" height="351" role="img" aria-labelledby="title desc">
+<title id="title">全国粮食总产量与其中的谷物产量</title>
+<desc id="desc">2020年和2026年粮食与谷物产量并列，谷物为粮食的组成部分。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="962" height="351" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="158" y="38" fill="#405669">产量（万吨）</text>
+<rect x="562" y="19" width="32" height="19" fill="#076965"/><text x="602" y="38">粮食</text><rect x="735" y="19" width="32" height="19" fill="#4769a2"/><text x="775" y="38">其中的谷物</text><path d="M158 65V305" stroke="#284865" stroke-width="1.6"/>
+<text x="158" y="335" text-anchor="middle">0</text>
+<path d="M333.5 65V305" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="333.5" y="335" text-anchor="middle">20000</text>
+<path d="M509 65V305" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="509" y="335" text-anchor="middle">40000</text>
+<path d="M684.5 65V305" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="684.5" y="335" text-anchor="middle">60000</text>
+<path d="M860 65V305" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="860" y="335" text-anchor="middle">80000</text>
+<path d="M158 305H860" stroke="#284865" stroke-width="2"/>
+<text x="138" text-anchor="end" y="126">2020年</text>
+<rect x="158" y="80" width="587.5" height="30" fill="#076965"/><text y="103" x="754.5" fill="#076965">66949</text>
+<rect x="158" y="124" width="541.2" height="30" fill="#4769a2"/><text y="147" x="708.2" fill="#4769a2">61674</text>
+<text x="138" text-anchor="end" y="242">2026年</text>
+<rect x="158" y="196" width="633.9" height="30" fill="#076965"/><text y="219" x="800.9" fill="#076965">72235</text>
+<rect x="158" y="240" width="587.0" height="30" fill="#4769a2"/><text y="263" x="754.0" fill="#4769a2">66896</text>
+</g>
+</svg>

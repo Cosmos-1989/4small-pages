@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 963 313" width="963" height="313" role="img" aria-labelledby="title desc">
+<title id="title">三次社会主要矛盾判断的比较</title>
+<desc id="desc">按年份分别考察需要、发展条件和当时的社会背景。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="963" height="313" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="923" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="173" y="49.7" fill="#ffffff" font-weight="600">会议</text>
+<text x="479.5" y="49.7" fill="#ffffff" font-weight="600">人民需要的侧重</text>
+<text x="788" y="49.7" fill="#ffffff" font-weight="600">制约条件的概括</text>
+<path fill="#e8f3f3" d="M20 68h923v84H20Z"/><text x="173" y="118.2" fill="#17645e" font-weight="600">1956年中共八大</text>
+<text x="479.5" y="101.7" fill="#193952">建立先进工业国，</text>
+<text x="479.5" y="134.7" fill="#193952">经济文化迅速发展</text>
+<text x="788" y="101.7" fill="#193952">农业国的现实，经济文化</text>
+<text x="788" y="134.7" fill="#193952">的发展尚不能满足需要</text>
+<path fill="#f4f7fa" d="M20 152h923v51H20Z"/><text x="173" y="185.7" fill="#17645e" font-weight="600">1981年十一届六中全会</text>
+<text x="479.5" y="185.7" fill="#193952">日益增长的物质文化需要</text>
+<text x="788" y="185.7" fill="#193952">社会生产落后</text>
+<path fill="#e8f3f3" d="M20 203h923v51H20Z"/><text x="173" y="236.7" fill="#17645e" font-weight="600">2017年中共十九大</text>
+<text x="479.5" y="236.7" fill="#193952">日益增长的美好生活需要</text>
+<text x="788" y="236.7" fill="#193952">发展不平衡不充分</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M326 68V254"/><path stroke="#b5cbd0" stroke-width="1.2" d="M633 68V254"/><path stroke="#60838d" stroke-width="1.6" d="M20 254H943"/><text x="481.5" y="290" fill="#40566e">据三次会议文件概括。需要的范围与制约发展的条件都在变化。</text></g>
+</g>
+</svg>

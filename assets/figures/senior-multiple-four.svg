@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 916 344" width="916" height="344" role="img" aria-labelledby="title desc">
+<title id="title">整数范围内的充分和必要条件</title>
+<desc id="desc">四的倍数都是偶数。标明八是四的倍数，六是不能被四整除的偶数，五不是偶数。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="916" height="344" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="26" y="23" width="547" height="294" fill="#f7f9fb" stroke="#657e92" stroke-width="2"/>
+<ellipse cx="243" cy="171" rx="194" ry="123" stroke="#1f5978" fill="#dbeaf4" stroke-width="2"/><ellipse cx="201" cy="184" rx="112" ry="74" fill="#c8e5dd" stroke="#177263" stroke-width="2.5"/>
+<text x="487" y="60">整数</text><text x="230" y="90">偶数</text><text x="143" y="170">四的倍数</text>
+<circle cx="169" cy="218" r="6.5" fill="#813c22"/><text x="184" y="226">8</text><circle cx="353" cy="212" r="6.5" fill="#813c22"/><text x="368" y="220">6</text><circle cx="484" cy="168" r="6.5" fill="#813c22"/><text x="499" y="176">5</text>
+<text x="622" y="94" font-weight="bold" fill="#16645c">从内圈到外圈</text><text x="622" y="136">能被四整除，一定是偶数。</text><text x="622" y="220" font-weight="bold" fill="#924827">从外圈到内圈</text><text x="622" y="262">六提供了反例。</text>
+</g>
+</svg>

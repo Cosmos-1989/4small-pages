@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 884 369" width="884" height="369" role="img" aria-labelledby="title desc">
+<title id="title">按脱贫年度统计的退出贫困县序列的县数</title>
+<desc id="desc">从2016年至2020年，当年退出贫困县序列的县分别为二十八、一百二十五、二百八十三、三百四十四、五十二个，共八百三十二个。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="884" height="369" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="138" y="29" fill="#405669">当年退出的县数（个）</text>
+<path d="M138 47V323" stroke="#345564" stroke-width="1.8"/>
+<text x="138" y="353" text-anchor="middle">0</text>
+<path d="M217.75 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="217.75" y="353" text-anchor="middle">50</text>
+<path d="M297.5 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="297.5" y="353" text-anchor="middle">100</text>
+<path d="M377.25 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="377.25" y="353" text-anchor="middle">150</text>
+<path d="M457 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="457" y="353" text-anchor="middle">200</text>
+<path d="M536.75 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="536.75" y="353" text-anchor="middle">250</text>
+<path d="M616.5 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="616.5" y="353" text-anchor="middle">300</text>
+<path d="M696.25 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="696.25" y="353" text-anchor="middle">350</text>
+<path d="M776 47V323" stroke="#cbdae1" stroke-width="1.3"/>
+<text x="776" y="353" text-anchor="middle">400</text>
+<path fill="none" stroke="#455566" stroke-width="1.6" d="M138 323H776"/>
+<text x="118" text-anchor="end" y="80">2016年</text>
+<rect x="138.00" y="56" height="30" width="44.66" fill="#257976"/>
+<text x="192.66" y="80" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">28</text>
+<text x="118" text-anchor="end" y="134">2017年</text>
+<rect x="138.00" y="110" height="30" width="199.38" fill="#257976"/>
+<text x="347.38" y="134" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">125</text>
+<text x="118" text-anchor="end" y="188">2018年</text>
+<rect x="138.00" y="164" height="30" width="451.38" fill="#257976"/>
+<text x="599.38" y="188" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">283</text>
+<text x="118" text-anchor="end" y="242">2019年</text>
+<rect x="138.00" y="218" height="30" width="548.68" fill="#257976"/>
+<text x="696.68" y="242" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">344</text>
+<text x="118" text-anchor="end" y="296">2020年</text>
+<rect x="138.00" y="272" height="30" width="82.94" fill="#257976"/>
+<text x="230.94" y="296" text-anchor="start" fill="#257976" paint-order="stroke" stroke="white" stroke-width="5">52</text>
+</g>
+</svg>

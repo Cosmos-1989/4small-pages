@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 924 313" width="924" height="313" role="img" aria-labelledby="title desc">
+<title id="title">零件加工企业的增值税抵扣</title>
+<desc id="desc">购进零件取得进项税额一百三十元，销售成品销项税额一百九十五元，抵扣后税额六十五元。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="924" height="313" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><text x="263" y="43" font-weight="600">购入零件</text><text x="663" y="43" font-weight="600">售出成品</text><path stroke="#086e71" stroke-width="3" d="M351 36H570" marker-end="url(#flow)"/>
+<text x="263" y="84">不含税价 1000 元</text><text x="663" y="84">不含税价 1500 元</text>
+<text x="263" y="120" fill="#166963">进项税额 130 元</text><text x="663" y="120" fill="#284a72">销项税额 195 元</text>
+<path d="M72 172V153H852V172" stroke="#284a72" stroke-width="2.6" fill="none"/><rect x="351" y="132" width="222" height="38" fill="white"/><text x="462" y="162" fill="#284a72">销项税额 195 元</text>
+<rect x="72" y="180" width="520" height="58" fill="#186963"/><rect x="592" y="180" width="260" height="58" fill="#99462b"/>
+<g fill="white" font-weight="bold"><text x="332" y="218">可抵扣进项税额 130 元</text><text x="722" y="218">应纳税额 65 元</text></g>
+<text x="462" y="284" fill="#40566e">两笔交易税率均为 13%，假设只有图中两笔业务且无期初留抵。</text></g>
+</g>
+</svg>

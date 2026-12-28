@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 971 515" width="971" height="515" role="img" aria-labelledby="title desc">
+<title id="title">转口、过境与转手买卖</title>
+<desc id="desc">实线为实物流，虚线表示由卖方至买方的销售关系。不同路线不一定伴随不同买卖关系。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="971" height="515" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><g transform="translate(0 0)"><path d="M15 10H956V146H15Z" fill="#ebf4f2"/>
+<text x="121" y="86" fill="#175953" font-weight="600">过境运输</text><rect x="240" y="49" rx="6" width="146" height="58" fill="white" stroke="#90b2bf"/><text x="313" y="86">甲地卖方</text><rect x="514" y="49" rx="6" width="146" height="58" fill="white" stroke="#90b2bf"/><text x="587" y="86">乙地过境</text><rect x="788" y="49" rx="6" width="146" height="58" fill="white" stroke="#90b2bf"/><text x="861" y="86">丙地客户</text>
+<g stroke="#086e71" fill="none" stroke-width="2.4" marker-end="url(#flow)"><path d="M386 64H511"/><path d="M660 64H785"/></g>
+<g stroke="#214762" fill="none" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#dim)"><path d="M313 107V125H861V110"/></g></g><g transform="translate(0 145)"><path d="M15 10H956V146H15Z" fill="#f2f6f9"/>
+<text x="121" y="86" fill="#175953" font-weight="600">进口后转口</text><rect x="240" y="49" rx="6" width="146" height="58" fill="white" stroke="#90b2bf"/><text x="313" y="86">甲地卖方</text><rect x="514" y="49" rx="6" width="146" height="58" fill="white" stroke="#90b2bf"/><text x="587" y="86">乙地商人</text><rect x="788" y="49" rx="6" width="146" height="58" fill="white" stroke="#90b2bf"/><text x="861" y="86">丙地客户</text>
+<g stroke="#086e71" fill="none" stroke-width="2.4" marker-end="url(#flow)"><path d="M386 64H511"/><path d="M660 64H785"/></g>
+<g stroke="#214762" fill="none" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#dim)"><path d="M386 92H511"/><path d="M660 92H785"/></g></g><g transform="translate(0 290)"><path d="M15 10H956V146H15Z" fill="#ebf4f2"/>
+<text x="121" y="86" fill="#175953" font-weight="600">离岸转手买卖</text><rect x="240" y="49" rx="6" width="146" height="58" fill="white" stroke="#90b2bf"/><text x="313" y="86">甲地卖方</text><rect x="514" y="49" rx="6" width="146" height="58" fill="white" stroke="#90b2bf"/><text x="587" y="86">乙地商人</text><rect x="788" y="49" rx="6" width="146" height="58" fill="white" stroke="#90b2bf"/><text x="861" y="86">丙地客户</text>
+<g stroke="#086e71" fill="none" stroke-width="2.4" marker-end="url(#flow)"><path d="M313 49V31H861V47"/></g>
+<g stroke="#214762" fill="none" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#dim)"><path d="M386 92H511"/><path d="M660 92H785"/></g></g>
+<path d="M112 482h90" stroke="#086e71" stroke-width="2.5" marker-end="url(#flow)"/><text x="290" y="490">货物运输</text><path d="M481 482H571" stroke="#214762" stroke-width="2.3" stroke-dasharray="7 5" marker-end="url(#dim)"/><text x="743" y="490">买卖关系（卖方至买方）</text></g>
+</g>
+</svg>

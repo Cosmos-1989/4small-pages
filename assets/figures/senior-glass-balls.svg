@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 293" width="880" height="293" role="img" aria-labelledby="title desc">
+<title id="title">三个范围不同的全称猜想</title>
+<desc id="desc">先摸到五个红玻璃球，再摸到一个白玻璃球和一个木球。每次反例只排除部分猜想。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="880" height="293" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g stroke-width="1.6">
+<circle cx="65" cy="51" r="17" fill="#bd5746" stroke="#8e3b31"/><circle cx="112" cy="51" r="17" fill="#bd5746" stroke="#8e3b31"/><circle cx="159" cy="51" r="17" fill="#bd5746" stroke="#8e3b31"/><circle cx="206" cy="51" r="17" fill="#bd5746" stroke="#8e3b31"/><circle cx="253" cy="51" r="17" fill="#bd5746" stroke="#8e3b31"/>
+<circle cx="159" cy="145" r="19" fill="#fff" stroke="#274a64" stroke-width="2.4"/>
+<circle cx="159" cy="239" r="19" fill="#e4bf89" stroke="#90551e" stroke-width="1.7"/>
+<path fill="none" stroke="#8d5e26" d="M148 224Q157 231 145 251M155 222Q166 236 153 256M164 222Q177 231 163 256"/>
+</g>
+<path stroke="#bed3d5" stroke-width="1.6" d="M17 98H863M17 192H863"/>
+<g text-anchor="middle" fill="#14675f"><text x="412" y="60">五个红玻璃球</text><text x="412" y="154">又摸到白玻璃球</text><text x="412" y="248">又摸到木球</text></g>
+<g text-anchor="middle"><text x="697" y="60">全是红玻璃球？</text><text x="697" y="154">全是玻璃球？</text><text x="697" y="248">全都是球？</text></g>
+</g>
+</svg>

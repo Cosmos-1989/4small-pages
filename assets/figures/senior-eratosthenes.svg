@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 944 472" width="944" height="472" role="img" aria-labelledby="title desc">
+<title id="title">两城太阳天顶距与地球周长</title>
+<desc id="desc">左图按七点二度绘出两城的地心角。平行光线在塞恩沿半径入射。右图为亚历山大正午的直杆和影长。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="944" height="472" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<path d="M493 22V449" stroke="#c4d3db" stroke-width="1.6"/>
+<path d="M20 266.344A305 305 0 0 1 454 132.542L454 404H20Z" fill="#e7f3f3" stroke="none"/>
+<path d="M20 266.344A305 305 0 0 1 454 132.542" fill="none" stroke="#2d7079" stroke-width="2.4"/>
+<path d="M258.773 91.405A305 305 0 0 1 297 89" stroke="#bd5d21" fill="none" stroke-width="6"/>
+<path d="M258.773 91.405L297 394V89" stroke="#234f74" fill="none" stroke-width="2.2"/>
+<path d="M258.773 91.405V274" stroke="#b18b4f" stroke-width="1.6" stroke-dasharray="7 5"/>
+<path d="M258.773 14V82"/><path stroke="#086e71" marker-end="url(#flow)" stroke-width="2.4" d="M297 14V81"/><path stroke="#086e71" marker-end="url(#flow)" stroke-width="2.4" d="M218 14V70"/><path d="M338 14V70" fill="none" stroke="#086e71" marker-end="url(#flow)" stroke-width="2.4"/>
+<path fill="#f4c69e" stroke="#b85923" stroke-width="2" d="M258.773 91.405l18.8 148.817a150 150 0 0 1-18.8 1.183Z M297 394l-18.8-148.817a150 150 0 0 1 18.8-1.183Z"/>
+<g fill="#153e55"><circle cx="258.773" cy="91.405" r="4"/><circle cx="297" cy="89" r="4"/><circle cx="297" cy="394" r="4"/></g>
+<g stroke="#4c687e" stroke-width="1.6" fill="none"><path d="M151 78H190L253 90M384 79H363L303 88M202 207H235L265 220M370 296H339L291 274"/></g>
+<text x="35" y="84">亚历山大</text><text x="392" y="85">塞恩</text>
+<text x="117" y="197">天顶距</text><text x="117" y="229" fill="#9c471a">约 7.2°</text>
+<text x="336" y="282">地心角</text><text x="336" y="325" fill="#9c471a">约 7.2°</text><text x="311" y="392">地心</text>
+<g text-anchor="middle"><text x="242" y="445" font-weight="600">两地的子午线剖面</text><text x="719" y="445" font-weight="600">亚历山大夏至正午</text></g>
+<path fill="#e8f4f2" d="M523 345H917V368H523Z"/><path stroke="#28717b" stroke-width="2.2" d="M523 345H917"/>
+<path stroke="#234e6a" stroke-width="5" d="M710 95V345"/><path stroke="#086e71" stroke-width="2.6" d="M719.4 20L678.42 345" marker-end="url(#flow)"/><path stroke="#086e71" stroke-width="2.1" d="M906 71l-31.58 250" marker-end="url(#flow)"/>
+<path fill="#f4c69e" stroke="#b85923" stroke-width="2" d="M710 95l-18.8 148.817A150 150 0 0 0 710 245Z"/><path stroke="#ad521f" stroke-width="6" d="M678.42 345H710"/><path d="M710 327h18v18M691 218L665 194H600M696 352l-16 36h-54" fill="none" stroke="#35556d" stroke-width="1.5"/>
+<text x="535" y="175" fill="#9c471a">约 7.2°</text><text x="570" y="397">杆影</text><text x="722" y="56" fill="#086e71">平行太阳光</text><text x="792" y="216">竖直杆</text><path stroke="#224c66" stroke-width="1.6" d="M715 230H865"/>
+</g>
+</svg>

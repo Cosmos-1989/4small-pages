@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 969 550" width="969" height="550" role="img" aria-labelledby="title desc">
+<title id="title">澳门分区陆地面积的四次记录</title>
+<desc id="desc">按图册标注数据等比例绘图。1910、1985、2000、2016年分区面积合计依次为11.0、16.9、25.4、30.5平方千米。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="969" height="550" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g font-size="26">
+<rect x="96" y="22" width="34" height="22" rx="2" fill="#286365"/><text x="142" y="43">澳门半岛</text>
+<rect x="314" y="22" width="34" height="22" rx="2" fill="#cbe6e3"/><text x="360" y="43">氹仔岛</text>
+<rect x="532" y="22" width="34" height="22" rx="2" fill="#894924"/><text x="578" y="43">路环岛</text>
+<rect x="750" y="22" width="34" height="22" rx="2" fill="#f9d094"/><text x="796" y="43">路氹填海区</text>
+<path d="M118 76V456" stroke="#5a7182" stroke-width="2" /><text x="118" y="486" text-anchor="middle">0</text>
+<path d="M233 76V456" stroke="#becbd1" stroke-width="1" stroke-dasharray="4 5"/><text x="233" y="486" text-anchor="middle">5</text>
+<path d="M348 76V456" stroke="#becbd1" stroke-width="1" stroke-dasharray="4 5"/><text x="348" y="486" text-anchor="middle">10</text>
+<path d="M463 76V456" stroke="#becbd1" stroke-width="1" stroke-dasharray="4 5"/><text x="463" y="486" text-anchor="middle">15</text>
+<path d="M578 76V456" stroke="#becbd1" stroke-width="1" stroke-dasharray="4 5"/><text x="578" y="486" text-anchor="middle">20</text>
+<path d="M693 76V456" stroke="#becbd1" stroke-width="1" stroke-dasharray="4 5"/><text x="693" y="486" text-anchor="middle">25</text>
+<path d="M808 76V456" stroke="#becbd1" stroke-width="1" stroke-dasharray="4 5"/><text x="808" y="486" text-anchor="middle">30</text>
+<path d="M923 76V456" stroke="#becbd1" stroke-width="1" stroke-dasharray="4 5"/><text x="923" y="486" text-anchor="middle">35</text>
+<path d="M118 456H923" stroke="#5a7182" stroke-width="2"/><text x="932" y="530" text-anchor="end">陆地面积（平方千米）</text>
+<text x="100" y="132" text-anchor="end">1910年</text>
+<rect x="118.0" y="92" width="78.2" height="62" fill="#286365"/><text x="157.1" text-anchor="middle" y="132" font-size="26" fill="#fff">3.4</text>
+<rect x="196.2" y="92" width="46.0" height="62" fill="#cbe6e3"/><text x="219.2" text-anchor="middle" y="132" font-size="23" fill="#17324a">2.0</text>
+<rect x="242.2" y="92" width="128.8" height="62" fill="#894924"/><text x="306.6" text-anchor="middle" y="132" font-size="26" fill="#fff">5.6</text>
+<text x="382.0" y="132" font-weight="600">11.0</text>
+<text x="100" y="222" text-anchor="end">1985年</text>
+<rect x="118.0" y="182" width="138.0" height="62" fill="#286365"/><text x="187.0" text-anchor="middle" y="222" font-size="26" fill="#fff">6.0</text>
+<rect x="256.0" y="182" width="87.4" height="62" fill="#cbe6e3"/><text x="299.7" text-anchor="middle" y="222" font-size="26" fill="#17324a">3.8</text>
+<rect x="343.4" y="182" width="163.3" height="62" fill="#894924"/><text x="425.0" text-anchor="middle" y="222" font-size="26" fill="#fff">7.1</text>
+<text x="517.7" y="222" font-weight="600">16.9</text>
+<text x="100" y="312" text-anchor="end">2000年</text>
+<rect x="118.0" y="272" width="195.5" height="62" fill="#286365"/><text x="215.8" text-anchor="middle" y="312" font-size="26" fill="#fff">8.5</text>
+<rect x="313.5" y="272" width="142.6" height="62" fill="#cbe6e3"/><text x="384.8" text-anchor="middle" y="312" font-size="26" fill="#17324a">6.2</text>
+<rect x="456.1" y="272" width="174.8" height="62" fill="#894924"/><text x="543.5" text-anchor="middle" y="312" font-size="26" fill="#fff">7.6</text>
+<rect x="630.9" y="272" width="71.3" height="62" fill="#f9d094"/><text x="666.5" text-anchor="middle" y="312" font-size="26" fill="#17324a">3.1</text>
+<text x="713.2" y="312" font-weight="600">25.4</text>
+<text x="100" y="402" text-anchor="end">2016年</text>
+<rect x="118.0" y="362" width="213.9" height="62" fill="#286365"/><text x="224.9" text-anchor="middle" y="402" font-size="26" fill="#fff">9.3</text>
+<rect x="331.9" y="362" width="174.8" height="62" fill="#cbe6e3"/><text x="419.3" text-anchor="middle" y="402" font-size="26" fill="#17324a">7.6</text>
+<rect x="506.7" y="362" width="174.8" height="62" fill="#894924"/><text x="594.1" text-anchor="middle" y="402" font-size="26" fill="#fff">7.6</text>
+<rect x="681.5" y="362" width="138.0" height="62" fill="#f9d094"/><text x="750.5" text-anchor="middle" y="402" font-size="26" fill="#17324a">6.0</text>
+<text x="830.5" y="402" font-weight="600">30.5</text>
+</g>
+</g>
+</svg>

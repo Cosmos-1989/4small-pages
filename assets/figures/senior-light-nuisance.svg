@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 462" width="980" height="462" role="img" aria-labelledby="title desc">
+<title id="title">展厅照明与相邻住宅的灯光干扰</title>
+<desc id="desc">按教材设定，展厅在住宅西侧。面向住宅的一盏灯与阳台同高，中间通道约十五米，最近的灯与居室相距约二十米。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="980" height="462" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="18" y="15" width="944" height="389" rx="7" fill="#f0f5fa"/>
+<g text-anchor="middle"><text x="46" y="50" font-weight="600">西</text><text x="933" y="50" font-weight="600">东</text>
+<g stroke="#2c5067" stroke-width="2.2"><path d="M49 337V122H198V337Z" fill="#b7ced8"/><path d="M39 122H208V102H39Z" fill="#6792a4"/><path d="M71 332V243H174V332Z" fill="#e2ecf0"/><path d="M117 243V332"/>
+<path d="M784 337V66H926V337Z" fill="#d9e6eb"/><path d="M784 83h142M784 202h142M784 292h142"/>
+<path d="M709 200h75v12h-75Z" fill="#a9c3cd"/><path fill="none" d="M710 199V164H780M727 165V199M747 165V199"/>
+<path d="M286 337V142H311" fill="none" stroke-width="7"/>
+<path d="M325 137L903 92V194L325 156Z" stroke="none" fill="#fae5a6" opacity=".88"/>
+<path d="M303 124H325V160H303Z" fill="#547385"/><path d="M325 124H332V160H325Z" fill="#f3b34a" stroke="#99712b"/><path d="M784 102V192" stroke="#c78932" stroke-width="9"/>
+<path d="M340 143H776" stroke="#a86126" stroke-width="2.8" stroke-dasharray="10 5"/>
+<path d="M334 103V54M782 96V54M334 70H782" stroke-width="1.7"/>
+<path d="M335 70H781" marker-start="url(#dim)" marker-end="url(#dim)" stroke-width="2.3"/>
+<path d="M36 337H943" stroke-width="3.5"/><path d="M360 339V385M696 339V385" stroke-width="1.6"/><path d="M360 363H696" marker-start="url(#dim)" marker-end="url(#dim)" stroke-width="2.1"/>
+</g>
+<text x="558" y="52" font-weight="600">最近的灯到居室约 20 米</text><text x="550" y="128" fill="#854d17">无遮挡</text>
+<text x="123" y="190">展厅</text><text x="854" y="156">居室</text><text x="745" y="246">阳台</text><text x="278" y="98">照明灯</text><text x="528" y="279">公共通道</text><text x="531" y="320">约 15 米</text>
+<text x="490" y="442" fill="#284c62">4 盏灯每晚 19 时至次日 5 时开启。图示其中一盏，光束范围仅作示意。</text></g>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 869 379" width="869" height="379" role="img" aria-labelledby="title desc">
+<title id="title">怎样考察文化事业、产业和传播</title>
+<desc id="desc">公共服务、产业和跨地区交流分别需要不同指标。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="869" height="379" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="829" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="156.5" y="49.7" fill="#ffffff" font-weight="600">问题</text>
+<text x="438.5" y="49.7" fill="#ffffff" font-weight="600">可以先看</text>
+<text x="716.5" y="49.7" fill="#ffffff" font-weight="600">还须核对</text>
+<path fill="#e8f3f3" d="M20 68h829v84H20Z"/><text x="156.5" y="118.2" fill="#17645e" font-weight="600">读者能否就近借书</text>
+<text x="438.5" y="118.2" fill="#193952">图书馆和流动站点</text>
+<text x="716.5" y="101.7" fill="#193952">路程、开放时段</text>
+<text x="716.5" y="134.7" fill="#193952">和可借书目</text>
+<path fill="#f4f7fa" d="M20 152h829v84H20Z"/><text x="156.5" y="202.2" fill="#17645e" font-weight="600">行业的经济规模</text>
+<text x="438.5" y="202.2" fill="#193952">文化产业增加值</text>
+<text x="716.5" y="185.7" fill="#193952">统计分类、年份</text>
+<text x="716.5" y="218.7" fill="#193952">和计价方式</text>
+<path fill="#e8f3f3" d="M20 236h829v84H20Z"/><text x="156.5" y="286.2" fill="#17645e" font-weight="600">译作有没有读者</text>
+<text x="438.5" y="286.2" fill="#193952">发行地区和数量</text>
+<text x="716.5" y="269.7" fill="#193952">实际阅读与评论</text>
+<text x="716.5" y="302.7" fill="#193952">不同读者的理解</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M293 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M584 68V320"/><path stroke="#60838d" stroke-width="1.6" d="M20 320H849"/><text x="434.5" y="356" fill="#40566e">三种指标各有用途，不能用一项代替其余两项。</text></g>
+</g>
+</svg>

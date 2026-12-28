@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 972 348" width="972" height="348" role="img" aria-labelledby="title desc">
+<title id="title">定金超过上限的计算</title>
+<desc id="desc">主合同标的额为一万元，实际交付定金二千五百元，其中只有二千元产生定金效力。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="972" height="348" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<text x="486" y="37" font-weight="600">主合同标的额　10 000 元</text>
+<rect x="58" y="57" width="856" height="43" rx="5" fill="#dbe7ee"/><rect x="58" y="57" width="171.2" height="43" rx="4" fill="#157168"/><rect x="229.2" y="57" width="42.8" height="43" fill="#b0603c"/>
+<text x="144" y="87" fill="white">20%</text><text x="594" y="87">尚未交付　7 500 元</text>
+<path d="M58 105L58 181M272 105L914 181" stroke="#94aeba" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="290" y="162" font-weight="600">已交付　2 500 元（放大）</text>
+<rect x="58" y="185" width="685" height="59" rx="5" fill="#157168"/><rect x="743" y="185" width="171" height="59" rx="5" fill="#a64d2e"/>
+<text x="401" y="224" fill="white">有定金效力　2 000 元</text><text x="829" y="224" fill="#fff">超额 500 元</text>
+<text x="486" y="286" fill="#274658">标的额的五分之一为 2 000 元。超过部分不发生定金效力。</text>
+<text x="486" y="323" fill="#274658">若收受方违约致合同目的不能实现，定金部分双倍返还 4 000 元。</text></g>
+</g>
+</svg>

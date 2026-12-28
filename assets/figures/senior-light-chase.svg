@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 911 385" width="911" height="385" role="img" aria-labelledby="title desc">
+<title id="title">地面参考系中的追光设想</title>
+<desc id="desc">在同一地面参考系中，光源处出发的光脉冲向右传播，假想飞船以光速的一半同向前进，光脉冲始终在前方。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="911" height="385" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><text x="453" y="39" font-weight="600">地面参考系</text>
+<text x="128" y="105">出发时刻</text><text x="128" y="244">稍后时刻</text>
+<path stroke="#c0cfdc" stroke-width="2" d="M224 99H866M224 237H866"/>
+<path stroke="#7e94a3" stroke-dasharray="6 5" stroke-width="2" d="M250 76V286M530 224V290M810 224V290"/>
+<path stroke="#8d4822" stroke-width="4" d="M250 78V120M810 212V262"/>
+<path d="M222 85L250 99L222 113ZM502 223L530 237L502 251Z" fill="#0a7977"/>
+<text x="416" y="87">飞船与光同时出发</text>
+<path stroke="#086e71" stroke-width="2.6" marker-end="url(#flow)" d="M252 195H529"/>
+<text x="391" y="173" fill="#136660">飞船前进的距离</text>
+<text x="808" y="191" fill="#913911">光脉冲</text>
+<path d="M252 282H809" stroke="#214762" stroke-width="2" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="530" y="317">光传播的距离</text>
+<text font-size="22" x="455" y="366" fill="#496779">设飞船速度为真空光速的一半。图中两个时刻都按地面钟确定。</text></g>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 836 464" width="836" height="464" role="img" aria-labelledby="title desc">
+<title id="title">卦爻线形与二进制表示</title>
+<desc id="desc">整条线与一相应，中间断开与零相应。本例约定自上而下读作一零零一零一，即十进制的三十七。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="836" height="464" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g text-anchor="middle"><text x="162" y="48" font-weight="600">线形与数码</text><text x="507" y="48" font-weight="600">六爻图形举例</text><text x="727" y="48" font-weight="600">位值</text></g>
+<path stroke="#9cafba" stroke-width="1.6" d="M314 24V343"/><g stroke="#284866" stroke-width="14"><path d="M44 141H198M44 239H109M133 239H198"/></g><text x="235" y="151" font-size="34">1</text><text x="235" y="249" font-size="34">0</text><path d="M392 89h148" stroke="#097363" stroke-width="13"/><text x="584" y="98" fill="#097363" font-size="28">1</text><text x="727" y="98" text-anchor="middle" fill="#097363">32</text><path d="M392 134h61m26 0h61" stroke="#53728a" stroke-width="13"/><text x="584" y="143" fill="#53728a" font-size="28">0</text><text x="727" y="143" text-anchor="middle" fill="#53728a">16</text><path d="M392 179h61m26 0h61" stroke="#53728a" stroke-width="13"/><text x="584" y="188" fill="#53728a" font-size="28">0</text><text x="727" y="188" text-anchor="middle" fill="#53728a">8</text><path d="M392 224h148" stroke="#097363" stroke-width="13"/><text x="584" y="233" fill="#097363" font-size="28">1</text><text x="727" y="233" text-anchor="middle" fill="#097363">4</text><path d="M392 269h61m26 0h61" stroke="#53728a" stroke-width="13"/><text x="584" y="278" fill="#53728a" font-size="28">0</text><text x="727" y="278" text-anchor="middle" fill="#53728a">2</text><path d="M392 314h148" stroke="#097363" stroke-width="13"/><text x="584" y="323" fill="#097363" font-size="28">1</text><text x="727" y="323" text-anchor="middle" fill="#097363">1</text><path d="M22 362H813" stroke="#a5b8c1"/><g text-anchor="middle"><text x="418" y="398">本例自上而下读作二进制数 100101，最上行为最高位。</text><text x="418" y="437" font-weight="600" fill="#06685e">数码为 1 的三行对应 32、4 和 1，相加得 37。</text></g>
+</g>
+</svg>

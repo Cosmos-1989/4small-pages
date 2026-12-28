@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 361" width="870" height="361" role="img" aria-labelledby="title desc">
+<title id="title">山脉的走向与河流的流向</title>
+<desc id="desc">示意图两条线都沿东北至西南延伸。山脉只标走向，右图河水从西南高处流向东北低处，箭头指向东北。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="870" height="361" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<path d="M435 32V330" fill="none" stroke="#bad0d4" stroke-width="1.5"/>
+<g font-weight="600" text-anchor="middle"><text x="216" y="42">山脉的走向</text><text x="655" y="42">河流的流向</text></g>
+<g transform="translate(0 0)"><path d="M61 146V91" stroke="#37536b" stroke-width="2.4" marker-end="url(#dim)"/><text x="61" y="80" font-size="21" text-anchor="middle">北</text></g>
+<g transform="translate(434 0)"><path d="M61 146V91" stroke="#37536b" stroke-width="2.4" marker-end="url(#dim)"/><text x="61" y="80" font-size="21" text-anchor="middle">北</text></g>
+<g fill="#dccaa0" stroke="#9a784a" stroke-width="1.4">
+<path d="M86 282Q137 266 142 230Q146 179 193 169Q223 164 243 105Q253 78 338 68Q289 110 286 147Q286 188 236 202Q202 207 193 255Q176 296 86 282Z"/>
+<path d="M119 274Q152 258 156 230T199 180Q238 168 255 118Q265 83 308 86Q274 118 272 152Q269 172 226 191T183 240Q174 274 119 274Z" fill="#c7a573"/>
+</g>
+<path d="M109 279L320 68" stroke="#664328" stroke-width="2.5" stroke-dasharray="8 5"/>
+<g fill="none" stroke="#197390" stroke-linecap="round"><path d="M540 281Q572 254 617 229C664 199 605 168 666 153S687 114 764 65" stroke-width="7"/><path d="M542 205Q574 220 617 229" stroke-width="3.4"/></g>
+<g fill="#0c6e6a" stroke="white" stroke-width="1.5"><circle cx="540" cy="281" r="6.5"/><circle cx="764" cy="65" r="6.5"/></g>
+<path d="M697 215L769 143" stroke="#0c6e6a" stroke-width="3.6" marker-end="url(#flow)"/>
+<g fill="#28485f" font-size="22"><text x="751" y="230">流向</text><text x="564" y="89">水面高程较低</text><text x="579" y="288">水面高程较高</text></g>
+<g text-anchor="middle"><text x="217" y="334">东北—西南</text><text x="653" y="334">自西南流向东北</text></g>
+</g>
+</svg>

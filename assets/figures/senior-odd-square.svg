@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 862 379" width="862" height="379" role="img" aria-labelledby="title desc">
+<title id="title">奇数的平方减一为何是八的倍数</title>
+<desc id="desc">边长为七的正方形挖掉中央一格。剩下四个三行四列的矩形，分别旋转直角后重合。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="862" height="379" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g transform="translate(33 32)">
+<path d="M0 0H180V135H0Z M135 180H315V315H135Z" fill="#c4e5e1"/>
+<path d="M180 0H315V180H180Z M0 135H135V315H0Z" fill="#dee8f6"/>
+<path stroke="#799baf" stroke-width="1.2" d="M45 0V315M0 45H315M90 0V315M0 90H315M135 0V315M0 135H315M180 0V315M0 180H315M225 0V315M0 225H315M270 0V315M0 270H315"/>
+<path stroke="#214762" fill="none" stroke-width="2.7" d="M0 0H315V315H0ZM180 0V180H315M135 315V135H0M135 180H180M135 135H180"/>
+<path stroke="#a04327" stroke-width="2.6" d="M145 145L170 170M145 170L170 145"/>
+<path d="M347 157H405" stroke="#086e71" stroke-width="3" marker-end="url(#flow)"/>
+</g>
+<g transform="translate(592 114)"><path fill="#c4e5e1" stroke="#214762" stroke-width="2.7" d="M0 0H180V135H0Z"/>
+<path stroke="#799baf" stroke-width="1.3" d="M90 0V135M0 45H180M0 90H180"/>
+<path stroke="#396369" stroke-width="2.4" stroke-dasharray="7 5" d="M45 0V135M135 0V135"/>
+<path stroke="#214762" fill="none" stroke-width="1.7" marker-start="url(#dim)" marker-end="url(#dim)" d="M1 -19H179"/>
+<path stroke="#214762" fill="none" stroke-width="1.7" marker-start="url(#dim)" marker-end="url(#dim)" d="M-18 1V134"/>
+<g text-anchor="middle"><text x="90" y="-38">四列</text><text x="-55" y="77">三行</text>
+<text x="90" y="178">每块十二格</text><text x="22" y="32">甲</text><text x="67" y="32">甲</text><text x="112" y="32">乙</text><text x="157" y="32">乙</text></g>
+</g>
+<g text-anchor="middle"><text x="650" y="36" font-weight="600">取其中一块</text>
+<text x="643" y="346">四块各含六对，共四十八格</text></g>
+</g>
+</svg>

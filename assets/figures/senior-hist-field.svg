@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 280" width="950" height="280" role="img" aria-labelledby="title desc">
+<title id="title">关于家庭与国家的历史材料</title>
+<desc id="desc">比较家书、报刊和回忆录能提供的不同信息以及可用来校核的材料。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="950" height="280" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="910" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="106.5" y="49.7" fill="#ffffff" font-weight="600">材料</text>
+<text x="371.5" y="49.7" fill="#ffffff" font-weight="600">可以追问</text>
+<text x="740" y="49.7" fill="#ffffff" font-weight="600">可供核对的证据</text>
+<path fill="#e8f3f3" d="M20 68h910v51H20Z"/><text x="106.5" y="101.7" fill="#17645e" font-weight="600">家书</text>
+<text x="371.5" y="101.7" fill="#193952">写给谁，有何具体嘱托</text>
+<text x="740" y="101.7" fill="#193952">收信人的回信、家庭档案</text>
+<path fill="#f4f7fa" d="M20 119h910v51H20Z"/><text x="106.5" y="152.7" fill="#17645e" font-weight="600">报刊文章</text>
+<text x="371.5" y="152.7" fill="#193952">为何向公众提出这一主张</text>
+<text x="740" y="152.7" fill="#193952">同期报道、读者来信</text>
+<path fill="#e8f3f3" d="M20 170h910v51H20Z"/><text x="106.5" y="203.7" fill="#17645e" font-weight="600">晚年回忆</text>
+<text x="371.5" y="203.7" fill="#193952">怎样解释早年的选择</text>
+<text x="740" y="203.7" fill="#193952">当时的书信、日记与履历</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M193 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M550 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H930"/><text x="475" y="257" fill="#40566e">同一人物在不同场合的表述有别，先查写作日期与预期读者。</text></g>
+</g>
+</svg>

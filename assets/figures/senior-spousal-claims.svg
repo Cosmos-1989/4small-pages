@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 948 430" width="948" height="430" role="img" aria-labelledby="title desc">
+<title id="title">夫妻家庭分工的法律意义</title>
+<desc id="desc">职业选择、财产权、家务劳动补偿和损害赔偿涉及不同法律问题。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="948" height="430" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="908" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="131" y="49.7" fill="#ffffff" font-weight="600">问题</text>
+<text x="400" y="49.7" fill="#ffffff" font-weight="600">需要查明</text>
+<text x="743" y="49.7" fill="#ffffff" font-weight="600">法律上的意义</text>
+<path fill="#e8f3f3" d="M20 68h908v51H20Z"/><text x="131" y="101.7" fill="#17645e" font-weight="600">职业选择</text>
+<text x="400" y="101.7" fill="#193952">谁决定辞职</text>
+<text x="743" y="101.7" fill="#193952">双方各自享有工作自由</text>
+<path fill="#f4f7fa" d="M20 119h908v84H20Z"/><text x="131" y="169.2" fill="#17645e" font-weight="600">家庭分工</text>
+<text x="400" y="169.2" fill="#193952">照料、抚育与劳动安排</text>
+<text x="743" y="152.7" fill="#193952">双方共同协商</text>
+<text x="743" y="185.7" fill="#193952">尊重各自意愿</text>
+<path fill="#e8f3f3" d="M20 203h908v84H20Z"/><text x="131" y="253.2" fill="#17645e" font-weight="600">离婚经济补偿</text>
+<text x="400" y="253.2" fill="#193952">一方是否负担较多义务</text>
+<text x="743" y="236.7" fill="#193952">查投入时间、精力</text>
+<text x="743" y="269.7" fill="#193952">对双方的影响等</text>
+<path fill="#f4f7fa" d="M20 287h908v84H20Z"/><text x="131" y="337.2" fill="#17645e" font-weight="600">离婚损害赔偿</text>
+<text x="400" y="320.7" fill="#193952">有无法定重大过错</text>
+<text x="400" y="353.7" fill="#193952">是否导致离婚</text>
+<text x="743" y="337.2" fill="#193952">无过错方可依法请求赔偿</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M242 68V371"/><path stroke="#b5cbd0" stroke-width="1.2" d="M558 68V371"/><path stroke="#60838d" stroke-width="1.6" d="M20 371H928"/><text x="474" y="407" fill="#40566e">补偿家务劳动与追究重大过错有不同的条件。</text></g>
+</g>
+</svg>

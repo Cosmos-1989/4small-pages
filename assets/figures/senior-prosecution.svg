@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 988 534" width="988" height="534" role="img" aria-labelledby="title desc">
+<title id="title">刑事公诉案件的主要环节</title>
+<desc id="desc">公安机关侦查后移送人民检察院审查。符合起诉条件的提起公诉，法院审理并依法作出判决。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="988" height="534" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><rect x="222" width="544" y="19" height="58" rx="6" fill="#224c6a"/><text x="494" y="56" fill="#fff" font-weight="bold">公安机关侦查终结，移送审查起诉</text><rect x="327" width="334" y="132" height="58" rx="6" fill="#e3f1ed"/><text x="494" y="169" fill="#166960" font-weight="bold">人民检察院审查</text><rect x="29" width="450" y="245" height="90" rx="6" fill="#f6eee5"/><text x="254" y="282" fill="#914327" font-weight="bold">符合法定不起诉条件</text><text x="254" y="314" fill="#243d56" >作出不起诉决定</text><rect x="509" width="450" y="245" height="90" rx="6" fill="#e7eef5"/><text x="734" y="282" fill="#224c6a" font-weight="bold">达到法定起诉条件</text><text x="734" y="314" fill="#243d56" >向人民法院提起公诉</text><rect x="509" width="450" y="390" height="90" rx="6" fill="#e3f1ed"/><text x="734" y="427" fill="#166960" font-weight="bold">人民法院审判</text><text x="734" y="459" fill="#243d56" >依法作出有罪或无罪等判决</text><path fill="none" stroke="#086e71" stroke-width="2.2" marker-end="url(#flow)" d="M494 77V104.5H494V129"/><path fill="none" stroke="#086e71" stroke-width="2.2" marker-end="url(#flow)" d="M494 190V217.5H254V242"/><path fill="none" stroke="#086e71" stroke-width="2.2" marker-end="url(#flow)" d="M494 190V217.5H734V242"/><path fill="none" stroke="#086e71" stroke-width="2.2" marker-end="url(#flow)" d="M734 335V362.5H734V387"/><text x="494" y="516" fill="#415a6a">省略退回补充侦查等环节。不起诉决定与无罪判决由不同机关作出。</text></g>
+</g>
+</svg>

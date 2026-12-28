@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 984 313" width="984" height="313" role="img" aria-labelledby="title desc">
+<title id="title">土司与流官的任职方式</title>
+<desc id="desc">比较土司和流官的任职、继任与调动。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="984" height="313" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="944" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="110" y="49.7" fill="#ffffff" font-weight="600">比较项目</text>
+<text x="383" y="49.7" fill="#ffffff" font-weight="600">土司</text>
+<text x="765" y="49.7" fill="#ffffff" font-weight="600">流官</text>
+<path fill="#e8f3f3" d="M20 68h944v51H20Z"/><text x="110" y="101.7" fill="#17645e" font-weight="600">任职来源</text>
+<text x="383" y="101.7" fill="#193952">地方首领受朝廷授职</text>
+<text x="765" y="101.7" fill="#193952">按官员选任制度任命</text>
+<path fill="#f4f7fa" d="M20 119h944v84H20Z"/><text x="110" y="169.2" fill="#17645e" font-weight="600">职位交接</text>
+<text x="383" y="152.7" fill="#193952">通常由家族成员承袭</text>
+<text x="383" y="185.7" fill="#193952">需履行报准手续</text>
+<text x="765" y="152.7" fill="#193952">另派官员接任</text>
+<text x="765" y="185.7" fill="#193952">不能由子孙当然继任</text>
+<path fill="#e8f3f3" d="M20 203h944v51H20Z"/><text x="110" y="236.7" fill="#17645e" font-weight="600">地域联系</text>
+<text x="383" y="236.7" fill="#193952">权力多与特定辖地相联</text>
+<text x="765" y="236.7" fill="#193952">任职地可以调换</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M200 68V254"/><path stroke="#b5cbd0" stroke-width="1.2" d="M566 68V254"/><path stroke="#60838d" stroke-width="1.6" d="M20 254H964"/><text x="492" y="290" fill="#40566e">西南各地改设流官的时间不同，两种制度曾长期并存。</text></g>
+</g>
+</svg>

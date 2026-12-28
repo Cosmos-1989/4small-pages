@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 924 379" width="924" height="379" role="img" aria-labelledby="title desc">
+<title id="title">学生受伤后的责任与证据</title>
+<desc id="desc">分列施害行为、监护情况和学校管理职责，避免仅依地点推定责任。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="924" height="379" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="884" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="118" y="49.7" fill="#ffffff" font-weight="600">待查事实</text>
+<text x="387" y="49.7" fill="#ffffff" font-weight="600">可能的证据</text>
+<text x="731" y="49.7" fill="#ffffff" font-weight="600">要回答的问题</text>
+<path fill="#e8f3f3" d="M20 68h884v84H20Z"/><text x="118" y="118.2" fill="#17645e" font-weight="600">致害行为</text>
+<text x="387" y="101.7" fill="#193952">目击证言、现场记录</text>
+<text x="387" y="134.7" fill="#193952">病历和鉴定意见</text>
+<text x="731" y="101.7" fill="#193952">谁参与了殴打</text>
+<text x="731" y="134.7" fill="#193952">损害与行为有何关联</text>
+<path fill="#f4f7fa" d="M20 152h884v84H20Z"/><text x="118" y="202.2" fill="#17645e" font-weight="600">年龄与监护</text>
+<text x="387" y="185.7" fill="#193952">年龄证明、监护关系</text>
+<text x="387" y="218.7" fill="#193952">平时的教育和照护记录</text>
+<text x="731" y="185.7" fill="#193952">谁负监护职责</text>
+<text x="731" y="218.7" fill="#193952">有无减轻责任的事由</text>
+<path fill="#e8f3f3" d="M20 236h884v84H20Z"/><text x="118" y="286.2" fill="#17645e" font-weight="600">学校管理</text>
+<text x="387" y="269.7" fill="#193952">求助记录、值班安排</text>
+<text x="387" y="302.7" fill="#193952">调查和处置记录</text>
+<text x="731" y="269.7" fill="#193952">学校能否发现危险</text>
+<text x="731" y="302.7" fill="#193952">是否采取了必要措施</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M216 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M558 68V320"/><path stroke="#60838d" stroke-width="1.6" d="M20 320H904"/><text x="462" y="356" fill="#40566e">同一份证据可以用来查明多个事实，证明力应结合全案判断。</text></g>
+</g>
+</svg>

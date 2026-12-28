@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 988 357" width="988" height="357" role="img" aria-labelledby="title desc">
+<title id="title">矛和盾的全称断言</title>
+<desc id="desc">声称矛能刺穿任何盾，盾能抵挡任何矛，在同一次试验上给出相反结果。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="988" height="357" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><rect x="29" width="450" y="19" height="58" rx="6" fill="#224c6a"/><text x="254" y="56" fill="#fff" font-weight="bold">甲矛刺得穿每一面盾</text><rect x="509" width="450" y="19" height="58" rx="6" fill="#166960"/><text x="734" y="56" fill="#fff" font-weight="bold">乙盾挡得住每一支矛</text><rect x="29" width="450" y="132" height="58" rx="6" fill="#e7eef5"/><text x="254" y="169" fill="#224c6a" font-weight="bold">甲矛能刺穿乙盾</text><rect x="509" width="450" y="132" height="58" rx="6" fill="#e3f1ed"/><text x="734" y="169" fill="#166960" font-weight="bold">甲矛不能刺穿乙盾</text><rect x="141" width="706" y="245" height="58" rx="6" fill="#f6eee5"/><text x="494" y="282" fill="#914327" font-weight="bold">固定冲击方式与判定标准，两项断言不能同真</text><path fill="none" stroke="#086e71" stroke-width="2.2" marker-end="url(#flow)" d="M254 77V104.5H254V129"/><text x="268" text-anchor="start" y="110.5" font-size="21" stroke="white" stroke-width="8" stroke-linejoin="round" paint-order="stroke">取乙盾</text><path fill="none" stroke="#086e71" stroke-width="2.2" marker-end="url(#flow)" d="M734 77V104.5H734V129"/><text x="748" text-anchor="start" y="110.5" font-size="21" stroke="white" stroke-width="8" stroke-linejoin="round" paint-order="stroke">取甲矛</text><path fill="none" stroke="#086e71" stroke-width="2.2" marker-end="url(#flow)" d="M254 190V217.5H494V242"/><path fill="none" stroke="#086e71" stroke-width="2.2" marker-end="url(#flow)" d="M734 190V217.5H494V242"/><text x="494" y="339" fill="#415a6a">一次试验若刺穿，可反驳第二项全称断言。若未刺穿，可反驳第一项。</text></g>
+</g>
+</svg>

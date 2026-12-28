@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 898 280" width="898" height="280" role="img" aria-labelledby="title desc">
+<title id="title">清代保甲的编排</title>
+<desc id="desc">自户到牌、甲、保，分别设牌长、甲长、保长。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="898" height="280" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="858" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="110" y="49.7" fill="#ffffff" font-weight="600">编排单位</text>
+<text x="324.5" y="49.7" fill="#ffffff" font-weight="600">通常编法</text>
+<text x="545" y="49.7" fill="#ffffff" font-weight="600">负责人</text>
+<text x="759.5" y="49.7" fill="#ffffff" font-weight="600">相应户数</text>
+<path fill="#e8f3f3" d="M20 68h858v51H20Z"/><text x="110" y="101.7" fill="#17645e" font-weight="600">牌</text>
+<text x="324.5" y="101.7" fill="#193952">十户为牌</text>
+<text x="545" y="101.7" fill="#193952">牌长</text>
+<text x="759.5" y="101.7" fill="#193952">10 户</text>
+<path fill="#f4f7fa" d="M20 119h858v51H20Z"/><text x="110" y="152.7" fill="#17645e" font-weight="600">甲</text>
+<text x="324.5" y="152.7" fill="#193952">十牌为甲</text>
+<text x="545" y="152.7" fill="#193952">甲长</text>
+<text x="759.5" y="152.7" fill="#193952">100 户</text>
+<path fill="#e8f3f3" d="M20 170h858v51H20Z"/><text x="110" y="203.7" fill="#17645e" font-weight="600">保</text>
+<text x="324.5" y="203.7" fill="#193952">十甲为保</text>
+<text x="545" y="203.7" fill="#193952">保长</text>
+<text x="759.5" y="203.7" fill="#193952">1 000 户</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M200 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M449 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M641 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H878"/><text x="449" y="257" fill="#40566e">依乾隆二十二年所定通例推算，零散住户有通融编列的规定。</text></g>
+</g>
+</svg>

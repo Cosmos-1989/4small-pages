@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 473" width="990" height="473" role="img" aria-labelledby="title desc">
+<title id="title">我国国有企业入围世界五百强的数量</title>
+<desc id="desc">从2000年到2020年，教材所列11个年份的入围企业数量依次为9、11、14、19、22、40、64、82、82、83、92家。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="990" height="473" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="34" y="37">入围数量（家）</text>
+<rect x="808" y="19" width="28" height="18" fill="#076965"/><text x="846" y="37">国有企业</text><path d="M88 405H952" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="413" text-anchor="end">0</text>
+<path d="M88 338.4H952" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="346.4" text-anchor="end">20</text>
+<path d="M88 271.8H952" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="279.8" text-anchor="end">40</text>
+<path d="M88 205.2H952" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="213.2" text-anchor="end">60</text>
+<path d="M88 138.60000000000002H952" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="146.60000000000002" text-anchor="end">80</text>
+<path d="M88 72H952" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="80" text-anchor="end">100</text>
+<g text-anchor="middle"><text x="127.27272727272728" y="446">2000</text><rect x="115.5" y="375.03" width="23.545454545454547" height="29.970000000000027" fill="#076965"/><text x="127.27272727272728" y="366.03" fill="#076965">9</text>
+<text x="205.8181818181818" y="446">2002</text><rect x="194.04545454545453" y="368.37" width="23.545454545454547" height="36.629999999999995" fill="#076965"/><text x="205.8181818181818" y="359.37" fill="#076965">11</text>
+<text x="284.3636363636364" y="446">2004</text><rect x="272.5909090909091" y="358.38" width="23.545454545454547" height="46.620000000000005" fill="#076965"/><text x="284.3636363636364" y="349.38" fill="#076965">14</text>
+<text x="362.90909090909093" y="446">2006</text><rect x="351.1363636363637" y="341.73" width="23.545454545454547" height="63.26999999999998" fill="#076965"/><text x="362.90909090909093" y="332.73" fill="#076965">19</text>
+<text x="441.45454545454544" y="446">2008</text><rect x="429.6818181818182" y="331.74" width="23.545454545454547" height="73.25999999999999" fill="#076965"/><text x="441.45454545454544" y="322.74" fill="#076965">22</text>
+<text x="520" y="446">2010</text><rect x="508.22727272727275" y="271.8" width="23.545454545454547" height="133.2" fill="#076965"/><text x="520" y="262.8" fill="#076965">40</text>
+<text x="598.5454545454545" y="446">2012</text><rect x="586.7727272727273" y="191.88" width="23.545454545454547" height="213.12" fill="#076965"/><text x="598.5454545454545" y="182.88" fill="#076965">64</text>
+<text x="677.0909090909091" y="446">2014</text><rect x="665.3181818181819" y="131.94" width="23.545454545454547" height="273.06" fill="#076965"/><text x="677.0909090909091" y="122.94" fill="#076965">82</text>
+<text x="755.6363636363636" y="446">2016</text><rect x="743.8636363636364" y="131.94" width="23.545454545454547" height="273.06" fill="#076965"/><text x="755.6363636363636" y="122.94" fill="#076965">82</text>
+<text x="834.1818181818182" y="446">2018</text><rect x="822.409090909091" y="128.61" width="23.545454545454547" height="276.39" fill="#076965"/><text x="834.1818181818182" y="119.61000000000001" fill="#076965">83</text>
+<text x="912.7272727272727" y="446">2020</text><rect x="900.9545454545455" y="98.63999999999999" width="23.545454545454547" height="306.36" fill="#076965"/><text x="912.7272727272727" y="89.63999999999999" fill="#076965">92</text>
+</g><path stroke="#224362" stroke-width="2" fill="none" d="M88 72V405H952"/>
+</g>
+</svg>

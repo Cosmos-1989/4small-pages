@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 490" width="1030" height="490" role="img" aria-labelledby="title desc">
+<title id="title">两年的全球经济份额</title>
+<desc id="desc">2001年和2018年七国集团份额为65和46，金砖五国份额为8和24，其他发达经济体14和14，其余发展中经济体13和16。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="1030" height="490" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="34" y="37">占世界总量的比重（%）</text>
+<rect x="644" y="19" width="28" height="18" fill="#076965"/><text x="682" y="37">2001年</text><rect x="824" y="19" width="28" height="18" fill="#4969a1"/><text x="862" y="37">2018年</text><path d="M88 422H992" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="430" text-anchor="end">0</text>
+<path d="M88 372H992" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="380" text-anchor="end">10</text>
+<path d="M88 322H992" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="330" text-anchor="end">20</text>
+<path d="M88 272H992" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="280" text-anchor="end">30</text>
+<path d="M88 222H992" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="230" text-anchor="end">40</text>
+<path d="M88 172H992" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="180" text-anchor="end">50</text>
+<path d="M88 122H992" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="130" text-anchor="end">60</text>
+<path d="M88 72H992" stroke="#c2d6da" stroke-width="1.6"/><text x="72" y="80" text-anchor="end">70</text>
+<g text-anchor="middle" paint-order="stroke" stroke-width="5" stroke="#fff"><text x="201" y="463">七国集团</text><rect x="137.5" y="97" stroke="none" width="60" height="325" fill="#076965"/><text x="167.5" y="88" fill="#076965">65</text>
+<rect x="204.5" y="192" stroke="none" width="60" height="230" fill="#4969a1"/><text x="234.5" y="183" fill="#4969a1">46</text>
+<text x="427" y="463">其他发达经济体</text><rect x="363.5" y="352" stroke="none" width="60" height="70" fill="#076965"/><text x="393.5" y="343" fill="#076965">14</text>
+<rect x="430.5" y="352" stroke="none" width="60" height="70" fill="#4969a1"/><text x="460.5" y="343" fill="#4969a1">14</text>
+<text x="653" y="463">金砖五国</text><rect x="589.5" y="382" stroke="none" width="60" height="40" fill="#076965"/><text x="619.5" y="373" fill="#076965">8</text>
+<rect x="656.5" y="302" stroke="none" width="60" height="120" fill="#4969a1"/><text x="686.5" y="293" fill="#4969a1">24</text>
+<text x="879" y="463">其他发展中经济体</text><rect x="815.5" y="357" stroke="none" width="60" height="65" fill="#076965"/><text x="845.5" y="348" fill="#076965">13</text>
+<rect x="882.5" y="342" stroke="none" width="60" height="80" fill="#4969a1"/><text x="912.5" y="333" fill="#4969a1">16</text>
+</g><path stroke="#224362" stroke-width="2" fill="none" d="M88 72V422H992"/>
+</g>
+</svg>

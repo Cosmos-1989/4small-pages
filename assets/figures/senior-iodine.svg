@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 893 280" width="893" height="280" role="img" aria-labelledby="title desc">
+<title id="title">碲和碘的两种排法</title>
+<desc id="desc">按相对原子质量递增，应先碘后碲。按原子序数递增，先碲后碘，各自与同族元素竖向对应。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="893" height="280" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="853" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="216.5" y="49.7" fill="#ffffff" font-weight="600">排序标准</text>
+<text x="528" y="49.7" fill="#ffffff" font-weight="600">前一位</text>
+<text x="758" y="49.7" fill="#ffffff" font-weight="600">后一位</text>
+<path fill="#e8f3f3" d="M20 68h853v51H20Z"/><text x="216.5" y="101.7" fill="#17645e" font-weight="600">相对原子质量递增</text>
+<text x="528" y="101.7" fill="#193952">碘　约 126.90</text>
+<text x="758" y="101.7" fill="#193952">碲　约 127.60</text>
+<path fill="#f4f7fa" d="M20 119h853v51H20Z"/><text x="216.5" y="152.7" fill="#17645e" font-weight="600">原子序数递增</text>
+<text x="528" y="152.7" fill="#193952">碲　52</text>
+<text x="758" y="152.7" fill="#193952">碘　53</text>
+<path fill="#e8f3f3" d="M20 170h853v51H20Z"/><text x="216.5" y="203.7" fill="#17645e" font-weight="600">按原子序数排列时的同族元素</text>
+<text x="528" y="203.7" fill="#193952">氧、硫、硒</text>
+<text x="758" y="203.7" fill="#193952">氟、氯、溴</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M413 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M643 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H873"/><text x="446.5" y="257" fill="#40566e">采用现代核定的数值，比较第五周期相邻的两种元素。</text></g>
+</g>
+</svg>

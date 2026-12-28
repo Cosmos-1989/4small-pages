@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 972 410" width="972" height="410" role="img" aria-labelledby="title desc">
+<title id="title">时点患病率与累积发病率的分母</title>
+<desc id="desc">六人随访示例。甲在期初已患病，乙和丙在期内发病，调查日甲丙仍患病。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="972" height="410" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g fill="#eaf1f4"><rect x="102" width="415" y="52" height="267"/><rect x="570" width="375" y="52" height="267"/></g>
+<text x="101" y="35">期初</text><text x="436" y="35">调查日</text>
+<text x="50" y="88">甲</text><path d="M112 80H505" stroke="#a4b8c3" stroke-width="4"/><text x="50" y="130">乙</text><path d="M112 122H505" stroke="#a4b8c3" stroke-width="4"/><text x="50" y="172">丙</text><path d="M112 164H505" stroke="#a4b8c3" stroke-width="4"/><text x="50" y="214">丁</text><path d="M112 206H505" stroke="#a4b8c3" stroke-width="4"/><text x="50" y="256">戊</text><path d="M112 248H505" stroke="#a4b8c3" stroke-width="4"/><text x="50" y="298">己</text><path d="M112 290H505" stroke="#a4b8c3" stroke-width="4"/>
+<path d="M112 80H505M190 122H350M276 164H505" stroke="#227b77" stroke-width="16"/>
+<path d="M116 44V328M495 44V328" stroke="#254860" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text x="600" y="99" font-weight="bold">调查日患病率</text><text x="600" y="144">甲、丙占六人中的两人</text>
+<path d="M598 185H910" stroke="#aec0ca" stroke-width="1.7"/>
+<text x="600" y="229" font-weight="bold">期间累积发病率</text><text x="600" y="274">乙、丙占期初五人中的两人</text>
+<path d="M106 350H531" marker-end="url(#dim)" stroke-width="2.4" stroke="#214762"/><text x="262" y="390">时间</text>
+<path stroke="#227b77" stroke-width="16" d="M600 370H663"/><text x="680" y="378">患病期间</text>
+</g>
+</svg>

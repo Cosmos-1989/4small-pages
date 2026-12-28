@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 914 331" width="914" height="331" role="img" aria-labelledby="title desc">
+<title id="title">到达、申请与认定</title>
+<desc id="desc">区分边境执法事件、经海路到达者、庇护申请与难民认定。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="914" height="331" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="874" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="142" y="49.7" fill="#ffffff" font-weight="600">资料</text>
+<text x="445.5" y="49.7" fill="#ffffff" font-weight="600">计数对象</text>
+<text x="760.5" y="49.7" fill="#ffffff" font-weight="600">不能据此确定</text>
+<path fill="#e8f3f3" d="M20 68h874v51H20Z"/><text x="142" y="101.7" fill="#17645e" font-weight="600">欧盟外部边界记录</text>
+<text x="445.5" y="101.7" fill="#193952">发现的非正规越境事件</text>
+<text x="760.5" y="101.7" fill="#193952">不同个人总数</text>
+<path fill="#f4f7fa" d="M20 119h874v51H20Z"/><text x="142" y="152.7" fill="#17645e" font-weight="600">地中海抵达统计</text>
+<text x="445.5" y="152.7" fill="#193952">经海路抵达的难民和移民</text>
+<text x="760.5" y="152.7" fill="#193952">已获难民身份人数</text>
+<path fill="#e8f3f3" d="M20 170h874v51H20Z"/><text x="142" y="203.7" fill="#17645e" font-weight="600">庇护程序记录</text>
+<text x="445.5" y="203.7" fill="#193952">申请或申请人</text>
+<text x="760.5" y="203.7" fill="#193952">最终获准人数</text>
+<path fill="#f4f7fa" d="M20 221h874v51H20Z"/><text x="142" y="254.7" fill="#17645e" font-weight="600">身份认定结果</text>
+<text x="445.5" y="254.7" fill="#193952">获得特定保护身份的人</text>
+<text x="760.5" y="254.7" fill="#193952">当年全部入境人数</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M264 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M627 68V272"/><path stroke="#60838d" stroke-width="1.6" d="M20 272H894"/><text x="457" y="308" fill="#40566e">抵达、申请与决定可能发生在不同年份。</text></g>
+</g>
+</svg>

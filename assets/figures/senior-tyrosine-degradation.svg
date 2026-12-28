@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 892 306" width="892" height="306" role="img" aria-labelledby="title desc">
+<title id="title">酪氨酸代谢的两条去路</title>
+<desc id="desc">苯丙氨酸可转化为酪氨酸。图中上路通向黑色素，下路经过尿黑酸。尿黑酸的下一步反应受阻时，可发生积累。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="892" height="306" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g fill="#e9f4f1"><rect x="12" y="90" width="148" height="62" rx="31"/><rect x="212" y="90" width="126" height="62" rx="31"/></g>
+<g fill="#edf2f6"><rect x="409" y="23" width="155" height="61" rx="6"/><rect x="645" y="151" width="226" height="86" rx="6"/></g>
+<rect x="409" y="163" width="155" height="62" rx="6" fill="#faecd9"/>
+<g text-anchor="middle">
+<text x="86" y="130">苯丙氨酸</text><text x="275" y="130">酪氨酸</text>
+<text x="486" y="62">黑色素</text>
+<text x="486" y="202" font-weight="600" fill="#854814">尿黑酸</text>
+<text x="758" y="186">延胡索酸</text><text x="758" y="219">和乙酰乙酸</text>
+</g>
+<path d="M162 121H210" stroke="#0c6e6a" stroke-width="3.2" fill="none" marker-end="url(#flow)"/>
+<g stroke="#37536b" stroke-width="2.8" fill="none" stroke-dasharray="7 5" marker-end="url(#dim)">
+<path d="M275 89V54H406"/><path d="M275 153V194H406"/><path d="M565 194H643"/></g>
+<path d="M600 176V211" stroke="#ab491e" stroke-width="6"/>
+<path d="M600 174V121H650" fill="none" stroke-width="1.5" stroke="#99502d"/>
+<text x="661" y="129" fill="#954625" font-size="22">分解受阻的位置</text>
+<path d="M83 270H140" stroke="#0c6e6a" stroke-width="3.2" marker-end="url(#flow)"/><text x="155" y="277" font-size="22">一步反应</text>
+<path d="M375 270H432" stroke="#37536b" stroke-width="2.8" stroke-dasharray="7 5" marker-end="url(#dim)"/><text x="447" y="277" font-size="22">省去中间产物的多步反应</text>
+</g>
+</svg>

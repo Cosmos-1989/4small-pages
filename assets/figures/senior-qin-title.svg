@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 938 280" width="938" height="280" role="img" aria-labelledby="title desc">
+<title id="title">秦代君主的称号与文书用语</title>
+<desc id="desc">秦统一后议定帝号，君主采用专门自称与发令用语。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="938" height="280" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="898" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="125" y="49.7" fill="#ffffff" font-weight="600">使用场合</text>
+<text x="320" y="49.7" fill="#ffffff" font-weight="600">用语</text>
+<text x="664" y="49.7" fill="#ffffff" font-weight="600">材料中的辨认方法</text>
+<path fill="#e8f3f3" d="M20 68h898v51H20Z"/><text x="125" y="101.7" fill="#17645e" font-weight="600">称号</text>
+<text x="320" y="101.7" fill="#193952">皇帝</text>
+<text x="664" y="101.7" fill="#193952">辨认官文书指称的君主</text>
+<path fill="#f4f7fa" d="M20 119h898v51H20Z"/><text x="125" y="152.7" fill="#17645e" font-weight="600">君主自称</text>
+<text x="320" y="152.7" fill="#193952">朕</text>
+<text x="664" y="152.7" fill="#193952">区分君主本人的口吻与臣下奏议</text>
+<path fill="#e8f3f3" d="M20 170h898v51H20Z"/><text x="125" y="203.7" fill="#17645e" font-weight="600">发令与批答</text>
+<text x="320" y="203.7" fill="#193952">制、诏</text>
+<text x="664" y="203.7" fill="#193952">留意“制曰可”等批准用语</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M230 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M410 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H918"/><text x="469" y="257" fill="#40566e">据《史记·秦始皇本纪》议帝号一节整理</text></g>
+</g>
+</svg>

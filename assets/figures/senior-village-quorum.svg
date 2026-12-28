@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 328" width="970" height="328" role="img" aria-labelledby="title desc">
+<title id="title">村民会议能否就水塔维修作出决定</title>
+<desc id="desc">先看是否达到村民或户代表的出席要求，再看108票是否超过113名到会人员的一半。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="970" height="328" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<path d="M31 28h476v251H31z" fill="#ecf4f6" stroke="#7498ad"/><path d="M567 28h370v251H567z" fill="#ecf6f0" stroke="#6b9789"/>
+<path d="M515 156h41" stroke="#146968" stroke-width="3" marker-end="url(#flow)"/>
+<text x="269" y="69" fill="#204e6f" font-size="28" font-weight="600">一　出席是否达到法定人数</text>
+<text x="269" y="116">本村十八周岁以上村民的过半数</text>
+<text x="269" y="155" fill="#204e6f" font-weight="600">或者</text>
+<text x="269" y="193">本村三分之二以上的户的代表</text>
+<path d="M51 214H487M589 214H915" stroke="#819b9f"/>
+<text x="269" y="255" fill="#934728">缺少全村人数、户数等资料</text>
+<text x="752" y="69" font-weight="600" font-size="28" fill="#09665d">二　到会者是否过半赞成</text>
+<text x="752" y="116">到会 113 人</text><text x="752" y="155">至少需要 57 人赞成</text><text x="752" y="193">实际 108 人赞成</text><text x="752" y="255" font-weight="600" fill="#09665d">达到表决门槛</text>
+<text x="485" y="314" fill="#4d6476">须先确认事项和议事主体，再依相应法律审查程序。</text>
+</g>
+</g>
+</svg>

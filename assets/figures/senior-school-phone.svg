@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 229" width="1010" height="229" role="img" aria-labelledby="title desc">
+<title id="title">英格兰中学在校期间使用手机和社交媒体的时间差</title>
+<desc id="desc">限制娱乐使用手机的学校减去允许使用的学校，手机使用差为负零点六七小时，社交媒体差为负零点五四小时。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="1010" height="229" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g><text x="160" y="36">校内使用时长的调整后均值差（小时）</text><text x="697" y="36">估计值（95% 置信区间）</text><path stroke="#ccdee5" stroke-width="1.5" d="M160 53V181"/><text x="160" text-anchor="middle" y="212">−1</text><path stroke="#ccdee5" stroke-width="1.5" d="M244.66666666666666 53V181"/><text x="244.66666666666666" text-anchor="middle" y="212">−0.8</text><path stroke="#ccdee5" stroke-width="1.5" d="M329.3333333333333 53V181"/><text x="329.3333333333333" text-anchor="middle" y="212">−0.6</text><path stroke="#ccdee5" stroke-width="1.5" d="M414 53V181"/><text x="414" text-anchor="middle" y="212">−0.4</text><path stroke="#ccdee5" stroke-width="1.5" d="M498.6666666666667 53V181"/><text x="498.6666666666667" text-anchor="middle" y="212">−0.2</text><path stroke="#ccdee5" stroke-width="1.5" d="M583.3333333333334 53V181"/><text x="583.3333333333334" text-anchor="middle" y="212">0</text><path stroke="#ccdee5" stroke-width="1.5" d="M668 53V181"/><text x="668" text-anchor="middle" y="212">0.2</text><path d="M160 181H668" stroke="#4d6d7a" stroke-width="2"/><g transform="translate(0 83)"><text y="9" x="140" text-anchor="end">手机使用</text><path stroke="#1f6c8b" stroke-width="3.1" d="M193.86666666666665 0H401.30000000000007 M193.86666666666665 -10v20 M401.30000000000007 -10v20"/><circle cx="299.7" r="5.8" fill="#a44b27"/><text x="697" y="9">−0.67（−0.92 至 −0.43）</text></g><g transform="translate(0 141)"><text y="9" x="140" text-anchor="end">社交媒体</text><path stroke="#1f6c8b" stroke-width="3.1" d="M270.06666666666666 0H430.93333333333334 M270.06666666666666 -10v20 M430.93333333333334 -10v20"/><circle cx="354.73333333333335" r="5.8" fill="#a44b27"/><text x="697" y="9">−0.54（−0.74 至 −0.36）</text></g></g>
+</g>
+</svg>

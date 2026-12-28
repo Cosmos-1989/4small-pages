@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 871 379" width="871" height="379" role="img" aria-labelledby="title desc">
+<title id="title">货源地、集货线路与铁路枢纽</title>
+<desc id="desc">三个货源地由支线接入一座货运站。铁路干线联通货运站、中转站和到达站。虚线围出向同一货运站集货的腹地。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="871" height="379" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<path d="M24 194C24 51 98 21 220 27C349 34 418 94 400 207C381 325 275 352 132 330C43 316 24 279 24 194Z" fill="#eff7f3" stroke="#719c90" stroke-width="2" stroke-dasharray="7 7"/>
+<text x="188" y="72" text-anchor="middle" fill="#225c4c">集货腹地</text>
+<g fill="none" stroke="#388572" stroke-width="3" marker-end="url(#flow)">
+<path d="M128 118Q215 117 289 183"/><path d="M95 211H220L283 199"/><path d="M166 279L238 263L291 211"/></g>
+<path d="M306 195H813" stroke="#37536b" stroke-width="9"/><path d="M305 195H812" stroke="white" stroke-width="4" stroke-dasharray="10 6"/>
+<g fill="#146a60" stroke="white" stroke-width="2">
+<circle cx="128" cy="118" r="8"/>
+<circle cx="95" cy="211" r="8"/>
+<circle cx="166" cy="279" r="8"/></g>
+<g text-anchor="middle" font-size="22">
+<text x="72" y="125">甲地</text><text x="95" y="189">乙地</text><text x="116" y="286">丙地</text>
+<circle cx="304" cy="195" r="20" fill="#d69a4e" stroke="#714927" stroke-width="2.2"/>
+<circle cx="304" cy="195" r="7" fill="#fff"/>
+<g fill="#37536b" stroke="#fff" stroke-width="2"><circle cx="551" cy="195" r="11"/><circle cx="813" cy="195" r="11"/></g>
+<text x="304" y="153">货运枢纽</text><text x="551" y="153">中转站</text><text x="813" y="153">到达站</text>
+<text x="649" y="242" fill="#37536b">铁路干线</text></g>
+<path d="M496 96H746" fill="none" stroke="#0c6e6a" stroke-width="3" marker-end="url(#flow)"/>
+<text x="621" y="76" fill="#0c6e6a" text-anchor="middle" font-size="22">货物流向</text>
+<text x="634" y="325" text-anchor="middle" font-size="22">甲、乙、丙三处货源汇入同一站。</text>
+</g>
+</svg>

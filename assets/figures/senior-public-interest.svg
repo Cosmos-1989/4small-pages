@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 998 355" width="998" height="355" role="img" aria-labelledby="title desc">
+<title id="title">行政公益诉讼的诉前程序</title>
+<desc id="desc">检察机关调查确认后提出检察建议。跟进核实，已履职并消除侵害的依法终结案件，仍不依法履职的依法起诉。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="998" height="355" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g fill="none" stroke="#086e71" stroke-width="3" marker-end="url(#flow)">
+<path d="M230 171H275"/><path d="M473 171H518"/>
+<path d="M687 171H714V86H750"/><path d="M687 171H714V256H750"/>
+</g>
+<g fill="#ecf5f6" stroke="#5d8496" stroke-width="1.7">
+<rect x="18" y="101" width="212" height="140" rx="9"/><rect x="277" y="101" width="196" height="140" rx="9"/><rect x="520" y="101" width="167" height="140" rx="9"/>
+<rect x="752" y="17" width="230" height="138" rx="8" fill="#e6f5ed" stroke="#308061"/><rect x="752" y="187" width="230" height="138" rx="8" fill="#ffefe4" stroke="#b4713d"/></g>
+<g text-anchor="middle"><g font-weight="600" font-size="26"><text x="124" y="143">调查核实</text><text x="375" y="143">检察建议</text><text x="603" y="143">跟进调查</text><text x="867" y="57" fill="#125941">履职到位</text><text x="867" y="227" fill="#833813">仍未依法履职</text></g>
+<text x="124" y="183">违法行使职权</text><text x="124" y="217">或不作为致损</text><text x="375" y="183">督促主管机关</text><text x="375" y="217">依法履职</text><text x="603" y="183">核实回复</text><text x="603" y="217">检查实效</text>
+<text x="867" y="96">公益受损已消除</text><text x="867" y="132">依法终结案件</text><text x="867" y="266">公益仍受侵害</text><text x="867" y="302">依法提起诉讼</text></g>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 899 280" width="899" height="280" role="img" aria-labelledby="title desc">
+<title id="title">国际格局与力量维度</title>
+<desc id="desc">分别考察经济、军事和制度影响力，不预设同一排名。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="899" height="280" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="859" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="102" y="49.7" fill="#ffffff" font-weight="600">观察维度</text>
+<text x="354" y="49.7" fill="#ffffff" font-weight="600">可比较的证据</text>
+<text x="701.5" y="49.7" fill="#ffffff" font-weight="600">须补充的条件</text>
+<path fill="#e8f3f3" d="M20 68h859v51H20Z"/><text x="102" y="101.7" fill="#17645e" font-weight="600">经济</text>
+<text x="354" y="101.7" fill="#193952">总产出与市场规模</text>
+<text x="701.5" y="101.7" fill="#193952">汇率、物价和统计年份</text>
+<path fill="#f4f7fa" d="M20 119h859v51H20Z"/><text x="102" y="152.7" fill="#17645e" font-weight="600">军事</text>
+<text x="354" y="152.7" fill="#193952">国防支出、人员和装备</text>
+<text x="701.5" y="152.7" fill="#193952">联盟关系和实际动员能力</text>
+<path fill="#e8f3f3" d="M20 170h859v51H20Z"/><text x="102" y="203.7" fill="#17645e" font-weight="600">制度</text>
+<text x="354" y="203.7" fill="#193952">参与提案、协商和表决</text>
+<text x="701.5" y="203.7" fill="#193952">议题范围和决定程序</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M184 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M524 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H879"/><text x="449.5" y="257" fill="#40566e">同一国家或国家集团在各维度的相对位置可能不同。</text></g>
+</g>
+</svg>

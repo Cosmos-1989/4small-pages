@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 922 287" width="922" height="287" role="img" aria-labelledby="title desc">
+<title id="title">国际组织的分类</title>
+<desc id="desc">三个分类视角可以交叉使用。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="922" height="287" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="882" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="161" y="49.7" fill="#ffffff" font-weight="600">组织</text>
+<text x="426" y="49.7" fill="#ffffff" font-weight="600">成员及组织性质</text>
+<text x="638" y="49.7" fill="#ffffff" font-weight="600">地域范围</text>
+<text x="814" y="49.7" fill="#ffffff" font-weight="600">职能范围</text>
+<path fill="#e8f3f3" d="M20 68h882v51H20Z"/><text x="161" y="101.7" fill="#17645e" font-weight="600">联合国</text>
+<text x="426" y="101.7" fill="#193952">政府间</text>
+<text x="638" y="101.7" fill="#193952">世界性</text>
+<text x="814" y="101.7" fill="#193952">一般性</text>
+<path fill="#f4f7fa" d="M20 119h882v51H20Z"/><text x="161" y="152.7" fill="#17645e" font-weight="600">万国邮政联盟</text>
+<text x="426" y="152.7" fill="#193952">政府间</text>
+<text x="638" y="152.7" fill="#193952">世界性</text>
+<text x="814" y="152.7" fill="#193952">专门性</text>
+<path fill="#e8f3f3" d="M20 170h882v51H20Z"/><text x="161" y="203.7" fill="#17645e" font-weight="600">非洲联盟</text>
+<text x="426" y="203.7" fill="#193952">政府间</text>
+<text x="638" y="203.7" fill="#193952">区域性</text>
+<text x="814" y="203.7" fill="#193952">一般性</text>
+<path fill="#f4f7fa" d="M20 221h882v51H20Z"/><text x="161" y="254.7" fill="#17645e" font-weight="600">国际奥林匹克委员会</text>
+<text x="426" y="254.7" fill="#193952">非政府间</text>
+<text x="638" y="254.7" fill="#193952">世界性</text>
+<text x="814" y="254.7" fill="#193952">专门性</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M302 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M550 68V272"/><path stroke="#b5cbd0" stroke-width="1.2" d="M726 68V272"/><path stroke="#60838d" stroke-width="1.6" d="M20 272H902"/></g>
+</g>
+</svg>

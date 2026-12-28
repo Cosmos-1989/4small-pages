@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 892 351" width="892" height="351" role="img" aria-labelledby="title desc">
+<title id="title">全国居民人均可支配收入</title>
+<desc id="desc">2017年和2025年，全国居民人均可支配收入平均数均高于中位数。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="892" height="351" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<text x="145" y="38" fill="#405669">当年价格（元）</text>
+<rect x="578" y="19" width="32" height="19" fill="#076965"/><text x="618" y="38">平均数</text><rect x="708" y="19" width="32" height="19" fill="#4769a2"/><text x="748" y="38">中位数</text><path d="M145 65V305" stroke="#284865" stroke-width="1.6"/>
+<text x="145" y="335" text-anchor="middle">0</text>
+<path d="M274 65V305" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="274" y="335" text-anchor="middle">10000</text>
+<path d="M403 65V305" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="403" y="335" text-anchor="middle">20000</text>
+<path d="M532 65V305" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="532" y="335" text-anchor="middle">30000</text>
+<path d="M661 65V305" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="661" y="335" text-anchor="middle">40000</text>
+<path d="M790 65V305" stroke="#c5d9df" stroke-width="1.6"/>
+<text x="790" y="335" text-anchor="middle">50000</text>
+<path d="M145 305H790" stroke="#284865" stroke-width="2"/>
+<text x="125" text-anchor="end" y="126">2017年</text>
+<rect x="145" y="80" width="335.1" height="30" fill="#076965"/><text stroke="white" stroke-width="4" paint-order="stroke" y="103" x="489.1" fill="#076965">25974</text>
+<rect x="145" y="124" width="289.1" height="30" fill="#4769a2"/><text stroke="white" stroke-width="4" paint-order="stroke" y="147" x="443.1" fill="#4769a2">22408</text>
+<text x="125" text-anchor="end" y="242">2025年</text>
+<rect x="145" y="196" width="559.6" height="30" fill="#076965"/><text stroke="white" stroke-width="4" paint-order="stroke" y="219" x="713.6" fill="#076965">43377</text>
+<rect x="145" y="240" width="467.4" height="30" fill="#4769a2"/><text stroke="white" stroke-width="4" paint-order="stroke" y="263" x="621.4" fill="#4769a2">36231</text>
+</g>
+</svg>

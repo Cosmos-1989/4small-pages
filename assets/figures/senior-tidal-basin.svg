@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="328" viewBox="0 0 960 328" role="img" aria-labelledby="ttl desc">
+<title id="ttl">双向潮汐电站的两种发电工况</title>
+<desc id="desc">两个垂直剖面均以海为左，库为右。左图高海水位使水经坝底水轮机流入库中，右图库水位高于海面，水流反向。水面间的高差为毛水头。</desc>
+<defs>
+  <linearGradient id="w" x2="0" y2="1"><stop stop-color="#c7edee"/><stop offset="1" stop-color="#72b6d2"/></linearGradient>
+  <pattern id="bed" width="13" height="13" patternUnits="userSpaceOnUse"><rect width="13" height="13" fill="#e4d8c2"/><path d="M-2 2L2 -2M0 13L13 0M11 15L15 11" stroke="#c7b99d" stroke-width="1.5"/></pattern>
+  <marker id="tip" markerUnits="userSpaceOnUse" markerWidth="19" markerHeight="15" refX="15" refY="7.5" orient="auto"><path d="M0 0L18 7.5L0 15L4.7 7.5Z" fill="#08496b"/></marker>
+  <g id="wall" stroke-width="1.8">
+    <path d="M0 250L140 258H300L442 250V278H0Z" fill="url(#bed)"/>
+    <path d="M0 250L140 258H300L442 250" fill="none" stroke="#846e54"/>
+    <path d="M209 69H233L256 190L236 199H206L186 190ZM183 258L189 241L206 234H236L253 241L259 258Z" stroke="#50606b" fill="#dde3e6"/>
+    <path d="M221 76V193M205 68H237" stroke="#50606b" stroke-width="3"/>
+    <rect x="201" y="50" width="40" height="20" rx="4" stroke="#735432" fill="#f6cb7f"/>
+    <g stroke="#274359" stroke-linejoin="round">
+      <path d="M221 216L214 195Q218 189 226 194L224 215M221 216L228 237Q224 243 216 238L218 217Z" fill="#f5ba67"/>
+      <ellipse cx="221" cy="216" rx="14" ry="6" fill="#445869"/>
+    </g>
+    <path d="M160 148H178L207 139" fill="none" stroke="#476776"/>
+    <path d="M274 58H244M249 283L225 238" fill="none" stroke="#546476"/>
+    <g fill="#183745" stroke="none" font-size="22">
+      <text x="279" y="66">发电机</text><text x="132" y="154" text-anchor="middle">坝体</text>
+      <text x="251" y="304" text-anchor="middle">水轮机</text>
+    </g>
+  </g>
+  <g id="in">
+    <path d="M0 96H222V166H442V250L300 258H140L0 250Z" fill="url(#w)"/>
+    <path d="M0 96H212M238 166H442" fill="none" stroke="#207b9b" stroke-width="3"/>
+    <path d="M249 96H442" fill="none" stroke="#69a7b4" stroke-width="1.5" stroke-dasharray="7 6"/>
+    <path d="M405 99V163M399 107L405 98L411 107M399 155L405 164L411 155" stroke="#aa5829" stroke-width="2" fill="none"/>
+    <path d="M56 182C119 193 133 216 192 216" fill="none" stroke="#08496b" stroke-width="4" marker-end="url(#tip)"/><path d="M253 216Q309 216 384 197" fill="none" stroke="#08496b" stroke-width="4" marker-end="url(#tip)"/>
+  </g>
+</defs>
+<rect width="960" height="328" fill="#fff"/>
+<g font-family="'Songti SC',STSong,SimSun,serif" fill="#173747">
+  <g transform="translate(21,0)">
+    <use href="#in"/><use href="#wall"/>
+    <text x="221" y="31" text-anchor="middle" font-size="24" font-weight="bold">涨潮期　引海水入库</text>
+    <g font-size="22"><text x="24" y="83">外海</text><text x="278" y="153">水库</text><text x="346" y="137" fill="#884622">水头</text></g>
+  </g>
+  <path d="M480 20V307" stroke="#cbd5da"/>
+  <g transform="translate(497,0)">
+    <use href="#in" transform="translate(442,0) scale(-1,1)"/><use href="#wall"/>
+    <text x="221" y="31" text-anchor="middle" font-size="24" font-weight="bold">落潮期　放库水入海</text>
+    <g font-size="22"><text x="52" y="153">外海</text><text x="375" y="83">水库</text><text x="47" y="122" fill="#884622">水头</text></g>
+  </g>
+</g>
+</svg>

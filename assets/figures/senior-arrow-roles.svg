@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 939 379" width="939" height="379" role="img" aria-labelledby="title desc">
+<title id="title">同样的两个对象可以形成不同关系</title>
+<desc id="desc">同学允许交换关系者，年长三岁不容许反向成立，信任则需要另查。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="939" height="379" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="899" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="143" y="49.7" fill="#ffffff" font-weight="600">原判断</text>
+<text x="405" y="49.7" fill="#ffffff" font-weight="600">把甲、乙互换</text>
+<text x="731.5" y="49.7" fill="#ffffff" font-weight="600">再接一个同类关系</text>
+<path fill="#e8f3f3" d="M20 68h899v84H20Z"/><text x="143" y="118.2" fill="#17645e" font-weight="600">甲与乙曾同班</text>
+<text x="405" y="118.2" fill="#193952">一定成立</text>
+<text x="731.5" y="101.7" fill="#193952">乙还和丙同过班，</text>
+<text x="731.5" y="134.7" fill="#193952">甲丙未必同过班</text>
+<path fill="#f4f7fa" d="M20 152h899v84H20Z"/><text x="143" y="202.2" fill="#17645e" font-weight="600">甲比乙大三岁</text>
+<text x="405" y="202.2" fill="#193952">一定不成立</text>
+<text x="731.5" y="185.7" fill="#193952">乙若比丙大三岁，</text>
+<text x="731.5" y="218.7" fill="#193952">甲就比丙大六岁</text>
+<path fill="#e8f3f3" d="M20 236h899v84H20Z"/><text x="143" y="286.2" fill="#17645e" font-weight="600">甲信任乙</text>
+<text x="405" y="286.2" fill="#193952">需另查证</text>
+<text x="731.5" y="269.7" fill="#193952">即使乙信任丙，</text>
+<text x="731.5" y="302.7" fill="#193952">甲仍未必信任丙</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M266 68V320"/><path stroke="#b5cbd0" stroke-width="1.2" d="M544 68V320"/><path stroke="#60838d" stroke-width="1.6" d="M20 320H919"/><text x="469.5" y="356" fill="#40566e">同班按曾在同一班就读理解，年龄差按精确年数计算。</text></g>
+</g>
+</svg>

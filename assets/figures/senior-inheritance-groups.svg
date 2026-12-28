@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 974 393" width="974" height="393" role="img" aria-labelledby="title desc">
+<title id="title">法定继承的两个顺序</title>
+<desc id="desc">法定继承的先后次序及特殊情形和代位继承人范围。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="974" height="393" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle">
+<rect x="172" y="12" width="630" height="50" fill="#21586c" rx="5"/><text x="487" y="46" fill="#fff">析出遗产，确定依法适用法定继承的部分</text>
+<path d="M487 63V87" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/><path d="M487 160V223" stroke="#086e71" stroke-width="2.7" marker-end="url(#flow)"/>
+<g transform="translate(0 89)"><rect x="23" width="928" height="71" rx="6" fill="#deefea"/><rect x="23" width="196" height="71" rx="6" fill="#166a62"/><text x="121" y="45" fill="white" font-weight="600">第一顺序</text><text x="340" y="45" font-weight="600">配偶</text><text x="585" y="45" font-weight="600">子女</text><text x="830" y="45" font-weight="600">父母</text><path d="M462 15V56M707 15V56" stroke-width="2" stroke="#a5bdc4"/></g><g transform="translate(0 225)"><rect x="23" width="928" height="71" rx="6" fill="#e2ecf4"/><rect x="23" width="196" height="71" rx="6" fill="#24526d"/><text x="121" y="45" fill="white" font-weight="600">第二顺序</text><text x="340" y="45" font-weight="600">兄弟姐妹</text><text x="585" y="45" font-weight="600">祖父母</text><text x="830" y="45" font-weight="600">外祖父母</text><path d="M462 15V56M707 15V56" stroke-width="2" stroke="#a5bdc4"/></g>
+<text x="698" y="200" fill="#89472a">没有第一顺序继承人继承时</text><text x="487" y="337">对公婆或岳父母尽了主要赡养义务的丧偶儿媳、丧偶女婿列入第一顺序。</text>
+<text x="487" y="374" fill="#35566b">子女或兄弟姐妹先于被继承人死亡，还要查代位继承规则。</text></g>
+</g>
+</svg>

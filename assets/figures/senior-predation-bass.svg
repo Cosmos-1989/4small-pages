@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 806 328" width="806" height="328" role="img" aria-labelledby="title desc">
+<title id="title">短吻鳄与鲈鱼之间的两条捕食路径</title>
+<desc id="desc">箭头沿食物中的物质流向，从被食者指向捕食者。鲈鱼可直接被短吻鳄捕食。若一种吃鲈鱼的鱼也被短吻鳄捕食，还存在一条经该鱼到达短吻鳄的路径。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="806" height="328" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g stroke-width="2.1">
+<rect x="22" y="147" width="182" height="74" rx="36" fill="#edf6f9" stroke="#306489"/>
+<rect x="602" y="147" width="182" height="74" rx="36" fill="#edf6f9" stroke="#306489"/>
+<rect x="262" y="24" width="282" height="69" rx="34" fill="#e7f5ed" stroke="#157358" stroke-dasharray="8 5"/>
+</g>
+<g font-size="28" text-anchor="middle">
+<text x="113" y="194">鲈鱼</text><text x="693" y="194">短吻鳄</text>
+<text x="403" y="68">捕食鲈鱼的另一种鱼</text></g>
+<path d="M211 184H593" stroke="#214762" stroke-width="4" marker-end="url(#dim)"/>
+<g fill="none" stroke="#086e71" stroke-width="3.8" stroke-dasharray="11 7" marker-end="url(#flow)">
+<path d="M111 139Q116 59 253 59"/>
+<path d="M553 59Q683 59 694 139"/></g>
+<text x="403" y="165" text-anchor="middle" fill="#214762">已知的捕食关系</text>
+<path d="M28 268H111" stroke="#086e71" stroke-dasharray="10 7" stroke-width="3.6" marker-end="url(#flow)"/>
+<text x="132" y="277" fill="#086e71">有待检验的捕食关系</text>
+<text x="777" text-anchor="end" y="277">箭头从被食者指向捕食者</text>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 405" width="820" height="405" role="img" aria-labelledby="title desc">
+<title id="title">三方需要与实物流向</title>
+<desc id="desc">农户有粮食、需要工具。手工业者有工具、需要布。织户有布、需要粮食。三方可以在同一轮中合作交换。</desc>
+<defs>
+<marker id="flow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto-start-reverse"><path fill="#0c6e6a" d="M0 0L12 6L0 12L3 6Z"/></marker>
+<marker id="dim" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto-start-reverse"><path fill="#37536b" d="M0 0L11 5L0 10L2 5Z"/></marker>
+
+</defs>
+<rect width="820" height="405" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a" stroke-linejoin="round">
+<g stroke-width="2">
+<rect x="286" y="20" width="248" height="98" rx="16" fill="#f6edd9" stroke="#c5a46a"/>
+<rect x="32" y="254" width="230" height="96" rx="16" fill="#ebf3f8" stroke="#7096ae"/>
+<rect x="558" y="254" width="230" height="96" rx="16" fill="#e4f3ed" stroke="#72a89b"/>
+</g>
+<g text-anchor="middle">
+<g font-weight="700" font-size="27"><text x="410" y="56">农户</text><text x="147" y="292">工具制作者</text><text x="673" y="292">织户</text></g>
+<text x="410" y="94">需要工具</text><text x="147" y="328">需要布</text><text x="673" y="328">需要粮食</text>
+<g fill="none" stroke="#0c6e6a" stroke-width="3.5" marker-end="url(#flow)">
+<path d="M148 241Q174 112 272 80"/><path d="M548 80Q646 112 672 241"/><path d="M544 304H276"/>
+</g>
+<g fill="#075d58" font-weight="700"><text x="122" y="136">工具</text><text x="698" y="136">粮食</text><text x="410" y="286">布</text></g>
+<g fill="#435a72"><text x="410" y="185">任取其中两人</text><text x="410" y="221">能否直接各取所需？</text>
+<text x="410" y="389" font-size="22">箭头从提供者指向接受者，表示三方同时同意的一种交换。</text></g>
+</g>
+</g>
+</svg>

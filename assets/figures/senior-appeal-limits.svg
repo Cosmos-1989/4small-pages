@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 280" width="930" height="280" role="img" aria-labelledby="title desc">
+<title id="title">对可上诉的一审裁判提出上诉的通常期限</title>
+<desc id="desc">通常的民事、行政判决上诉期间十五日，裁定十日。刑事分别为十日与五日。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="930" height="280" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="890" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="116.5" y="49.7" fill="#ffffff" font-weight="600">诉讼种类</text>
+<text x="311" y="49.7" fill="#ffffff" font-weight="600">判决</text>
+<text x="504" y="49.7" fill="#ffffff" font-weight="600">裁定</text>
+<text x="754.5" y="49.7" fill="#ffffff" font-weight="600">日期依据</text>
+<path fill="#e8f3f3" d="M20 68h890v51H20Z"/><text x="116.5" y="101.7" fill="#17645e" font-weight="600">民事</text>
+<text x="311" y="101.7" fill="#193952">十五日</text>
+<text x="504" y="101.7" fill="#193952">十日</text>
+<text x="754.5" y="101.7" fill="#193952">裁判文书送达</text>
+<path fill="#f4f7fa" d="M20 119h890v51H20Z"/><text x="116.5" y="152.7" fill="#17645e" font-weight="600">行政</text>
+<text x="311" y="152.7" fill="#193952">十五日</text>
+<text x="504" y="152.7" fill="#193952">十日</text>
+<text x="754.5" y="152.7" fill="#193952">裁判文书送达</text>
+<path fill="#e8f3f3" d="M20 170h890v51H20Z"/><text x="116.5" y="203.7" fill="#17645e" font-weight="600">刑事</text>
+<text x="311" y="203.7" fill="#193952">十日</text>
+<text x="504" y="203.7" fill="#193952">五日</text>
+<text x="754.5" y="203.7" fill="#193952">接到裁判文书</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M213 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M409 68V221"/><path stroke="#b5cbd0" stroke-width="1.2" d="M599 68V221"/><path stroke="#60838d" stroke-width="1.6" d="M20 221H910"/><text x="465" y="257" fill="#40566e">须先确认文书可以上诉，再核实上诉权人、送达记录及期间计算规则。</text></g>
+</g>
+</svg>

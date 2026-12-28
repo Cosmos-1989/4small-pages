@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 942 269" width="942" height="269" role="img" aria-labelledby="title desc">
+<title id="title">自由贸易试验区和自由贸易区</title>
+<desc id="desc">两类安排分别涉及区域内试行改革与成员之间的贸易协定。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="942" height="269" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<rect x="20" y="15" rx="5" width="902" height="53" fill="#204c62"/><g text-anchor="middle" font-size="24">
+<text x="111" y="49.7" fill="#ffffff" font-weight="600">观察角度</text>
+<text x="359.5" y="49.7" fill="#ffffff" font-weight="600">自由贸易试验区</text>
+<text x="719.5" y="49.7" fill="#ffffff" font-weight="600">协定中的自由贸易区</text>
+<path fill="#e8f3f3" d="M20 68h902v51H20Z"/><text x="111" y="101.7" fill="#17645e" font-weight="600">空间范围</text>
+<text x="359.5" y="101.7" fill="#193952">境内划定的区域</text>
+<text x="719.5" y="101.7" fill="#193952">两个或多个关税领土</text>
+<path fill="#f4f7fa" d="M20 119h902v84H20Z"/><text x="111" y="169.2" fill="#17645e" font-weight="600">制度安排</text>
+<text x="359.5" y="169.2" fill="#193952">按方案试行改革措施</text>
+<text x="719.5" y="152.7" fill="#193952">依协定逐步取消内部</text>
+<text x="719.5" y="185.7" fill="#193952">实质上所有贸易的关税等限制</text>
+<path fill="#e8f3f3" d="M20 203h902v51H20Z"/><text x="111" y="236.7" fill="#17645e" font-weight="600">企业查证</text>
+<text x="359.5" y="236.7" fill="#193952">项目适用哪些管理办法</text>
+<text x="719.5" y="236.7" fill="#193952">商品是否符合原产地规则</text>
+<path stroke="#b5cbd0" stroke-width="1.2" d="M202 68V254"/><path stroke="#b5cbd0" stroke-width="1.2" d="M517 68V254"/><path stroke="#60838d" stroke-width="1.6" d="M20 254H922"/></g>
+</g>
+</svg>

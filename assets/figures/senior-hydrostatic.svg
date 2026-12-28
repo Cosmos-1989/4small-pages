@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 917 428" width="917" height="428" role="img" aria-labelledby="title desc">
+<title id="title">液柱高度与温度、气压的关系</title>
+<desc id="desc">左图液柱温度计靠测温液相对于玻璃的体积变化指示温度，右图水银气压计靠液柱内外压强平衡指示气压。</desc>
+<defs>
+<marker id="dim" markerWidth="9" markerHeight="7" refX="8.8" refY="3.5" orient="auto-start-reverse"><path fill="#214762" d="M0 0L9 3.5L0 7L2 3.5Z"/></marker>
+<marker id="flow" markerWidth="8" markerHeight="7" refX="7.6" refY="3.5" orient="auto"><path fill="#086e71" d="M0 0L8 3.5L0 7L2 3.5Z"/></marker>
+</defs>
+<rect width="917" height="428" rx="7" fill="#fff"/>
+<g font-family="Songti SC, STSong, SimSun, Noto Serif CJK SC, serif" font-size="24" fill="#17324a">
+<g text-anchor="middle"><text x="216" y="41" font-weight="600">液柱温度计</text><text x="682" y="41" font-weight="600">水银气压计</text></g>
+<path stroke="#c7d4da" d="M440 18V396"/>
+<g fill="#f1f5f9" stroke="#366681" stroke-width="2.6">
+<path d="M128 281V84a15 15 0 0 1 30 0V281A35 35 0 1 1 128 281Z"/>
+<path d="M489 263V350H842V263" fill="none"/>
+<path d="M623 322V86A21 21 0 0 1 665 86V322"/>
+</g>
+<path d="M143 152V314" stroke="#b5593c" stroke-width="12"/><circle cx="143" cy="312" r="26" fill="#b5593c"/>
+<path d="M490 295H622V323H628V125H660V323H666V295H841V348H490Z" fill="#92b9c9"/>
+<path stroke="#42687a" stroke-width="1.7" d="M165 151H211L235 135H249M187 314H236M666 99H704L726 86M667 125H761M703 295H761" fill="none"/>
+<path stroke="#25556a" stroke-width="2.1" d="M123 80h-24M123 91h-12M123 102h-12M123 113h-12M123 124h-24M123 135h-12M123 146h-12M123 157h-12M123 168h-24M123 179h-12M123 190h-12M123 201h-12M123 212h-24M123 223h-12M123 234h-12M123 245h-12M123 256h-24"/>
+<path d="M741 127V293" stroke="#214762" stroke-width="1.8" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<path d="M523 230V288" marker-end="url(#flow)" stroke="#086e71" stroke-width="3"/><path d="M575 230V288" marker-end="url(#flow)" stroke="#086e71" stroke-width="3"/>
+<text x="254" y="142">液面</text><text x="245" y="322">测温液</text>
+<text x="732" y="94">近似真空</text><text x="757" y="220">高度差</text><text x="512" y="215" fill="#086e71">大气压</text>
+<g text-anchor="middle"><text x="217" y="398">读刻度上的液面位置</text><text x="675" y="398">读管内外水银面的高度差</text></g>
+</g>
+</svg>
